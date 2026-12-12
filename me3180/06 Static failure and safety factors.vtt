@@ -1,0 +1,168 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.795
+Put the two in-plane principal stresses on
+the axes and normalize each by the
+
+2
+00:00:04.795 --> 00:00:09.753
+material’s uniaxial yield strength. The
+third principal stress is zero in this plane
+
+3
+00:00:09.753 --> 00:00:10.638
+stress picture.
+
+4
+00:00:11.042 --> 00:00:15.793
+Tresca compares the largest principal stress
+with the smallest, including that third
+
+5
+00:00:15.793 --> 00:00:20.317
+value. The dashed hexagon marks the stress
+combinations for which the difference
+
+6
+00:00:20.317 --> 00:00:22.240
+exactly equals the yield strength.
+
+7
+00:00:22.625 --> 00:00:27.200
+The solid von Mises ellipse marks the
+distortion energy criterion. A common
+
+8
+00:00:27.200 --> 00:00:32.569
+hydrostatic addition to all three principal
+stresses leaves their differences unchanged,
+
+9
+00:00:32.569 --> 00:00:35.680
+so the resulting distortion measure stays
+the same.
+
+10
+00:00:36.083 --> 00:00:40.979
+Follow the red load ray from the origin.
+Where it meets the chosen boundary is the
+
+11
+00:00:40.979 --> 00:00:45.995
+load predicted to cause yield. Divide that
+load by the current load. A point outside
+
+12
+00:00:45.995 --> 00:00:48.263
+the boundary gives a factor below one.
+
+13
+00:00:49.333 --> 00:00:54.962
+The exam substitute stress state has normal
+tension of four hundred megapascals along x
+
+14
+00:00:54.962 --> 00:01:00.396
+and in-plane shear of two hundred fifty. The
+original y normal stress is zero. Yield
+
+15
+00:01:00.396 --> 00:01:03.177
+strength is five hundred fifty megapascals.
+
+16
+00:01:03.583 --> 00:01:08.688
+For this combination, the largest principal
+difference is the diameter of the in-plane
+
+17
+00:01:08.688 --> 00:01:13.437
+Mohr circle. Take the square root of normal
+stress squared plus four times shear
+
+18
+00:01:13.437 --> 00:01:17.235
+squared. Tresca gives six hundred forty
+point three megapascals.
+
+19
+00:01:17.625 --> 00:01:22.510
+For von Mises, the coefficient on shear
+squared is three. The resulting equivalent
+
+20
+00:01:22.510 --> 00:01:25.965
+stress is five hundred eighty-nine point
+five megapascals.
+
+21
+00:01:26.375 --> 00:01:31.558
+Divide yield strength by each equivalent
+stress. The factors are zero point eight
+
+22
+00:01:31.558 --> 00:01:37.126
+five nine and zero point nine three three.
+Both are below one, so both criteria predict
+
+23
+00:01:37.126 --> 00:01:39.430
+initial yielding at the stated load.
+
+24
+00:01:40.500 --> 00:01:45.190
+A brittle material can have different
+strengths in tension and compression. Write
+
+25
+00:01:45.190 --> 00:01:50.343
+both strength limits as positive magnitudes,
+but keep each principal stress’s actual sign
+
+26
+00:01:50.343 --> 00:01:51.037
+on the plot.
+
+27
+00:01:51.417 --> 00:01:56.213
+The solid Coulomb–Mohr branch joins the
+tensile and compressive intercepts. With one
+
+28
+00:01:56.213 --> 00:02:01.181
+principal tensile and the other compressive,
+the inverse safety factor adds the tensile
+
+29
+00:02:01.181 --> 00:02:04.322
+fraction and the magnitude of the
+compressive fraction.
+
+30
+00:02:04.708 --> 00:02:09.077
+The dashed modified-Mohr boundary changes
+the mixed-sign behaviour. Where the
+
+31
+00:02:09.077 --> 00:02:13.900
+compression magnitude is at most the tensile
+principal, the vertical branch makes the
+
+32
+00:02:13.900 --> 00:02:16.056
+tensile stress the governing quantity.
+
+33
+00:02:16.458 --> 00:02:20.341
+Keep the ratio of the principal stresses
+fixed and extend the load ray. Its
+
+34
+00:02:20.341 --> 00:02:24.223
+intersection with the appropriate boundary
+gives the failure multiplier for
+
+35
+00:02:24.223 --> 00:02:25.310
+proportional loading.
