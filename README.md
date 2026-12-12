@@ -13,7 +13,8 @@ Create a top-level directory named for the course code, such as `me3180/`, with 
 ```yaml
 ---
 layout: null
-title: ME 3180 Machine Design
+title: ME 3345 Heat Transfer
+runtime_seconds: 2827
 ---
 ```
 

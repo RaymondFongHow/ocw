@@ -8,8 +8,8 @@ layout: null
 :root{color-scheme:light;--ocw-font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{background:#fafafa;color:#171717;font:17px/1.55 var(--ocw-font);margin:0}
 main{max-width:860px;margin:auto;padding:clamp(26px,8vw,92px) max(20px,4vw)}
 h1{font:700 clamp(34px,8vw,65px)/1.1 var(--ocw-font);letter-spacing:-.035em;color:#171717;margin:0 0 12px}
-p{margin:0;color:#595959}.course{display:block;margin-top:36px;padding:19px 23px;background:white;border:1px solid #d5d5d5;color:#171717;text-decoration:none;font-weight:640}
-.course:hover,.course:focus-visible{background:#ececec}
+p{margin:0;color:#595959}.course{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 20px;margin-top:36px;padding:19px 23px;background:white;border:1px solid #d5d5d5;color:#171717;text-decoration:none;font-weight:640}
+.course:hover,.course:focus-visible{background:#ececec}.course-runtime{color:#595959;font-size:.9rem;font-variant-numeric:tabular-nums}
 </style></head><body><main><h1>Open Courseware</h1><p>Course materials by Hao Fang</p>
 {% assign entrances = site.pages | concat: site.static_files | sort: 'path' %}
 {% for entrance in entrances %}
@@ -18,7 +18,16 @@ p{margin:0;color:#595959}.course{display:block;margin-top:36px;padding:19px 23px
   {% if parts.size == 2 and parts[1] == 'index.html' %}
     {% assign slug = parts[0] %}
     {% assign fallback = slug | upcase %}
-<a class="course" href="./{{ slug | escape }}/">{{ entrance.title | default: fallback | escape }}</a>
+<a class="course" href="./{{ slug | escape }}/">
+  <span>{{ entrance.title | default: fallback | escape }}</span>
+  {% assign runtime = entrance.runtime_seconds | default: 0 | plus: 0 %}
+  {% if runtime > 0 %}
+    {% assign hours = runtime | divided_by: 3600 %}
+    {% assign minutes = runtime | modulo: 3600 | divided_by: 60 %}
+    {% assign seconds = runtime | modulo: 60 %}
+  <span class="course-runtime" title="Total course runtime">{% if hours > 0 %}{{ hours }}:{% if minutes < 10 %}0{% endif %}{% endif %}{{ minutes }}:{% if seconds < 10 %}0{% endif %}{{ seconds }}</span>
+  {% endif %}
+</a>
   {% endif %}
 {% endfor %}
 </main></body></html>
