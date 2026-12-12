@@ -6,7 +6,8 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Open Courseware · Hao Fang</title>
+<title>RFH's Open Courseware</title>
+<link rel="stylesheet" href="{{ '/assets/ocw-footer.css' | relative_url }}">
 <style>
 :root {
   color-scheme: light;
@@ -24,6 +25,7 @@ layout: null
 body { margin: 0; background: #fafafa; color: var(--ink); font: 17px/1.55 var(--ocw-font); }
 main { max-width: 820px; margin: auto; padding: clamp(26px, 8vw, 84px) max(20px, 4vw); }
 h1 { margin: 0 0 12px; font-size: clamp(34px, 8vw, 65px); line-height: 1.1; letter-spacing: -.035em; }
+.title-prefix { display: block; margin-bottom: .3rem; color: #000; font-size: max(1rem, .46em); font-weight: 700; letter-spacing: -.015em; }
 p { margin: 0; color: var(--muted); }
 nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
 .subject-link {
@@ -63,8 +65,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 <body>
 <main>
 <header>
-  <h1>Open Courseware</h1>
-  <p>Course materials by Hao Fang</p>
+  <h1><span class="title-prefix">RFH's</span> Open Courseware</h1>
+  <p>Study materials prepared by RFH and his AI agents</p>
 </header>
 {% assign entrances = site.pages | concat: site.static_files | sort: 'path' %}
 {% assign course_pages = '' | split: ',' %}
@@ -109,6 +111,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   </ul>
 </section>
 {% endfor %}
+{% include ocw-footer.html %}
 </main>
 </body>
 </html>

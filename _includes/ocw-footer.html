@@ -1,0 +1,16 @@
+<footer class="ocw-footer">
+  <nav aria-label="Footer">
+    {% if include.video %}<a href="{{ '/' | relative_url }}">OCW Home</a>{% endif %}
+    {{ include.resources }}
+    <a href="https://github.com/RaymondFongHow/ocw">GitHub repository</a>
+  </nav>
+  <div class="ocw-versions">
+    <span class="ocw-page-version">Page version <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%Y.%m.%d.%H%M%S" }}</time></span>
+    {% if include.video %}
+    <details class="ocw-video-details" hidden>
+      <summary>Video details</summary>
+      <p id="ocw-video-version"></p>
+    </details>
+    {% endif %}
+  </div>
+</footer>

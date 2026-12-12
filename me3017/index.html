@@ -14,6 +14,7 @@ runtime_seconds: 4976
 <title>ME 3017 System Dynamics | Hao Fang</title>
 <link rel="stylesheet" href="../assets/ocw-player.css?v=2">
 <link rel="stylesheet" href="../assets/ocw-navigation.css">
+<link rel="stylesheet" href="../assets/ocw-footer.css">
 </head>
 <body>
 <a class="skip" href="#player-heading">Skip to player</a>
@@ -50,9 +51,11 @@ Your browser does not support this video player.
 <h2>Lectures</h2><nav id="lecture-list" aria-label="Course episodes"></nav>
 </aside>
 </div>
-<footer><a href="Review/ME%203017%20Board%20Layouts.pdf">Board layouts PDF</a> · <a href="Review/ME%203017%20Storyboard.pdf">Full storyboard PDF</a></footer>
+{% capture course_resources %}<a href="Review/ME%203017%20Board%20Layouts.pdf">Board layouts PDF</a><a href="Review/ME%203017%20Storyboard.pdf">Full storyboard PDF</a>{% endcapture %}
+{% include ocw-footer.html resources=course_resources video=true %}
 </div>
 <script src="lectures.js"></script>
+{% include ocw-video-scripts.html %}
 <script>
 (() => {
   'use strict';
@@ -233,7 +236,8 @@ Your browser does not support this video player.
     if (!episode || activeIndex === index) return;
 
     const showCaptions = !captions || captions.track.mode === 'showing';
-    const videoPath = 'Videos/' + encodeURIComponent(episode.file);
+    const filePath = 'Videos/' + encodeURIComponent(episode.file);
+    const videoPath = window.ocwVersionedVideo?.(filePath) ?? filePath;
     const captionPath = 'Videos/' + encodeURIComponent(episode.file.replace(/\.mp4$/i, '.vtt'));
     if (activeIndex >= 0) lectureLinks.get(episodes[activeIndex].id)?.removeAttribute('aria-current');
     lectureLinks.get(episode.id)?.setAttribute('aria-current', 'true');
