@@ -1,0 +1,312 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.198
+The radial force passes through the moving
+rolling elements to the bearing outer ring
+
+2
+00:00:05.198 --> 00:00:09.506
+and housing. The sketch contrasts the
+point-like contact of balls with the
+
+3
+00:00:09.506 --> 00:00:14.222
+line-like contact of rollers. Check the
+particular bearing family for permissible
+
+4
+00:00:14.222 --> 00:00:14.862
+axial load.
+
+5
+00:00:15.250 --> 00:00:20.227
+One support locates the shaft axially. The
+locating arrangement must transfer the
+
+6
+00:00:20.227 --> 00:00:25.327
+specified thrust from the shaft to the
+housing as well as its share of radial load.
+
+7
+00:00:25.327 --> 00:00:29.137
+The shoulder marks indicate the axial
+restraint schematically.
+
+8
+00:00:29.542 --> 00:00:34.681
+The floating end allows axial motion when
+the shaft grows or contracts. The diagram
+
+9
+00:00:34.681 --> 00:00:39.882
+shows travel along the shaft axis. Choose a
+floating bearing or mounting arrangement
+
+10
+00:00:39.882 --> 00:00:44.154
+that can provide that travel while carrying
+the intended radial load.
+
+11
+00:00:44.542 --> 00:00:49.499
+Thermal growth equals the expansion
+coefficient times shaft length times
+
+12
+00:00:49.499 --> 00:00:55.488
+temperature change. For the 500-millimeter
+steel shaft and a 50-kelvin rise, the change
+
+13
+00:00:55.488 --> 00:00:57.554
+in length is 0.30 millimeters.
+
+14
+00:00:57.958 --> 00:01:02.282
+Check radial clearance after installation,
+the shaft and housing fits, and the
+
+15
+00:01:02.282 --> 00:01:06.882
+lubricant and seal arrangement. Alignment
+and service conditions matter because the
+
+16
+00:01:06.882 --> 00:01:11.205
+catalogue life relation assumes the bearing
+is loaded and mounted as intended.
+
+17
+00:01:12.250 --> 00:01:17.422
+On the survival curve, move from 90 percent
+survival across to the curve, and then down
+
+18
+00:01:17.422 --> 00:01:22.476
+to the life axis. The intersection is L10,
+the life reached or exceeded by 90 percent
+
+19
+00:01:22.476 --> 00:01:25.091
+of a population under the rating conditions.
+
+20
+00:01:25.500 --> 00:01:30.922
+Life in millions of revolutions is the ratio
+of dynamic rating to equivalent load, raised
+
+21
+00:01:30.922 --> 00:01:35.978
+to a power. For ball bearings that power is
+three. Doubling load at the same rating
+
+22
+00:01:35.978 --> 00:01:39.024
+therefore reduces basic rating life to one
+eighth.
+
+23
+00:01:39.417 --> 00:01:45.054
+For the example, multiply 1,200 revolutions
+per minute by sixty minutes per hour and
+
+24
+00:01:45.054 --> 00:01:50.490
+10,000 operating hours. Divide by one
+million to express the result in the rating
+
+25
+00:01:50.490 --> 00:01:54.583
+equation's units. The requirement is 720
+million revolutions.
+
+26
+00:01:54.958 --> 00:02:01.076
+Solve the life equation for the required
+catalogue rating. Multiply the 3-kilonewton
+
+27
+00:02:01.076 --> 00:02:07.121
+equivalent load by the cube root of 720. The
+required basic dynamic rating is 26.89
+
+28
+00:02:07.121 --> 00:02:10.253
+kilonewtons at the 90 percent rating basis.
+
+29
+00:02:10.667 --> 00:02:15.448
+Choose a catalogue bearing with a rating at
+least that large. Verify the bore and
+
+30
+00:02:15.448 --> 00:02:19.992
+mounting dimensions, the load and speed
+limits, and the required life for the
+
+31
+00:02:19.992 --> 00:02:22.825
+selected bearing under its operating
+conditions.
+
+32
+00:02:23.875 --> 00:02:29.029
+The radial component acts perpendicular to
+the shaft. The axial component acts along
+
+33
+00:02:29.029 --> 00:02:34.243
+it. The bearing may respond differently to
+those directions, so the catalogue uses an
+
+34
+00:02:34.243 --> 00:02:37.250
+equivalent dynamic load for its life
+calculation.
+
+35
+00:02:37.625 --> 00:02:43.075
+Use the manufacturer's applicable range of
+axial-to-radial load ratio. In the branch
+
+36
+00:02:43.075 --> 00:02:48.656
+shown, equivalent load is X times V times
+radial load, plus Y times axial load. Obtain
+
+37
+00:02:48.656 --> 00:02:51.576
+the factors from the selected bearing's
+data.
+
+38
+00:02:51.958 --> 00:02:58.805
+With the supplied coefficients, the radial
+contribution is 0.56 times one times three
+
+39
+00:02:58.805 --> 00:03:05.813
+kilonewtons. The thrust contribution is 1.6
+times 1.5 kilonewtons. Add them to get 4.08
+
+40
+00:03:05.813 --> 00:03:08.149
+kilonewtons for this example.
+
+41
+00:03:08.542 --> 00:03:13.229
+Now switch to the separate duty-cycle
+example. Seventy percent of revolutions
+
+42
+00:03:13.229 --> 00:03:18.160
+occur at two kilonewtons, and thirty percent
+at five. At constant speed, the time
+
+43
+00:03:18.160 --> 00:03:23.091
+fractions give those same weights. With
+changing speed, count revolutions in each
+
+44
+00:03:23.091 --> 00:03:23.943
+load interval.
+
+45
+00:03:24.333 --> 00:03:29.573
+Cube both loads for the ball-bearing
+exponent and average those cubes using the
+
+46
+00:03:29.573 --> 00:03:35.276
+revolution fractions. Taking the cube root
+gives 3.51 kilonewtons. The arithmetic mean
+
+47
+00:03:35.276 --> 00:03:40.582
+is only 2.90, which misses how strongly the
+higher-duty load contributes to life
+
+48
+00:03:40.582 --> 00:03:41.377
+consumption.
+
+49
+00:03:42.458 --> 00:03:47.094
+These bars show one bearing at the same
+applied load. Requiring a higher chance of
+
+50
+00:03:47.094 --> 00:03:51.503
+survival reduces the number of revolutions
+it can be rated to reach. Keep that
+
+51
+00:03:51.503 --> 00:03:55.065
+reliability target separate from the speed
+and duty conversion.
+
+52
+00:03:55.458 --> 00:04:01.054
+Multiply basic rating life by the supplied
+reliability factor, 0.62. In this case the
+
+53
+00:04:01.054 --> 00:04:06.782
+stricter reliability life is 62 percent of
+basic rating life. Use the applicable factor
+
+54
+00:04:06.782 --> 00:04:09.942
+for the specified reliability and bearing
+model.
+
+55
+00:04:10.333 --> 00:04:17.330
+To achieve 720 million revolutions after
+multiplying by 0.62, the underlying basic
+
+56
+00:04:17.330 --> 00:04:24.583
+life must be 720 divided by 0.62. At three
+kilonewtons, the required catalogue rating
+
+57
+00:04:24.583 --> 00:04:27.228
+increases to 31.53 kilonewtons.
+
+58
+00:04:27.625 --> 00:04:32.317
+Check basic static rating divided by
+equivalent static load when peak loads,
+
+59
+00:04:32.317 --> 00:04:37.503
+shock, or loads at rest matter. This ratio
+concerns permanent contact indentation. A
+
+60
+00:04:37.503 --> 00:04:42.443
+bearing that meets the dynamic life
+requirement may still need a separate static
+
+61
+00:04:42.443 --> 00:04:42.813
+check.
+
+62
+00:04:43.208 --> 00:04:48.791
+If both bearings must survive and the events
+are independent, multiply their individual
+
+63
+00:04:48.791 --> 00:04:53.797
+survival probabilities. Two 95 percent
+bearings then give 90.25 percent system
+
+64
+00:04:53.797 --> 00:04:58.674
+survival. Shared service conditions can
+violate the independence assumption.
