@@ -41,11 +41,10 @@ section { margin-top: 34px; scroll-margin-top: 16px; }
 h2 { margin: 0 0 12px; font-size: 1.19rem; letter-spacing: -.015em; }
 ul { display: grid; gap: 9px; list-style: none; margin: 0; padding: 0; }
 .course {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  flex-wrap: wrap;
-  gap: 4px 20px;
+  gap: 14px;
   padding: 14px 17px;
   border: 1px solid var(--border);
   border-inline-start: 3px solid var(--accent);
@@ -57,7 +56,7 @@ ul { display: grid; gap: 9px; list-style: none; margin: 0; padding: 0; }
 }
 .course:hover, .course:focus-visible { background: var(--tint); }
 .course:hover .course-title { text-decoration: underline; }
-.course-runtime { color: var(--muted); font-size: .9rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.course-runtime { color: var(--muted); font-size: .9rem; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 </style>
 </head>
