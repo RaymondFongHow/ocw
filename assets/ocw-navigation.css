@@ -1,0 +1,21 @@
+a.ocw-home, a.ocw-home:visited {
+  color: #171717;
+  font-size: .9rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.ocw-home span {
+  display: inline-block;
+  margin-inline-end: .35em;
+}
+
+a.ocw-home:hover {
+  text-decoration-thickness: 2px;
+}
+
+a.ocw-home:focus-visible {
+  outline: 2px solid #171717;
+  outline-offset: 3px;
+}

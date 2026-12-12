@@ -1,21 +1,35 @@
 # Open Courseware
 
-ME 3345 is in [me3345](me3345/).
+[Course library](https://ocw.raymondfonghow.com/) · [Example course player](me3345/)
 
 ## Site design standard
 
-Use one system sans-serif stack across headings, body text, lesson lists, and player controls. Use size, weight, and spacing to establish hierarchy. Course pages may use a course accent. Keep the OCW landing page grayscale.
+- **Typography.** Use one system sans-serif stack across headings, body text, lesson lists, and player controls. Use size, weight, and spacing to establish hierarchy.
+- **Color.** Keep the library background, typography, and framing grayscale. Use subject color on the subject navigation and linked course cards. A course can use its own accent on its player and learning materials. For Mechanical Engineering, the existing course accent is burgundy. Within the videos, use warm shades for the main visual hierarchy and reserve other colors for a specific instructional meaning.
+- **Back to the library.** Put the underlined, grayscale **← OCW home** link above the course title. Reuse [the shared navigation stylesheet](assets/ocw-navigation.css) and the `ocw-home` link from [the example](me3345/index.html).
+- **Runtime placement.** Show the full course runtime beside its library entry and in the player header. Show the topic-group total beside each group heading, the lesson runtime beside each video, and the chapter length alongside its start time in the chapter menu. Use tabular numerals and align the right edges of related runtime columns. Display `H:MM:SS` for an hour or more and `M:SS` otherwise.
 
 ## Adding a course
 
-Create a top-level directory named for the course code, such as `me3180/`, with an `index.html` and the finished course assets. The landing page discovers these directories during the GitHub Pages build. Set the course title and `runtime_seconds` in the front matter of the course's `index.html`. Measure the durations of the published MP4s, sum them, and round the total to the nearest second. Show the total on the course page and put group, lesson, and chapter runtimes beside their labels in the player.
+Create a top-level directory named for the course code, such as `me3180/`, with an `index.html` and the finished course assets. The landing page discovers and groups these directories during the GitHub Pages build. Reuse the existing department or subject label when it fits. Set the title, subject, and runtime in the course page's front matter. Measure the published MP4 durations, sum them, and round the total to the nearest second.
 
 ```yaml
 ---
 layout: null
 title: ME 3345 Heat Transfer
+subject: Mechanical Engineering
 runtime_seconds: 2827
 ---
 ```
 
-Create a course branch from the latest `main` in your own checkout or worktree. Commit the course directory and open a pull request. The landing-page link appears after the course PR merges and Pages finishes deploying.
+## Lecture and player standard
+
+- **Video lessons.** Break the lecture series into numbered, focused videos. Preserve editable source materials in the course workspace. Use Siri Voice 1 for new narration and credit Hao Fang on coursework materials. Introduce course-specific notation before using it. Prefer diagrams, animations, and worked examples where they clarify the explanation. Label graphical parts and use highlights, boxes, or underlines to direct attention at the relevant moment.
+- **Player.** Provide English captions, chapter jumps that seek to the measured cue time, a Play next toggle, and PDF storyboards if available. Use relative paths to the course assets and keep them together in the course directory. Determine chapter lengths from consecutive cue times and the final video endpoint. When displaying times to the second, round the endpoints before subtracting so the displayed chapter lengths add up to the displayed video runtime.
+- **Public assets.** Publish original study materials intended for the public course library. Keep raw instructor materials, personal records, and production intermediates in the course workspace. Check [GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) before uploading.
+
+## Publishing and verification
+
+1. Create a course branch from the latest `main` in your own checkout or worktree. Keep the course update in its own directory. Put changes to shared site behavior and standards in a dedicated change so other courses can review and reuse them.
+2. Verify playback, captions, chapter jumps, and runtime totals against the rendered assets. Visually check the landing-page card and a representative course page at desktop and narrow widths. Check the home link, runtime column alignment, and title wrapping.
+3. Open a pull request. The library entry appears after the PR merges and Pages finishes deploying. Check the live course URL, its library entry, and the live player before reporting the course published.
