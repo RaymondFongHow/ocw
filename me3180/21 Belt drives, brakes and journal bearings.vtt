@@ -1,0 +1,174 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.180
+The two parallel belt runs both pull the
+isolated pulley to the right. Their lever
+
+2
+00:00:05.180 --> 00:00:10.531
+arms lie on opposite sides of the centre, so
+their moment directions oppose. A difference
+
+3
+00:00:10.531 --> 00:00:13.177
+in belt tension produces transmitted torque.
+
+4
+00:00:13.583 --> 00:00:18.862
+The belt transmits eight kilowatts at ten
+metres per second. Power equals the tension
+
+5
+00:00:18.862 --> 00:00:23.581
+difference times belt speed, so the
+difference is 800 newtons. Multiply that
+
+6
+00:00:23.581 --> 00:00:26.873
+difference by the pulley radius to find
+shaft torque.
+
+7
+00:00:27.250 --> 00:00:32.787
+For the flat belt at impending slip, the
+tension ratio equals the exponential of
+
+8
+00:00:32.787 --> 00:00:38.532
+friction coefficient times wrap angle in
+radians. With 0.30 friction and pi radians
+
+9
+00:00:38.532 --> 00:00:43.377
+of wrap, the tight-side tension is 2.566
+times the slack-side tension.
+
+10
+00:00:43.792 --> 00:00:50.023
+Substitute the ratio into the difference
+equation. That leaves 1.566 times the
+
+11
+00:00:50.023 --> 00:00:56.733
+slack-side tension equal to 800 newtons. The
+slack side is about 511 newtons and the
+
+12
+00:00:56.733 --> 00:00:59.449
+tight side is about 1,311 newtons.
+
+13
+00:00:59.833 --> 00:01:05.384
+For nearly parallel runs, the two forces add
+in the same radial direction even though
+
+14
+00:01:05.384 --> 00:01:10.869
+their moments oppose. The shaft therefore
+sees about 1,822 newtons from the two belt
+
+15
+00:01:10.869 --> 00:01:13.677
+pulls. For angled runs, use the vector sum.
+
+16
+00:01:14.750 --> 00:01:20.143
+Look at the annular contact area between the
+inner and outer radii. The crosses show
+
+17
+00:01:20.143 --> 00:01:25.473
+clamping load normal to the face. In this
+worked brake, friction acts on two active
+
+18
+00:01:25.473 --> 00:01:27.591
+faces and resists shaft rotation.
+
+19
+00:01:28.000 --> 00:01:33.548
+The effective friction radius depends on the
+pressure distribution. For uniform wear,
+
+20
+00:01:33.548 --> 00:01:39.161
+take the mean of the inner and outer radii.
+For uniform pressure, use the radius ratio
+
+21
+00:01:39.161 --> 00:01:44.383
+shown on the second line. This example uses
+uniform wear, giving 75 millimetres.
+
+22
+00:01:44.792 --> 00:01:50.764
+For each active face, multiply friction
+coefficient by normal force and effective
+
+23
+00:01:50.764 --> 00:01:56.441
+radius. Use 0.075 metres for the radius.
+Multiplying by the two faces gives a
+
+24
+00:01:56.441 --> 00:01:59.169
+resisting torque of 45 newton metres.
+
+25
+00:01:59.583 --> 00:02:05.347
+At steady braking, multiply resisting torque
+magnitude by angular speed to get heat
+
+26
+00:02:05.347 --> 00:02:11.180
+generation. Convert 1,000 revolutions per
+minute with two pi radians per turn and 60
+
+27
+00:02:11.180 --> 00:02:15.902
+seconds per minute. The resulting heat rate
+is about 4.71 kilowatts.
+
+28
+00:02:16.958 --> 00:02:21.838
+Find the two centres in this cross section.
+Under load the journal centre sits off the
+
+29
+00:02:21.838 --> 00:02:26.774
+bore centre. The oil film is thinner at the
+bottom, where the moving surface approaches
+
+30
+00:02:26.774 --> 00:02:28.136
+the narrowest clearance.
+
+31
+00:02:28.542 --> 00:02:32.746
+Follow the surface motion as it drags
+lubricant into the converging wedge.
+
+32
+00:02:32.746 --> 00:02:37.575
+Pressure rises across the film and supports
+the journal. The plot unwraps the bore so
+
+33
+00:02:37.575 --> 00:02:40.359
+you can see where that pressure builds and
+falls.
+
+34
+00:02:40.750 --> 00:02:45.833
+At start-up the journal may turn too slowly
+to maintain full fluid separation. Surface
+
+35
+00:02:45.833 --> 00:02:51.035
+contact can carry some of the load until the
+pressure film develops. Keep that operating
+
+36
+00:02:51.035 --> 00:02:53.399
+condition in mind when considering wear.
