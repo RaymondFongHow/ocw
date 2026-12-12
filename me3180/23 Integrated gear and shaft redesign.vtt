@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:06.003
+Set up a simply supported shaft with a spur
+pinion at midspan. The two bearings are 500
+
+2
+00:00:06.003 --> 00:00:11.227
+millimetres apart. The pinion has a
+60-millimetre pitch diameter and carries 40
+
+3
+00:00:11.227 --> 00:00:12.814
+newton metres of torque.
+
+4
+00:00:13.208 --> 00:00:18.676
+Divide torque by the pitch radius to get
+1,333 newtons tangentially. The tooth
+
+5
+00:00:18.676 --> 00:00:24.846
+pressure angle makes a perpendicular radial
+component. Multiply by tangent of 20 degrees
+
+6
+00:00:24.846 --> 00:00:26.668
+to find about 485 newtons.
+
+7
+00:00:27.083 --> 00:00:33.165
+The tangential and radial tooth loads form a
+right triangle in the plane across the
+
+8
+00:00:33.165 --> 00:00:39.540
+shaft. Their combined magnitude is 1,418.9
+newtons. Because the load is at midspan, the
+
+9
+00:00:39.540 --> 00:00:43.423
+bearings share it equally, about 709.45
+newtons each.
+
+10
+00:00:43.833 --> 00:00:49.682
+The bending moment grows linearly from each
+simple support toward the load. At the
+
+11
+00:00:49.682 --> 00:00:55.744
+centre, multiply one bearing reaction by
+half the span. The maximum resultant bending
+
+12
+00:00:55.744 --> 00:00:57.955
+moment is 177.36 newton metres.
+
+13
+00:00:59.000 --> 00:01:04.643
+Follow a material point on the shaft as it
+rotates under the fixed transverse load. The
+
+14
+00:01:04.643 --> 00:01:10.351
+bending stress reverses each revolution and
+the torque remains steady. We want a fatigue
+
+15
+00:01:10.351 --> 00:01:14.892
+factor of at least two and centre deflection
+at most 0.15 millimetres.
+
+16
+00:01:15.292 --> 00:01:21.892
+Try a 35-millimetre diameter for the fatigue
+check. The equivalent alternating component
+
+17
+00:01:21.892 --> 00:01:28.342
+is 67.42 megapascals and the mean component
+is 10.70. The displayed Goodman expression
+
+18
+00:01:28.342 --> 00:01:34.192
+gives 2.82, above the fatigue target. Peak
+yielding requires a separate check.
+
+19
+00:01:34.583 --> 00:01:40.200
+Use the simply supported, centre-loaded beam
+relation. Force times span cubed is divided
+
+20
+00:01:40.200 --> 00:01:45.433
+by forty-eight times Young's modulus times
+the section moment of inertia. With the
+
+21
+00:01:45.433 --> 00:01:50.347
+trial diameter, the centre deflection is
+0.2447 millimetres, above the limit.
+
+22
+00:01:50.750 --> 00:01:55.905
+At fixed span, load, and material,
+deflection varies with the inverse fourth
+
+23
+00:01:55.905 --> 00:02:01.739
+power of diameter. Scale the trial diameter
+by the fourth root of measured demand over
+
+24
+00:02:01.739 --> 00:02:06.962
+allowable demand. Meeting the deflection
+limit takes about 39.56 millimetres.
+
+25
+00:02:07.375 --> 00:02:13.015
+Try a 40-millimetre shaft. The predicted
+deflection drops to 0.1434 millimetres,
+
+26
+00:02:13.015 --> 00:02:19.079
+below 0.15 for the stated assumptions. This
+example illustrates why the dimension that
+
+27
+00:02:19.079 --> 00:02:22.392
+passes fatigue first can still be too
+flexible.
+
+28
+00:02:23.458 --> 00:02:28.244
+Carry the changed shaft size into the part
+design. Locate both bearing seats, the
+
+29
+00:02:28.244 --> 00:02:33.444
+shoulders that position components, the gear
+seat, and the keyway. Those details control
+
+30
+00:02:33.444 --> 00:02:36.812
+how the assembly mounts and where stress can
+concentrate.
+
+31
+00:02:37.208 --> 00:02:42.729
+At 1,200 revolutions per minute and 10,000
+operating hours, the bearing sees 720
+
+32
+00:02:42.729 --> 00:02:48.113
+million revolutions. Using the one-third
+power for the ideal ball bearing, the
+
+33
+00:02:48.113 --> 00:02:53.634
+required dynamic load rating is 6.36
+kilonewtons on the 90 percent rating basis.
+
+34
+00:02:54.042 --> 00:03:00.612
+At the 35-millimetre trial size the key
+transfers torque with about 2,286 newtons of
+
+35
+00:03:00.612 --> 00:03:06.791
+tangential force. Shear across the key
+section is 9.14 megapascals, and bearing
+
+36
+00:03:06.791 --> 00:03:13.048
+stress on the engaged face is 22.86. Recheck
+both after changing the final size.
+
+37
+00:03:13.458 --> 00:03:18.823
+Use the drawing to specify seats, datums,
+fits, fillets, and retention. The bill of
+
+38
+00:03:18.823 --> 00:03:23.800
+materials identifies each part, its
+quantity, and its cost. Compare cost once
+
+39
+00:03:23.800 --> 00:03:28.582
+the final geometry satisfies each required
+performance and assembly check.
