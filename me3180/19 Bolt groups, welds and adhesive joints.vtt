@@ -1,0 +1,192 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.061
+The four bolts form a rectangular group. For
+this equal-bolt model, the centre lies at
+
+2
+00:00:05.061 --> 00:00:09.257
+the middle of the pattern. Measure
+eccentricity as the perpendicular offset
+
+3
+00:00:09.257 --> 00:00:11.662
+from that centre to the vertical load line.
+
+4
+00:00:12.042 --> 00:00:17.357
+Separate the applied load into a direct
+force and a moment about the group centre.
+
+5
+00:00:17.357 --> 00:00:22.543
+The 4-kilonewton direct load shares equally,
+giving one kilonewton per bolt. Its
+
+6
+00:00:22.543 --> 00:00:27.016
+100-millimetre offset creates a moment of
+400,000 newton millimetres.
+
+7
+00:00:27.417 --> 00:00:31.956
+At the upper-right bolt, the moment
+contribution points tangent to the circle
+
+8
+00:00:31.956 --> 00:00:36.671
+through that bolt. Its downward component
+reinforces direct shear. The governing
+
+9
+00:00:36.671 --> 00:00:41.269
+expression allocates moment-induced force in
+proportion to the radius for this
+
+10
+00:00:41.269 --> 00:00:42.861
+equal-stiffness bolt group.
+
+11
+00:00:43.250 --> 00:00:48.642
+The bolt is 40 millimetres across and 40
+millimetres up from the centre. These equal
+
+12
+00:00:48.642 --> 00:00:53.264
+offsets give equal secondary force
+components. Using the sum of all four
+
+13
+00:00:53.264 --> 00:00:57.179
+squared radii gives 1,250 newtons per
+component at this bolt.
+
+14
+00:00:57.583 --> 00:01:03.692
+Add the 1,000-newton direct shear to the
+downward component, making 2,250 newtons.
+
+15
+00:01:03.692 --> 00:01:09.428
+The horizontal component stays at 1,250
+newtons. The right triangle gives the
+
+16
+00:01:09.428 --> 00:01:11.961
+resultant, about 2.57 kilonewtons.
+
+17
+00:01:13.042 --> 00:01:17.958
+Look at the triangular cross section of the
+equal-leg fillet weld. The leg length is
+
+18
+00:01:17.958 --> 00:01:22.932
+measured along the plates. The effective
+throat crosses the weld on the shortest path
+
+19
+00:01:22.932 --> 00:01:24.454
+from the root to the face.
+
+20
+00:01:24.833 --> 00:01:30.324
+For this ideal forty-five-degree fillet, the
+throat equals the leg divided by the square
+
+21
+00:01:30.324 --> 00:01:35.627
+root of two. A six-millimetre leg therefore
+gives a throat of about 4.24 millimetres.
+
+22
+00:01:36.042 --> 00:01:42.259
+Now look at the two weld runs in plan. Their
+lengths add to 100 millimetres. Multiply the
+
+23
+00:01:42.259 --> 00:01:48.407
+throat thickness by that total length to get
+about 424.2 square millimetres of effective
+
+24
+00:01:48.407 --> 00:01:49.246
+throat area.
+
+25
+00:01:49.625 --> 00:01:56.163
+Spread the applied ten kilonewtons uniformly
+across the throat area for the direct-shear
+
+26
+00:01:56.163 --> 00:02:01.959
+estimate. Ten thousand newtons divided by
+424.2 square millimetres gives 23.57
+
+27
+00:02:01.959 --> 00:02:02.850
+megapascals.
+
+28
+00:02:03.250 --> 00:02:07.589
+With an eccentric load, add the
+moment-induced component. It is tangential
+
+29
+00:02:07.589 --> 00:02:12.691
+about the weld-group centroid and grows with
+radius. Integrate radius squared along the
+
+30
+00:02:12.691 --> 00:02:17.676
+weld lines, weighted by throat thickness,
+and combine the resulting shear vector with
+
+31
+00:02:17.676 --> 00:02:18.438
+direct shear.
+
+32
+00:02:19.500 --> 00:02:24.730
+Trace the two opposing forces through the
+single lap joint. They enter on separate
+
+33
+00:02:24.730 --> 00:02:30.151
+plate centre lines and transfer across the
+bonded overlap. That offset can rotate the
+
+34
+00:02:30.151 --> 00:02:32.128
+joint locally and open an edge.
+
+35
+00:02:32.542 --> 00:02:37.573
+For a first average estimate, divide the
+transferred force by the bonded area. The
+
+36
+00:02:37.573 --> 00:02:42.666
+length is the overlap drawn here. Multiply
+it by the width into the page to get the
+
+37
+00:02:42.666 --> 00:02:42.972
+area.
+
+38
+00:02:43.375 --> 00:02:48.358
+Compare the schematic distribution with its
+average line. Stress can build near each
+
+39
+00:02:48.358 --> 00:02:53.519
+end, and peeling adds normal stress to the
+bond. A qualified joint model should account
+
+40
+00:02:53.519 --> 00:02:57.731
+for those peaks when fatigue, temperature,
+or adhesive strength govern.
