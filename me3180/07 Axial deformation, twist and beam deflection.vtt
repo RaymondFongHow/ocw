@@ -1,0 +1,335 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.588
+Start with a bar fixed at the left. The
+shoulder carries 2 kN toward the clamp, and
+
+2
+00:00:05.588 --> 00:00:10.990
+the tip carries 6 kN to the right. The two
+regions have different lengths and areas,
+
+3
+00:00:10.990 --> 00:00:13.241
+but share the same Young’s modulus.
+
+4
+00:00:13.625 --> 00:00:20.596
+Cut at the two marked planes, one at a time.
+To the right of the first cut, the 6 kN pull
+
+5
+00:00:20.596 --> 00:00:27.410
+is opposed by 2 kN, leaving 4 kN in tension.
+To the right of the second cut, only the 6
+
+6
+00:00:27.410 --> 00:00:28.664
+kN pull remains.
+
+7
+00:00:29.042 --> 00:00:33.827
+Divide the internal force by the
+cross-sectional area to get normal stress.
+
+8
+00:00:33.827 --> 00:00:38.675
+Divide again by Young’s modulus to get
+strain. Each segment here has uniform
+
+9
+00:00:38.675 --> 00:00:43.014
+strain, so multiplying by its own length
+gives its change in length.
+
+10
+00:00:43.417 --> 00:00:49.838
+The wide segment stretches 0.030 mm. The
+narrow segment stretches 0.060 mm. Its
+
+11
+00:00:49.838 --> 00:00:56.828
+higher force and smaller area produce more
+strain, so that segment stretches more even
+
+12
+00:00:56.828 --> 00:01:00.567
+though its length is only two-thirds as
+large.
+
+13
+00:01:00.958 --> 00:01:08.065
+Both segment changes are positive because
+both internal forces are tensile. Add 0.030
+
+14
+00:01:08.065 --> 00:01:14.837
+and 0.060 to get a tip displacement of 0.090
+mm to the right. If one segment were
+
+15
+00:01:14.837 --> 00:01:18.600
+compressed, its signed change would
+subtract.
+
+16
+00:01:19.667 --> 00:01:25.897
+This shaft is fixed at the left and loaded
+by a 50 N·m torque at the right. The span is
+
+17
+00:01:25.897 --> 00:01:32.270
+500 mm and its diameter is 20 mm. We measure
+the rotation of the end face relative to the
+
+18
+00:01:32.270 --> 00:01:32.700
+clamp.
+
+19
+00:01:33.083 --> 00:01:40.165
+For a solid circular shaft, the polar second
+moment is pi times the diameter to the
+
+20
+00:01:40.165 --> 00:01:47.674
+fourth power, divided by 32. Here that gives
+15,708 mm⁴. In this unit system, convert 50
+
+21
+00:01:47.674 --> 00:01:49.295
+N·m to 50,000 N·mm.
+
+22
+00:01:49.708 --> 00:01:56.175
+The twist is torque times length divided by
+the product of the shear modulus and the
+
+23
+00:01:56.175 --> 00:02:02.102
+polar second moment. Substitute the
+converted torque and the 500 mm span. The
+
+24
+00:02:02.102 --> 00:02:05.643
+result is 0.01989 radians, about 1.14
+degrees.
+
+25
+00:02:06.042 --> 00:02:11.554
+The pointer is rigidly attached to the end
+face, so it rotates through the same angle.
+
+26
+00:02:11.554 --> 00:02:16.746
+Its tip follows a circular arc. At this
+small twist, the tangential travel is the
+
+27
+00:02:16.746 --> 00:02:19.438
+pointer radius times the angle in radians.
+
+28
+00:02:19.833 --> 00:02:26.604
+Multiply the 100 mm pointer radius by
+0.01989 radians to get 1.989 mm. The lever
+
+29
+00:02:26.604 --> 00:02:33.543
+makes a small shaft rotation easier to
+detect. This also explains why the distance
+
+30
+00:02:33.543 --> 00:02:37.944
+from the shaft axis matters when you specify
+travel.
+
+31
+00:02:39.000 --> 00:02:43.709
+Fix the left end and apply a downward force
+at the tip. Measure position x from the
+
+32
+00:02:43.709 --> 00:02:48.135
+clamp and take downward deflection as
+positive. We want to connect the loading
+
+33
+00:02:48.135 --> 00:02:50.348
+diagram to the final shape of the beam.
+
+34
+00:02:50.750 --> 00:02:56.205
+Make a cut at x and look toward the tip. The
+force acts at distance L minus x, so the
+
+35
+00:02:56.205 --> 00:03:01.852
+bending moment magnitude decreases linearly
+toward the free end. Dividing by the bending
+
+36
+00:03:01.852 --> 00:03:06.023
+rigidity, E I, gives the local curvature in
+this sign convention.
+
+37
+00:03:06.417 --> 00:03:11.329
+Integrate the curvature once to get slope,
+and use zero slope at the clamp. Integrate
+
+38
+00:03:11.329 --> 00:03:15.953
+again to get displacement, and use zero
+displacement there. Both conditions come
+
+39
+00:03:15.953 --> 00:03:19.941
+from the fixed end, and they determine the
+two integration constants.
+
+40
+00:03:20.333 --> 00:03:26.415
+At x equal to L, the integrated expression
+gives tip travel of P L cubed divided by
+
+41
+00:03:26.415 --> 00:03:32.789
+three E I. The tip moment is zero, yet the
+tip has the largest deflection because slope
+
+42
+00:03:32.789 --> 00:03:35.500
+has accumulated along the whole beam.
+
+43
+00:03:36.542 --> 00:03:43.020
+Read the support picture before choosing a
+table row. For a cantilever with a tip force
+
+44
+00:03:43.020 --> 00:03:49.573
+P, the free-end displacement has magnitude P
+L cubed over three E I. The point where the
+
+45
+00:03:49.573 --> 00:03:52.626
+formula is evaluated is part of the case.
+
+46
+00:03:53.042 --> 00:03:58.718
+Keep the clamp and replace the tip force
+with an applied couple M. That produces
+
+47
+00:03:58.718 --> 00:04:04.678
+constant bending moment along the span, and
+the tip deflection magnitude becomes M L
+
+48
+00:04:04.678 --> 00:04:09.574
+squared over two E I. The length exponent
+changes with the load type.
+
+49
+00:04:09.958 --> 00:04:16.368
+A pin and a roller prevent transverse
+movement at both ends, while allowing end
+
+50
+00:04:16.368 --> 00:04:23.265
+rotation. A central point load gives maximum
+deflection at midspan. This case has P L
+
+51
+00:04:23.265 --> 00:04:27.728
+cubed over forty-eight E I, with the same
+total span L.
+
+52
+00:04:28.125 --> 00:04:34.584
+The last row uses a uniform load intensity w
+across the span. The maximum deflection is
+
+53
+00:04:34.584 --> 00:04:40.598
+five w L to the fourth power over three
+hundred eighty-four E I. Supply force per
+
+54
+00:04:40.598 --> 00:04:45.126
+length for w, then use the load direction to
+assign the sign.
+
+55
+00:04:46.208 --> 00:04:51.861
+The same cantilever tip carries a downward
+force of 100 N and a couple of 20 N·m. Set
+
+56
+00:04:51.861 --> 00:04:57.446
+downward displacement as positive. Split
+these inputs into cases that share the same
+
+57
+00:04:57.446 --> 00:05:00.372
+clamp and add their effects at that one tip.
+
+58
+00:05:00.750 --> 00:05:07.425
+First, apply the force alone. Its deflection
+follows the downward curve, with zero
+
+59
+00:05:07.425 --> 00:05:14.182
+displacement and rotation at the clamp. The
+tip term P L cubed over three E I gives
+
+60
+00:05:14.182 --> 00:05:15.810
+positive 0.19531 mm.
+
+61
+00:05:16.208 --> 00:05:23.536
+Next, apply the couple alone. The dashed
+curve bends upward for the direction shown.
+
+62
+00:05:23.536 --> 00:05:30.602
+Its tip deflection is minus M L squared over
+two E I. With consistent units, this
+
+63
+00:05:30.602 --> 00:05:33.743
+contribution is negative 0.11719 mm.
+
+64
+00:05:34.125 --> 00:05:41.932
+Add positive 0.19531 and negative 0.11719.
+The total is positive 0.07813 mm, so the tip
+
+65
+00:05:41.932 --> 00:05:49.110
+still moves downward. The curves can be
+added point by point because the beam is
+
+66
+00:05:49.110 --> 00:05:53.686
+modeled as linearly elastic with small
+deflections.
+
+67
+00:05:54.083 --> 00:05:58.550
+If the two calculations give travel in
+perpendicular planes, retain them as two
+
+68
+00:05:58.550 --> 00:06:03.469
+components of a single displacement vector.
+Its magnitude is the square root of the sum
+
+69
+00:06:03.469 --> 00:06:08.162
+of their squares. This differs from adding
+upward and downward effects on one axis.
