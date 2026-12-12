@@ -1,0 +1,262 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.858
+Choose your voltage polarity and current
+arrow before writing any equations. Voltage
+
+2
+00:00:05.858 --> 00:00:11.291
+is the potential at terminal a minus the
+potential at b. With current entering the
+
+3
+00:00:11.291 --> 00:00:16.082
+positive terminal, the product v i is power
+absorbed by the element, in watts. A
+
+4
+00:00:16.082 --> 00:00:21.496
+negative current simply means the actual
+direction is opposite your arrow.
+
+5
+00:00:21.958 --> 00:00:26.963
+Kirchhoff's current law comes from charge
+conservation. With negligible charge stored
+
+6
+00:00:26.963 --> 00:00:31.518
+at the junction, the entering current
+equals the two leaving currents added
+
+7
+00:00:31.518 --> 00:00:36.208
+together. Kirchhoff's voltage law uses a
+different walk. Move around a closed path
+
+8
+00:00:36.208 --> 00:00:41.154
+and add all the signed voltage changes. You
+come back to the same potential, so that
+
+9
+00:00:41.154 --> 00:00:41.861
+sum is zero.
+
+10
+00:00:42.333 --> 00:00:48.023
+The resistor's voltage is resistance times
+current. Its absorbed power becomes heat.
+
+11
+00:00:48.023 --> 00:00:52.546
+The capacitor stores energy in its voltage,
+and its current is capacitance times the
+
+12
+00:00:52.546 --> 00:00:56.593
+voltage slope. The inductor stores energy
+in its current, and its voltage is
+
+13
+00:00:56.593 --> 00:01:01.908
+inductance times the current slope. Count
+the independent storage variables to
+
+14
+00:01:01.908 --> 00:01:03.367
+predict the model order.
+
+15
+00:01:03.833 --> 00:01:09.260
+At steady direct current, these slopes are
+zero. So an ideal capacitor carries zero
+
+16
+00:01:09.260 --> 00:01:14.963
+current and looks open. An ideal inductor
+has zero voltage drop and looks short. At a
+
+17
+00:01:14.963 --> 00:01:20.113
+switch, preserve the pre-switch capacitor
+voltage and the inductor current if the
+
+18
+00:01:20.113 --> 00:01:25.016
+inputs remain finite. Solve the changed
+circuit using those initial values.
+
+19
+00:01:26.083 --> 00:01:30.103
+A twelve volt step goes through a two
+kilo-ohm resistor into an initially
+
+20
+00:01:30.103 --> 00:01:34.818
+discharged one hundred microfarad
+capacitor. The current arrow is clockwise,
+
+21
+00:01:34.818 --> 00:01:39.625
+entering the capacitor's upper terminal.
+The question is how the capacitor voltage
+
+22
+00:01:39.625 --> 00:01:41.911
+rises before the current falls to zero.
+
+23
+00:01:42.375 --> 00:01:48.345
+Write twelve volts as the resistor drop
+plus the capacitor voltage. Replace current
+
+24
+00:01:48.345 --> 00:01:53.515
+with capacitance times the capacitor
+voltage derivative. The product R C is
+
+25
+00:01:53.515 --> 00:01:58.295
+point two seconds. The difference from
+twelve volts decays as e to minus five t,
+
+26
+00:01:58.295 --> 00:02:03.587
+leaving twelve times one minus that
+exponential. The capacitor starts at zero
+
+27
+00:02:03.587 --> 00:02:05.136
+and ends at the supply.
+
+28
+00:02:05.625 --> 00:02:10.995
+When an inductor is added in series, the
+source must also supply its voltage drop.
+
+29
+00:02:10.995 --> 00:02:15.235
+Current remains capacitance times the
+capacitor voltage derivative. Its
+
+30
+00:02:15.235 --> 00:02:20.604
+derivative is capacitance times the second
+voltage derivative. Substitute both into
+
+31
+00:02:20.604 --> 00:02:25.808
+the loop equation. The inductance times
+capacitance term makes this a second-order
+
+32
+00:02:25.808 --> 00:02:26.189
+model.
+
+33
+00:02:26.667 --> 00:02:32.877
+For four ohms, one henry and point zero
+five farads, factor point zero five from
+
+34
+00:02:32.877 --> 00:02:40.283
+the denominator. Completing the square
+gives s plus two, squared, plus sixteen.
+
+35
+00:02:40.283 --> 00:02:47.476
+The poles are minus two plus or minus four
+j. The unit-impulse response is five e to
+
+36
+00:02:47.476 --> 00:02:50.388
+minus two t, times sine of four t.
+
+37
+00:02:51.458 --> 00:02:55.748
+Both mesh currents are clockwise. On the
+shared capacitor branch, the left mesh
+
+38
+00:02:55.748 --> 00:03:00.948
+current points down, and the right mesh
+current points up. Therefore the downward
+
+39
+00:03:00.948 --> 00:03:05.931
+physical current is the first mesh current
+minus the second. The requested output is
+
+40
+00:03:05.931 --> 00:03:08.481
+the voltage across the right-hand resistor.
+
+41
+00:03:08.958 --> 00:03:13.448
+Start from rest so a time derivative
+transforms to multiplication by s. The left
+
+42
+00:03:13.448 --> 00:03:18.838
+loop adds the first resistor drop and the
+capacitor voltage. The right loop equates
+
+43
+00:03:18.838 --> 00:03:23.505
+that same capacitor voltage to the drop
+across the series inductor and second
+
+44
+00:03:23.505 --> 00:03:28.838
+resistor. At the capacitor, the first mesh
+current supplies both the second mesh and
+
+45
+00:03:28.838 --> 00:03:30.717
+the current charging the capacitor.
+
+46
+00:03:31.208 --> 00:03:36.302
+Replace the first mesh current in the
+left-loop equation. This leaves the first
+
+47
+00:03:36.302 --> 00:03:42.338
+resistor times the right current, plus one
+plus R one C s times the capacitor voltage.
+
+48
+00:03:42.338 --> 00:03:46.258
+Insert the right-loop voltage and factor
+out the right current. Multiply that
+
+49
+00:03:46.258 --> 00:03:51.388
+current by R two for the requested output,
+then form the voltage ratio.
+
+50
+00:03:51.875 --> 00:03:57.065
+At s equal to zero, the transfer is the
+ordinary divider with the two resistors.
+
+51
+00:03:57.065 --> 00:04:01.645
+That matches the capacitor open and
+inductor short in the original circuit. In
+
+52
+00:04:01.645 --> 00:04:06.422
+the force-voltage analogy, the same
+differential equation maps mass to
+
+53
+00:04:06.422 --> 00:04:12.185
+inductance, viscous damping to resistance,
+stiffness to reciprocal capacitance, and
+
+54
+00:04:12.185 --> 00:04:12.994
+velocity to current.

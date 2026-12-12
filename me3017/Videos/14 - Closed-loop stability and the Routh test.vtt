@@ -1,0 +1,234 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.674
+Write a pole as sigma plus j omega. The
+real part controls exponential growth or
+
+2
+00:00:05.674 --> 00:00:11.461
+decay. The imaginary part controls angular
+frequency. For a real system, complex roots
+
+3
+00:00:11.461 --> 00:00:16.912
+occur in conjugate pairs, which combine
+into a real oscillation. On this map the
+
+4
+00:00:16.912 --> 00:00:19.602
+direction left or right determines decay.
+
+5
+00:00:20.083 --> 00:00:25.753
+A negative real part makes the exponential
+decay. A positive real part makes it grow.
+
+6
+00:00:25.753 --> 00:00:30.853
+A simple pole on the imaginary axis
+produces a constant-amplitude oscillation.
+
+7
+00:00:30.853 --> 00:00:35.720
+Repeating that pole introduces a time
+multiplier, which can grow even though the
+
+8
+00:00:35.720 --> 00:00:36.878
+real part is zero.
+
+9
+00:00:37.375 --> 00:00:42.486
+For bounded-input bounded-output stability,
+every uncanceled transfer pole must be
+
+10
+00:00:42.486 --> 00:00:47.534
+strictly on the left. A bounded sine can
+resonate with an imaginary-axis pole and
+
+11
+00:00:47.534 --> 00:00:52.795
+grow without bound. Internal stability asks
+about every mode of the physical model,
+
+12
+00:00:52.795 --> 00:00:56.820
+even a mode that might disappear from a
+simplified transfer ratio.
+
+13
+00:00:57.292 --> 00:01:01.944
+The equilibrium matters. For a pendulum
+hanging down, a small tilt gives a
+
+14
+00:01:01.944 --> 00:01:07.682
+restoring gravity torque. Near upright, a
+tilt increases the torque that drives it
+
+15
+00:01:07.682 --> 00:01:11.815
+away. Linearize around the specified
+equilibrium and follow the sign in the
+
+16
+00:01:11.815 --> 00:01:15.902
+free-response polynomial before applying
+any stability criterion.
+
+17
+00:01:16.958 --> 00:01:21.808
+The practice-final loop has gain K and
+three identical first-order lags. Its
+
+18
+00:01:21.808 --> 00:01:28.327
+characteristic polynomial is s plus one
+cubed, plus K. Expand the cube first so the
+
+19
+00:01:28.327 --> 00:01:33.458
+descending coefficients are one, three,
+three, and one plus K. We can find the
+
+20
+00:01:33.458 --> 00:01:36.693
+stable range without finding the roots.
+
+21
+00:01:37.167 --> 00:01:42.562
+Fill the highest row with the cubic and
+linear coefficients. The next row gets the
+
+22
+00:01:42.562 --> 00:01:47.907
+quadratic and constant coefficients.
+Compute the first lower entry from the
+
+23
+00:01:47.907 --> 00:01:52.597
+cross products. Multiply three by three,
+subtract one times one plus K, and divide
+
+24
+00:01:52.597 --> 00:01:56.052
+by the leading entry of the previous row,
+three.
+
+25
+00:01:56.542 --> 00:02:02.054
+Count sign changes down the first column to
+count right-half-plane roots. A strictly
+
+26
+00:02:02.054 --> 00:02:07.192
+stable polynomial has zero sign changes and
+no poles on the imaginary axis. The top
+
+27
+00:02:07.192 --> 00:02:12.686
+entries already are positive, so eight
+minus K must be positive, and one plus K
+
+28
+00:02:12.686 --> 00:02:13.802
+must be positive.
+
+29
+00:02:14.292 --> 00:02:19.010
+The two inequalities intersect between
+minus one and eight, excluding both
+
+30
+00:02:19.010 --> 00:02:24.462
+boundaries. If a design imposes positive
+gain, take the positive part of that
+
+31
+00:02:24.462 --> 00:02:28.622
+interval. At the endpoints, a first-column
+zero signals a special case. Use the
+
+32
+00:02:28.622 --> 00:02:31.697
+polynomial to determine what happens there.
+
+33
+00:02:32.750 --> 00:02:38.238
+At K equal to minus one, the constant term
+is zero. Factor out s, showing a pole at
+
+34
+00:02:38.238 --> 00:02:43.925
+the origin. It is outside the needed strict
+stability region. This check also explains
+
+35
+00:02:43.925 --> 00:02:49.480
+why a condition written with greater than
+zero must stay strict for the gain design.
+
+36
+00:02:49.958 --> 00:02:55.307
+At K equal to eight, the entire s row goes
+to zero. The row above supplies an
+
+37
+00:02:55.307 --> 00:03:01.212
+auxiliary factor proportional to s squared
+plus three. Its roots are plus and minus j
+
+38
+00:03:01.212 --> 00:03:06.422
+square root of three. In a larger Routh
+table, differentiate this auxiliary
+
+39
+00:03:06.422 --> 00:03:08.853
+polynomial to replace the zero row.
+
+40
+00:03:09.333 --> 00:03:14.032
+A different case occurs when only the
+leading pivot is zero and there are other
+
+41
+00:03:14.032 --> 00:03:19.383
+nonzero elements in the row. Substitute a
+small positive epsilon for that pivot,
+
+42
+00:03:19.383 --> 00:03:23.727
+carry the algebra through the rest of the
+table, and take the limit from above when
+
+43
+00:03:23.727 --> 00:03:24.678
+you count signs.
+
+44
+00:03:25.167 --> 00:03:29.652
+For the lecture PI example the combination
+of plant and controller has a cubic
+
+45
+00:03:29.652 --> 00:03:34.368
+characteristic polynomial. The first-column
+subtraction is proportional gain minus
+
+46
+00:03:34.368 --> 00:03:38.738
+integral gain. Stability requires that
+difference positive and integral gain
+
+47
+00:03:38.738 --> 00:03:43.684
+positive. A stronger integrator can remove
+offset, while still pushing the loop out of
+
+48
+00:03:43.684 --> 00:03:46.847
+the stable region if the gain relationship
+is violated.

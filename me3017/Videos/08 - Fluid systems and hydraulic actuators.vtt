@@ -1,0 +1,348 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.432
+An open tank receives water at its top and
+drains through a restriction at its bottom.
+
+2
+00:00:05.432 --> 00:00:10.622
+The liquid surface and discharge both see
+atmospheric pressure. Measure gauge
+
+3
+00:00:10.622 --> 00:00:15.842
+pressure just upstream of the restriction
+so the pressure is density times gravity
+
+4
+00:00:15.842 --> 00:00:20.908
+times height. Lowercase q denotes mass
+flow, while uppercase Q denotes volume flow
+
+5
+00:00:20.908 --> 00:00:22.737
+in the conversions on screen.
+
+6
+00:00:23.208 --> 00:00:28.732
+The stored water mass is density times area
+times height. Since height equals pressure
+
+7
+00:00:28.732 --> 00:00:33.698
+divided by density and gravity, the stored
+mass is also area times gauge pressure
+
+8
+00:00:33.698 --> 00:00:39.338
+divided by gravity. Differentiate the mass
+and equate it to inflow minus outflow. The
+
+9
+00:00:39.338 --> 00:00:43.953
+restriction law supplies the outflow as
+pressure divided by resistance.
+
+10
+00:00:44.417 --> 00:00:49.463
+Substitution makes a first-order equation.
+Divide to read the time constant as
+
+11
+00:00:49.463 --> 00:00:54.638
+resistance times area divided by gravity.
+At equilibrium, outflow equals the ten
+
+12
+00:00:54.638 --> 00:00:59.917
+kilograms per second entering, which sets a
+half-meter head. Starting from an empty
+
+13
+00:00:59.917 --> 00:01:04.537
+tank gives point five zero nine seven times
+one minus the exponential.
+
+14
+00:01:05.000 --> 00:01:10.490
+Watch the height climb. It rises fastest
+just after the inlet starts, because the
+
+15
+00:01:10.490 --> 00:01:15.525
+empty tank makes no head to drive outflow.
+As the height rises, the outflow grows and
+
+16
+00:01:15.525 --> 00:01:20.977
+the accumulation slows. At the dashed line,
+inflow and outflow are equal and the water
+
+17
+00:01:20.977 --> 00:01:21.865
+level settles.
+
+18
+00:01:22.917 --> 00:01:27.157
+In this homework problem the outlet sits
+one meter above the bottom. The water
+
+19
+00:01:27.157 --> 00:01:32.577
+starts below it, so the outlet is dry. Use
+actual height, h hat, to track whether the
+
+20
+00:01:32.577 --> 00:01:38.367
+opening is wetted. This distinction matters
+because a deviation from an equilibrium can
+
+21
+00:01:38.367 --> 00:01:41.372
+be negative even when there is water in the
+tank.
+
+22
+00:01:41.833 --> 00:01:46.700
+Inflow follows the supply pressure minus
+the bottom head, divided by the inlet
+
+23
+00:01:46.700 --> 00:01:51.933
+resistance. Outflow starts only when actual
+height exceeds the outlet elevation. The
+
+24
+00:01:51.933 --> 00:01:56.623
+maximum expression applies zero outflow
+while dry. When wet, collecting the two
+
+25
+00:01:56.623 --> 00:02:02.113
+losses increases the coefficient on height,
+and the outlet height contributes to the
+
+26
+00:02:02.113 --> 00:02:03.173
+forcing constant.
+
+27
+00:02:03.667 --> 00:02:08.595
+Use the dry equation first, starting at
+zero. Its apparent final level would be
+
+28
+00:02:08.595 --> 00:02:13.773
+just over two meters if the outlet stayed
+closed. Solve the exponential equation at
+
+29
+00:02:13.773 --> 00:02:18.701
+exactly one meter, because that is the
+switch height. The tank reaches it after
+
+30
+00:02:18.701 --> 00:02:21.072
+thirty-four point three seven seconds.
+
+31
+00:02:21.542 --> 00:02:26.513
+Start the wet solution at the switch time
+with height equal to one meter. Its new
+
+32
+00:02:26.513 --> 00:02:31.853
+equilibrium and time constant come from the
+wet equation. The new time origin keeps the
+
+33
+00:02:31.853 --> 00:02:36.763
+two pieces continuous. For a separate
+nonlinear restriction, a local slope gives
+
+34
+00:02:36.763 --> 00:02:41.922
+an incremental resistance. Around a
+positive flow, the slope of the square-law
+
+35
+00:02:41.922 --> 00:02:44.927
+drop is twice the coefficient times the
+operating flow.
+
+36
+00:02:46.000 --> 00:02:50.740
+The first tank receives the supply flow and
+feeds a long connecting pipe. The pipe
+
+37
+00:02:50.740 --> 00:02:56.495
+carries the same mass flow into the second
+tank. The second tank drains through a
+
+38
+00:02:56.495 --> 00:03:01.940
+resistance to atmosphere. Each tank can
+store mass, and the pipe stores momentum,
+
+39
+00:03:01.940 --> 00:03:05.380
+so each of the three elements needs one
+dynamic variable.
+
+40
+00:03:05.875 --> 00:03:11.189
+At the first tank, net inflow increases its
+pressure. At the second, the pipe inflow
+
+41
+00:03:11.189 --> 00:03:16.314
+increases pressure and the drain flow
+decreases it. The thin liquid column in the
+
+42
+00:03:16.314 --> 00:03:22.155
+pipe accelerates under the upstream minus
+downstream pressure difference. With mass
+
+43
+00:03:22.155 --> 00:03:25.550
+flow, pipe inertance is length divided by
+cross-sectional area.
+
+44
+00:03:26.042 --> 00:03:31.033
+Work backward from outlet flow in the
+transform domain. Its resistor gives the
+
+45
+00:03:31.033 --> 00:03:36.152
+second pressure immediately. Add the
+mass-storage flow to the outlet flow to get
+
+46
+00:03:36.152 --> 00:03:40.951
+pipe flow. Add the inertial pressure drop
+to the downstream pressure to get
+
+47
+00:03:40.951 --> 00:03:45.750
+first-tank pressure. The supply must
+deliver that pipe flow plus first-tank
+
+48
+00:03:45.750 --> 00:03:46.582
+storage flow.
+
+49
+00:03:47.042 --> 00:03:51.072
+Substitute the three intermediate
+expressions into the supply balance and
+
+50
+00:03:51.072 --> 00:03:56.753
+collect powers of s. The cubic denominator
+accounts for two tank pressures and one
+
+51
+00:03:56.753 --> 00:04:01.577
+pipe flow. Its constant term is one, so
+every unit of sustained incoming flow
+
+52
+00:04:01.577 --> 00:04:06.590
+eventually leaves. Removing pipe inertia
+makes the pressures equal and the tanks
+
+53
+00:04:06.590 --> 00:04:08.407
+behave as one combined store.
+
+54
+00:04:09.458 --> 00:04:14.415
+The fluid cylinder has equal piston areas.
+Positive piston velocity points right,
+
+55
+00:04:14.415 --> 00:04:19.434
+making the left chamber bigger and the
+right chamber smaller. Incompressible fluid
+
+56
+00:04:19.434 --> 00:04:24.330
+enters the growing chamber and leaves the
+shrinking one. The net hydraulic force
+
+57
+00:04:24.330 --> 00:04:27.573
+points right when the pressure on the left
+is higher.
+
+58
+00:04:28.042 --> 00:04:32.622
+Each chamber sweeps a volume equal to
+piston area times speed per second.
+
+59
+00:04:32.622 --> 00:04:37.854
+Multiply by density to obtain mass flow.
+The pressure on the left drops below the
+
+60
+00:04:37.854 --> 00:04:43.205
+supply by the inlet resistance times that
+flow. At the outlet, chamber pressure must
+
+61
+00:04:43.205 --> 00:04:47.602
+sit above the terminal pressure by the
+corresponding resistance drop.
+
+62
+00:04:48.083 --> 00:04:52.988
+Subtract the chamber pressures and replace
+each flow with density times area times
+
+63
+00:04:52.988 --> 00:04:57.774
+velocity. In Newton's law this produces
+drive force equal to area times terminal
+
+64
+00:04:57.774 --> 00:05:02.353
+pressure difference, and a damping term
+proportional to velocity. The example gives
+
+65
+00:05:02.353 --> 00:05:07.105
+two hundred newtons of drive and four
+hundred newton seconds per meter of
+
+66
+00:05:07.105 --> 00:05:07.583
+damping.
+
+67
+00:05:08.042 --> 00:05:13.260
+Add an accumulator and a spring, as in the
+homework. Accumulator pressure falls when
+
+68
+00:05:13.260 --> 00:05:18.862
+piston demand exceeds supply flow. That
+left pressure must become its own state.
+
+69
+00:05:18.862 --> 00:05:23.012
+The right chamber still follows its
+instantaneous resistor equation. Together
+
+70
+00:05:23.012 --> 00:05:28.232
+with position and speed, these three states
+describe the stored fluid and mechanical
+
+71
+00:05:28.232 --> 00:05:28.667
+motion.

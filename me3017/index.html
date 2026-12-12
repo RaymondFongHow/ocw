@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Hao Fang">
+<meta name="description" content="Watch the ME 3017 System Dynamics video lectures with English captions and chapter navigation.">
+<title>ME 3017 System Dynamics | Hao Fang</title>
+<style>
+:root{color-scheme:light;--page:#fbf7f1;--paper:#fff;--ink:#292320;--muted:#61544e;--border:#e3d6cb;--wine:#722c3c;--warm:#fff2cf;--quiet:#f8efe7;--accent:#155c88}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--wine);text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,1260px);margin-inline:auto}
+header{padding:2.35rem 0 1.6rem;border-bottom:1px solid var(--border)}
+header a{font-size:.9rem}
+h1,h2,h3{margin:0;color:var(--wine);font-family:Georgia,serif;line-height:1.17}
+h1{font-size:clamp(2rem,5vw,3.25rem);margin:.65rem 0 .3rem}
+h2{font-size:clamp(1.35rem,3vw,1.85rem)}
+h3{font-size:1.15rem}
+p{margin:.5rem 0}
+.credit,.muted{color:var(--muted)}
+.resources,.tools{display:flex;flex-wrap:wrap;gap:.45rem .95rem;align-items:center}
+.resources{margin-top:.9rem}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(16.5rem,1fr);gap:1.35rem;margin-block:1.5rem 2.5rem}
+.card{min-width:0;background:var(--paper);border:1px solid var(--border);border-radius:.8rem;overflow:hidden}
+.pad{padding:1rem 1.1rem}
+.heading{border-bottom:1px solid var(--border)}
+.episode-no{margin:0 0 .3rem;color:var(--muted);font-size:.84rem;font-weight:650;font-variant-numeric:tabular-nums}
+video{width:100%;display:block;aspect-ratio:16/9;background:var(--ink)}
+.tools{font-size:.9rem;border-bottom:1px solid var(--border)}
+.toggle{display:inline-flex;align-items:center;gap:.35rem;margin-inline-end:.25rem;white-space:nowrap}
+.toggle input{accent-color:var(--wine);width:1rem;height:1rem;margin:0}
+.status{color:var(--muted);margin:0}
+.status:empty{display:none}
+details{padding:.8rem 1.1rem 1rem}
+summary{width:fit-content;cursor:pointer;font-weight:700}
+[hidden]{display:none!important}
+.chapters,.lectures{margin:0;padding:0;list-style:none}
+.chapters{margin-top:.55rem}
+.chapter{width:100%;min-height:2.15rem;display:grid;grid-template-columns:2rem 3.4rem minmax(0,1fr);gap:.4rem;text-align:left;align-items:baseline;padding:.34rem .45rem;border:0;border-radius:.3rem;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.chapter:hover,.chapter[aria-current]{background:var(--quiet)}
+.num,.time{color:var(--muted);font-size:.84rem;font-variant-numeric:tabular-nums}
+.group{padding:.8rem 1.1rem 1rem}
+.group+.group{border-top:1px solid var(--border)}
+.group h3{margin-bottom:.4rem}
+.lecture{display:grid;grid-template-columns:2.1rem minmax(0,1fr) auto;gap:.4rem;align-items:baseline;padding:.45rem .4rem;border-radius:.3rem;text-decoration:none;color:var(--ink)}
+.lecture:hover{background:var(--quiet);text-decoration:underline}
+.lecture[aria-current]{background:var(--warm)}
+.lecture .num{color:var(--wine);font-weight:650}
+.lecture .time{padding-left:.3rem}
+.skip{position:fixed;top:.5rem;left:.5rem;z-index:1;transform:translateY(-150%);border:1px solid var(--border);background:var(--paper);padding:.45rem .65rem}
+.skip:focus{transform:translateY(0)}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 1.25rem)}
+  header{padding:1.25rem 0 1rem}
+  main{grid-template-columns:minmax(0,1fr);gap:.85rem;margin-block:1rem 1.5rem}
+  .pad,.group,details{padding-inline:.8rem}
+  .chapter,.lecture{min-height:2.5rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#player-heading">Skip to player</a>
+<header>
+  <div class="wrap">
+    <a href="../">← Course library</a>
+    <h1>ME 3017 System Dynamics</h1>
+    <p class="credit">Full-course STEM video series · Hao Fang</p>
+    <nav class="resources" aria-label="Course review">
+      <a href="Review/ME%203017%20Board%20Layouts.pdf">Board layouts PDF</a>
+      <a href="Review/ME%203017%20Storyboard.pdf">Full storyboard PDF</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card" aria-labelledby="player-heading">
+    <div class="pad heading">
+      <p class="episode-no" id="episode-no" hidden></p>
+      <h2 id="player-heading" tabindex="-1">Watch lectures</h2>
+    </div>
+    <video id="player" controls playsinline preload="metadata" aria-labelledby="player-heading" hidden>
+      Your browser does not support this video player.
+    </video>
+    <div class="pad tools" id="player-tools" hidden>
+      <label class="toggle"><input type="checkbox" id="autoplay" checked> Play next</label>
+      <a id="episode-storyboard" hidden>Episode storyboard PDF</a>
+      <a id="episode-video">Download video</a>
+      <a id="episode-captions">English captions (VTT)</a>
+      <p class="status" id="status" role="status"></p>
+    </div>
+    <details id="chapter-panel" open hidden>
+      <summary>Chapters</summary>
+      <ol class="chapters" id="chapters" aria-label="Episode chapters"></ol>
+    </details>
+    <p class="pad muted" id="empty" hidden>No episodes are available yet.</p>
+  </section>
+  <aside class="card" aria-labelledby="lectures-heading">
+    <div class="pad heading"><h2 id="lectures-heading">Episodes</h2></div>
+    <nav id="lecture-list" aria-label="Course episodes"></nav>
+  </aside>
+</main>
+<script src="lectures.js"></script>
+<script>
+(() => {
+  'use strict';
+
+  const get = (id) => document.getElementById(id);
+  const player = get('player');
+  const autoplay = get('autoplay');
+  const title = get('player-heading');
+  const episodeNumber = get('episode-no');
+  const controls = get('player-tools');
+  const status = get('status');
+  const chapterPanel = get('chapter-panel');
+  const chapters = get('chapters');
+  const lectureList = get('lecture-list');
+  const storyboard = get('episode-storyboard');
+  const videoLink = get('episode-video');
+  const captionLink = get('episode-captions');
+  const filenamePattern = /^[^/\\\u0000-\u001f\u007f]+\.mp4$/i;
+  const data = Array.isArray(window.me3017Lectures) ? window.me3017Lectures : [];
+  const seen = new Set();
+  const episodes = data.filter((episode) => {
+    if (!episode || !/^E\d{2}$/.test(episode.id) || seen.has(episode.id) ||
+        typeof episode.title !== 'string' || typeof episode.file !== 'string' ||
+        !filenamePattern.test(episode.file)) return false;
+    seen.add(episode.id);
+    return true;
+  }).sort((a, b) => a.id.localeCompare(b.id));
+  if (!episodes.length) {
+    get('empty').hidden = false;
+    return;
+  }
+
+  const groups = [
+    [5, 'Mathematical foundations'],
+    [9, 'Physical system models'],
+    [12, 'Response and vibration'],
+    [Infinity, 'Feedback, stability, and review'],
+  ];
+  const lectureLinks = new Map();
+  let activeIndex = -1;
+  let activeChapter = -1;
+  let chapterButtons = [];
+  let chapterStarts = [];
+  let captions = null;
+  let pendingSeek = null;
+
+  function elapsed(seconds) {
+    const time = Math.floor(Math.max(0, Number(seconds) || 0));
+    return Math.floor(time / 60) + ':' + String(time % 60).padStart(2, '0');
+  }
+
+  function cell(className, value) {
+    const element = document.createElement('span');
+    element.className = className;
+    element.textContent = value;
+    return element;
+  }
+
+  function episodeUrl(id) {
+    const url = new URL(window.location.href);
+    url.searchParams.set('episode', id);
+    return url.search + url.hash;
+  }
+
+  function buildLectureList() {
+    let previous = 0;
+    for (const [limit, name] of groups) {
+      const section = document.createElement('section');
+      const heading = document.createElement('h3');
+      const list = document.createElement('ol');
+      section.className = 'group';
+      heading.textContent = name;
+      list.className = 'lectures';
+      for (const [index, episode] of episodes.entries()) {
+        const number = Number(episode.id.slice(1));
+        if (number <= previous || number > limit) continue;
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.className = 'lecture';
+        link.href = episodeUrl(episode.id);
+        link.append(cell('num', episode.id), cell('lecture-title', episode.title));
+        if (Number.isFinite(episode.seconds)) link.append(cell('time', elapsed(episode.seconds)));
+        link.addEventListener('click', (event) => {
+          if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          chooseEpisode(index, false, true);
+          player.scrollIntoView?.({block: 'nearest'});
+        });
+        lectureLinks.set(episode.id, link);
+        item.append(link);
+        list.append(item);
+      }
+      if (list.children.length) {
+        section.append(heading, list);
+        lectureList.append(section);
+      }
+      previous = limit;
+    }
+  }
+
+  function tryPlay() {
+    const index = activeIndex;
+    const attempt = player.play();
+    if (attempt) attempt.catch((error) => {
+      if (index === activeIndex && error.name !== 'AbortError') {
+        status.textContent = 'Press play to continue.';
+      }
+    });
+  }
+
+  function markChapter() {
+    let current = -1;
+    for (const [index, start] of chapterStarts.entries()) {
+      if (start > player.currentTime + 0.02) break;
+      current = index;
+    }
+    if (current === activeChapter) return;
+    chapterButtons[activeChapter]?.removeAttribute('aria-current');
+    chapterButtons[current]?.setAttribute('aria-current', 'step');
+    activeChapter = current;
+  }
+
+  function buildChapters(entries) {
+    chapters.replaceChildren();
+    activeChapter = -1;
+    chapterButtons = [];
+    const list = (Array.isArray(entries) ? entries : []).filter((entry) =>
+      entry && typeof entry.title === 'string' && Number.isFinite(entry.start) && entry.start >= 0
+    ).sort((a, b) => a.start - b.start);
+    chapterStarts = list.map((entry) => entry.start);
+    chapterPanel.hidden = !list.length;
+
+    for (const [index, entry] of list.entries()) {
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'chapter';
+      button.append(
+        cell('num', String(index + 1).padStart(2, '0')),
+        cell('time', elapsed(entry.start)),
+        cell('chapter-title', entry.title),
+      );
+      button.addEventListener('click', () => {
+        status.textContent = '';
+        if (player.readyState >= 1) player.currentTime = entry.start;
+        else pendingSeek = entry.start;
+        tryPlay();
+        player.scrollIntoView?.({block: 'nearest'});
+      });
+      chapterButtons.push(button);
+      item.append(button);
+      chapters.append(item);
+    }
+  }
+
+  function chooseEpisode(index, start, updateUrl) {
+    const episode = episodes[index];
+    if (!episode || activeIndex === index) return;
+
+    const showCaptions = !captions || captions.track.mode === 'showing';
+    const videoPath = 'Videos/' + encodeURIComponent(episode.file);
+    const captionPath = 'Videos/' + encodeURIComponent(episode.file.replace(/\.mp4$/i, '.vtt'));
+    if (activeIndex >= 0) lectureLinks.get(episodes[activeIndex].id)?.removeAttribute('aria-current');
+    lectureLinks.get(episode.id)?.setAttribute('aria-current', 'true');
+    activeIndex = index;
+    pendingSeek = null;
+    status.textContent = '';
+    player.pause();
+    if (captions) captions.remove();
+    captions = document.createElement('track');
+    captions.kind = 'captions';
+    captions.label = 'English';
+    captions.srclang = 'en';
+    captions.src = captionPath;
+    captions.default = showCaptions;
+    player.src = videoPath;
+    player.append(captions);
+    captions.track.mode = showCaptions ? 'showing' : 'disabled';
+    player.hidden = false;
+    controls.hidden = false;
+    player.load();
+
+    title.textContent = episode.title;
+    episodeNumber.textContent = [episode.id, Number.isFinite(episode.seconds) ? elapsed(episode.seconds) : ''].filter(Boolean).join(' · ');
+    episodeNumber.hidden = false;
+    videoLink.href = videoPath;
+    videoLink.download = episode.file;
+    captionLink.href = captionPath;
+    captionLink.download = episode.file.replace(/\.mp4$/i, '.vtt');
+    // Accept only storyboard files from this course's public review directory.
+    const expectedStoryboard = 'Review/Storyboards/' + episode.id + '.pdf';
+    storyboard.hidden = episode.storyboard !== expectedStoryboard;
+    if (storyboard.hidden) storyboard.removeAttribute('href');
+    else storyboard.href = expectedStoryboard;
+
+    buildChapters(episode.chapters);
+    if (updateUrl) window.history.replaceState(null, '', episodeUrl(episode.id));
+    if (start) tryPlay();
+  }
+
+  player.addEventListener('loadedmetadata', () => {
+    if (pendingSeek !== null) {
+      player.currentTime = pendingSeek;
+      pendingSeek = null;
+    }
+    markChapter();
+  });
+  player.addEventListener('timeupdate', markChapter);
+  player.addEventListener('playing', () => { status.textContent = ''; });
+  player.addEventListener('error', () => { status.textContent = 'This episode could not load. Try the download link.'; });
+  player.addEventListener('ended', () => {
+    const next = activeIndex + 1;
+    if (autoplay.checked && next < episodes.length) chooseEpisode(next, true, true);
+  });
+
+  buildLectureList();
+  const requested = new URLSearchParams(window.location.search).get('episode');
+  const requestedIndex = episodes.findIndex((episode) => episode.id === requested);
+  chooseEpisode(Math.max(0, requestedIndex), false, false);
+})();
+</script>
+</body>
+</html>

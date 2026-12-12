@@ -1,0 +1,254 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.702
+Assume the body is well mixed or nearly
+isothermal, so a single temperature
+
+2
+00:00:05.702 --> 00:00:11.132
+represents it. Its mass times its specific
+heat gives thermal capacitance, in joules
+
+3
+00:00:11.132 --> 00:00:16.652
+per kelvin. The heater supplies energy per
+second, and the path to ambient removes
+
+4
+00:00:16.652 --> 00:00:18.892
+energy per second. Both rates are in watts.
+
+5
+00:00:19.375 --> 00:00:24.115
+A warmer body stores more energy. Therefore
+multiply its temperature slope by its
+
+6
+00:00:24.115 --> 00:00:29.355
+thermal capacitance and equate the rate of
+storage to power in minus heat loss. A
+
+7
+00:00:29.355 --> 00:00:34.258
+linear path carries the upstream minus
+downstream temperature difference divided
+
+8
+00:00:34.258 --> 00:00:39.116
+by resistance. If that difference is
+negative, heat travels opposite the chosen
+
+9
+00:00:39.116 --> 00:00:39.485
+arrow.
+
+10
+00:00:39.958 --> 00:00:44.689
+For a uniform conduction path, resistance
+is length over conductivity times
+
+11
+00:00:44.689 --> 00:00:50.388
+cross-sectional area, with conductivity and
+area together in the denominator. For
+
+12
+00:00:50.388 --> 00:00:55.160
+convection it is one over film coefficient
+times area. In both formulas a larger area
+
+13
+00:00:55.160 --> 00:01:00.206
+reduces resistance. Radiation depends on
+the difference between fourth powers of
+
+14
+00:01:00.206 --> 00:01:01.593
+absolute temperatures.
+
+15
+00:01:02.083 --> 00:01:06.942
+Use kelvins inside those fourth powers.
+Hold the receiving surface temperature
+
+16
+00:01:06.942 --> 00:01:11.552
+fixed and differentiate the outgoing
+radiation law at the chosen operating
+
+17
+00:01:11.552 --> 00:01:16.983
+temperature. The derivative is four times
+emissivity, the radiation constant, area,
+
+18
+00:01:16.983 --> 00:01:21.520
+and the cube of operating temperature. Its
+reciprocal acts as a local thermal
+
+19
+00:01:21.520 --> 00:01:23.513
+resistance for small variations.
+
+20
+00:01:24.583 --> 00:01:29.753
+The kettle contains one kilogram of water
+with specific heat four thousand joules per
+
+21
+00:01:29.753 --> 00:01:35.083
+kilogram kelvin. The water starts at its
+ambient temperature, twenty-five degrees
+
+22
+00:01:35.083 --> 00:01:40.283
+Celsius. We take the listed heat leak as a
+resistance of point zero two five kelvin
+
+23
+00:01:40.283 --> 00:01:44.472
+per watt. Find the constant power that
+reaches one hundred degrees after sixty
+
+24
+00:01:44.472 --> 00:01:44.958
+seconds.
+
+25
+00:01:45.417 --> 00:01:50.545
+Use the heater power minus the heat leak
+for the net energy rate. Shift temperature
+
+26
+00:01:50.545 --> 00:01:55.241
+by twenty-five degrees, so the initial
+excess is zero. Resistance times heat
+
+27
+00:01:55.241 --> 00:02:00.227
+capacity is one hundred seconds. The steady
+excess is power times resistance, and the
+
+28
+00:02:00.227 --> 00:02:03.892
+transient builds from zero as one minus an
+exponential.
+
+29
+00:02:04.375 --> 00:02:10.496
+Set the required temperature increase to
+seventy-five kelvins. At sixty seconds, the
+
+30
+00:02:10.496 --> 00:02:17.055
+time over the time constant is point six.
+Divide seventy-five by the resistance and
+
+31
+00:02:17.055 --> 00:02:22.591
+the fraction one minus e to minus point
+six. The needed power is six point six five
+
+32
+00:02:22.591 --> 00:02:23.320
+kilowatts.
+
+33
+00:02:23.792 --> 00:02:28.869
+The plot stops at the requested endpoint.
+As the water warms up, its temperature
+
+34
+00:02:28.869 --> 00:02:33.992
+difference from air grows and heat loss
+increases. This is why the slope flattens.
+
+35
+00:02:33.992 --> 00:02:39.102
+With ideal insulation the same temperature
+change takes only five kilowatts. The
+
+36
+00:02:39.102 --> 00:02:43.277
+larger calculated heater power covers
+leakage during the warm-up.
+
+37
+00:02:44.333 --> 00:02:49.330
+The homework network has two bodies that
+can each store energy. Ambient temperature
+
+38
+00:02:49.330 --> 00:02:53.785
+drives the first body through one
+resistance. A second resistance connects
+
+39
+00:02:53.785 --> 00:02:58.180
+the two bodies. The second body is
+otherwise insulated, so heat must pass
+
+40
+00:02:58.180 --> 00:03:00.648
+through the first one before reaching it.
+
+41
+00:03:01.125 --> 00:03:06.475
+Heat leaving body one through the
+connecting path enters body two at the same
+
+42
+00:03:06.475 --> 00:03:11.035
+rate. Write it with a minus sign in the
+first balance and a plus sign in the
+
+43
+00:03:11.035 --> 00:03:15.825
+second. When the energy balances are added,
+those internal exchange terms cancel. Only
+
+44
+00:03:15.825 --> 00:03:19.790
+the ambient path can change the total
+stored energy.
+
+45
+00:03:20.250 --> 00:03:25.526
+Transform the balance equations about a
+common initial equilibrium. From the second
+
+46
+00:03:25.526 --> 00:03:30.360
+body equation, upstream temperature equals
+one plus R two C two s, times downstream
+
+47
+00:03:30.360 --> 00:03:35.824
+temperature. From the first body, the
+ambient temperature must supply the first
+
+48
+00:03:35.824 --> 00:03:39.765
+storage contribution and the heat required
+by the second body.
+
+49
+00:03:40.250 --> 00:03:45.020
+Substitute the relation for body one
+temperature and collect the powers of s.
+
+50
+00:03:45.020 --> 00:03:50.678
+The squared term contains both resistances
+and both heat capacities. At zero frequency
+
+51
+00:03:50.678 --> 00:03:55.541
+the gain is one, as both bodies reach
+ambient. If the second body's capacity
+
+52
+00:03:55.541 --> 00:04:00.915
+vanishes, its temperature follows the first
+body and only one time constant remains.

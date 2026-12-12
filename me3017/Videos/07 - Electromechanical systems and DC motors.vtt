@@ -1,0 +1,332 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.902
+A DC motor links a circuit to a moving
+shaft. Apply voltage to the armature. The
+
+2
+00:00:05.902 --> 00:00:10.540
+winding's current generates torque on the
+shaft, and shaft speed generates a back
+
+3
+00:00:10.540 --> 00:00:15.382
+voltage in the winding. The upper arrow
+carries torque toward the rotor. The return
+
+4
+00:00:15.382 --> 00:00:20.088
+arrow carries the induced voltage back into
+the electrical balance.
+
+5
+00:00:20.583 --> 00:00:25.584
+Add the inductor voltage, resistor voltage,
+and back voltage to obtain the input
+
+6
+00:00:25.584 --> 00:00:30.463
+voltage. Back voltage subtracts from the
+voltage left to drive current. On the
+
+7
+00:00:30.463 --> 00:00:35.193
+rotor, motor torque must supply the inertia
+torque, viscous drag, and the opposing
+
+8
+00:00:35.193 --> 00:00:40.588
+load. Notice that a positive load subtracts
+from the applied torque on this sign
+
+9
+00:00:40.588 --> 00:00:41.275
+convention.
+
+10
+00:00:41.750 --> 00:00:46.371
+An ideal motor conversion delivers
+mechanical power equal to the electrical
+
+11
+00:00:46.371 --> 00:00:51.300
+power it receives at the conversion port.
+The electrical product is back voltage
+
+12
+00:00:51.300 --> 00:00:56.413
+times current. The mechanical product is
+torque times angular speed. Cancel current
+
+13
+00:00:56.413 --> 00:01:01.589
+and speed, and the two constants have equal
+numerical values in consistent SI units.
+
+14
+00:01:02.083 --> 00:01:07.256
+From rest and with the load set to zero,
+the mechanical equation gives current as J
+
+15
+00:01:07.256 --> 00:01:12.242
+s plus b, times speed, divided by the
+torque constant. Put that into the voltage
+
+16
+00:01:12.242 --> 00:01:17.476
+equation, clear the torque constant, and
+collect speed. The denominator includes the
+
+17
+00:01:17.476 --> 00:01:22.711
+product of both motor constants. Divide the
+speed ratio by s to get the angle ratio.
+
+18
+00:01:23.792 --> 00:01:28.962
+This armature is connected to twenty-four
+volts. Its resistance is four ohms and both
+
+19
+00:01:28.962 --> 00:01:33.981
+conversion constants are point three in
+compatible SI units. The load torque is
+
+20
+00:01:33.981 --> 00:01:39.138
+half a newton meter. With steady direct
+current, the inductor voltage vanishes, and
+
+21
+00:01:39.138 --> 00:01:42.990
+the current equals supply minus back
+voltage, divided by four.
+
+22
+00:01:43.458 --> 00:01:48.446
+At stall, the shaft has zero speed and
+generates no back voltage. Six amperes
+
+23
+00:01:48.446 --> 00:01:53.088
+makes one point eight newton meters of
+torque. As speed rises, the motor torque
+
+24
+00:01:53.088 --> 00:01:58.940
+decreases. Meanwhile the required torque
+increases because viscous drag adds to the
+
+25
+00:01:58.940 --> 00:02:02.892
+fixed load. These two lines show where
+those effects balance.
+
+26
+00:02:03.375 --> 00:02:08.210
+At the intersection, set the torque
+expressions equal. The supply torque left
+
+27
+00:02:08.210 --> 00:02:13.233
+after the fixed load is one point three.
+The two speed coefficients add to point
+
+28
+00:02:13.233 --> 00:02:18.445
+zero four two five. Dividing gives thirty
+point five nine radians per second.
+
+29
+00:02:18.445 --> 00:02:23.342
+Reinsert that speed in the current equation
+to obtain three point seven one amperes.
+
+30
+00:02:23.833 --> 00:02:28.559
+For a transient, the armature still has an
+inductance state. You can drop it only if
+
+31
+00:02:28.559 --> 00:02:33.004
+the armature time constant, inductance
+divided by resistance, is short compared
+
+32
+00:02:33.004 --> 00:02:37.453
+with the time interval that matters. At a
+settled direct-current operating point, the
+
+33
+00:02:37.453 --> 00:02:41.219
+inductance term vanishes exactly because
+current is constant.
+
+34
+00:02:42.292 --> 00:02:47.504
+This pivot is driven through an ideal gear.
+The motor angle equals n times the pivot
+
+35
+00:02:47.504 --> 00:02:52.592
+angle. The sketch shows a point mass on a
+light rod close to upright. Take positive
+
+36
+00:02:52.592 --> 00:02:57.782
+tilt in the direction shown. Gravity tries
+to increase a positive tilt, and the
+
+37
+00:02:57.782 --> 00:03:00.040
+torsional spring tries to bring it back.
+
+38
+00:03:00.500 --> 00:03:05.867
+The two sides of the gear transmit equal
+power, so torque at the pivot is n times
+
+39
+00:03:05.867 --> 00:03:10.960
+motor torque. To reflect the motor inertia
+to the pivot, express its kinetic energy
+
+40
+00:03:10.960 --> 00:03:16.700
+using pivot speed. The squared speed ratio
+gives n squared times motor inertia. Add
+
+41
+00:03:16.700 --> 00:03:21.820
+the rod's point mass inertia and write the
+restoring term as spring stiffness minus
+
+42
+00:03:21.820 --> 00:03:23.560
+gravity stiffness.
+
+43
+00:03:24.042 --> 00:03:29.642
+The gear ratio of ten reflects point zero
+zero one kilogram meter squared to point
+
+44
+00:03:29.642 --> 00:03:34.551
+one. Together with the mass, the inertia is
+one point one. The net stiffness is
+
+45
+00:03:34.551 --> 00:03:39.969
+fourteen point eight one minus nine point
+eight one, or five. A current source sets
+
+46
+00:03:39.969 --> 00:03:45.257
+the current directly, so the numerator is
+simply the reflected torque per ampere.
+
+47
+00:03:45.750 --> 00:03:51.310
+At a constant point zero five ampere, the
+drive torque is point zero five newton
+
+48
+00:03:51.310 --> 00:03:56.250
+meter. Divide by five newton meters per
+radian to obtain point zero one radian. For
+
+49
+00:03:56.250 --> 00:04:01.210
+measuring these motions, a tachogenerator
+produces voltage proportional to speed. An
+
+50
+00:04:01.210 --> 00:04:06.171
+unloaded position potentiometer instead
+reads a fraction of its supply voltage
+
+51
+00:04:06.171 --> 00:04:07.805
+proportional to the angle.
+
+52
+00:04:08.875 --> 00:04:13.686
+Here the motion is already prescribed. We
+want the current and voltage needed to
+
+53
+00:04:13.686 --> 00:04:18.055
+follow it. The benchmark is a balanced arm
+with negligible friction. The gear makes
+
+54
+00:04:18.055 --> 00:04:23.909
+the motor angle twenty times the arm angle.
+All the attached inertias have already been
+
+55
+00:04:23.909 --> 00:04:28.960
+reflected to the motor coordinate, giving
+point two one five kilogram meter squared.
+
+56
+00:04:29.458 --> 00:04:34.200
+The motor angle is two sine t.
+Differentiate once to get two cosine t
+
+57
+00:04:34.200 --> 00:04:39.834
+radians per second. Differentiate again to
+get minus two sine t radians per second
+
+58
+00:04:39.834 --> 00:04:45.448
+squared. Torque is inertia times angular
+acceleration. Divide that torque by point
+
+59
+00:04:45.448 --> 00:04:49.523
+three newton meter per ampere to get the
+requested current.
+
+60
+00:04:50.000 --> 00:04:55.340
+Now compute the voltage at the winding.
+Differentiate the current for the inductive
+
+61
+00:04:55.340 --> 00:05:00.620
+term. Add the resistive drop and the back
+voltage proportional to the already known
+
+62
+00:05:00.620 --> 00:05:04.976
+motor speed. The cosine coefficient
+combines a negative inductive part with a
+
+63
+00:05:04.976 --> 00:05:09.475
+positive back-voltage part. The sine
+coefficient comes from the resistor.
+
+64
+00:05:09.958 --> 00:05:15.268
+Input electrical power is voltage times
+current. At pi over two seconds both
+
+65
+00:05:15.268 --> 00:05:20.938
+voltage and current are negative, so their
+product is positive eight point two two
+
+66
+00:05:20.938 --> 00:05:25.731
+watts. The shaft speed is zero at that
+instant. All the electrical input power in
+
+67
+00:05:25.731 --> 00:05:29.888
+this idealized model therefore goes into
+the copper resistance.

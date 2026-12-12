@@ -1,0 +1,228 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.122
+Put a boundary around a car traveling
+straight ahead. Our question is how fast it
+
+2
+00:00:05.122 --> 00:00:10.572
+goes, so the output is speed v in meters
+per second. The drive force points forward.
+
+3
+00:00:10.572 --> 00:00:15.432
+For this range of forward speed, model the
+drag force magnitude as b times v, in
+
+4
+00:00:15.432 --> 00:00:16.205
+newtons.
+
+5
+00:00:16.667 --> 00:00:21.937
+Choose forward as positive and add signed
+forces. The traction force is positive and
+
+6
+00:00:21.937 --> 00:00:27.238
+the drag force is negative. Newton's law
+says this sum equals mass times
+
+7
+00:00:27.238 --> 00:00:32.727
+acceleration. The time derivative of speed
+is acceleration, so the left side is m
+
+8
+00:00:32.727 --> 00:00:33.540
+times v dot.
+
+9
+00:00:34.000 --> 00:00:39.580
+We can use the throttle u as our input,
+with K sub u converting throttle to
+
+10
+00:00:39.580 --> 00:00:43.988
+traction. Grade or wind can act as
+disturbances. The input and model alone
+
+11
+00:00:43.988 --> 00:00:48.530
+leave the starting speed undetermined.
+Supply v of zero, and the differential
+
+12
+00:00:48.530 --> 00:00:51.428
+equation can predict what follows.
+
+13
+00:00:51.917 --> 00:00:57.144
+Compare two rigid gears with twenty and
+sixty teeth. Their pitch-line motions match
+
+14
+00:00:57.144 --> 00:01:02.182
+and their rotation senses are opposite. A
+thirty-degree turn of the smaller gear
+
+15
+00:01:02.182 --> 00:01:07.221
+fixes a negative ten-degree turn of the
+larger gear. This static constraint uses
+
+16
+00:01:07.221 --> 00:01:11.755
+the current geometry. Vehicle speed comes
+from accumulated acceleration.
+
+17
+00:01:12.833 --> 00:01:17.833
+Use a thousand-kilogram car and a drag
+coefficient of two hundred newton seconds
+
+18
+00:01:17.833 --> 00:01:21.833
+per meter. The car starts at five meters
+per second and has a constant
+
+19
+00:01:21.833 --> 00:01:26.872
+two-thousand-newton drive force. At steady
+speed, acceleration is zero. Equate drive
+
+20
+00:01:26.872 --> 00:01:29.152
+and drag to get ten meters per second.
+
+21
+00:01:29.625 --> 00:01:35.514
+Let w measure actual speed minus the steady
+speed. The constant drive cancels the drag
+
+22
+00:01:35.514 --> 00:01:41.130
+evaluated at ten meters per second. The
+remaining derivative is negative w divided
+
+23
+00:01:41.130 --> 00:01:46.403
+by five. Its solution is an exponential,
+with a five-second time constant and
+
+24
+00:01:46.403 --> 00:01:48.184
+initial gap negative five.
+
+25
+00:01:48.667 --> 00:01:53.327
+Put the ten-meter-per-second equilibrium
+back in. Actual speed is ten minus five
+
+26
+00:01:53.327 --> 00:01:59.182
+times e to the negative t over five. The
+curve starts at five and approaches the
+
+27
+00:01:59.182 --> 00:02:04.111
+dashed line. Its rise slows because the
+growing drag leaves less net force.
+
+28
+00:02:04.583 --> 00:02:09.323
+At one time constant the gap has fallen to
+one over e of its starting value. This
+
+29
+00:02:09.323 --> 00:02:15.374
+gives eight point one six meters per second
+at five seconds. At the start, drive minus
+
+30
+00:02:15.374 --> 00:02:20.543
+drag is a thousand newtons. Dividing by
+mass confirms an initial acceleration of
+
+31
+00:02:20.543 --> 00:02:22.417
+one meter per second squared.
+
+32
+00:02:23.458 --> 00:02:28.555
+Check linearity by scaling and adding
+signals. The constant-coefficient vehicle
+
+33
+00:02:28.555 --> 00:02:33.522
+equation passes that test. A damping
+coefficient that changes with clock time
+
+34
+00:02:33.522 --> 00:02:39.135
+keeps linearity and breaks time invariance.
+A quadratic drag law changes the scaling of
+
+35
+00:02:39.135 --> 00:02:42.038
+the force, so the last equation is
+nonlinear.
+
+36
+00:02:42.500 --> 00:02:47.195
+Here a tank stores liquid. The
+cross-sectional area A times the level's
+
+37
+00:02:47.195 --> 00:02:53.180
+rate of change is net volumetric flow. The
+outlet is K times the square root of the
+
+38
+00:02:53.180 --> 00:02:58.040
+level, so the dynamics are nonlinear. At
+constant level, pick the inlet flow that
+
+39
+00:02:58.040 --> 00:02:59.693
+just balances the outlet.
+
+40
+00:03:00.167 --> 00:03:05.288
+Let delta h be a small change from the
+operating level. A tangent approximation
+
+41
+00:03:05.288 --> 00:03:09.917
+keeps the original outlet and adds its
+local slope times delta h. The slope of K
+
+42
+00:03:09.917 --> 00:03:15.141
+square root of h is K over twice the square
+root of the operating level.
+
+43
+00:03:15.625 --> 00:03:20.492
+Subtract the equilibrium balance. The
+constant terms cancel, leaving a linear
+
+44
+00:03:20.492 --> 00:03:25.674
+equation for changes. With area one square
+meter, K equal to zero point four in SI
+
+45
+00:03:25.674 --> 00:03:30.604
+units, and operating head one meter, the
+outlet slope is zero point two square
+
+46
+00:03:30.604 --> 00:03:35.850
+meters per second. A flow change of zero
+point zero two gives a steady level change
+
+47
+00:03:35.850 --> 00:03:37.746
+of about one tenth of a meter.

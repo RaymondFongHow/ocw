@@ -1,0 +1,417 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:04.952
+A feedback loop measures the output,
+subtracts it from the reference, and uses
+
+2
+00:00:04.952 --> 00:00:09.872
+the error to drive a controller. This
+Homework 9 system uses a proportional gain,
+
+3
+00:00:09.872 --> 00:00:13.952
+an actuator time constant, and a plant time
+constant of five seconds. Follow the
+
+4
+00:00:13.952 --> 00:00:18.812
+forward path and the return path before
+writing a closed-loop equation.
+
+5
+00:00:19.292 --> 00:00:24.562
+The error E equals reference minus measured
+output. Multiply the gain, actuator, and
+
+6
+00:00:24.562 --> 00:00:29.843
+plant because each block receives the
+preceding output. Their product L maps
+
+7
+00:00:29.843 --> 00:00:35.382
+error to output. The actuator has its own
+pole, even though its time constant may be
+
+8
+00:00:35.382 --> 00:00:38.152
+much shorter than the plant time constant.
+
+9
+00:00:38.625 --> 00:00:43.955
+Put the error expression inside the forward
+equation. Output equals L times reference
+
+10
+00:00:43.955 --> 00:00:50.013
+minus L times output. Collect the output
+terms to obtain the familiar ratio L over
+
+11
+00:00:50.013 --> 00:00:55.468
+one plus L. Expand the actuator and plant
+factors. The feedback gain adds to the
+
+12
+00:00:55.468 --> 00:00:57.650
+constant term of the polynomial.
+
+13
+00:00:58.125 --> 00:01:03.945
+A monic denominator has leading coefficient
+one. Dividing by the coefficient of s
+
+14
+00:01:03.945 --> 00:01:09.245
+squared lets us match the decay rate sigma
+and the natural frequency omega n directly.
+
+15
+00:01:09.245 --> 00:01:13.915
+That gives a designed pole pair. Checking
+the step response afterwards confirms the
+
+16
+00:01:13.915 --> 00:01:17.135
+effect of both the numerator and
+denominator.
+
+17
+00:01:18.208 --> 00:01:23.856
+The design asks for less than five percent
+overshoot, under one second settling, and
+
+18
+00:01:23.856 --> 00:01:29.168
+under half a second rise. Choose damping
+ratio one over square root of two. Its
+
+19
+00:01:29.168 --> 00:01:34.614
+standard fractional overshoot is e to the
+minus pi. Choose decay rate ten inverse
+
+20
+00:01:34.614 --> 00:01:37.908
+seconds, so the damped frequency also
+equals ten.
+
+21
+00:01:38.375 --> 00:01:42.945
+Match the coefficient of s to twenty.
+Multiplying through gives five plus
+
+22
+00:01:42.945 --> 00:01:48.266
+actuator time constant equals one hundred
+actuator time constants. Therefore the time
+
+23
+00:01:48.266 --> 00:01:53.435
+constant is five over ninety-nine seconds.
+Match the constant coefficient to two
+
+24
+00:01:53.435 --> 00:01:58.657
+hundred and substitute that time constant.
+The required gain is about forty-nine point
+
+25
+00:01:58.657 --> 00:01:58.970
+five.
+
+26
+00:01:59.458 --> 00:02:05.148
+The step settles to the closed-loop DC
+gain, which is the gain divided by one plus
+
+27
+00:02:05.148 --> 00:02:09.318
+the gain. Use that final value as the
+reference for response specifications. The
+
+28
+00:02:09.318 --> 00:02:14.909
+normalized remaining error is the
+exponential decay times cosine plus sine of
+
+29
+00:02:14.909 --> 00:02:19.758
+ten t. Those two trigonometric terms follow
+from the equal decay and damped
+
+30
+00:02:19.758 --> 00:02:20.533
+frequencies.
+
+31
+00:02:21.000 --> 00:02:26.385
+The overshoot is four point three two
+percent. The first crossing of final value
+
+32
+00:02:26.385 --> 00:02:31.570
+happens when cosine plus sine first
+vanishes at three pi over four in angular
+
+33
+00:02:31.570 --> 00:02:37.089
+time. For settling, bound cosine plus sine
+in magnitude by square root of two. The
+
+34
+00:02:37.089 --> 00:02:42.608
+bound drops below two percent by zero point
+four two six seconds. All three limits
+
+35
+00:02:42.608 --> 00:02:42.945
+pass.
+
+36
+00:02:44.000 --> 00:02:49.350
+Now control shaft speed. Inertia times
+speed derivative plus the viscous torque
+
+37
+00:02:49.350 --> 00:02:54.730
+equals the motor torque minus an opposing
+load. A PI controller multiplies the error
+
+38
+00:02:54.730 --> 00:02:59.810
+and integrates it. The integral provides a
+stored torque command at equilibrium.
+
+39
+00:02:59.810 --> 00:03:04.340
+Multiply the transform equation by s and
+collect the output terms.
+
+40
+00:03:04.833 --> 00:03:09.460
+The specified time constant is one
+hundredth of a second. Critical damping
+
+41
+00:03:09.460 --> 00:03:14.149
+means a repeated real pole at minus one
+hundred inverse seconds. Divide the
+
+42
+00:03:14.149 --> 00:03:18.853
+characteristic polynomial by inertia. Match
+the first-power term to two hundred, and
+
+43
+00:03:18.853 --> 00:03:24.253
+the constant term to ten thousand. This
+gives proportional gain nine ninety-eight
+
+44
+00:03:24.253 --> 00:03:26.528
+and integral gain fifty thousand.
+
+45
+00:03:27.000 --> 00:03:32.889
+At rest, a unit reference step transforms
+to one over s, and a half-newton-meter load
+
+46
+00:03:32.889 --> 00:03:38.810
+step transforms to zero point five over s.
+Remember the minus sign on the load path.
+
+47
+00:03:38.810 --> 00:03:44.321
+Put both inputs over the same denominator.
+The resulting numerator is one hundred
+
+48
+00:03:44.321 --> 00:03:47.370
+ninety-nine point five s, plus ten
+thousand.
+
+49
+00:03:47.833 --> 00:03:53.676
+Subtract the final-value term one over s.
+The remainder is minus one over s plus one
+
+50
+00:03:53.676 --> 00:03:59.518
+hundred, plus ninety-nine point five over
+that factor squared. Invert each term. The
+
+51
+00:03:59.518 --> 00:04:05.291
+trace overshoots even with repeated real
+poles, because the PI zero changes how the
+
+52
+00:04:05.291 --> 00:04:07.308
+reference drives those poles.
+
+53
+00:04:08.375 --> 00:04:13.467
+For angular position, torque drives inertia
+and viscous resistance. Unlike the speed
+
+54
+00:04:13.467 --> 00:04:18.681
+model, the position plant includes a second
+derivative of angle. Proportional-on-error
+
+55
+00:04:18.681 --> 00:04:22.318
+feeds a restoring torque.
+Derivative-on-error feeds a torque
+
+56
+00:04:22.318 --> 00:04:27.350
+proportional to the error rate, increasing
+the coefficient on the first derivative.
+
+57
+00:04:27.833 --> 00:04:33.332
+Solve for error by replacing output angle
+by reference minus error. The disturbance
+
+58
+00:04:33.332 --> 00:04:38.500
+was subtracted in the plant, so its
+contribution to error has a positive sign.
+
+59
+00:04:38.500 --> 00:04:43.999
+For a unit-step reference, the numerator
+tends to zero at DC. For a unit-step load,
+
+60
+00:04:43.999 --> 00:04:49.233
+the error approaches one over proportional
+gain. That sets the lower bound ten.
+
+61
+00:04:49.708 --> 00:04:54.930
+Choose the smallest admissible proportional
+gain. Divide by inertia to obtain the
+
+62
+00:04:54.930 --> 00:05:00.678
+natural frequency and damping coefficients.
+Solve the damping-ratio equation for
+
+63
+00:05:00.678 --> 00:05:05.548
+derivative gain, using zero point seven
+zero seven. The derivative gain is almost
+
+64
+00:05:05.548 --> 00:05:08.983
+ten, and the envelope time constant is
+about two seconds.
+
+65
+00:05:09.458 --> 00:05:14.597
+Homework 9 also applies the same idea to
+upright balancing. Gravity already drives
+
+66
+00:05:14.597 --> 00:05:18.838
+the tilt away from vertical, so its
+stiffness contribution is negative.
+
+67
+00:05:18.838 --> 00:05:23.918
+Proportional feedback must exceed that
+gravity coefficient to restore the angle.
+
+68
+00:05:23.918 --> 00:05:28.885
+Rate feedback adds damping. Choose the two
+gains through the same coefficient
+
+69
+00:05:28.885 --> 00:05:32.143
+matching, after putting gravity on the
+correct side.
+
+70
+00:05:33.208 --> 00:05:38.451
+Some controllers switch a device fully on
+or fully off. A thermostat turns on at the
+
+71
+00:05:38.451 --> 00:05:43.694
+lower threshold and turns off at the higher
+threshold. Between those temperatures it
+
+72
+00:05:43.694 --> 00:05:48.750
+remembers the last mode. The gap between
+switch points prevents repeated toggling
+
+73
+00:05:48.750 --> 00:05:50.248
+from small fluctuations.
+
+74
+00:05:50.708 --> 00:05:55.360
+Each segment follows the same thermal
+storage equation. Heat loss depends on
+
+75
+00:05:55.360 --> 00:06:00.218
+ambient temperature minus room temperature,
+divided by thermal resistance. While the
+
+76
+00:06:00.218 --> 00:06:05.522
+heater is on, power enters the storage
+element. Turning off removes that power and
+
+77
+00:06:05.522 --> 00:06:09.133
+gives a cooling curve until the lower
+threshold is reached.
+
+78
+00:06:09.625 --> 00:06:14.784
+Feedforward uses a model of the load. For
+the cruise example, the desired speed is
+
+79
+00:06:14.784 --> 00:06:19.628
+constant and the disturbance force is
+known. At that target speed the inertia
+
+80
+00:06:19.628 --> 00:06:24.913
+term is zero. The required force is drag
+coefficient times reference speed, plus the
+
+81
+00:06:24.913 --> 00:06:25.605
+load force.
+
+82
+00:06:26.083 --> 00:06:30.811
+Add proportional feedback to the predicted
+feedforward force. If the load model is
+
+83
+00:06:30.811 --> 00:06:36.293
+exact, the force is already balanced at the
+target. If the grade or drag differs from
+
+84
+00:06:36.293 --> 00:06:40.150
+prediction, the measured speed error
+changes the drive command. This combines
+
+85
+00:06:40.150 --> 00:06:43.378
+anticipation from a model with correction
+from a sensor.
