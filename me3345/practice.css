@@ -136,7 +136,9 @@
 }
 
 .practice-feedback:empty {
-  display: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 .practice-feedback[data-correct="true"] {

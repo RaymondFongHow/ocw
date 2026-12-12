@@ -1,0 +1,3 @@
+{% assign build_key = site.time | date: "%Y%m%d%H%M%S" %}
+<script src="video-versions.js?v={{ build_key }}"></script>
+<script src="{{ '/assets/ocw-video-version.js' | relative_url }}?v={{ build_key }}"></script>

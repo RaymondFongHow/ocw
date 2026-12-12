@@ -1,0 +1,62 @@
+window.ocwVideoVersions = {
+  "00 - Reading Heat Transfer Notation.mp4": {
+    "version": 1,
+    "sha256": "5c004fd7aa133c89e2c135805623f270d9fb192a0b78245e8a63a0e1de69f0b7"
+  },
+  "01 - Heat Flow and Temperature Change.mp4": {
+    "version": 1,
+    "sha256": "c9db8293e06d933682984e9ab2eed4ee73f555dad9776bb4d4f0d1f7c4be240a"
+  },
+  "02 - Boundary Conditions and Thermal Circuits.mp4": {
+    "version": 1,
+    "sha256": "c315538160e172508cd300199654cb6607be0d64fb6a636f92aad080bfc88a0e"
+  },
+  "03 - Steady Conduction with Heat Generation.mp4": {
+    "version": 1,
+    "sha256": "f5eaca38150181387418a43d66d55086f3d9e4196250a10c4b53d77ad146c730"
+  },
+  "04 - Fins and Extended Surfaces.mp4": {
+    "version": 1,
+    "sha256": "3b87d0197616cf703c7a68dff64041fa8345dafd31c5946afe7a44370384e596"
+  },
+  "05 - Two-Dimensional Conduction.mp4": {
+    "version": 1,
+    "sha256": "8b367bf8e84ee4eaa30e95c11e34c3ec30bc3455d10552937d5cc5d90ffebd46"
+  },
+  "06 - Transient Cooling of Finite Solids.mp4": {
+    "version": 1,
+    "sha256": "1d9e1ad8b8b077f7880df65c81555d02e81ec722a9cad91770993573c683b86b"
+  },
+  "07 - Thermal Penetration and Time Stepping.mp4": {
+    "version": 1,
+    "sha256": "cd742d94a2960dc17be11aba2ef1032cb28821b17ac7b13a4a97d049e8db6058"
+  },
+  "08 - Thermal Radiation and Real Surfaces.mp4": {
+    "version": 1,
+    "sha256": "8432919e4753fdd5e58e763ca8f7916f1852f596acb96d58465c5fa0ff069614"
+  },
+  "09 - Radiation Exchange and Shields.mp4": {
+    "version": 1,
+    "sha256": "34e215752f743d3dd6355fbb2d795096be89c57174fbe1c1c23707fcfb5c0a76"
+  },
+  "10 - External Forced Convection.mp4": {
+    "version": 1,
+    "sha256": "f866383e1bf7007763261edbefcada48f48753748cb4151212d5c9aab3b1e73c"
+  },
+  "11 - Internal Forced Convection.mp4": {
+    "version": 1,
+    "sha256": "b09b3bc6e57d31c910a16ffc2ed14ed41876726a1c9eb5dbe4e92b80d45d3dc1"
+  },
+  "12 - Natural Convection.mp4": {
+    "version": 1,
+    "sha256": "8034d743072c1a34609fcc2367b2b53286f2e2756391d8133dd574236f2e64e2"
+  },
+  "13 - Heat Exchangers.mp4": {
+    "version": 1,
+    "sha256": "f71065df7fb7a0120a6c4c401fc00f038b5df971346eed0ab3804b44b0392586"
+  },
+  "14 - Coupled Heat Transfer Models.mp4": {
+    "version": 1,
+    "sha256": "b6bdd3b256f42631810d1a5a5c606c67f069087dd6b8236e1e470858164b8d42"
+  }
+};

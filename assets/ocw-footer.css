@@ -1,0 +1,44 @@
+.ocw-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .65rem 1.5rem;
+  margin-top: 1.75rem;
+  padding-top: .8rem;
+  border-top: 1px solid #d5d5d5;
+  color: #595959;
+  font-size: .875rem;
+}
+
+.ocw-footer nav,
+.ocw-versions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem 1rem;
+}
+
+.ocw-footer nav {
+  margin: 0;
+}
+
+.ocw-footer a {
+  color: #333;
+  text-underline-offset: .2em;
+}
+
+.ocw-page-version,
+.ocw-video-details p {
+  font-variant-numeric: tabular-nums;
+}
+
+.ocw-video-details summary {
+  cursor: pointer;
+  color: inherit;
+  font-weight: 400;
+}
+
+.ocw-video-details p {
+  margin-top: .25rem;
+}
