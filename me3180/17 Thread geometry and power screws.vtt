@@ -1,0 +1,127 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.149
+Look at the thread crests in the cross
+section. Pitch is the axial distance between
+
+2
+00:00:05.149 --> 00:00:09.635
+neighbouring crests. The dimension marked p
+stays the same along the thread.
+
+3
+00:00:10.042 --> 00:00:14.536
+Now follow one highlighted helix. A
+two-start thread has two interleaved
+
+4
+00:00:14.536 --> 00:00:19.966
+helices, so one complete revolution advances
+the screw by two pitches. In general, lead
+
+5
+00:00:19.966 --> 00:00:22.712
+equals the number of starts times the pitch.
+
+6
+00:00:23.125 --> 00:00:28.719
+Imagine peeling one turn away at the mean
+diameter and laying it flat. The horizontal
+
+7
+00:00:28.719 --> 00:00:33.918
+leg is pi times the mean diameter and the
+rise is one lead. Rise over run gives
+
+8
+00:00:33.918 --> 00:00:37.012
+tangent lambda, where lambda is the lead
+angle.
+
+9
+00:00:37.417 --> 00:00:42.585
+The threaded section carries tension over a
+smaller effective area than the plain shank.
+
+10
+00:00:42.585 --> 00:00:47.636
+Use the specified thread-series tensile area
+for the stress calculation. The displayed
+
+11
+00:00:47.636 --> 00:00:51.218
+approximation takes the nominal diameter and
+pitch as inputs.
+
+12
+00:00:52.292 --> 00:00:57.530
+Take a square-thread power screw carrying
+five kilonewtons. Unwrap one turn at its
+
+13
+00:00:57.530 --> 00:01:02.960
+mean diameter and the helix becomes a ramp.
+Each revolution moves the load axially by
+
+14
+00:01:02.960 --> 00:01:04.557
+the four-millimetre lead.
+
+15
+00:01:04.958 --> 00:01:10.472
+Find the ramp slope by dividing four
+millimetres by pi times sixteen millimetres.
+
+16
+00:01:10.472 --> 00:01:16.122
+The tangent of the lead angle is about
+0.0796. The raising-torque equation combines
+
+17
+00:01:16.122 --> 00:01:21.704
+this slope with thread friction and uses
+half the mean diameter as its torque arm.
+
+18
+00:01:22.083 --> 00:01:27.869
+Use the 0.15 friction coefficient and the
+five-kilonewton load. Keep the radius in
+
+19
+00:01:27.869 --> 00:01:33.372
+metres if the desired answer is newton
+metres. The thread requires 9.29 newton
+
+20
+00:01:33.372 --> 00:01:35.842
+metres of torque to raise the load.
+
+21
+00:01:36.250 --> 00:01:40.962
+When we lower the load, friction opposes the
+other direction of travel. Look at the
+
+22
+00:01:40.962 --> 00:01:45.560
+numerator of the lowering expression.
+Friction exceeds the ramp slope, so we must
+
+23
+00:01:45.560 --> 00:01:50.158
+apply a positive lowering torque. The screw
+is self-locking in this static model.
+
+24
+00:01:50.542 --> 00:01:57.243
+The useful work over one revolution is load
+times lead. The input work is raising torque
+
+25
+00:01:57.243 --> 00:02:03.716
+times two pi radians. Their ratio is 0.343,
+or about 34 percent thread efficiency for
+
+26
+00:02:03.716 --> 00:02:04.706
+this example.
