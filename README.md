@@ -4,7 +4,7 @@
 
 ## Site design standard
 
-- **Typography.** Use one system sans-serif stack across headings, body text, lesson lists, and player controls. Use size, weight, and spacing to establish hierarchy.
+- **Typography.** Use one system sans-serif stack across headings, body text, lesson lists, and player controls. Make the course title largest. Use the same 1.5 rem size for the active lesson title and the Lectures heading. Use 1 rem for topic headings, lesson rows, chapter names, and player actions. Make topic headings bold. Use 0.875 rem for supporting text, lesson numbers, and runtimes.
 - **Color.** Keep the library background, page title, supporting text, and framing grayscale. Use the same subject accent on the category heading, category navigation, and linked course titles. Mechanical Engineering uses burgundy. A course can use its own accent on its player and learning materials. Within the videos, use warm shades for the main visual hierarchy and reserve other colors for a specific instructional meaning.
 - **Back to the library.** Put the underlined, grayscale **← OCW Home** link above the course title. Reuse [the shared navigation stylesheet](assets/ocw-navigation.css) and the `ocw-home` link from [the example](me3345/index.html).
 - **Course layout.** Reuse [the shared player stylesheet](assets/ocw-player.css) and [course page structure](me3345/index.html). Use the same header, player and lecture list layout, link labels, and chapter table. A course may set `--course-accent` for its own accent.
