@@ -1,0 +1,274 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.947
+Follow the load path through the upper
+plate, the lower plate, and the bolt. The
+
+2
+00:00:04.947 --> 00:00:09.880
+head and nut squeeze the plate stack. The
+bolt connects those two ends and stretches
+
+3
+00:00:09.880 --> 00:00:11.171
+as the joint tightens.
+
+4
+00:00:11.583 --> 00:00:16.537
+The bolt tension and the stack compression
+start with equal magnitudes. Call this
+
+5
+00:00:16.537 --> 00:00:21.552
+common value the installation preload. The
+arrows show opposite effects inside the
+
+6
+00:00:21.552 --> 00:00:24.915
+assembly while the external opening load is
+still zero.
+
+7
+00:00:25.292 --> 00:00:30.697
+For a uniform segment, axial stiffness is
+modulus times area divided by length. A
+
+8
+00:00:30.697 --> 00:00:35.969
+stepped bolt has one force through each
+segment and the extensions add. Sum the
+
+9
+00:00:35.969 --> 00:00:39.840
+segment compliances to obtain the overall
+bolt compliance.
+
+10
+00:00:40.250 --> 00:00:44.422
+Pull the plates apart gently while their
+interface stays closed. The same
+
+11
+00:00:44.422 --> 00:00:49.166
+displacement increment stretches the bolt
+and relaxes the compression of the stack.
+
+12
+00:00:49.166 --> 00:00:53.396
+The bolt stiffness divided by the two
+stiffnesses added together gives the
+
+13
+00:00:53.396 --> 00:00:56.654
+fraction of the opening load that increases
+bolt tension.
+
+14
+00:00:57.708 --> 00:01:03.389
+Read the axes before tracing the curves. The
+horizontal axis is the external opening
+
+15
+00:01:03.389 --> 00:01:08.732
+load. The vertical axis shows force
+magnitudes. With zero applied opening load,
+
+16
+00:01:08.732 --> 00:01:13.195
+the bolt tension and remaining clamp both
+start at 20 kilonewtons.
+
+17
+00:01:13.583 --> 00:01:18.574
+Follow the solid tension line up and the
+dashed clamp line down. One quarter of the
+
+18
+00:01:18.574 --> 00:01:23.744
+applied load adds to the bolt tension. The
+remaining three quarters subtracts from the
+
+19
+00:01:23.744 --> 00:01:27.833
+clamp. This slope relationship applies while
+the joint stays closed.
+
+20
+00:01:28.208 --> 00:01:34.003
+At a 20-kilonewton opening load, follow the
+vertical guide to both lines. The bolt gains
+
+21
+00:01:34.003 --> 00:01:39.732
+five kilonewtons, giving 25 kilonewtons of
+tension. The stack loses fifteen kilonewtons
+
+22
+00:01:39.732 --> 00:01:43.354
+of compression and still has five
+kilonewtons of clamp.
+
+23
+00:01:43.750 --> 00:01:50.146
+Now follow the clamp line all the way to
+zero. The joint reaches first separation at
+
+24
+00:01:50.146 --> 00:01:56.542
+26.67 kilonewtons, found by dividing the
+initial 20 kilonewtons by 0.75. Beyond that
+
+25
+00:01:56.542 --> 00:01:59.663
+point we need a model for the open joint.
+
+26
+00:02:00.042 --> 00:02:05.609
+Divide the separation load by the applied 20
+kilonewtons. A factor of 1.33 tells us how
+
+27
+00:02:05.609 --> 00:02:10.857
+far the operating load could scale before
+the interface opens in this model. Proof
+
+28
+00:02:10.857 --> 00:02:13.992
+strength and fatigue still need their own
+checks.
+
+29
+00:02:15.042 --> 00:02:20.857
+Start with the external-load axis and locate
+the operating point at 20 kilonewtons. The
+
+30
+00:02:20.857 --> 00:02:26.337
+interface starts to separate near 26.7
+kilonewtons. These two points tell us where
+
+31
+00:02:26.337 --> 00:02:29.078
+the closed-joint force law still applies.
+
+32
+00:02:29.458 --> 00:02:35.360
+Multiply the bolt proof stress of 600
+megapascals by its threaded tensile area of
+
+33
+00:02:35.360 --> 00:02:41.190
+58 square millimetres. Since a megapascal is
+a newton per square millimetre, the
+
+34
+00:02:41.190 --> 00:02:44.177
+resulting proof load is 34.8 kilonewtons.
+
+35
+00:02:44.583 --> 00:02:49.871
+At the operating point, the earlier
+load-sharing calculation gives 25
+
+36
+00:02:49.871 --> 00:02:56.537
+kilonewtons of bolt tension. Divide 34.8 by
+25 to obtain a proof factor of 1.39 against
+
+37
+00:02:56.537 --> 00:02:58.299
+the current bolt force.
+
+38
+00:02:58.708 --> 00:03:04.338
+If we extend the closed-joint equation, it
+reaches the proof load at a formal external
+
+39
+00:03:04.338 --> 00:03:09.575
+load of 59.2 kilonewtons. The interface
+actually opens first, as the axis shows.
+
+40
+00:03:09.575 --> 00:03:14.878
+Change the load-path model at separation
+before predicting higher-load behaviour.
+
+41
+00:03:15.292 --> 00:03:20.932
+For installation, the nut-factor estimate
+multiplies the nominal diameter by preload
+
+42
+00:03:20.932 --> 00:03:26.639
+and the empirical factor. Here, 0.20 times
+20 kilonewtons times ten millimetres gives
+
+43
+00:03:26.639 --> 00:03:32.011
+40 newton metres of tightening torque.
+Friction changes how much preload a given
+
+44
+00:03:32.011 --> 00:03:33.018
+torque creates.
+
+45
+00:03:34.083 --> 00:03:39.169
+Follow one period of the solid line. The
+applied opening load varies between zero and
+
+46
+00:03:39.169 --> 00:03:43.776
+20 kilonewtons. The peak stays below the
+separation load, so the closed-joint
+
+47
+00:03:43.776 --> 00:03:46.647
+stiffness fraction applies throughout the
+cycle.
+
+48
+00:03:47.042 --> 00:03:52.536
+The dashed curve is the bolt tension. It
+sits on a 20-kilonewton preload and changes
+
+49
+00:03:52.536 --> 00:03:58.095
+by only a quarter of the applied load swing.
+That means a tension range from 20 to 25
+
+50
+00:03:58.095 --> 00:03:58.880
+kilonewtons.
+
+51
+00:03:59.292 --> 00:04:07.254
+The amplitude of the force cycle is half its
+range, or 2.5 kilonewtons. Its mean is 22.5
+
+52
+00:04:07.254 --> 00:04:14.040
+kilonewtons. Divide each by the
+58-square-millimetre tensile area to obtain
+
+53
+00:04:14.040 --> 00:04:20.645
+43.10 megapascals alternating and 387.93
+megapascals mean nominal stress.
+
+54
+00:04:21.042 --> 00:04:26.737
+Add the alternating stress to the mean to
+recover the cycle peak, 431.03 megapascals.
+
+55
+00:04:26.737 --> 00:04:32.700
+Use the specified fatigue correction for the
+threaded section. Compare peak bolt force to
+
+56
+00:04:32.700 --> 00:04:35.782
+proof load and check separation
+independently.
