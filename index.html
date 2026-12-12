@@ -93,7 +93,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   <h2 id="{{ key }}-heading">{{ name | escape }}</h2>
   <ul>
   {% for course in subject.items %}
-    {% assign slug = course.path | remove_first: '/' | split: '/' | first %}
+    {% assign path = course.path | prepend: '/' | replace: '//', '/' | remove_first: '/' %}
+    {% assign slug = path | split: '/' | first %}
     {% assign fallback = slug | upcase %}
     {% assign runtime = course.runtime_seconds | default: 0 | plus: 0 %}
   <li><a class="course" href="./{{ slug | escape }}/">
