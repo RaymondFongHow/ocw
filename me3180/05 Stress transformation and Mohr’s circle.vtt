@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.851
+The bar carries uniaxial tension in the x
+direction. A plane perpendicular to x has
+
+2
+00:00:05.851 --> 00:00:11.790
+normal stress sigma x and zero shear. Rotate
+the cut to see how those components change.
+
+3
+00:00:12.167 --> 00:00:17.404
+Define theta from the x axis to the normal
+of the new face. The dashed cut itself is
+
+4
+00:00:17.404 --> 00:00:22.704
+perpendicular to that normal. Using the face
+normal makes the angle convention clear.
+
+5
+00:00:23.083 --> 00:00:27.728
+The traction on the tilted face has a
+component normal to the cut and another
+
+6
+00:00:27.728 --> 00:00:33.037
+along it. Projecting the original stress in
+the new normal direction gives sigma x times
+
+7
+00:00:33.037 --> 00:00:34.303
+cosine squared theta.
+
+8
+00:00:34.708 --> 00:00:40.489
+The shear magnitude is the original stress
+times the absolute value of sine theta times
+
+9
+00:00:40.489 --> 00:00:45.805
+cosine theta. The product reaches one half
+at forty-five degrees. This is why an
+
+10
+00:00:45.805 --> 00:00:49.726
+axially loaded material can have shear on an
+inclined face.
+
+11
+00:00:50.792 --> 00:00:56.060
+Separate the starting plane stress into two
+quantities. S is the average of the original
+
+12
+00:00:56.060 --> 00:01:01.030
+normal stresses. Little a is half their
+difference. Pair little a with the original
+
+13
+00:01:01.030 --> 00:01:03.185
+shear to make the radius components.
+
+14
+00:01:03.583 --> 00:01:08.815
+Rotate the physical element through theta.
+The transformed normal stress is the mean
+
+15
+00:01:08.815 --> 00:01:14.110
+plus the horizontal projection of the radius
+on the stress plot. That projection uses
+
+16
+00:01:14.110 --> 00:01:16.041
+cosine and sine of twice theta.
+
+17
+00:01:16.417 --> 00:01:21.141
+The vertical projection gives the
+transformed shear, with the sign convention
+
+18
+00:01:21.141 --> 00:01:26.233
+of the displayed formula. On the sketch we
+plot minus shear upward. So the original
+
+19
+00:01:26.233 --> 00:01:30.282
+x-face point with positive shear starts
+below the horizontal axis.
+
+20
+00:01:30.667 --> 00:01:35.273
+At a principal orientation, the shear on the
+rotated face is zero. Use half the
+
+21
+00:01:35.273 --> 00:01:40.112
+two-argument arctangent of the original
+shear over the normal half-difference, with
+
+22
+00:01:40.112 --> 00:01:44.952
+the arguments in that order. The quadrant
+information selects the maximum principal
+
+23
+00:01:44.952 --> 00:01:45.535
+direction.
+
+24
+00:01:46.583 --> 00:01:52.300
+Set up the plot for eighty megapascals of x
+normal stress, twenty of y normal stress,
+
+25
+00:01:52.300 --> 00:01:57.681
+and positive thirty of in-plane shear. The
+horizontal axis is normal stress. The
+
+26
+00:01:57.681 --> 00:01:59.766
+vertical axis uses minus shear.
+
+27
+00:02:00.167 --> 00:02:05.119
+The two perpendicular faces give opposite
+endpoints of a diameter. Plot eighty with
+
+28
+00:02:05.119 --> 00:02:10.250
+minus thirty and twenty with plus thirty.
+Halfway between their horizontal coordinates
+
+29
+00:02:10.250 --> 00:02:12.219
+sits the fifty-megapascal centre.
+
+30
+00:02:12.625 --> 00:02:17.535
+From the centre to either endpoint, the
+horizontal leg is thirty and the vertical
+
+31
+00:02:17.535 --> 00:02:22.627
+leg has magnitude thirty. Their hypotenuse
+is the radius, forty-two point four three
+
+32
+00:02:22.627 --> 00:02:23.354
+megapascals.
+
+33
+00:02:23.750 --> 00:02:29.273
+Add and subtract the radius from the centre
+to find the two in-plane principal stresses.
+
+34
+00:02:29.273 --> 00:02:34.295
+They are ninety-two point four three and
+seven point five seven megapascals. The
+
+35
+00:02:34.295 --> 00:02:37.935
+angle turned on Mohr’s circle is twice the
+physical angle.
+
+36
+00:02:38.333 --> 00:02:43.854
+The third principal stress is zero for this
+plane stress state. Compare the full range
+
+37
+00:02:43.854 --> 00:02:49.247
+from zero to ninety-two point four three.
+Half that range is forty-six point two one
+
+38
+00:02:49.247 --> 00:02:51.815
+megapascals, the absolute maximum shear.
