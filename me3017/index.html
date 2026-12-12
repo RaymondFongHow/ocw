@@ -12,106 +12,46 @@ runtime_seconds: 4976
 <meta name="author" content="Hao Fang">
 <meta name="description" content="Watch the ME 3017 System Dynamics video lectures with English captions and chapter navigation.">
 <title>ME 3017 System Dynamics | Hao Fang</title>
+<link rel="stylesheet" href="../assets/ocw-player.css">
 <link rel="stylesheet" href="../assets/ocw-navigation.css">
-<style>
-:root{color-scheme:light;--page:#fbf7f1;--paper:#fff;--ink:#292320;--muted:#61544e;--border:#e3d6cb;--wine:#722c3c;--warm:#fff2cf;--quiet:#f8efe7;--accent:#155c88}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:var(--wine);text-underline-offset:.18em}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{width:min(100% - 2.5rem,1260px);margin-inline:auto}
-header{padding:2.35rem 0 1.6rem;border-bottom:1px solid var(--border)}
-header a{font-size:.9rem}
-h1,h2,h3{margin:0;color:var(--wine);line-height:1.17}
-h1{font-size:clamp(2rem,5vw,3.25rem);margin:.65rem 0 .3rem}
-h2{font-size:clamp(1.35rem,3vw,1.85rem)}
-h3{font-size:1.15rem}
-p{margin:.5rem 0}
-.credit,.muted{color:var(--muted)}
-.resources,.tools{display:flex;flex-wrap:wrap;gap:.45rem .95rem;align-items:center}
-.resources{margin-top:.9rem}
-main{display:grid;grid-template-columns:minmax(0,2fr) minmax(16.5rem,1fr);gap:1.35rem;margin-block:1.5rem 2.5rem}
-.card{min-width:0;background:var(--paper);border:1px solid var(--border);border-radius:.8rem;overflow:hidden}
-.pad{padding:1rem 1.1rem}
-.heading{border-bottom:1px solid var(--border)}
-.episode-no{margin:0 0 .3rem;color:var(--muted);font-size:.84rem;font-weight:650;font-variant-numeric:tabular-nums}
-video{width:100%;display:block;aspect-ratio:16/9;background:var(--ink)}
-.tools{font-size:.9rem;border-bottom:1px solid var(--border)}
-.toggle{display:inline-flex;align-items:center;gap:.35rem;margin-inline-end:.25rem;white-space:nowrap}
-.toggle input{accent-color:var(--wine);width:1rem;height:1rem;margin:0}
-.status{color:var(--muted);margin:0}
-.status:empty{display:none}
-details{padding:.8rem 1.1rem 1rem}
-summary{width:fit-content;cursor:pointer;font-weight:700}
-[hidden]{display:none!important}
-.chapters,.lectures{margin:0;padding:0;list-style:none}
-.chapter,.chapter-key{display:grid;grid-template-columns:3.4rem minmax(0,1fr) 3.4rem;gap:.4rem;align-items:baseline;padding:.34rem .45rem}
-.chapter-key{margin-top:.45rem;color:var(--muted);font-size:.84rem}
-.chapter{width:100%;min-height:2.15rem;text-align:left;border:0;border-radius:.3rem;background:transparent;color:inherit;font:inherit;cursor:pointer}
-.chapter:hover,.chapter[aria-current]{background:var(--quiet)}
-.num,.time{color:var(--muted);font-size:.84rem;font-variant-numeric:tabular-nums}
-.section-length{text-align:right}
-.group{padding:.8rem 1.1rem 1rem}
-.group+.group{border-top:1px solid var(--border)}
-.group h3{display:flex;justify-content:space-between;align-items:baseline;gap:.4rem;margin-bottom:.4rem;padding-inline:.4rem}
-.lecture{display:grid;grid-template-columns:2.1rem minmax(0,1fr) auto;gap:.4rem;align-items:baseline;padding:.45rem .4rem;border-radius:.3rem;text-decoration:none;color:var(--ink)}
-.lecture:hover{background:var(--quiet);text-decoration:underline}
-.lecture[aria-current]{background:var(--warm)}
-.lecture .num{color:var(--wine);font-weight:650}
-.lecture .time{padding-left:.3rem}
-.skip{position:fixed;top:.5rem;left:.5rem;z-index:1;transform:translateY(-150%);border:1px solid var(--border);background:var(--paper);padding:.45rem .65rem}
-.skip:focus{transform:translateY(0)}
-@media(max-width:760px){
-  .wrap{width:calc(100% - 1.25rem)}
-  header{padding:1.25rem 0 1rem}
-  main{grid-template-columns:minmax(0,1fr);gap:.85rem;margin-block:1rem 1.5rem}
-  .pad,.group,details{padding-inline:.8rem}
-  .chapter,.lecture{min-height:2.5rem}
-}
-</style>
 </head>
 <body>
 <a class="skip" href="#player-heading">Skip to player</a>
+<div class="wrap">
 <header>
-  <div class="wrap">
-    <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW home</a>
-    <h1>ME 3017 System Dynamics</h1>
-    <p class="credit">Video lectures by Hao Fang<span id="course-runtime"></span></p>
-    <nav class="resources" aria-label="Course review">
-      <a href="Review/ME%203017%20Board%20Layouts.pdf">Board layouts PDF</a>
-      <a href="Review/ME%203017%20Storyboard.pdf">Full storyboard PDF</a>
-    </nav>
-  </div>
+<a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW home</a>
+<h1>ME 3017 System Dynamics</h1>
+<p>Video lectures by Hao Fang <span id="course-runtime"></span></p>
 </header>
-<main class="wrap">
-  <section class="card" aria-labelledby="player-heading">
-    <div class="pad heading">
-      <p class="episode-no" id="episode-no" hidden></p>
-      <h2 id="player-heading" tabindex="-1">Watch lectures</h2>
-    </div>
-    <video id="player" controls playsinline preload="metadata" aria-labelledby="player-heading" hidden>
-      Your browser does not support this video player.
-    </video>
-    <div class="pad tools" id="player-tools" hidden>
-      <label class="toggle"><input type="checkbox" id="autoplay" checked> Play next</label>
-      <a id="episode-storyboard" hidden>Episode storyboard PDF</a>
-      <a id="episode-video">Download video</a>
-      <a id="episode-captions">English captions (VTT)</a>
-      <p class="status" id="status" role="status"></p>
-    </div>
-    <details id="chapter-panel" open hidden>
-      <summary>Chapters</summary>
-      <div class="chapter-key"><span>Start</span><span>Chapter</span><span class="section-length">Length</span></div>
-      <ol class="chapters" id="chapters" aria-label="Episode chapters"></ol>
-    </details>
-    <p class="pad muted" id="empty" hidden>No episodes are available yet.</p>
-  </section>
-  <aside class="card" aria-labelledby="lectures-heading">
-    <div class="pad heading"><h2 id="lectures-heading">Episodes</h2></div>
-    <nav id="lecture-list" aria-label="Course episodes"></nav>
-  </aside>
+<div class="layout">
+<main class="viewer" aria-labelledby="player-heading">
+<video id="player" controls playsinline preload="metadata" aria-labelledby="player-heading" hidden>
+Your browser does not support this video player.
+</video>
+<div class="pending" id="empty" hidden>No episodes are available yet.</div>
+<div class="meta">
+<p class="tag" id="episode-no" hidden></p>
+<h2 id="player-heading" tabindex="-1" aria-live="polite">Watch lectures</h2>
+<div class="links" id="player-tools" hidden>
+<a id="episode-storyboard" hidden>Storyboard PDF</a>
+<a id="episode-video">Download MP4</a>
+<a id="episode-captions">English captions</a>
+<label><input type="checkbox" id="autoplay" checked> Play next</label>
+</div>
+<p class="status" id="status" role="status"></p>
+<details class="chapter-panel" id="chapter-panel" hidden>
+<summary>Jump to a section</summary>
+<div class="chapter-key"><span>Start</span><span>Section</span><span class="section-length">Length</span></div>
+<ol id="chapters" aria-label="Episode chapters"></ol>
+</details>
+</div>
 </main>
+<aside aria-label="Lecture list">
+<h2>Lectures</h2><nav id="lecture-list" aria-label="Course episodes"></nav>
+</aside>
+</div>
+<footer><a href="Review/ME%203017%20Board%20Layouts.pdf">Board layouts PDF</a> · <a href="Review/ME%203017%20Storyboard.pdf">Full storyboard PDF</a></footer>
+</div>
 <script src="lectures.js"></script>
 <script>
 (() => {
@@ -190,18 +130,16 @@ summary{width:fit-content;cursor:pointer;font-weight:700}
       const section = document.createElement('section');
       const heading = document.createElement('h3');
       const list = document.createElement('ol');
-      section.className = 'group';
       heading.textContent = name;
-      list.className = 'lectures';
       let groupSeconds = 0;
       for (const [index, episode] of episodes.entries()) {
         const number = Number(episode.id.slice(1));
         if (number <= previous || number > limit) continue;
         const item = document.createElement('li');
         const link = document.createElement('a');
-        link.className = 'lecture';
+        link.className = 'episode';
         link.href = episodeUrl(episode.id);
-        link.append(cell('num', episode.id), cell('lecture-title', episode.title));
+        link.append(cell('time', episode.id), cell('lecture-title', episode.title));
         if (Number.isFinite(episode.seconds)) {
           groupSeconds += episode.seconds;
           link.append(cell('time', timestamp(episode.seconds)));
@@ -274,7 +212,7 @@ summary{width:fit-content;cursor:pointer;font-weight:700}
       }
       button.append(
         cell('time', timestamp(entry.start)),
-        cell('chapter-title', entry.title),
+        cell('', entry.title),
         length,
       );
       button.addEventListener('click', () => {
