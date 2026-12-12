@@ -1,0 +1,242 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.373
+At the pitch point, the normal force follows
+the line of action. The pressure angle is
+
+2
+00:00:05.373 --> 00:00:10.198
+measured from the pitch-circle tangent to
+that line. Here the pinion transmits 40
+
+3
+00:00:10.198 --> 00:00:13.177
+newton meters with a 60-millimeter pitch
+diameter.
+
+4
+00:00:13.583 --> 00:00:19.641
+Resolve the normal force into the tangential
+and radial components in the diagram. The
+
+5
+00:00:19.641 --> 00:00:25.064
+tangential component times pitch radius
+gives torque. Doubling the torque and
+
+6
+00:00:25.064 --> 00:00:28.515
+dividing by pitch diameter gives 1,333.3
+newtons.
+
+7
+00:00:28.917 --> 00:00:33.809
+Use the force triangle to multiply
+tangential force by the tangent of 20
+
+8
+00:00:33.809 --> 00:00:39.720
+degrees. This gives 485.3 newtons radially.
+The radial component pushes the gears apart
+
+9
+00:00:39.720 --> 00:00:43.593
+and must be carried through their shafts to
+the bearings.
+
+10
+00:00:44.000 --> 00:00:50.724
+Now use 0.060 meters for the pitch diameter.
+The circumference times 1,200 revolutions
+
+11
+00:00:50.724 --> 00:00:56.901
+per minute divided by sixty gives 3.770
+meters per second. The tangential force
+
+12
+00:00:56.901 --> 00:01:02.217
+times that speed recovers about 5.03
+kilowatts of transmitted power.
+
+13
+00:01:02.625 --> 00:01:07.833
+A helical tooth also exerts axial thrust.
+Its magnitude comes from tangential force
+
+14
+00:01:07.833 --> 00:01:13.042
+times tangent of the helix angle, and the
+hand and rotation determine its sign. Use
+
+15
+00:01:13.042 --> 00:01:17.685
+the transverse pressure angle for resolving
+the in-plane force components.
+
+16
+00:01:18.750 --> 00:01:23.853
+The curved contact face carries the applied
+mesh load. At the tooth root, below the
+
+17
+00:01:23.853 --> 00:01:28.955
+point of load application, the tooth bends.
+Face width runs along the gear axis, as
+
+18
+00:01:28.955 --> 00:01:30.738
+shown by the depth dimension.
+
+19
+00:01:31.125 --> 00:01:35.986
+The Lewis equation treats the tooth as a
+short loaded cantilever. Tangential load
+
+20
+00:01:35.986 --> 00:01:41.208
+divided by face width, module, and the Lewis
+form factor gives the nominal root bending
+
+21
+00:01:41.208 --> 00:01:44.329
+stress. The form factor accounts for tooth
+geometry.
+
+22
+00:01:44.708 --> 00:01:49.312
+For the AGMA bending calculation, multiply
+by overload, dynamic, size,
+
+23
+00:01:49.312 --> 00:01:54.573
+load-distribution, and rim factors. Divide
+by face width, transverse module, and
+
+24
+00:01:54.573 --> 00:01:59.768
+bending geometry factor. The board lists the
+example values needed for the next
+
+25
+00:01:59.768 --> 00:02:00.558
+calculation.
+
+26
+00:02:00.958 --> 00:02:05.986
+The other limit is repeated contact stress
+on the tooth flank, which can cause pitting.
+
+27
+00:02:05.986 --> 00:02:10.378
+The contact equation uses the elastic
+coefficient and the square root of the
+
+28
+00:02:10.378 --> 00:02:15.058
+factored load divided by pitch diameter,
+face width, and contact geometry factor.
+
+29
+00:02:15.458 --> 00:02:20.360
+With factors held fixed, the bending stress
+grows directly with transmitted load. The
+
+30
+00:02:20.360 --> 00:02:25.493
+contact stress grows with the square root of
+transmitted load. Use the same mesh load and
+
+31
+00:02:25.493 --> 00:02:30.049
+the separately supplied geometry and
+material factors for the two calculations.
+
+32
+00:02:31.125 --> 00:02:36.015
+The straight line shows normalized root
+bending stress versus transmitted load. The
+
+33
+00:02:36.015 --> 00:02:40.316
+curved trace shows normalized contact
+stress. A change in load produces a
+
+34
+00:02:40.316 --> 00:02:45.030
+different change in each stress, so their
+measured stress margins translate into
+
+35
+00:02:45.030 --> 00:02:46.974
+different allowable load margins.
+
+36
+00:02:47.375 --> 00:02:53.376
+For the 1,500-newton tangential load, apply
+the supplied overload, dynamic, and
+
+37
+00:02:53.376 --> 00:02:59.150
+distribution factors. Divide by 30
+millimeters times three millimeters times
+
+38
+00:02:59.150 --> 00:03:05.379
+the 0.35 geometry factor. The calculated
+root bending stress is 78.57 megapascals.
+
+39
+00:03:05.792 --> 00:03:11.796
+Keep the same transmitted load. Divide the
+factored load by the product of pitch
+
+40
+00:03:11.796 --> 00:03:18.327
+diameter, face width, and the 0.10 contact
+geometry factor. Multiply the square root by
+
+41
+00:03:18.327 --> 00:03:21.854
+190 to get 704.5 megapascals of contact
+stress.
+
+42
+00:03:22.250 --> 00:03:27.664
+The corrected root strength of 220
+megapascals gives a bending stress ratio of
+
+43
+00:03:27.664 --> 00:03:33.703
+2.80. The corrected flank strength of 1,000
+megapascals gives a contact stress ratio of
+
+44
+00:03:33.703 --> 00:03:39.256
+1.42. Each compares corrected endurance
+strength to the corresponding calculated
+
+45
+00:03:39.256 --> 00:03:39.742
+stress.
+
+46
+00:03:40.125 --> 00:03:45.519
+The bending load multiplier equals its
+stress ratio because bending varies linearly
+
+47
+00:03:45.519 --> 00:03:51.043
+with load. Square the contact stress ratio
+because contact varies with square root of
+
+48
+00:03:51.043 --> 00:03:56.112
+load. About 2.01 is the smaller allowable
+multiplier, so contact controls this
+
+49
+00:03:56.112 --> 00:04:01.052
+increase. Carry the operating mesh forces
+into the shaft and bearing checks.

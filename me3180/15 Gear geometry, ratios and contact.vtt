@@ -1,0 +1,212 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.750
+The small pinion has 20 teeth and the gear
+has 60. They share the same module, three
+
+2
+00:00:05.750 --> 00:00:10.923
+millimeters per tooth. Multiply each tooth
+count by the module to get its pitch
+
+3
+00:00:10.923 --> 00:00:11.513
+diameter.
+
+4
+00:00:11.917 --> 00:00:17.029
+At their pitch point, the two pitch circles
+have the same tangential speed. The small
+
+5
+00:00:17.029 --> 00:00:22.261
+circle turns through a greater angle for the
+same travel. The arrows rotate in opposite
+
+6
+00:00:22.261 --> 00:00:24.907
+directions because this is an external mesh.
+
+7
+00:00:25.292 --> 00:00:30.583
+The pitch diameters are 60 and 180
+millimeters. For this pitch geometry the
+
+8
+00:00:30.583 --> 00:00:34.746
+center distance is half their sum, or 120
+millimeters. At a
+
+9
+00:00:34.746 --> 00:00:40.249
+1,200-revolutions-per-minute input, the
+output is negative 400 revolutions per
+
+10
+00:00:40.249 --> 00:00:43.424
+minute, with the minus sign marking
+reversal.
+
+11
+00:00:43.833 --> 00:00:49.237
+For an ideal mesh, input torque times input
+angular speed equals output torque times the
+
+12
+00:00:49.237 --> 00:00:53.966
+magnitude of output angular speed. Use the
+speeds and torques consistently as
+
+13
+00:00:53.966 --> 00:00:55.992
+magnitudes in this power balance.
+
+14
+00:00:56.375 --> 00:01:01.853
+With the output speed reduced by a factor of
+three, the ideal output torque is three
+
+15
+00:01:01.853 --> 00:01:07.005
+times 40, or 120 newton meters. If the mesh
+has losses, multiply input power by
+
+16
+00:01:07.005 --> 00:01:10.070
+efficiency before dividing by the output
+speed.
+
+17
+00:01:11.125 --> 00:01:16.125
+There are two external meshes in the
+compound train. The first gear drives the
+
+18
+00:01:16.125 --> 00:01:21.317
+second. Gears two and three are rigidly
+connected to the same shaft, so they turn
+
+19
+00:01:21.317 --> 00:01:24.073
+together. Gear three then drives gear four.
+
+20
+00:01:24.458 --> 00:01:29.233
+Write the signed tooth-count ratio
+independently for each mesh. Each external
+
+21
+00:01:29.233 --> 00:01:34.069
+mesh gives one reversal. Insert the
+common-shaft condition that gear three has
+
+22
+00:01:34.069 --> 00:01:36.425
+exactly the angular speed of gear two.
+
+23
+00:01:36.833 --> 00:01:42.528
+Multiply 20 over 60 by 25 over 100 to get
+one twelfth. The two reversals cancel. In a
+
+24
+00:01:42.528 --> 00:01:48.222
+simple chain of external meshes, the tooth
+count of a separate idler cancels from the
+
+25
+00:01:48.222 --> 00:01:49.696
+speed-ratio magnitude.
+
+26
+00:01:50.083 --> 00:01:54.500
+For the planetary set, use the moving
+carrier as the reference. Subtract the
+
+27
+00:01:54.500 --> 00:01:59.324
+carrier speed from both the sun and ring
+speeds. In that relative frame, the signed
+
+28
+00:01:59.324 --> 00:02:03.799
+ratio is the negative of the ring tooth
+count divided by the sun tooth count.
+
+29
+00:02:04.208 --> 00:02:09.236
+With a fixed ring, a 20-tooth sun and a
+60-tooth ring give a relative ratio of
+
+30
+00:02:09.236 --> 00:02:13.619
+negative three. Substitute a
+1,200-revolutions-per-minute sun speed.
+
+31
+00:02:13.619 --> 00:02:18.389
+Solving gives the carrier speed of 300
+revolutions per minute in the sun's
+
+32
+00:02:18.389 --> 00:02:19.034
+direction.
+
+33
+00:02:20.083 --> 00:02:25.177
+Imagine unwinding a taut string from the
+solid base circle. The end traces the
+
+34
+00:02:25.177 --> 00:02:30.402
+involute tooth flank. Across two mating
+involute teeth, the normal contact force
+
+35
+00:02:30.402 --> 00:02:33.863
+acts along a fixed line tangent to both base
+circles.
+
+36
+00:02:34.250 --> 00:02:38.578
+Compare the solid base circle with the
+dashed pitch circle. Because the line of
+
+37
+00:02:38.578 --> 00:02:43.181
+action makes the pressure angle with the
+pitch tangent, the base radius is the pitch
+
+38
+00:02:43.181 --> 00:02:45.043
+radius times cosine of that angle.
+
+39
+00:02:45.458 --> 00:02:50.668
+The two bars show when successive tooth
+pairs are engaged. Their starts are one base
+
+40
+00:02:50.668 --> 00:02:55.940
+pitch apart. Where the bars overlap, both
+pairs are in contact, which allows the load
+
+41
+00:02:55.940 --> 00:02:57.553
+to transfer between teeth.
+
+42
+00:02:57.958 --> 00:03:03.044
+Divide the travel along the line of action
+for one engaging pair by the base pitch. A
+
+43
+00:03:03.044 --> 00:03:07.711
+contact ratio greater than one gives
+overlapping engagement. Backlash supplies
+
+44
+00:03:07.711 --> 00:03:12.677
+clearance between teeth, while interference
+and undercut constrain the tooth shape.

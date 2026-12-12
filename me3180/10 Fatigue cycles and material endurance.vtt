@@ -1,0 +1,293 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.902
+Follow the stress at one material point as
+it repeats between 20 and 180 MPa. Even
+
+2
+00:00:05.902 --> 00:00:11.485
+below yield, repeated loading can initiate
+and grow a crack. For a simple fatigue
+
+3
+00:00:11.485 --> 00:00:15.758
+calculation we first identify the mean and
+alternating stress.
+
+4
+00:00:16.167 --> 00:00:20.683
+The dashed centreline is the mean, halfway
+between the minimum and maximum. The
+
+5
+00:00:20.683 --> 00:00:25.313
+amplitude is measured from the centreline to
+either extreme. That equals half the
+
+6
+00:00:25.313 --> 00:00:29.029
+difference between the peaks, while the mean
+uses half their sum.
+
+7
+00:00:29.417 --> 00:00:36.366
+The sum of 180 and 20 is 200, giving a mean
+of 100 MPa. Their difference is 160, giving
+
+8
+00:00:36.366 --> 00:00:42.915
+an amplitude of 80 MPa. Keep the mean
+positive here because the whole history lies
+
+9
+00:00:42.915 --> 00:00:43.794
+in tension.
+
+10
+00:00:44.208 --> 00:00:50.099
+The stress ratio R is minimum stress over
+maximum stress. A fully reversed history has
+
+11
+00:00:50.099 --> 00:00:56.127
+equal tensile and compressive peaks, so R is
+minus one. A repeated cycle going from zero
+
+12
+00:00:56.127 --> 00:00:58.799
+to a positive peak has R equal to zero.
+
+13
+00:00:59.208 --> 00:01:04.267
+A small surface crack can grow a little each
+cycle. As it grows, the intact ligament
+
+14
+00:01:04.267 --> 00:01:08.964
+shrinks until the remaining material can
+fracture. Keep the fatigue assessment
+
+15
+00:01:08.964 --> 00:01:12.818
+alongside a separate check that the peak
+load stays below yield.
+
+16
+00:01:13.875 --> 00:01:18.553
+The applied transverse load stays fixed
+relative to the supports while the shaft
+
+17
+00:01:18.553 --> 00:01:23.583
+spins. Follow the selected surface point at
+the top of the cross-section. Its vertical
+
+18
+00:01:23.583 --> 00:01:27.676
+position changes even though the applied
+moment direction stays fixed.
+
+19
+00:01:28.083 --> 00:01:32.863
+With the illustrated sign convention,
+positive bending gives compression at the
+
+20
+00:01:32.863 --> 00:01:37.764
+top. After half a turn, the same point
+reaches the bottom and sees equal tension.
+
+21
+00:01:37.764 --> 00:01:41.394
+Its stress changes sign because its position
+y changes sign.
+
+22
+00:01:41.792 --> 00:01:46.152
+At each side of the section, the point
+crosses the neutral axis and its bending
+
+23
+00:01:46.152 --> 00:01:50.954
+stress passes through zero. Follow the point
+through a complete revolution and read the
+
+24
+00:01:50.954 --> 00:01:55.038
+changing stress on the trace. Each pass
+through an extreme gives one peak.
+
+25
+00:01:55.417 --> 00:02:01.822
+One shaft revolution produces one full
+bending-stress cycle in this setup. Opposite
+
+26
+00:02:01.822 --> 00:02:08.074
+peaks have equal magnitude, so the mean is
+zero. The amplitude is the outer-fibre
+
+27
+00:02:08.074 --> 00:02:11.778
+stress magnitude, M times outer radius c
+over I.
+
+28
+00:02:12.833 --> 00:02:18.808
+The vertical axis is the logarithm of
+fatigue strength and the horizontal axis is
+
+29
+00:02:18.808 --> 00:02:24.782
+the logarithm of cycles to failure. This
+steel example uses 540 MPa at a thousand
+
+30
+00:02:24.782 --> 00:02:30.240
+cycles and 180 MPa at a million cycles, both
+under fully reversed loading.
+
+31
+00:02:30.625 --> 00:02:35.736
+Join the two points across the finite-life
+range. The straight line on logarithmic axes
+
+32
+00:02:35.736 --> 00:02:40.730
+means strength obeys a power law there. The
+example then assumes a constant endurance
+
+33
+00:02:40.730 --> 00:02:44.256
+strength beyond the million-cycle knee for
+this steel model.
+
+34
+00:02:44.667 --> 00:02:50.651
+Take the difference in log strength and
+divide by the three decades between the
+
+35
+00:02:50.651 --> 00:02:56.560
+cycle counts. That gives the exponent,
+negative 0.1590. Substitution of either
+
+36
+00:02:56.560 --> 00:03:00.196
+known endpoint gives the coefficient, 1,620
+MPa.
+
+37
+00:03:00.583 --> 00:03:06.722
+Draw a horizontal line at 300 MPa to the
+descending branch, then project down to read
+
+38
+00:03:06.722 --> 00:03:12.933
+the cycle count. Algebraically, divide the
+stress by 1,620 and raise it to one over b.
+
+39
+00:03:12.933 --> 00:03:15.750
+This gives about forty thousand cycles.
+
+40
+00:03:16.125 --> 00:03:21.110
+A positive tensile mean reduces the
+alternating stress a material can tolerate.
+
+41
+00:03:21.110 --> 00:03:26.537
+Under the shown Goodman conversion, divide
+the amplitude by one minus mean stress over
+
+42
+00:03:26.537 --> 00:03:31.900
+ultimate strength before reading a fully
+reversed curve. Verify whether your material
+
+43
+00:03:31.900 --> 00:03:34.172
+model includes an endurance plateau.
+
+44
+00:03:35.250 --> 00:03:40.486
+The laboratory endurance value starts with a
+standardized test specimen. The actual part
+
+45
+00:03:40.486 --> 00:03:45.604
+may have a different finish, size, loading
+mode, operating temperature and reliability
+
+46
+00:03:45.604 --> 00:03:50.542
+target. Apply the relevant modifying factors
+to translate specimen strength to part
+
+47
+00:03:50.542 --> 00:03:51.078
+strength.
+
+48
+00:03:51.458 --> 00:03:59.228
+Multiply 300 MPa by 0.80, 0.85, one, one and
+0.897. The result is about 183 MPa for this
+
+49
+00:03:59.228 --> 00:04:06.822
+part. These corrections change the available
+endurance strength. Make sure the factors
+
+50
+00:04:06.822 --> 00:04:11.766
+match the material model and how the load
+was specified.
+
+51
+00:04:12.167 --> 00:04:16.950
+Now switch to the stress demand at a
+shoulder. The change in section crowds the
+
+52
+00:04:16.950 --> 00:04:21.853
+stress field and raises the local stress
+above its nominal value. A smooth fillet
+
+53
+00:04:21.853 --> 00:04:24.517
+distributes the change over a larger region.
+
+54
+00:04:24.917 --> 00:04:30.315
+For fatigue, notch sensitivity q sub n
+scales the excess of the elastic
+
+55
+00:04:30.315 --> 00:04:37.006
+concentration factor K sub t over one. Zero
+sensitivity gives K sub f equal to one. Full
+
+56
+00:04:37.006 --> 00:04:40.275
+sensitivity gives K sub f equal to K sub t.
+
+57
+00:04:40.667 --> 00:04:46.144
+With K sub t equal to 2 and sensitivity
+equal to 0.8, the fatigue concentration
+
+58
+00:04:46.144 --> 00:04:51.829
+factor is 1.80. Use it to relate the nominal
+and local stress components under the
+
+59
+00:04:51.829 --> 00:04:56.543
+selected fatigue convention. Keep that
+calculation distinct from the
+
+60
+00:04:56.543 --> 00:04:58.692
+endurance-strength corrections.

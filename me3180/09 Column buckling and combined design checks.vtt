@@ -1,0 +1,274 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.486
+Start with both ends pinned. They can
+rotate, but their lateral positions are
+
+2
+00:00:05.486 --> 00:00:11.401
+fixed. The simplest buckled shape bows away
+from the straight centreline and returns to
+
+3
+00:00:11.401 --> 00:00:15.481
+zero displacement at both pins. Its ideal
+end factor C is 1.
+
+4
+00:00:15.875 --> 00:00:21.981
+In the fixed-free sketch, the base cannot
+translate or rotate. The loaded top can move
+
+5
+00:00:21.981 --> 00:00:27.944
+sideways and rotate. That flexibility allows
+a more gradual bow and lowers the ideal
+
+6
+00:00:27.944 --> 00:00:29.719
+Euler end factor to 0.25.
+
+7
+00:00:30.125 --> 00:00:35.047
+At a fixed end, the mode must have zero
+rotation as well as zero transverse
+
+8
+00:00:35.047 --> 00:00:40.691
+displacement. Replacing the base pin with a
+clamp gives a fixed-pinned ideal factor of
+
+9
+00:00:40.691 --> 00:00:44.694
+2. Adding a clamp at the top gives a
+fixed-fixed factor of 4.
+
+10
+00:00:45.083 --> 00:00:50.465
+Euler’s critical load is C times pi squared
+times E I, divided by L squared. The table
+
+11
+00:00:50.465 --> 00:00:55.596
+may give recommended factors below the
+perfect-restraint values. Check the inertia
+
+12
+00:00:55.596 --> 00:01:01.039
+and the actual restraints in each possible
+buckling plane, then compare the capacities.
+
+13
+00:01:02.083 --> 00:01:07.000
+The vertical axis is critical load divided
+by area, so its units are stress. The
+
+14
+00:01:07.000 --> 00:01:12.223
+horizontal axis is slenderness. The Johnson
+parabola starts near the material’s yield
+
+15
+00:01:12.223 --> 00:01:16.525
+stress and reduces critical stress as the
+column becomes more slender.
+
+16
+00:01:16.917 --> 00:01:21.621
+Beyond the transition slenderness, use
+elastic Euler buckling. Its critical stress
+
+17
+00:01:21.621 --> 00:01:25.924
+falls with the inverse square of
+slenderness. The two branches join at half
+
+18
+00:01:25.924 --> 00:01:30.686
+the yield stress, so choosing a branch
+starts by comparing the column’s slenderness
+
+19
+00:01:30.686 --> 00:01:31.891
+with that transition.
+
+20
+00:01:32.292 --> 00:01:38.839
+For the 48-inch column, the radius of
+gyration is the square root of inertia
+
+21
+00:01:38.839 --> 00:01:45.903
+divided by area, or 0.3910 in. The resulting
+slenderness is 122.8. The transition,
+
+22
+00:01:45.903 --> 00:01:52.450
+computed with C equal to 1.2 and the
+supplied material properties, is 138.1.
+
+23
+00:01:52.833 --> 00:01:57.980
+The selected point is left of the
+transition, on the Johnson curve. Use the
+
+24
+00:01:57.980 --> 00:02:03.950
+yield stress minus the displayed quadratic
+correction to find the critical stress. Then
+
+25
+00:02:03.950 --> 00:02:08.341
+multiply by the 0.6875 in² area to convert
+stress back to force.
+
+26
+00:02:08.750 --> 00:02:14.918
+The estimated critical load is 14.98 kip for
+this plane and the specified restraint. That
+
+27
+00:02:14.918 --> 00:02:20.600
+is the idealized limit load for the model.
+Divide by the required design factor to
+
+28
+00:02:20.600 --> 00:02:22.402
+obtain the allowable load.
+
+29
+00:02:23.458 --> 00:02:28.749
+The force acts at the tip of the offset arm.
+To represent the same loading on the shaft
+
+30
+00:02:28.749 --> 00:02:33.979
+centreline, carry over the full force and
+add its moment about that axis. The vector r
+
+31
+00:02:33.979 --> 00:02:37.324
+points from the axis to the original
+application point.
+
+32
+00:02:37.708 --> 00:02:44.790
+Take r cross F. The x component, 8,000 N·mm,
+twists the shaft. The y and z components
+
+33
+00:02:44.790 --> 00:02:51.872
+bend it about perpendicular axes. For this
+round section, their bending resultant has
+
+34
+00:02:51.872 --> 00:02:53.622
+magnitude 5,000 N·mm.
+
+35
+00:02:54.000 --> 00:03:00.861
+Pick the outer point aligned with maximum
+tensile bending. Here the direct axial force
+
+36
+00:03:00.861 --> 00:03:07.084
+and bending add to give 52.20 MPa of normal
+stress. Torsion gives 40.74 MPa of
+
+37
+00:03:07.084 --> 00:03:09.956
+tangential shear at that same point.
+
+38
+00:03:10.333 --> 00:03:16.608
+The small element shows normal stress on the
+x faces and tangential shear. Since these
+
+39
+00:03:16.608 --> 00:03:22.299
+stresses act at one point, combine them
+using the square root of normal stress
+
+40
+00:03:22.299 --> 00:03:28.209
+squared plus three times shear stress
+squared. The von Mises result is 87.78 MPa.
+
+41
+00:03:28.625 --> 00:03:33.160
+Compare this nominal equivalent stress with
+the material’s yield strength or the
+
+42
+00:03:33.160 --> 00:03:38.149
+allowable stress. Check transverse shear or
+local concentrations when significant. Check
+
+43
+00:03:38.149 --> 00:03:42.628
+displacement and buckling separately when
+the design has stiffness or stability
+
+44
+00:03:42.628 --> 00:03:43.365
+requirements.
+
+45
+00:03:44.417 --> 00:03:49.419
+The cantilever length and width stay fixed
+while we choose the rectangular section’s
+
+46
+00:03:49.419 --> 00:03:54.481
+height. The tip force of 200 N creates both
+bending stress at the clamp and travel at
+
+47
+00:03:54.481 --> 00:03:57.578
+the tip. Each limit gives a minimum required
+height.
+
+48
+00:03:57.958 --> 00:04:03.644
+For the bending limit, the section modulus
+scales with height squared, which gives a
+
+49
+00:04:03.644 --> 00:04:08.788
+square-root bound of 13.86 mm. For
+deflection, the second moment scales with
+
+50
+00:04:08.788 --> 00:04:14.000
+height cubed. The travel limit therefore
+gives a cube-root bound of 29.47 mm.
+
+51
+00:04:14.375 --> 00:04:19.950
+The height has to meet both bounds.
+Stiffness calls for the taller section, so
+
+52
+00:04:19.950 --> 00:04:25.883
+it controls this choice. Round the 29.47 mm
+bound up to 30 mm, then use that actual
+
+53
+00:04:25.883 --> 00:04:28.027
+dimension in the final checks.
+
+54
+00:04:28.417 --> 00:04:35.647
+At 30 mm, the stress is 26.67 MPa and the
+displacement is 0.474 mm. Both meet the
+
+55
+00:04:35.647 --> 00:04:43.324
+given limits. The steel part has a mass of
+1.884 kg. Include the actual dimensions and
+
+56
+00:04:43.324 --> 00:04:48.234
+check any other governing criteria before
+selecting it.

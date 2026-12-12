@@ -1,0 +1,215 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.748
+The T section consists of two rectangles
+with no double-counted overlap. The
+
+2
+00:00:04.748 --> 00:00:09.839
+eighty-by-twelve millimetre flange has area
+nine hundred sixty square millimetres. The
+
+3
+00:00:09.839 --> 00:00:13.390
+twelve-by-forty-eight web has area five
+hundred seventy-six.
+
+4
+00:00:13.792 --> 00:00:18.595
+The dashed guides show where each
+rectangle’s own centroid lies. Measure from
+
+5
+00:00:18.595 --> 00:00:23.772
+the same bottom datum. Multiply each area by
+its height, add the two products, then
+
+6
+00:00:23.772 --> 00:00:25.332
+divide by the total area.
+
+7
+00:00:25.708 --> 00:00:30.333
+The whole section centroid is forty-two
+point seven five millimetres above the
+
+8
+00:00:30.333 --> 00:00:35.313
+bottom. Draw the centroidal axis at this
+height. The wider flange pulls the combined
+
+9
+00:00:35.313 --> 00:00:36.736
+centroid toward the top.
+
+10
+00:00:37.125 --> 00:00:42.147
+For bending inertia about that axis, take
+each rectangle’s own centroidal inertia and
+
+11
+00:00:42.147 --> 00:00:47.110
+add its area times the squared distance to
+the new axis. Sum the two shifted values.
+
+12
+00:00:47.110 --> 00:00:51.778
+The result is four hundred forty-six
+thousand one hundred twelve millimetres to
+
+13
+00:00:51.778 --> 00:00:52.782
+the fourth power.
+
+14
+00:00:53.833 --> 00:00:59.117
+The axes pass through the centroid of this
+rectangle. The width is parallel to z, and
+
+15
+00:00:59.117 --> 00:01:04.462
+the height is parallel to y. When you pick a
+bending axis, identify the dimension that
+
+16
+00:01:04.462 --> 00:01:05.395
+runs across it.
+
+17
+00:01:05.792 --> 00:01:11.229
+Both highlighted patches have the same area.
+For inertia about the horizontal z axis, the
+
+18
+00:01:11.229 --> 00:01:16.300
+upper patch contributes more because its
+squared distance is larger. Integrate that
+
+19
+00:01:16.300 --> 00:01:18.377
+contribution over the entire area.
+
+20
+00:01:18.792 --> 00:01:24.631
+For the z axis, integrate across the height
+to obtain width times height cubed divided
+
+21
+00:01:24.631 --> 00:01:30.539
+by twelve. For the y axis, interchange width
+and height. The dimension perpendicular to
+
+22
+00:01:30.539 --> 00:01:31.761
+the axis is cubed.
+
+23
+00:01:32.167 --> 00:01:36.530
+A concentric hole removes material that
+would otherwise contribute to inertia.
+
+24
+00:01:36.530 --> 00:01:41.509
+Compute the outer and inner shapes about the
+same axis, then subtract the hole’s inertia.
+
+25
+00:01:42.583 --> 00:01:48.221
+The red forces pull this bar along its axis.
+A cut perpendicular to that axis gives a
+
+26
+00:01:48.221 --> 00:01:51.073
+face whose normal is parallel to the force.
+
+27
+00:01:51.458 --> 00:01:56.131
+Divide the axial load N by the
+cross-sectional area A. This is the average
+
+28
+00:01:56.131 --> 00:02:01.055
+normal stress. The units are force per area,
+and tension is positive under the
+
+29
+00:02:01.055 --> 00:02:02.508
+illustrated convention.
+
+30
+00:02:02.917 --> 00:02:08.102
+The pin joint on the right has a central
+plate pulling one way. The outer plates pull
+
+31
+00:02:08.102 --> 00:02:12.922
+back through two contact planes. In this
+symmetric load split, each outer plate
+
+32
+00:02:12.922 --> 00:02:14.691
+carries half the total force.
+
+33
+00:02:15.083 --> 00:02:20.090
+Each potential shear plane through the pin
+has the circular area pi times diameter
+
+34
+00:02:20.090 --> 00:02:25.463
+squared over four. Divide the force on each
+plane by that area. The average double-shear
+
+35
+00:02:25.463 --> 00:02:28.821
+stress is therefore V over twice the area of
+one plane.
+
+36
+00:02:29.875 --> 00:02:35.412
+View the circular shaft end-on. The radial
+coordinate begins at the centre and ends at
+
+37
+00:02:35.412 --> 00:02:40.434
+the outer radius. We will track how twisting
+stress changes along that radius.
+
+38
+00:02:40.833 --> 00:02:46.436
+Torque turns a cross section about the shaft
+axis. The rotation is theta. For a solid
+
+39
+00:02:46.436 --> 00:02:51.840
+round shaft, the polar area moment J is pi
+times diameter to the fourth power over
+
+40
+00:02:51.840 --> 00:02:52.565
+thirty-two.
+
+41
+00:02:52.958 --> 00:02:57.955
+A point farther from the centre travels a
+larger tangential distance for the same
+
+42
+00:02:57.955 --> 00:03:02.827
+twist angle. The elastic shear stress
+therefore increases linearly from zero at
+
+43
+00:03:02.827 --> 00:03:05.480
+the centre to its highest value at the rim.
+
+44
+00:03:05.875 --> 00:03:10.801
+The slope of the stress plot is torque
+divided by J. Multiply by the radius of the
+
+45
+00:03:10.801 --> 00:03:16.028
+point you want. The tangential arrow at the
+rim shows the direction of the local shear.

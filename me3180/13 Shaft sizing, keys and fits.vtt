@@ -1,0 +1,321 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.564
+At the shoulder, take the alternating
+bending moment as 100,000 newton
+
+2
+00:00:04.564 --> 00:00:09.742
+millimeters. Steady transmitted torque is
+80,000 newton millimeters. In this example
+
+3
+00:00:09.742 --> 00:00:14.919
+the steady bending and alternating torque
+are zero, so the two contributions go into
+
+4
+00:00:14.919 --> 00:00:16.398
+different fatigue terms.
+
+5
+00:00:16.792 --> 00:00:21.372
+Distortion energy gives one equivalent
+measure for the alternating stresses and
+
+6
+00:00:21.372 --> 00:00:26.243
+another for the mean stresses. The bending
+coefficient contributes a four under each
+
+7
+00:00:26.243 --> 00:00:30.881
+square root because nominal bending stress
+has twice the diameter coefficient of
+
+8
+00:00:30.881 --> 00:00:31.809
+torsional shear.
+
+9
+00:00:32.208 --> 00:00:37.510
+Multiply bending and torsion by their
+respective fatigue concentration factors
+
+10
+00:00:37.510 --> 00:00:43.560
+before combining them. Here only alternating
+bending and steady torque remain. That gives
+
+11
+00:00:43.560 --> 00:00:48.793
+320,000 for the alternating moment
+combination and about 180,133 for the mean
+
+12
+00:00:48.793 --> 00:00:51.172
+combination, in newton millimeters.
+
+13
+00:00:51.583 --> 00:00:57.313
+In Goodman sizing, divide the alternating
+combination by the corrected endurance limit
+
+14
+00:00:57.313 --> 00:01:03.176
+and the mean combination by ultimate tensile
+strength. Multiply the sum by sixteen times
+
+15
+00:01:03.176 --> 00:01:08.772
+the target fatigue factor over pi, then take
+the cube root. The required diameter is
+
+16
+00:01:08.772 --> 00:01:09.971
+26.85 millimeters.
+
+17
+00:01:10.375 --> 00:01:15.367
+A 30-millimeter standard size is the next
+trial. Recompute the local geometry,
+
+18
+00:01:15.367 --> 00:01:20.422
+concentration factors, and fatigue margin.
+Check yielding, deflection, and fits
+
+19
+00:01:20.422 --> 00:01:25.606
+separately. Some of those checks can justify
+a larger shaft even when the fatigue
+
+20
+00:01:25.606 --> 00:01:26.822
+calculation passes.
+
+21
+00:01:27.875 --> 00:01:33.144
+The centerline diagram shows both deflection
+and slope. Deflection is the distance from
+
+22
+00:01:33.144 --> 00:01:38.292
+the original centerline. Slope is the tilt
+of the tangent. A bearing can have a small
+
+23
+00:01:38.292 --> 00:01:41.442
+displacement and still see significant
+misalignment.
+
+24
+00:01:41.833 --> 00:01:46.891
+For the same loads and span, bending stress
+and torsional stress vary with diameter to
+
+25
+00:01:46.891 --> 00:01:52.007
+the negative third power. Deflection varies
+with diameter to the negative fourth power.
+
+26
+00:01:52.007 --> 00:01:56.595
+Combine the two perpendicular deflection
+components at the same shaft station.
+
+27
+00:01:57.000 --> 00:02:01.999
+A 20 percent diameter increase leaves about
+58 percent of the original stress and 48
+
+28
+00:02:01.999 --> 00:02:07.176
+percent of the original deflection in this
+comparison. That steeper deflection curve is
+
+29
+00:02:07.176 --> 00:02:10.865
+why a modest size increase can help a
+stiffness-driven design.
+
+30
+00:02:11.250 --> 00:02:16.283
+A simple one-mass vibration estimate uses
+angular natural frequency equal to the
+
+31
+00:02:16.283 --> 00:02:21.378
+square root of stiffness over mass. You can
+obtain the same estimate from gravity
+
+32
+00:02:21.378 --> 00:02:26.348
+divided by static deflection inside the
+square root. Compare with the operating
+
+33
+00:02:26.348 --> 00:02:28.550
+speed range using consistent units.
+
+34
+00:02:29.625 --> 00:02:34.973
+A key transfers torque through a tangential
+force. Picture the key as a link between the
+
+35
+00:02:34.973 --> 00:02:40.079
+shaft and the hub. The force on its side
+acts along the circumference at a lever arm
+
+36
+00:02:40.079 --> 00:02:41.720
+of half the shaft diameter.
+
+37
+00:02:42.125 --> 00:02:47.471
+The torque is 100 newton meters, or 100,000
+newton millimeters. Divide by the
+
+38
+00:02:47.471 --> 00:02:53.024
+12.5-millimeter radius. The tangential load
+transmitted through the key is 8,000
+
+39
+00:02:53.024 --> 00:02:53.580
+newtons.
+
+40
+00:02:53.958 --> 00:02:59.866
+For direct shear, use the full key width of
+eight millimeters times the 25-millimeter
+
+41
+00:02:59.866 --> 00:03:05.635
+engagement length. That gives 200 square
+millimeters. Dividing the tangential force
+
+42
+00:03:05.635 --> 00:03:08.762
+by that area gives 40.0 megapascals in
+shear.
+
+43
+00:03:09.167 --> 00:03:14.401
+For bearing, use the projected face in
+contact with one mating part. In this
+
+44
+00:03:14.401 --> 00:03:20.531
+approximation the engaged height is half the
+seven-millimeter key height. That leaves 3.5
+
+45
+00:03:20.531 --> 00:03:25.421
+times 25 square millimeters and gives 91.43
+megapascals in compression.
+
+46
+00:03:25.833 --> 00:03:30.466
+Shear and bearing are separate limits.
+Compare the shear stress with the selected
+
+47
+00:03:30.466 --> 00:03:35.098
+key shear allowable, and the bearing stress
+with the allowable for the contacting
+
+48
+00:03:35.098 --> 00:03:40.131
+materials. Confirm the installed engagement
+length if the nominal key extends beyond the
+
+49
+00:03:40.131 --> 00:03:40.360
+hub.
+
+50
+00:03:41.417 --> 00:03:45.731
+Each pair of bars shows the possible shaft
+and hole diameters before assembly. The
+
+51
+00:03:45.731 --> 00:03:50.150
+shaft is smaller throughout the clearance
+case, the bands can overlap in transition,
+
+52
+00:03:50.150 --> 00:03:53.149
+and the shaft is larger throughout the
+interference case.
+
+53
+00:03:53.542 --> 00:03:58.877
+Subtract shaft diameter from hole diameter.
+A positive result gives diametral clearance,
+
+54
+00:03:58.877 --> 00:04:03.909
+and a negative result gives interference.
+Use the tolerance extremes to predict the
+
+55
+00:04:03.909 --> 00:04:07.364
+smallest and largest differences the build
+could produce.
+
+56
+00:04:07.750 --> 00:04:12.064
+With interference, elastic deformation
+establishes contact pressure. If that
+
+57
+00:04:12.064 --> 00:04:16.889
+pressure is uniform, the available friction
+traction is coefficient of friction times
+
+58
+00:04:16.889 --> 00:04:21.147
+pressure. Multiply by the cylindrical
+contact area, pi times diameter times
+
+59
+00:04:21.147 --> 00:04:24.666
+engagement length, for the total tangential
+friction capacity.
+
+60
+00:04:25.042 --> 00:04:29.220
+Since friction acts around the
+circumference, the lever arm is half the
+
+61
+00:04:29.220 --> 00:04:34.105
+shaft diameter. Multiply the total friction
+capacity by that radius. This gives the
+
+62
+00:04:34.105 --> 00:04:38.931
+torque capacity shown, proportional to
+pressure, engaged length, and the square of
+
+63
+00:04:38.931 --> 00:04:39.696
+the diameter.
+
+64
+00:04:40.083 --> 00:04:45.817
+Keys, splines, and press fits can transfer
+torque. Shoulders, retaining rings, or nuts
+
+65
+00:04:45.817 --> 00:04:51.151
+can locate components axially. Include the
+relevant stress concentration where a
+
+66
+00:04:51.151 --> 00:04:56.018
+retention feature reduces the shaft section
+or introduces a sharp groove.
