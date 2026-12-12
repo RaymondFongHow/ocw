@@ -1,0 +1,254 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.903
+Consider a two-kilogram mass on a spring
+and damper. The force u in newtons pushes
+
+2
+00:00:05.903 --> 00:00:11.522
+to the right. Newton's law gives two times
+acceleration plus six times velocity plus
+
+3
+00:00:11.522 --> 00:00:16.715
+eight times position equal to that force.
+Position is measured relative to
+
+4
+00:00:16.715 --> 00:00:17.537
+equilibrium.
+
+5
+00:00:18.000 --> 00:00:23.109
+A state records enough about the system to
+predict what happens next. This mass could
+
+6
+00:00:23.109 --> 00:00:27.678
+pass through the same position with either
+sign of velocity, so keep both as
+
+7
+00:00:27.678 --> 00:00:32.246
+independent states. The derivative of
+position is velocity. Divide the force
+
+8
+00:00:32.246 --> 00:00:37.175
+balance by two to get the derivative of
+velocity in terms of the states and input.
+
+9
+00:00:37.667 --> 00:00:43.403
+Draw the two integrators. The summer adds
+half the force, minus three times velocity,
+
+10
+00:00:43.403 --> 00:00:48.599
+minus four times position. Its output is
+acceleration. Integrate once to find
+
+11
+00:00:48.599 --> 00:00:53.930
+velocity and again to find position. The
+feedback arrows return these two state
+
+12
+00:00:53.930 --> 00:00:55.752
+values to the signed gains.
+
+13
+00:00:56.250 --> 00:01:01.591
+The first row of A simply selects velocity
+as the position derivative. The second row
+
+14
+00:01:01.591 --> 00:01:06.491
+multiplies position by negative four and
+velocity by negative three. The input
+
+15
+00:01:06.491 --> 00:01:11.832
+column B adds half the force to the second
+row. Each integrator gets its own starting
+
+16
+00:01:11.832 --> 00:01:14.785
+value, so both position and speed are
+retained.
+
+17
+00:01:15.833 --> 00:01:21.443
+The state equations describe the motion
+inside the model. We can choose position as
+
+18
+00:01:21.443 --> 00:01:25.693
+the output, which selects the first state.
+If the sensor measures acceleration
+
+19
+00:01:25.693 --> 00:01:30.668
+instead, use the already derived velocity
+derivative. It combines both states and
+
+20
+00:01:30.668 --> 00:01:32.813
+half the instantaneous input force.
+
+21
+00:01:33.292 --> 00:01:38.337
+In the output equation, C selects or
+weights the states and D multiplies the
+
+22
+00:01:38.337 --> 00:01:43.516
+input directly. A force step changes
+acceleration at once, by the force change
+
+23
+00:01:43.516 --> 00:01:49.562
+divided by mass. Velocity and position are
+integrals of acceleration, so a bounded
+
+24
+00:01:49.562 --> 00:01:51.217
+force step leaves them continuous.
+
+25
+00:01:51.708 --> 00:01:57.938
+To get the transfer function set both
+initial values to zero. Transform the first
+
+26
+00:01:57.938 --> 00:02:04.518
+rate equation to s X one equal to X two.
+Substitute into the transformed second row,
+
+27
+00:02:04.518 --> 00:02:11.398
+then collect powers of s. The coefficient
+multiplying X one is s squared plus three s
+
+28
+00:02:11.398 --> 00:02:12.498
+plus four.
+
+29
+00:02:12.958 --> 00:02:17.288
+Divide by the polynomial and keep the
+factor of one half from the force term.
+
+30
+00:02:17.288 --> 00:02:22.868
+That gives the position transfer function.
+Acceleration is the second derivative of
+
+31
+00:02:22.868 --> 00:02:27.608
+position, so with zero initial state
+multiply its transform by s squared. At
+
+32
+00:02:27.608 --> 00:02:32.878
+large s, the acceleration ratio approaches
+one half, confirming the direct term.
+
+33
+00:02:33.375 --> 00:02:39.405
+The same elimination in matrix notation
+gives C times the inverse of s I minus A,
+
+34
+00:02:39.405 --> 00:02:44.607
+times B, plus D. I is the identity matrix.
+A known initial state enters the
+
+35
+00:02:44.607 --> 00:02:50.007
+transformed state equations as an added
+source. Solve for that contribution
+
+36
+00:02:50.007 --> 00:02:53.175
+separately when you need the total
+response.
+
+37
+00:02:54.250 --> 00:02:59.631
+A numerical solver advances the state using
+its rate of change. In this scalar example
+
+38
+00:02:59.631 --> 00:03:04.080
+a held input of one gives a rate of
+negative two x plus three. Forward Euler
+
+39
+00:03:04.080 --> 00:03:09.578
+evaluates the rate at the start of each
+interval and holds it constant for one time
+
+40
+00:03:09.578 --> 00:03:11.330
+step of a tenth of a second.
+
+41
+00:03:11.792 --> 00:03:17.485
+At time zero the rate is three. Multiply it
+by the step size and add it to zero to get
+
+42
+00:03:17.485 --> 00:03:22.942
+zero point three. Reevaluate the rate
+there: three minus twice zero point three
+
+43
+00:03:22.942 --> 00:03:28.211
+gives two point four. The second increment
+is zero point two four, bringing the new
+
+44
+00:03:28.211 --> 00:03:30.197
+state to zero point five four.
+
+45
+00:03:30.667 --> 00:03:35.797
+The exact solution approaches one point
+five exponentially. At point two seconds it
+
+46
+00:03:35.797 --> 00:03:40.990
+gives about zero point four nine five. The
+Euler estimate is higher because it holds
+
+47
+00:03:40.990 --> 00:03:45.564
+an earlier, steeper slope over each
+interval. Reducing the step improves a
+
+48
+00:03:45.564 --> 00:03:48.532
+stable simulation's approximation of this
+curve.
+
+49
+00:03:49.000 --> 00:03:54.240
+For this calculation in MATLAB, supply the
+derivative as a function of time and state.
+
+50
+00:03:54.240 --> 00:03:59.036
+ODE forty-five takes that function, the
+desired time interval, and the initial
+
+51
+00:03:59.036 --> 00:04:03.900
+state. For several states, return the rates
+in the same order as the state vector.
+
+52
+00:04:03.900 --> 00:04:08.950
+Split the time interval at known input
+switches if the forcing changes abruptly.

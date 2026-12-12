@@ -1,0 +1,269 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.295
+Two masses move on a frictionless guide.
+Choose rightward displacement from
+
+2
+00:00:05.295 --> 00:00:10.632
+equilibrium for both. The first mass sees a
+ground spring and damper. The second
+
+3
+00:00:10.632 --> 00:00:16.382
+receives a force f, in newtons. The spring
+between them has one endpoint on each mass,
+
+4
+00:00:16.382 --> 00:00:18.637
+so both motions affect its length.
+
+5
+00:00:19.125 --> 00:00:24.190
+If x two exceeds x one, the connecting
+spring is stretched. It pulls the first
+
+6
+00:00:24.190 --> 00:00:29.451
+mass right and the second left, equal in
+magnitude. The signed extension is x two
+
+7
+00:00:29.451 --> 00:00:34.776
+minus x one. A damper between two moving
+points would use the same subtraction for
+
+8
+00:00:34.776 --> 00:00:35.880
+their velocities.
+
+9
+00:00:36.375 --> 00:00:42.103
+Apply Newton's law to one body at a time.
+On mass one, the ground spring and damper
+
+10
+00:00:42.103 --> 00:00:48.045
+oppose its displacement and speed. Add the
+rightward coupling force. On mass two,
+
+11
+00:00:48.045 --> 00:00:53.283
+subtract the coupling force from f. Adding
+the two equations cancels the internal
+
+12
+00:00:53.283 --> 00:00:55.215
+coupling forces, as it must.
+
+13
+00:00:55.708 --> 00:01:00.449
+With a constant load and no motion, the
+second equation says the coupling spring
+
+14
+00:01:00.449 --> 00:01:04.758
+carries ten newtons. The first says the
+ground spring carries the same ten. At a
+
+15
+00:01:04.758 --> 00:01:10.050
+hundred newtons per meter each, each spring
+extends by a tenth of a meter, and the
+
+16
+00:01:10.050 --> 00:01:11.768
+second mass moves two tenths.
+
+17
+00:01:12.833 --> 00:01:17.813
+An ideal gear pair matches tangential
+speeds at the pitch point. In the positive
+
+18
+00:01:17.813 --> 00:01:22.693
+direction of each shaft's actual motion,
+motor speed is n times load speed. The two
+
+19
+00:01:22.693 --> 00:01:27.623
+arrows show opposite senses. Power is
+torque times angular speed, so the load
+
+20
+00:01:27.623 --> 00:01:31.443
+torque is n times the torque transmitted on
+the motor side.
+
+21
+00:01:31.917 --> 00:01:36.877
+Write a torque balance on each shaft. Motor
+torque accelerates motor inertia and
+
+22
+00:01:36.877 --> 00:01:42.717
+supplies the transmitted gear torque. The
+load's transmitted torque accelerates its
+
+23
+00:01:42.717 --> 00:01:47.532
+inertia and balances viscous torque.
+Replace load speed and acceleration by the
+
+24
+00:01:47.532 --> 00:01:52.823
+corresponding motor values divided by n.
+Then divide both load terms by the torque
+
+25
+00:01:52.823 --> 00:01:53.662
+multiplier n.
+
+26
+00:01:54.125 --> 00:01:58.823
+Put the gear torque from the load balance
+into the motor equation. The load inertia
+
+27
+00:01:58.823 --> 00:02:03.465
+and damping are both divided by the square
+of the ratio. One factor comes from the
+
+28
+00:02:03.465 --> 00:02:08.277
+speed conversion and the other comes from
+the torque conversion. We can now model the
+
+29
+00:02:08.277 --> 00:02:09.975
+coupled system with one speed.
+
+30
+00:02:10.458 --> 00:02:14.878
+For a ratio of four, divide the load
+inertia of zero point eight by sixteen and
+
+31
+00:02:14.878 --> 00:02:20.500
+add the motor inertia of zero point zero
+five. The effective inertia is zero point
+
+32
+00:02:20.500 --> 00:02:25.388
+one kilogram meter squared. Divide the load
+damping three point two by sixteen to get
+
+33
+00:02:25.388 --> 00:02:28.733
+zero point two newton meter seconds per
+radian.
+
+34
+00:02:29.208 --> 00:02:34.625
+A rack and pinion links translation to
+rotation. The rack travels radius times
+
+35
+00:02:34.625 --> 00:02:39.788
+angle with no slip. Its kinetic energy
+becomes one half times m r squared times
+
+36
+00:02:39.788 --> 00:02:45.298
+angular speed squared. That identifies the
+equivalent rotational inertia. The same
+
+37
+00:02:45.298 --> 00:02:50.043
+power relation gives torque equal to radius
+times rack force.
+
+38
+00:02:51.125 --> 00:02:56.905
+A point mass at the end of a light rod can
+hang beneath its pivot or balance above it.
+
+39
+00:02:56.905 --> 00:03:01.115
+Angle theta is measured from the
+corresponding vertical equilibrium. In both
+
+40
+00:03:01.115 --> 00:03:05.968
+sketches gravity points down. Its moment
+about the pivot has a different sign
+
+41
+00:03:05.968 --> 00:03:08.825
+relative to the displacement in the two
+cases.
+
+42
+00:03:09.292 --> 00:03:14.780
+When the rod hangs, positive tilt gives a
+torque back toward the vertical. The term
+
+43
+00:03:14.780 --> 00:03:20.962
+is negative m g L sine theta. Upright, the
+torque pushes the tilted rod farther away,
+
+44
+00:03:20.962 --> 00:03:25.690
+giving the positive sign. The bearing
+damper contributes torque opposing angular
+
+45
+00:03:25.690 --> 00:03:27.542
+speed in either orientation.
+
+46
+00:03:28.000 --> 00:03:33.420
+Near either equilibrium, use small angles
+in radians, and replace sine theta by
+
+47
+00:03:33.420 --> 00:03:38.430
+theta. Divide through by the point-mass
+inertia m L squared. With damping omitted,
+
+48
+00:03:38.430 --> 00:03:43.504
+the stiffness coefficient after division
+has size g over L. The comparative minus
+
+49
+00:03:43.504 --> 00:03:47.860
+sign on the upright equation indicates
+negative effective stiffness.
+
+50
+00:03:48.333 --> 00:03:54.083
+At length one meter, the square root of g
+over L is three point one three per second.
+
+51
+00:03:54.083 --> 00:03:59.693
+The hanging equation has imaginary roots,
+so it oscillates in this ideal undamped
+
+52
+00:03:59.693 --> 00:04:04.663
+model. Upright, a positive real root gives
+growing motion for general initial
+
+53
+00:04:04.663 --> 00:04:09.739
+conditions. This sign changes the stability
+of the model. In the recitation example, a
+
+54
+00:04:09.739 --> 00:04:15.139
+torsional spring adds stiffness k theta.
+The upright net stiffness is k theta minus
+
+55
+00:04:15.139 --> 00:04:20.083
+m g L, so it becomes positive when the
+spring term exceeds the gravity term.

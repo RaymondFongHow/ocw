@@ -1,0 +1,331 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.689
+Treat one corner of the car as a mass,
+spring, and damper. The road moves the base
+
+2
+00:00:05.689 --> 00:00:11.020
+up and down. Both x and u are measured
+upward from equilibrium. The spring sees x
+
+3
+00:00:11.020 --> 00:00:16.680
+minus u, and the damper sees their relative
+velocity. Start with those two differences
+
+4
+00:00:16.680 --> 00:00:18.786
+before drawing any force arrows.
+
+5
+00:00:19.250 --> 00:00:24.860
+If the mass is higher than the base, the
+spring pulls downward. So its upward signed
+
+6
+00:00:24.860 --> 00:00:30.203
+force is k times u minus x. Write both
+forces in Newton’s law. Transform at zero
+
+7
+00:00:30.203 --> 00:00:34.790
+initial conditions, collect the X terms,
+and divide by U. The base motion acts
+
+8
+00:00:34.790 --> 00:00:38.150
+through the damper as well as the spring.
+
+9
+00:00:38.625 --> 00:00:43.925
+Convert the transfer function to a gain by
+substituting j omega and taking complex
+
+10
+00:00:43.925 --> 00:00:49.135
+lengths. Dividing by k gives a numerator
+with real part one and imaginary part twice
+
+11
+00:00:49.135 --> 00:00:54.915
+damping ratio times frequency ratio. The
+denominator has the same imaginary part,
+
+12
+00:00:54.915 --> 00:00:58.080
+with a real part of one minus frequency
+ratio squared.
+
+13
+00:00:58.542 --> 00:01:04.152
+Road speed divided by wavelength gives
+cycles per second, so multiply by two pi.
+
+14
+00:01:04.152 --> 00:01:09.410
+Multiply road amplitude by the gain to get
+mass displacement. The net suspension force
+
+15
+00:01:09.410 --> 00:01:15.282
+amplitude equals mass times acceleration
+amplitude. Travel across the suspension is
+
+16
+00:01:15.282 --> 00:01:19.428
+the length of the complex difference X
+minus U, preserving their phase
+
+17
+00:01:19.428 --> 00:01:20.279
+relationship.
+
+18
+00:01:21.333 --> 00:01:26.342
+The two curves compare lightly and more
+heavily damped suspensions. Both have the
+
+19
+00:01:26.342 --> 00:01:30.933
+same natural frequency scale. The lower
+damping gives a taller peak. The Homework 8
+
+20
+00:01:30.933 --> 00:01:36.183
+car travels at eighty kilometers an hour.
+Convert to meters per second before using
+
+21
+00:01:36.183 --> 00:01:37.844
+the road wavelength.
+
+22
+00:01:38.333 --> 00:01:44.689
+The excitation is about 27.93 radians per
+second and the natural rate is 4.472,
+
+23
+00:01:44.689 --> 00:01:50.883
+giving a ratio above six. Substitute that
+ratio and damping into the gain. The mass
+
+24
+00:01:50.883 --> 00:01:57.884
+moves about 1.34 millimeters, and its net
+suspension force amplitude is about 261
+
+25
+00:01:57.884 --> 00:02:02.631
+newtons. The amplitude is relative to the
+mass equilibrium.
+
+26
+00:02:03.125 --> 00:02:08.385
+At a frequency ratio of square root of two,
+both curves cross one. To see why, compare
+
+27
+00:02:08.385 --> 00:02:13.255
+the squared numerator and denominator.
+Their damping terms cancel, leaving one
+
+28
+00:02:13.255 --> 00:02:17.757
+smaller than the squared frequency
+difference. Higher damping helps near
+
+29
+00:02:17.757 --> 00:02:22.345
+resonance, yet transmits more vibration
+once we are on the isolation side.
+
+30
+00:02:22.833 --> 00:02:29.063
+An unbalanced rotor gives a direct force
+input. An eccentric mass m e, offset by
+
+31
+00:02:29.063 --> 00:02:34.930
+distance e, has a centrifugal force
+amplitude m e times e times angular
+
+32
+00:02:34.930 --> 00:02:41.823
+frequency squared. Use the support-force
+transfer ratio for load on the mounts.
+
+33
+00:02:41.823 --> 00:02:47.348
+Deciding which quantity the question calls
+the output comes before numerical
+
+34
+00:02:47.348 --> 00:02:48.389
+substitution.
+
+35
+00:02:49.458 --> 00:02:53.998
+The Homework 8 hanging chain has two
+independently moving masses. Measure both
+
+36
+00:02:53.998 --> 00:02:59.768
+coordinates down from static equilibrium.
+Gravity has already set that equilibrium,
+
+37
+00:02:59.768 --> 00:03:04.890
+so it leaves the incremental force
+balances. A lower spring extension x two
+
+38
+00:03:04.890 --> 00:03:08.813
+minus x one pulls the lower mass up and the
+upper mass down.
+
+39
+00:03:09.292 --> 00:03:14.978
+In a mode, both positions follow one cosine
+and keep a fixed ratio. Differentiating the
+
+40
+00:03:14.978 --> 00:03:20.403
+cosine twice gives minus frequency squared
+times each displacement. Put the inertia
+
+41
+00:03:20.403 --> 00:03:25.712
+and stiffness terms together. The resulting
+matrix times the shape vector equals zero.
+
+42
+00:03:25.712 --> 00:03:29.227
+For a nonzero shape, the determinant must
+vanish.
+
+43
+00:03:29.708 --> 00:03:36.098
+Call frequency squared lambda. Multiply the
+diagonal terms and subtract the product of
+
+44
+00:03:36.098 --> 00:03:42.413
+the off-diagonal terms, one million. Expand
+and divide by 625 to obtain the displayed
+
+45
+00:03:42.413 --> 00:03:48.128
+quadratic. The two roots are sixty plus or
+minus twenty times square root of five.
+
+46
+00:03:48.128 --> 00:03:49.843
+Both are positive.
+
+47
+00:03:50.333 --> 00:03:55.255
+Take the square root of each root to get
+radians per second. Set the top mass
+
+48
+00:03:55.255 --> 00:04:00.113
+component to one, and use the first matrix
+row to find the lower component, two minus
+
+49
+00:04:00.113 --> 00:04:05.226
+lambda over forty. The low mode moves
+together, and the high mode moves
+
+50
+00:04:05.226 --> 00:04:10.211
+oppositely. Both modes can appear in a
+release, with coefficients fixed by its
+
+51
+00:04:10.211 --> 00:04:12.128
+initial position and velocity.
+
+52
+00:04:13.208 --> 00:04:18.968
+A dynamic absorber adds a moving internal
+mass and a spring connection. It can cancel
+
+53
+00:04:18.968 --> 00:04:24.322
+the main cart’s steady motion at one
+forcing frequency. Use y and z for the two
+
+54
+00:04:24.322 --> 00:04:29.404
+absolute positions. The original
+moving-cart problem uses two springs, each
+
+55
+00:04:29.404 --> 00:04:33.673
+of stiffness k, so their combined restoring
+stiffness is two k.
+
+56
+00:04:34.167 --> 00:04:39.953
+The cart is driven by the applied force and
+resisted by the damper. The connecting
+
+57
+00:04:39.953 --> 00:04:46.647
+spring forces on the cart and absorber have
+opposite signs. The cart-side spring force
+
+58
+00:04:46.647 --> 00:04:51.809
+opposes y minus z. The absorber-side spring
+force opposes z minus y. Both inertial
+
+59
+00:04:51.809 --> 00:04:54.067
+terms use absolute acceleration.
+
+60
+00:04:54.542 --> 00:05:00.785
+In the transform equations, eliminate Z by
+multiplying the cart row by m s squared
+
+61
+00:05:00.785 --> 00:05:07.392
+plus k a and using the absorber row. The
+transfer numerator contains exactly that
+
+62
+00:05:07.392 --> 00:05:13.194
+factor. Evaluate at s equals j omega. If
+that factor becomes zero, the determinant
+
+63
+00:05:13.194 --> 00:05:16.392
+is minus k a squared, so it stays nonzero.
+
+64
+00:05:16.875 --> 00:05:21.785
+Tune the total coupling stiffness to mass
+times angular frequency squared. At that
+
+65
+00:05:21.785 --> 00:05:27.405
+frequency the cart displacement and
+velocity both have zero steady amplitude,
+
+66
+00:05:27.405 --> 00:05:32.577
+while the absorber still moves and supplies
+the force balance. With five kilograms and
+
+67
+00:05:32.577 --> 00:05:37.705
+four radians per second the combined
+stiffness is eighty newtons per meter. Each
+
+68
+00:05:37.705 --> 00:05:38.730
+spring is forty.

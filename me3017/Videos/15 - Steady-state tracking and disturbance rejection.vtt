@@ -1,0 +1,315 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.474
+Steady-state error starts with the specific
+signal being subtracted. The measured
+
+2
+00:00:05.474 --> 00:00:10.822
+output can be scaled by a sensor before it
+is compared with the reference. Here the
+
+3
+00:00:10.822 --> 00:00:15.642
+controller is C, plant P, and sensor H. The
+load may be added at the plant input or at
+
+4
+00:00:15.642 --> 00:00:19.167
+the plant output, and those positions
+matter.
+
+5
+00:00:19.625 --> 00:00:25.076
+The measured error is reference minus H
+times output. The plant processes both the
+
+6
+00:00:25.076 --> 00:00:30.705
+commanded effort and the input disturbance.
+Then the output disturbance adds directly.
+
+7
+00:00:30.705 --> 00:00:35.905
+Substituting that output into the error
+equation brings in H times P times C, which
+
+8
+00:00:35.905 --> 00:00:37.840
+is the loop transfer L.
+
+9
+00:00:38.333 --> 00:00:43.622
+Group all terms containing E on the left.
+Divide each remaining term by one plus L.
+
+10
+00:00:43.622 --> 00:00:48.657
+The input disturbance has the plant P
+multiplying it, and an output disturbance
+
+11
+00:00:48.657 --> 00:00:53.183
+bypasses that plant. If the physical
+disturbance opposes the actuator, encode
+
+12
+00:00:53.183 --> 00:00:56.303
+its sign before substituting its transform.
+
+13
+00:00:56.792 --> 00:01:01.581
+For example, if the sensor multiplies
+displacement by two, a small measured error
+
+14
+00:01:01.581 --> 00:01:05.897
+makes two times displacement follow the
+reference signal. So the physical
+
+15
+00:01:05.897 --> 00:01:10.686
+displacement is about half of the reference
+number. Read the units on the summing
+
+16
+00:01:10.686 --> 00:01:15.002
+junction and the sensor calibration before
+calling a tracking error zero.
+
+17
+00:01:16.083 --> 00:01:21.199
+The final value theorem computes a time
+limit from the transform. Use it only after
+
+18
+00:01:21.199 --> 00:01:26.315
+checking the poles of s times E. A growing
+or persistently oscillating error has no
+
+19
+00:01:26.315 --> 00:01:31.308
+settled value. When studying reference
+tracking, set the disturbances to zero and
+
+20
+00:01:31.308 --> 00:01:34.143
+keep the reference path in the error
+equation.
+
+21
+00:01:34.625 --> 00:01:40.725
+A unit step has transform one over s. A
+unit slope ramp has one over s squared. A
+
+22
+00:01:40.725 --> 00:01:46.820
+unit parabola, t squared over two, has one
+over s cubed. System type counts the net
+
+23
+00:01:46.820 --> 00:01:52.725
+integrators in the loop near zero. With
+type m, the low-frequency loop behaves like
+
+24
+00:01:52.725 --> 00:01:54.925
+K m divided by s to the m.
+
+25
+00:01:55.417 --> 00:02:01.106
+Use the small s expression to cancel powers
+directly. A type-zero loop has finite
+
+26
+00:02:01.106 --> 00:02:06.936
+low-frequency gain, leaving finite step
+error. One integrator makes step error zero
+
+27
+00:02:06.936 --> 00:02:12.947
+and leaves a finite ramp error. A second
+integrator also cancels the unit ramp
+
+28
+00:02:12.947 --> 00:02:15.927
+error. These results require a stable
+closed loop.
+
+29
+00:02:16.417 --> 00:02:22.287
+For this example, multiplying L by s before
+taking zero gives a velocity constant of
+
+30
+00:02:22.287 --> 00:02:27.857
+two. The characteristic polynomial is s
+squared plus two s plus four, which is
+
+31
+00:02:27.857 --> 00:02:32.767
+stable. The unit ramp error then settles to
+one half. With a ramp of another slope,
+
+32
+00:02:32.767 --> 00:02:34.517
+multiply by that slope.
+
+33
+00:02:35.583 --> 00:02:40.734
+Take positive speed uphill. The drive force
+points uphill. Drag and the constant
+
+34
+00:02:40.734 --> 00:02:46.077
+effective grade force point downhill. We
+use a lecture-model example with a desired
+
+35
+00:02:46.077 --> 00:02:50.853
+speed of twenty meters per second. A
+proportional controller acts on speed
+
+36
+00:02:50.853 --> 00:02:54.703
+error, so reducing the error also reduces
+its force command.
+
+37
+00:02:55.167 --> 00:03:00.467
+At steady speed the acceleration is zero.
+Set the drive force equal to drag plus
+
+38
+00:03:00.467 --> 00:03:05.367
+grade load. Insert the proportional law and
+collect the two speed terms, yielding
+
+39
+00:03:05.367 --> 00:03:11.200
+proportional gain times reference minus
+disturbance, divided by proportional gain
+
+40
+00:03:11.200 --> 00:03:14.977
+plus drag coefficient. Units reduce to
+meters per second.
+
+41
+00:03:15.458 --> 00:03:20.491
+Insert the values. Nine thousand minus five
+hundred newtons is eighty-five hundred
+
+42
+00:03:20.491 --> 00:03:25.463
+newtons. Dividing by five hundred newton
+seconds per meter gives seventeen meters
+
+43
+00:03:25.463 --> 00:03:30.435
+per second. The three meters per second of
+offset keeps generating the force that
+
+44
+00:03:30.435 --> 00:03:32.153
+balances the drag and grade.
+
+45
+00:03:32.625 --> 00:03:37.875
+With integral action, the accumulated error
+supplies a force even when the present
+
+46
+00:03:37.875 --> 00:03:42.442
+speed error is zero. At the requested
+speed, the drive needs one thousand newtons
+
+47
+00:03:42.442 --> 00:03:47.025
+of drag compensation and five hundred for
+grade, totaling fifteen hundred newtons. A
+
+48
+00:03:47.025 --> 00:03:51.295
+stable PI loop reaches that force and
+settles at the reference.
+
+49
+00:03:52.375 --> 00:03:57.545
+Sinusoidal tracking error is itself a
+frequency response. Use a free mass as the
+
+50
+00:03:57.545 --> 00:04:03.103
+position plant, and feed back proportional
+and derivative error. For unity measurement
+
+51
+00:04:03.103 --> 00:04:08.435
+the error transfer is one over one plus C
+P. Multiply through by M s squared to see
+
+52
+00:04:08.435 --> 00:04:12.410
+its second-order denominator and the two
+zeros at the origin.
+
+53
+00:04:12.875 --> 00:04:18.095
+Substitute j omega, normalize by the
+natural frequency, and take lengths. The
+
+54
+00:04:18.095 --> 00:04:22.882
+numerator is proportional to frequency
+ratio squared. The denominator has the
+
+55
+00:04:22.882 --> 00:04:28.535
+familiar second-order shape. The two curves
+compare a lightly damped and a more heavily
+
+56
+00:04:28.535 --> 00:04:29.965
+damped error response.
+
+57
+00:04:30.458 --> 00:04:35.475
+At frequency ratio one, the real part of
+the denominator is zero. Its imaginary
+
+58
+00:04:35.475 --> 00:04:40.508
+magnitude equals twice damping ratio. With
+damping ratio one quarter, the error
+
+59
+00:04:40.508 --> 00:04:45.507
+amplitude is twice the amplitude of the
+command at that frequency. Stable poles
+
+60
+00:04:45.507 --> 00:04:49.698
+guarantee bounded response, while still
+allowing this large error.
+
+61
+00:04:50.167 --> 00:04:55.510
+At low frequency, the two origin zeros push
+error down. At very high frequency, the
+
+62
+00:04:55.510 --> 00:05:00.577
+frequency squared terms in numerator and
+denominator cancel in the limit. The error
+
+63
+00:05:00.577 --> 00:05:06.327
+gain approaches one because the mass cannot
+follow rapid commands. Moving the damping
+
+64
+00:05:06.327 --> 00:05:09.997
+ratio changes the peak and the frequency
+band in between.

@@ -1,0 +1,243 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.552
+The unilateral transform summarizes a time
+signal in an expression in s. The
+
+2
+00:00:05.552 --> 00:00:11.234
+exponential weighting and integration go
+over time from zero minus onward. The unit
+
+3
+00:00:11.234 --> 00:00:16.012
+step turns a signal on at zero. A ramp
+gives one over s squared, and a unit
+
+4
+00:00:16.012 --> 00:00:19.149
+impulse has unit area and transform one.
+
+5
+00:00:19.625 --> 00:00:25.905
+If the shape begins at b seconds, write its
+argument as t minus b, the elapsed time
+
+6
+00:00:25.905 --> 00:00:30.945
+since the switch. The transform acquires a
+factor e to the negative b s. For a pulse,
+
+7
+00:00:30.945 --> 00:00:36.786
+subtract the delayed step at c from the
+delayed step at b, so the pulse lasts from
+
+8
+00:00:36.786 --> 00:00:37.266
+b to c.
+
+9
+00:00:37.750 --> 00:00:43.780
+In the homework-style example, the cosine
+starts at b and its argument already uses
+
+10
+00:00:43.780 --> 00:00:48.953
+time since switching. The exponential still
+uses the original clock. Substitute t equal
+
+11
+00:00:48.953 --> 00:00:54.630
+to tau plus b. That splits the exponential
+into the scale factor e to the negative a b
+
+12
+00:00:54.630 --> 00:00:56.927
+and a new shape exponential in tau.
+
+13
+00:00:57.417 --> 00:01:02.907
+The transform of the damped cosine in
+elapsed time shifts s to s plus a. Multiply
+
+14
+00:01:02.907 --> 00:01:08.359
+it by the scale factor from the exponential
+and by the delay factor. The two factors
+
+15
+00:01:08.359 --> 00:01:13.996
+combine into e to the negative b times the
+quantity s plus a. That preserves both the
+
+16
+00:01:13.996 --> 00:01:16.317
+delay and the amplitude at turn-on.
+
+17
+00:01:17.375 --> 00:01:22.714
+Start a first-order system from rest and
+drive it with a ramp. The differential
+
+18
+00:01:22.714 --> 00:01:28.035
+equation is y dot plus y equals t times the
+unit step. To transform a derivative,
+
+19
+00:01:28.035 --> 00:01:32.615
+multiply the transformed y by s and
+subtract the pre-start value. Here the
+
+20
+00:01:32.615 --> 00:01:34.675
+initial value is zero.
+
+21
+00:01:35.167 --> 00:01:41.527
+The ramp transforms to one over s squared.
+The two left-hand terms combine as s plus
+
+22
+00:01:41.527 --> 00:01:47.583
+one times Y. Divide by s plus one. Now the
+result is a rational function with a double
+
+23
+00:01:47.583 --> 00:01:51.016
+pole at zero and a simple pole at negative
+one.
+
+24
+00:01:51.500 --> 00:01:57.240
+A double pole calls for one term for each
+power, one over s and one over s squared.
+
+25
+00:01:57.240 --> 00:02:02.949
+Add the simple-pole term. Clear the common
+denominator; setting s to zero gives B
+
+26
+00:02:02.949 --> 00:02:07.600
+equal to one. Setting s to negative one
+gives C equal to one. The squared
+
+27
+00:02:07.600 --> 00:02:10.699
+coefficient then makes A negative one.
+
+28
+00:02:11.167 --> 00:02:16.201
+Now invert the three pieces: a negative
+unit step, a ramp, and a decaying
+
+29
+00:02:16.201 --> 00:02:21.887
+exponential. Their sum is t minus one plus
+e to the negative t after startup. The
+
+30
+00:02:21.887 --> 00:02:27.137
+initial value is zero. Differentiate and
+add the result back to y, and the
+
+31
+00:02:27.137 --> 00:02:30.131
+exponential cancels, leaving the required
+ramp.
+
+32
+00:02:31.208 --> 00:02:37.168
+This adapted second-order example starts
+from rest and has a constant forcing of
+
+33
+00:02:37.168 --> 00:02:42.348
+five after zero. The transform of its right
+side is five over s. On the left, the
+
+34
+00:02:42.348 --> 00:02:47.700
+derivative rules give a polynomial in s
+multiplying X. The two initial values
+
+35
+00:02:47.700 --> 00:02:51.580
+vanish because position and velocity both
+start at zero.
+
+36
+00:02:52.042 --> 00:02:57.534
+The constant contribution comes from the
+pole at zero. Subtract one over s from X
+
+37
+00:02:57.534 --> 00:03:02.891
+and simplify. The other denominator
+completes to the square of s plus one, plus
+
+38
+00:03:02.891 --> 00:03:08.112
+four. Rewrite its numerator as s plus one,
+plus one, so you can recognize two
+
+39
+00:03:08.112 --> 00:03:09.875
+different transform pairs.
+
+40
+00:03:10.333 --> 00:03:15.134
+The s plus one part corresponds to the
+shifted cosine. A shifted sine at two
+
+41
+00:03:15.134 --> 00:03:20.250
+radians per second needs a numerator of
+two, so the term with numerator one has a
+
+42
+00:03:20.250 --> 00:03:25.619
+coefficient of one half. The shift by one
+in the denominator supplies a decaying e to
+
+43
+00:03:25.619 --> 00:03:26.567
+the negative t.
+
+44
+00:03:27.042 --> 00:03:31.829
+The response from rest first rises toward
+one, overshoots, then oscillates with
+
+45
+00:03:31.829 --> 00:03:36.682
+shrinking amplitude. The frequency of the
+free oscillation comes from the imaginary
+
+46
+00:03:36.682 --> 00:03:41.552
+pair, plus and minus two. The negative real
+part sets the shrinking envelope. The
+
+47
+00:03:41.552 --> 00:03:44.555
+horizontal reference marks the eventual
+value.
+
+48
+00:03:45.042 --> 00:03:51.872
+Use s X to read the endpoints. The initial
+value is its limit at large positive s,
+
+49
+00:03:51.872 --> 00:03:58.023
+provided there is no impulse in x. For the
+final value, use the limit at zero once the
+
+50
+00:03:58.023 --> 00:04:03.664
+poles of s X are in the left half-plane.
+The two limits are zero and one.

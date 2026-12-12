@@ -1,0 +1,246 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:04.462
+Start with a mass attached to a fixed
+support by a spring and a damper. Take
+
+2
+00:00:04.462 --> 00:00:10.722
+displacement x to the right and measure it
+from equilibrium. A positive applied force
+
+3
+00:00:10.722 --> 00:00:15.432
+pushes right, while positive x or velocity
+produces a restoring or resisting force.
+
+4
+00:00:15.432 --> 00:00:18.262
+These signs give the stated force balance.
+
+5
+00:00:18.750 --> 00:00:24.580
+Set the initial position and velocity to
+zero for an input-to-output transfer
+
+6
+00:00:24.580 --> 00:00:30.920
+function. The acceleration becomes s
+squared X and velocity becomes s X. The
+
+7
+00:00:30.920 --> 00:00:36.890
+polynomial multiplying X is mass times s
+squared plus damping times s plus
+
+8
+00:00:36.890 --> 00:00:41.375
+stiffness. Divide to obtain displacement
+per applied force.
+
+9
+00:00:41.833 --> 00:00:46.977
+Now move the support with input u and
+remove the applied force. Spring extension
+
+10
+00:00:46.977 --> 00:00:52.443
+is x minus u, and each endpoint contributes
+to damper velocity. The polynomial on the
+
+11
+00:00:52.443 --> 00:00:56.923
+displacement is unchanged, and the
+numerator becomes c s plus k. A constant
+
+12
+00:00:56.923 --> 00:01:02.024
+support shift gives equal final
+displacement, while a constant force gives
+
+13
+00:01:02.024 --> 00:01:05.303
+a displacement equal to force divided by
+stiffness.
+
+14
+00:01:05.792 --> 00:01:11.025
+A mass released with initial displacement
+or velocity has stored energy. Restore the
+
+15
+00:01:11.025 --> 00:01:16.382
+initial-value terms of the derivative rules
+and move them to the right. They provide a
+
+16
+00:01:16.382 --> 00:01:21.615
+separate contribution to X, even at zero
+external force. The transfer function ratio
+
+17
+00:01:21.615 --> 00:01:25.042
+still describes the response caused by the
+input alone.
+
+18
+00:01:26.083 --> 00:01:31.974
+A unit impulse is the input that exposes
+the impulse response, g. Here the plant has
+
+19
+00:01:31.974 --> 00:01:37.053
+one stable pole at negative one, so g is a
+decaying exponential after zero.
+
+20
+00:01:37.053 --> 00:01:43.196
+Convolution adds shifted impulse responses
+weighted by the input at earlier times. At
+
+21
+00:01:43.196 --> 00:01:47.333
+time t, an input at tau has had t minus tau
+seconds to act.
+
+22
+00:01:47.792 --> 00:01:53.998
+For a step, the input transform is one over
+s. Multiply by the transfer function and
+
+23
+00:01:53.998 --> 00:02:00.352
+split the result into one over s minus one
+over s plus one. Its inverse is one minus a
+
+24
+00:02:00.352 --> 00:02:06.041
+decaying exponential. The final value
+equals one, consistent with the plant's
+
+25
+00:02:06.041 --> 00:02:07.002
+unit DC gain.
+
+26
+00:02:07.500 --> 00:02:13.130
+A two-second pulse is a step upward at time
+zero and a step downward at two seconds.
+
+27
+00:02:13.130 --> 00:02:17.770
+Model the downward edge as a delayed
+negative copy of the step. The plant is
+
+28
+00:02:17.770 --> 00:02:22.905
+linear and its coefficients are constant,
+so its response obeys the same sum and
+
+29
+00:02:22.905 --> 00:02:23.290
+delay.
+
+30
+00:02:23.750 --> 00:02:29.152
+Subtract the delayed step response. Up to
+two seconds, the output rises like the
+
+31
+00:02:29.152 --> 00:02:34.650
+earlier step. At the falling edge its value
+is one minus e to the negative two, and the
+
+32
+00:02:34.650 --> 00:02:40.362
+output starts decaying from there. The
+input jumps; the output stays continuous
+
+33
+00:02:40.362 --> 00:02:42.590
+because the plant stores a state.
+
+34
+00:02:43.667 --> 00:02:49.029
+The homework diagram has two return paths
+from Y. H two goes to the first summing
+
+35
+00:02:49.029 --> 00:02:54.167
+point with a minus sign, and H one goes to
+the summing point right before G four with
+
+36
+00:02:54.167 --> 00:02:59.477
+a plus sign. The middle summing point
+subtracts the upper G three branch. Each
+
+37
+00:02:59.477 --> 00:03:02.202
+summer's signs govern the equations.
+
+38
+00:03:02.667 --> 00:03:09.177
+Follow the forward path. The first error E
+is reference minus H two times Y. The
+
+39
+00:03:09.177 --> 00:03:15.557
+output of G one, Z, feeds both G two and G
+three. Both branches see the same Z, so
+
+40
+00:03:15.557 --> 00:03:21.222
+their difference produces W equal to G two
+minus G three, times Z.
+
+41
+00:03:21.708 --> 00:03:26.788
+The final summer adds W to the H one
+return. G four then multiplies that sum.
+
+42
+00:03:26.788 --> 00:03:32.608
+The return is positive. This sign matters
+because the expression for Y includes a
+
+43
+00:03:32.608 --> 00:03:37.798
+copy of Y on its right-hand side, which
+will move to the left when we solve.
+
+44
+00:03:38.292 --> 00:03:43.662
+Substitute W, then Z and E. The result has
+one reference term, a negative return
+
+45
+00:03:43.662 --> 00:03:49.453
+through H two, and a positive return
+through H one. Keeping that order makes the
+
+46
+00:03:49.453 --> 00:03:52.802
+signs easy to audit against the original
+arrows.
+
+47
+00:03:53.292 --> 00:03:58.728
+Collect all terms containing Y. The
+positive inner return produces minus G four
+
+48
+00:03:58.728 --> 00:04:03.882
+H one on the left. The outer negative
+return produces a plus term. Divide by the
+
+49
+00:04:03.882 --> 00:04:09.463
+full coefficient on Y to obtain the
+transfer function. Setting both feedback
+
+50
+00:04:09.463 --> 00:04:12.767
+blocks to zero leaves the three forward
+factors.

@@ -1,0 +1,494 @@
+WEBVTT
+
+1
+00:00:00.292 --> 00:00:05.682
+Take a four kilogram mass moving right at
+three meters per second. A ten newton force
+
+2
+00:00:05.682 --> 00:00:10.566
+starts acting to the right. A two newton
+seconds per meter damper opposes its
+
+3
+00:00:10.566 --> 00:00:15.893
+velocity. The motion we measure comes from
+two sources. The mass was already moving,
+
+4
+00:00:15.893 --> 00:00:18.367
+and a new force starts accelerating it.
+
+5
+00:00:18.833 --> 00:00:24.268
+Newton's law sets four times the velocity
+derivative equal to ten minus twice the
+
+6
+00:00:24.268 --> 00:00:29.904
+velocity. Transform from the stated initial
+velocity. The derivative gives s V minus
+
+7
+00:00:29.904 --> 00:00:34.473
+three, and the constant force gives ten
+over s. Collect V, then separate the
+
+8
+00:00:34.473 --> 00:00:39.968
+initial-state contribution and split the
+force term into simple fractions.
+
+9
+00:00:40.458 --> 00:00:46.078
+Invert each fraction. The initial speed
+contributes three times an exponential
+
+10
+00:00:46.078 --> 00:00:51.048
+decay. The applied force contributes five
+times one minus the same exponential. Add
+
+11
+00:00:51.048 --> 00:00:56.794
+them to get five minus two times that
+exponential, in meters per second. At time
+
+12
+00:00:56.794 --> 00:01:00.183
+zero, five minus two recovers the specified
+three.
+
+13
+00:01:00.667 --> 00:01:04.937
+The traces show why initial motion and
+forcing are worth separating. Initial
+
+14
+00:01:04.937 --> 00:01:10.350
+motion decays away while the response due
+to the applied force builds up. Their sum
+
+15
+00:01:10.350 --> 00:01:15.284
+is the actual speed. Its time constant is
+two seconds, which moves it sixty-three
+
+16
+00:01:15.284 --> 00:01:17.842
+percent of the way from three toward five.
+
+17
+00:01:18.917 --> 00:01:24.428
+For a linear time-invariant system at rest,
+the impulse response describes what one
+
+18
+00:01:24.428 --> 00:01:29.967
+concentrated input does. Convolution adds
+delayed copies weighted by the past input.
+
+19
+00:01:29.967 --> 00:01:35.377
+In this version, tau is an integration
+variable, and t is the observation time.
+
+20
+00:01:35.377 --> 00:01:40.897
+The homework uses a unit-slope ramp and an
+impulse response that falls to zero in one
+
+21
+00:01:40.897 --> 00:01:41.362
+second.
+
+22
+00:01:41.833 --> 00:01:47.608
+The picture freezes one observation time at
+point six seconds. The impulse response
+
+23
+00:01:47.608 --> 00:01:53.452
+exists between tau equal to zero and one.
+The shifted ramp only exists where t minus
+
+24
+00:01:53.452 --> 00:01:59.003
+tau is nonnegative. The shaded overlap is
+where both factors are present. Its upper
+
+25
+00:01:59.003 --> 00:02:03.818
+edge is whichever comes first, the
+observation time or one second.
+
+26
+00:02:04.292 --> 00:02:10.222
+Multiply the two factors over their
+overlap. The constant with respect to tau
+
+27
+00:02:10.222 --> 00:02:16.572
+is t. The linear term is minus one plus t,
+times tau, and the quadratic term is tau
+
+28
+00:02:16.572 --> 00:02:23.899
+squared. Integrate term by term. The lower
+bound gives zero, so all that remains is to
+
+29
+00:02:23.899 --> 00:02:25.732
+choose the upper bound.
+
+30
+00:02:26.208 --> 00:02:32.848
+For times between zero and one, substitute
+tau equal to t. Simplify to t squared over
+
+31
+00:02:32.848 --> 00:02:38.998
+two minus t cubed over six. For times at or
+above one, substitute tau equal to one,
+
+32
+00:02:38.998 --> 00:02:44.488
+leaving t over two minus one sixth. Both
+expressions give one third at the switch, a
+
+33
+00:02:44.488 --> 00:02:46.488
+useful continuity check.
+
+34
+00:02:47.542 --> 00:02:53.674
+In a second-order mechanical model, inertia
+multiplies acceleration, damping multiplies
+
+35
+00:02:53.674 --> 00:02:59.102
+velocity, and stiffness multiplies
+position. Divide the equation by mass. The
+
+36
+00:02:59.102 --> 00:03:04.671
+undamped natural frequency is the square
+root of stiffness divided by mass. The
+
+37
+00:03:04.671 --> 00:03:10.522
+decay parameter is damping divided by twice
+mass. Their ratio is the damping ratio.
+
+38
+00:03:11.000 --> 00:03:16.143
+For free motion, apply no force. Try an
+exponential with rate p. Each derivative
+
+39
+00:03:16.143 --> 00:03:21.351
+contributes one factor p, leading to the
+quadratic shown. Complex roots produce a
+
+40
+00:03:21.351 --> 00:03:26.301
+decaying oscillation when their real part
+is negative. Equal roots require an
+
+41
+00:03:26.301 --> 00:03:30.673
+exponential and time times that
+exponential. Two distinct real roots
+
+42
+00:03:30.673 --> 00:03:33.180
+produce two separate exponential rates.
+
+43
+00:03:33.667 --> 00:03:38.097
+For the oscillatory case, the initial
+position fixes the cosine amplitude,
+
+44
+00:03:38.097 --> 00:03:44.198
+because cosine is one and sine is zero at
+time zero. The initial velocity contains a
+
+45
+00:03:44.198 --> 00:03:49.464
+contribution from the changing envelope,
+minus alpha A, and from the sine term,
+
+46
+00:03:49.464 --> 00:03:54.197
+omega d times B. Set their sum equal to the
+specified initial velocity.
+
+47
+00:03:54.667 --> 00:04:00.063
+The pole pair has decay rate three per
+second and oscillation frequency four
+
+48
+00:04:00.063 --> 00:04:05.537
+radians per second. The natural frequency
+follows from a three-four-five triangle in
+
+49
+00:04:05.537 --> 00:04:11.779
+the pole plane. With initial position one
+meter and zero speed, A is one and B is
+
+50
+00:04:11.779 --> 00:04:16.537
+three fourths. Those coefficients make the
+initial derivative zero.
+
+51
+00:04:17.583 --> 00:04:22.510
+For a standard second-order transfer
+function, identify the natural frequency
+
+52
+00:04:22.510 --> 00:04:27.483
+and decay rate from the denominator. The
+input supplies a different factor for each
+
+53
+00:04:27.483 --> 00:04:33.196
+case. The transform of a unit impulse is
+one, of a unit step is one over s, and of a
+
+54
+00:04:33.196 --> 00:04:35.243
+unit ramp is one over s squared.
+
+55
+00:04:35.708 --> 00:04:40.958
+Complete the square in the denominator. Its
+oscillatory impulse response is a sine at
+
+56
+00:04:40.958 --> 00:04:45.529
+the damped natural frequency under the
+exponential envelope. A step is the
+
+57
+00:04:45.529 --> 00:04:50.532
+integral of an impulse, so integrate that
+response. The step approaches the final
+
+58
+00:04:50.532 --> 00:04:55.288
+gain K, with a decaying combination of
+cosine and sine setting the transient.
+
+59
+00:04:55.750 --> 00:05:00.770
+Watch the standard underdamped curve rise,
+cross its final value, overshoot, and then
+
+60
+00:05:00.770 --> 00:05:07.070
+decay into the two percent band. Rise time
+here means the first crossing of the final
+
+61
+00:05:07.070 --> 00:05:11.814
+value. The first peak occurs when the
+damped angle reaches pi. Settling uses the
+
+62
+00:05:11.814 --> 00:05:16.440
+last band crossing, so four over the decay
+rate is an envelope estimate.
+
+63
+00:05:16.917 --> 00:05:22.391
+Here damping ratio point four gives about
+twenty-five percent overshoot. At critical
+
+64
+00:05:22.391 --> 00:05:27.327
+damping the repeated-root response uses one
+plus natural frequency times time, all
+
+65
+00:05:27.327 --> 00:05:33.017
+multiplied by the exponential. For a
+sustained unit ramp in a unit-gain stable
+
+66
+00:05:33.017 --> 00:05:37.966
+model, a persistent offset remains. The
+ramp error approaches twice the damping
+
+67
+00:05:37.966 --> 00:05:40.247
+ratio divided by natural frequency.
+
+68
+00:05:41.292 --> 00:05:46.262
+This system has a repeated pole at minus
+two per second and begins at rest. Its
+
+69
+00:05:46.262 --> 00:05:51.332
+input pulse turns on at one second and
+turns off at three seconds. Think of those
+
+70
+00:05:51.332 --> 00:05:56.943
+as two events. The first adds a step of
+height one, and the second adds a step of
+
+71
+00:05:56.943 --> 00:05:58.047
+height minus one.
+
+72
+00:05:58.542 --> 00:06:03.579
+Use the critical step formula with natural
+frequency two. A delayed step gives the
+
+73
+00:06:03.579 --> 00:06:08.952
+same response shifted right by its event
+time. Add the response to the first event
+
+74
+00:06:08.952 --> 00:06:14.312
+and subtract the response to the second.
+All parts of the expression, including its
+
+75
+00:06:14.312 --> 00:06:15.927
+time gate, must be delayed together.
+
+76
+00:06:16.417 --> 00:06:21.834
+As the pulse begins, the output initially
+rises gradually. At the falling edge, the
+
+77
+00:06:21.834 --> 00:06:27.247
+output has stored motion and does not jump.
+The negatively signed step response moves
+
+78
+00:06:27.247 --> 00:06:32.733
+it back toward zero. Adding two delayed
+responses preserves their correct starting
+
+79
+00:06:32.733 --> 00:06:35.997
+times and makes the eventual cancellation
+visible.
+
+80
+00:06:36.458 --> 00:06:41.508
+When the excitation comes through a moving
+base, check what each element actually
+
+81
+00:06:41.508 --> 00:06:46.303
+connects to. A damper attached to the base
+senses relative velocity, so its forcing
+
+82
+00:06:46.303 --> 00:06:51.768
+includes c times the base velocity. A
+damper attached to ground has no such input
+
+83
+00:06:51.768 --> 00:06:55.127
+term. For an ideal base step, the
+derivative in the first topology
+
+84
+00:06:55.127 --> 00:06:57.228
+contributes an impulse-shaped term.
+
+85
+00:06:58.292 --> 00:07:02.962
+Use positive peaks of the same phase to
+measure an oscillation period and decay.
+
+86
+00:07:02.962 --> 00:07:07.729
+For the free-vibration homework, thirty
+cycles take sixty seconds, giving a
+
+87
+00:07:07.729 --> 00:07:13.372
+two-second period. Peak one to peak thirty
+spans twenty-nine periods, or fifty-eight
+
+88
+00:07:13.372 --> 00:07:17.592
+seconds. Over that specific interval, the
+amplitude drops by a factor of five.
+
+89
+00:07:18.083 --> 00:07:23.644
+The exponential envelope gives decay rate
+as the natural logarithm of five divided by
+
+90
+00:07:23.644 --> 00:07:29.073
+fifty-eight seconds. Multiply by twice the
+mass to get damping. The period gives pi
+
+91
+00:07:29.073 --> 00:07:34.437
+radians per second for damped frequency.
+Square that frequency, add the decay rate
+
+92
+00:07:34.437 --> 00:07:37.838
+squared, and multiply by mass to retrieve
+stiffness.
+
+93
+00:07:38.333 --> 00:07:43.243
+The added-mass homework supplies final step
+displacement, first peak displacement, and
+
+94
+00:07:43.243 --> 00:07:48.562
+first peak time. Subtract the final
+displacement from the peak and divide by
+
+95
+00:07:48.562 --> 00:07:53.802
+the final displacement to get fractional
+overshoot. Invert the standard exponential
+
+96
+00:07:53.802 --> 00:07:58.727
+overshoot relation for damping ratio.
+Divide pi by the peak time to get damped
+
+97
+00:07:58.727 --> 00:07:59.358
+frequency.
+
+98
+00:07:59.833 --> 00:08:05.054
+The new mass changes inertia and adds a
+constant weight. At final equilibrium,
+
+99
+00:08:05.054 --> 00:08:09.503
+spring stiffness times measured
+displacement equals that added weight.
+
+100
+00:08:09.503 --> 00:08:15.494
+Meanwhile stiffness equals total mass times
+natural frequency squared. Combine the two
+
+101
+00:08:15.494 --> 00:08:20.848
+equations to solve the added mass. Use it
+to recover stiffness and then damping.
