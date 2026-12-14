@@ -1,0 +1,27 @@
+#video-edition{margin-top:.4rem}
+#video-edition a{margin-left:.6em;display:inline-block}
+#episode-picker{font:inherit;max-width:100%;min-width:0;color:var(--wine);background:#fff;border:1px solid var(--border);border-radius:5px;padding:.35rem;min-height:40px}
+#edition-jump{display:flex;gap:10px;align-items:center;margin-top:12px}
+#format-bar{background:white;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;padding:10px 2.7%;scroll-margin-top:8px}
+#formats{display:inline-flex;border:1px solid var(--wine);border-radius:6px;overflow:hidden}
+#formats button{border:0;padding:.52em .9em;font-size:.95rem;font-weight:620;color:var(--wine);background:white;cursor:pointer;min-height:38px}
+#formats button[aria-pressed=true]{background:var(--wine);color:white}
+#formats button:focus-visible{outline:2px dashed currentColor;outline-offset:-5px}
+#formats button[aria-pressed=false]:hover{background:var(--warm)}
+#format-bar small{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.88rem}
+#step-note .katex,.practice .katex{font-size:1.04em}
+#step-note .katex{white-space:normal;max-width:100%}
+#step-host #ocw-reader{scroll-margin-top:75px}
+#list h3{color:var(--wine)}
+#step-host .katex-display{overflow-x:auto;overflow-y:hidden;padding-block:4px}
+@media(max-width:550px){
+ .wrap{padding-inline:10px}
+ #video-edition a{margin-left:0;display:block;width:fit-content}
+ #edition-jump{font-size:.9rem}
+ #episode-picker{flex:1;width:0}
+ #formats button{min-height:44px;padding:.48em .72em}
+ #format-bar small{font-size:.83rem}
+ #step-host #ocw-reader{scroll-margin-top:98px}
+ #ocw-reader #step-range:focus-visible{outline-offset:-1px}
+ #ocw-reader #step-count{display:block;margin-bottom:4px}
+}
