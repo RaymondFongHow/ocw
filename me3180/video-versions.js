@@ -1,11 +1,11 @@
 window.ocwVideoVersions = {
   "01 Loads, units and material response.mp4": {
-    "version": 3,
-    "sha256": "b243b12b7aefdb29be5a8602f93c5830ef2f6ec9a707c37c91f1bc6d20ba254c"
+    "version": 4,
+    "sha256": "ff59a3b67df2bda8789b05fe4b9177233aadb87337eaeb2a214b19ee4214e39c"
   },
   "02 Free-body diagrams and support reactions.mp4": {
-    "version": 3,
-    "sha256": "633b8707b8d2bf6b9a66ee4832c6360cde1cf81b94031be2a1eb97439245297e"
+    "version": 4,
+    "sha256": "941af3a4e07083e7330105e1a5362dba8a9b6247341e8388d4e748413d3459a0"
   },
   "03 Section properties, axial stress and torsion.mp4": {
     "version": 4,
@@ -56,12 +56,12 @@ window.ocwVideoVersions = {
     "sha256": "43017c4d00030bd0992d5703ae4fc9dcb3cc4d6f08310c6fdb4224acd9bb63b2"
   },
   "15 Gear geometry, ratios and contact.mp4": {
-    "version": 1,
-    "sha256": "a5840d71a6c69c9148c78b216dfd1c1678507c92777a83c48f5079ad2f204407"
+    "version": 2,
+    "sha256": "33493c052d99a2102d45a6528e69020ef6bb61fd02b70be8fe715339d39fe9ed"
   },
   "16 Gear forces, bending and contact strength.mp4": {
-    "version": 1,
-    "sha256": "5ca8f16dea0f6a14be77a73f0df3b500c30c26b83a6816426b86e67ed6c3233c"
+    "version": 2,
+    "sha256": "47e7f13972e94dacaddd8049d564f8a4171f085255fcdfda1e36be8ae7171efd"
   },
   "17 Thread geometry and power screws.mp4": {
     "version": 1,
