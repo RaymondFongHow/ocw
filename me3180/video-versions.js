@@ -163,6 +163,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "c41f3ae0d21fd0e18c015e3b568a591b26886b6f51bbd0f9b42d00ceabd99139"
   },
+  "Studio/19 Hertzian contact stress.mp4": {
+    "version": 1,
+    "sha256": "4036a09fb92bccccdbee1e21489820718f6b3d8a076fda2b82e3cb9287c3c3c4"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"

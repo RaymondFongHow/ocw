@@ -1,0 +1,1254 @@
+WEBVTT
+
+00:00:00.430 --> 00:00:02.520
+Here’s the same shaft and bearing.
+
+00:00:02.520 --> 00:00:05.850
+Follow the red arrow down
+to the roller outlined in blue.
+
+00:00:05.850 --> 00:00:07.770
+To understand the surface pressure,
+
+00:00:07.770 --> 00:00:09.860
+we need to look right
+where the two parts meet.
+
+00:00:10.628 --> 00:00:12.678
+Follow the shaft to the inner ring.
+
+00:00:12.678 --> 00:00:16.128
+A roller transfers some
+of that load to the outer ring.
+
+00:00:16.128 --> 00:00:20.158
+Several rollers may share the load.
+Let’s follow just this one.
+
+00:00:21.030 --> 00:00:22.830
+The rings squeeze the roller.
+
+00:00:22.830 --> 00:00:26.080
+Call the normal force
+at the lower contact F.
+
+00:00:26.080 --> 00:00:29.070
+Normal means perpendicular to the surface.
+
+00:00:29.070 --> 00:00:32.738
+The force at one contact
+is the input for our calculation.
+
+00:00:33.715 --> 00:00:35.915
+At the lower contact,
+the surfaces look as if
+
+00:00:35.915 --> 00:00:38.025
+they meet at one point in this end view.
+
+00:00:38.025 --> 00:00:40.685
+If the force is finite
+and the area is zero,
+
+00:00:40.685 --> 00:00:42.665
+how can the pressure possibly be finite?
+
+00:00:45.568 --> 00:00:49.258
+Put the roller on a flat test track
+so we can see the contact clearly.
+
+00:00:49.258 --> 00:00:52.938
+Before we press down, the two
+ideal shapes are just touching.
+
+00:00:53.632 --> 00:00:57.982
+Press down gently. The roller and
+the track deform a tiny amount.
+
+00:00:57.982 --> 00:01:00.702
+Their surfaces flatten
+against one another.
+
+00:01:00.702 --> 00:01:03.822
+The red segment shows
+where they now touch.
+
+00:01:03.822 --> 00:01:06.202
+I’ve exaggerated the change
+so we can see it.
+
+00:01:06.975 --> 00:01:10.695
+Imagine lifting the roller and looking
+down at the print it would leave.
+
+00:01:10.695 --> 00:01:13.525
+The contact patch is just that footprint.
+
+00:01:13.525 --> 00:01:16.025
+It’s the small area where the surfaces
+
+00:01:16.025 --> 00:01:17.805
+touch and transmit pressure while loaded.
+
+00:01:18.597 --> 00:01:21.517
+Hertz modeled a small patch between smooth
+
+00:01:21.517 --> 00:01:23.537
+surfaces pressing
+together without friction.
+
+00:01:23.537 --> 00:01:25.707
+Each material behaves elastically,
+
+00:01:25.707 --> 00:01:27.247
+with uniform properties
+in every direction.
+
+00:01:27.247 --> 00:01:30.597
+For the roller, we’ll
+stay away from the ends,
+
+00:01:30.597 --> 00:01:31.937
+where the pressure can change.
+
+00:01:32.892 --> 00:01:36.202
+The dashed outline shows the roller
+projected onto the track.
+
+00:01:36.202 --> 00:01:40.502
+We used a projected area to estimate
+average bearing stress in a pin joint.
+
+00:01:40.502 --> 00:01:44.862
+Here we want the local pressure,
+so we need the much narrower red strip.
+
+00:01:45.528 --> 00:01:47.588
+Look along the length
+of a straight roller.
+
+00:01:47.588 --> 00:01:51.828
+Before loading, a whole line on
+the cylinder touches the flat track.
+
+00:01:51.828 --> 00:01:54.038
+This is why we call it line contact.
+
+00:01:54.695 --> 00:01:57.455
+Under load, that line spreads
+sideways into a strip.
+
+00:01:57.455 --> 00:02:01.315
+We’re looking down on it now.
+Ignore the small regions
+
+00:02:01.315 --> 00:02:04.355
+near the ends where the pressure
+can vary along the roller.
+
+00:02:05.238 --> 00:02:09.138
+Use L for the loaded length.
+Across the short direction,
+
+00:02:09.138 --> 00:02:13.578
+measure from the centerline
+to one edge. That half width is b.
+
+00:02:13.578 --> 00:02:16.608
+If someone asks for the width
+of the patch, give twice b.
+
+00:02:17.330 --> 00:02:21.230
+Replace the roller by a ball.
+The ball curves in every direction.
+
+00:02:21.230 --> 00:02:23.380
+It first touches the track at one point.
+
+00:02:23.380 --> 00:02:26.880
+What shape will its footprint
+have once we press down?
+
+00:02:29.587 --> 00:02:34.147
+A disk. We call the distance from
+the center of this disk to its edge a.
+
+00:02:34.147 --> 00:02:38.787
+The ball has no roller length
+to put into a strip formula.
+
+00:02:39.788 --> 00:02:42.118
+The full diameter of the disk is twice a.
+
+00:02:42.118 --> 00:02:46.308
+Keep that separate from
+the diameter of the ball itself.
+
+00:02:46.308 --> 00:02:47.808
+One describes a tiny footprint.
+
+00:02:47.808 --> 00:02:50.208
+The other describes the whole part.
+
+00:02:51.305 --> 00:02:53.895
+Rotate the strip on the page
+so we can travel across
+
+00:02:53.895 --> 00:02:58.265
+its narrow dimension from left
+to right. Call this direction y.
+
+00:02:58.265 --> 00:03:00.305
+Use positive numbers for
+compressive pressure.
+
+00:03:00.305 --> 00:03:04.445
+Would you expect every spot in
+the strip to carry the same pressure?
+
+00:03:05.343 --> 00:03:09.643
+Start at the edges. This is where
+the curved surfaces leave one another.
+
+00:03:09.643 --> 00:03:12.053
+The pressure has fallen to zero there.
+
+00:03:12.053 --> 00:03:15.373
+The two red dots on the graph
+line up with those edges.
+
+00:03:16.128 --> 00:03:18.898
+At the center,
+the original gap was smallest.
+
+00:03:18.898 --> 00:03:21.598
+The materials have to deform most there.
+
+00:03:21.598 --> 00:03:24.338
+The largest pressure
+occurs on the centerline.
+
+00:03:24.338 --> 00:03:26.098
+We’ll call it the peak pressure.
+
+00:03:26.898 --> 00:03:29.858
+Hertz gives this rounded profile,
+the top half of an ellipse.
+
+00:03:29.858 --> 00:03:32.708
+The height here represents pressure.
+
+00:03:32.708 --> 00:03:36.548
+To read the pressure at a point,
+take the peak times the square
+
+00:03:36.548 --> 00:03:39.098
+root of one minus the squared
+fraction of the way out.
+
+00:03:39.838 --> 00:03:42.868
+Check a spot halfway from
+the center to the right edge.
+
+00:03:42.868 --> 00:03:46.308
+The distance divided by
+the half width is one half.
+
+00:03:46.308 --> 00:03:49.308
+Square that fraction before
+subtracting it from one.
+
+00:03:49.308 --> 00:03:51.078
+Would you expect half the peak?
+
+00:03:54.053 --> 00:03:58.203
+We get the square root of three quarters,
+about zero point eight six six.
+
+00:03:58.203 --> 00:04:01.983
+So halfway out, we still have nearly
+eighty seven percent of the peak.
+
+00:04:01.983 --> 00:04:04.903
+The pressure drops most
+rapidly right at the edge.
+
+00:04:05.600 --> 00:04:07.080
+We know the total force.
+
+00:04:07.080 --> 00:04:10.850
+How high must this pressure
+curve reach to carry that force?
+
+00:04:10.850 --> 00:04:15.080
+Imagine adding the pressure on thousands
+of tiny pieces of the footprint.
+
+00:04:15.080 --> 00:04:18.800
+Pressure times area on each
+piece gives a tiny force.
+
+00:04:19.545 --> 00:04:23.225
+If we spread the force evenly,
+the pressure would be the average.
+
+00:04:23.225 --> 00:04:26.695
+Divide the force by the area of the strip,
+
+00:04:26.695 --> 00:04:29.275
+twice the half width
+times the roller length.
+
+00:04:29.275 --> 00:04:32.165
+The dashed rectangle and the rounded
+curve enclose equal areas.
+
+00:04:33.150 --> 00:04:35.790
+The area under the half
+ellipse is one half
+
+00:04:35.790 --> 00:04:38.270
+times pi times the half
+width times the peak.
+
+00:04:38.270 --> 00:04:42.380
+Multiply that area by the length
+of the roller to get the force.
+
+00:04:42.380 --> 00:04:44.020
+Solve for the peak.
+
+00:04:44.020 --> 00:04:48.290
+We get twice the force divided by pi
+times the half width times the length.
+
+00:04:49.107 --> 00:04:53.367
+Divide peak by average. The force,
+width and length cancel.
+
+00:04:53.367 --> 00:04:56.427
+Four over pi is about one point two seven.
+
+00:04:56.427 --> 00:04:59.807
+So the peak exceeds the average
+by about twenty seven percent.
+
+00:05:00.657 --> 00:05:02.917
+For the ball the same
+rounded profile extends
+
+00:05:02.917 --> 00:05:05.057
+out from the center in every direction.
+
+00:05:05.057 --> 00:05:08.657
+Imagine spinning the profile
+into a dome over the disk.
+
+00:05:08.657 --> 00:05:10.517
+This dome shows the pressure,
+
+00:05:10.517 --> 00:05:13.317
+highest at the center and
+zero along the whole rim.
+
+00:05:14.257 --> 00:05:16.987
+The red dot is halfway
+from the center to the rim.
+
+00:05:16.987 --> 00:05:19.357
+Measure the radial distance to that dot.
+
+00:05:19.357 --> 00:05:22.047
+Divide by the full radius of the patch.
+
+00:05:22.047 --> 00:05:24.937
+We get the same fraction
+as before, one half.
+
+00:05:24.937 --> 00:05:28.457
+So the pressure there is again about
+eighty seven percent of the peak.
+
+00:05:29.453 --> 00:05:32.273
+The average is the force
+divided by the disk area.
+
+00:05:32.273 --> 00:05:36.193
+Adding the forces under that
+dome gives the second expression.
+
+00:05:36.193 --> 00:05:40.043
+The peak is three times the force
+divided by twice the disk area.
+
+00:05:40.777 --> 00:05:44.477
+For the ball, the peak is one
+and a half times the average.
+
+00:05:44.477 --> 00:05:47.937
+But both peak formulas still need
+something we haven’t calculated.
+
+00:05:47.937 --> 00:05:49.677
+How wide is the contact?
+
+00:05:50.380 --> 00:05:54.080
+Let’s run a separate bench test with
+a steel roller on a steel plate.
+
+00:05:54.080 --> 00:05:57.100
+We apply fifty newtons
+at this one contact.
+
+00:05:57.100 --> 00:06:01.420
+The roller is twenty millimeters in
+diameter and ten millimeters long.
+
+00:06:01.420 --> 00:06:03.520
+Can we calculate the width of its print?
+
+00:06:04.365 --> 00:06:08.245
+Label the roller body one
+and the track body two.
+
+00:06:08.245 --> 00:06:11.225
+We need the elastic modulus
+and Poisson’s ratio for each.
+
+00:06:11.225 --> 00:06:13.835
+The first term on the screen tells us how
+
+00:06:13.835 --> 00:06:16.555
+readily the roller deforms under pressure.
+
+00:06:17.295 --> 00:06:19.635
+Add the corresponding term for the track.
+
+00:06:19.635 --> 00:06:22.655
+We’ll call the sum C for compliance.
+
+00:06:22.655 --> 00:06:25.895
+Even a perfectly flat track
+deforms under pressure.
+
+00:06:25.895 --> 00:06:28.685
+Its material term stays
+in the calculation.
+
+00:06:29.503 --> 00:06:32.023
+Use the same model steel for both pieces.
+
+00:06:32.023 --> 00:06:35.173
+Twice the quantity one minus
+zero point three squared,
+
+00:06:35.173 --> 00:06:37.873
+divided by two hundred
+thousand megapascals.
+
+00:06:37.873 --> 00:06:41.153
+The factor of two counts the two
+identical material terms.
+
+00:06:41.920 --> 00:06:46.420
+We get nine point one times ten
+to the negative six per megapascal.
+
+00:06:46.420 --> 00:06:49.970
+A higher compliance means that
+the parts flatten more easily.
+
+00:06:49.970 --> 00:06:53.210
+For a given load and shape,
+that makes a larger footprint.
+
+00:06:54.013 --> 00:06:56.173
+Now consider the shapes before loading.
+
+00:06:56.173 --> 00:06:58.763
+The roller radius is ten millimeters.
+
+00:06:58.763 --> 00:07:02.443
+The course formulas use diameters,
+so double the radius.
+
+00:07:02.443 --> 00:07:04.683
+We need twenty millimeters for body one.
+
+00:07:05.492 --> 00:07:09.602
+For a short name, use capital D for
+the sum of the reciprocal diameters.
+
+00:07:09.602 --> 00:07:12.532
+The sign of the second term
+tells us whether the track
+
+00:07:12.532 --> 00:07:14.902
+curves away from the roller
+or cups around it.
+
+00:07:15.712 --> 00:07:17.452
+Put another roller underneath.
+
+00:07:17.452 --> 00:07:21.892
+Both surfaces curve away from the contact,
+so both terms are positive.
+
+00:07:21.892 --> 00:07:24.392
+For a forty millimeter second diameter,
+
+00:07:24.392 --> 00:07:27.892
+add one over twenty and one over forty.
+
+00:07:27.892 --> 00:07:30.652
+That gives zero point zero
+seven five per millimeter.
+
+00:07:31.390 --> 00:07:33.670
+Make the lower roller larger and larger.
+
+00:07:33.670 --> 00:07:35.760
+Its surface approaches a plane.
+
+00:07:35.760 --> 00:07:38.270
+Its reciprocal diameter goes to zero,
+
+00:07:38.270 --> 00:07:41.130
+leaving zero point zero
+five per millimeter.
+
+00:07:41.130 --> 00:07:42.940
+That’s our flat test track.
+
+00:07:43.803 --> 00:07:47.203
+Now fit the first roller inside
+a larger cylindrical track.
+
+00:07:47.203 --> 00:07:48.863
+The track cups around it.
+
+00:07:48.863 --> 00:07:52.963
+Use a negative forty millimeter
+diameter for this internal surface.
+
+00:07:52.963 --> 00:07:57.313
+Subtracting one over forty leaves zero
+point zero two five per millimeter.
+
+00:07:57.977 --> 00:08:00.117
+The gap now opens more slowly.
+
+00:08:00.117 --> 00:08:02.997
+Less flattening is needed
+to bring the surfaces together,
+
+00:08:02.997 --> 00:08:05.307
+so the same load makes a wider print.
+
+00:08:05.307 --> 00:08:08.927
+If the curvatures match exactly,
+the sum becomes zero.
+
+00:08:08.927 --> 00:08:12.507
+Stop there. The small contact
+assumption breaks down.
+
+00:08:13.315 --> 00:08:15.535
+Return to the roller on the flat track.
+
+00:08:15.535 --> 00:08:19.305
+The two material terms and
+the two geometry terms are ready.
+
+00:08:19.305 --> 00:08:22.735
+Which length is still missing from
+the formula for the area of this strip?
+
+00:08:25.012 --> 00:08:28.762
+We need the half width. Read
+the square root in two pieces.
+
+00:08:28.762 --> 00:08:33.242
+The first is twice the normal force
+divided by pi times the roller length.
+
+00:08:33.242 --> 00:08:37.492
+Multiply that by compliance divided
+by the reciprocal diameter sum.
+
+00:08:37.492 --> 00:08:39.682
+Take the square root of the whole product.
+
+00:08:40.462 --> 00:08:43.872
+Let’s calculate the number
+under the root first.
+
+00:08:43.872 --> 00:08:45.832
+Twice fifty, divided by pi times ten.
+
+00:08:45.832 --> 00:08:49.662
+Multiply by nine point one
+times ten to the negative six,
+
+00:08:49.662 --> 00:08:52.142
+divided by zero point zero five.
+
+00:08:52.142 --> 00:08:54.672
+I’m using newtons and
+millimeters throughout.
+
+00:08:55.692 --> 00:08:58.422
+That gives about zero
+point zero zero zero five
+
+00:08:58.422 --> 00:09:02.272
+seven nine three square
+millimeters. Check the units.
+
+00:09:02.272 --> 00:09:05.672
+Force per length times area
+per force gives length.
+
+00:09:05.672 --> 00:09:08.572
+Dividing by inverse length
+gives length squared.
+
+00:09:09.357 --> 00:09:11.167
+Take the positive square root.
+
+00:09:11.167 --> 00:09:15.977
+The half width is about zero point
+zero two four zero seven millimeters.
+
+00:09:15.977 --> 00:09:19.213
+That’s tiny compared with
+a ten millimeter roller radius.
+
+00:09:19.922 --> 00:09:21.832
+Double it for the full strip width.
+
+00:09:21.832 --> 00:09:24.342
+We get about forty eight micrometers.
+
+00:09:24.342 --> 00:09:26.692
+The roller is ten millimeters long,
+
+00:09:26.692 --> 00:09:30.102
+so the loaded strip is over two
+hundred times as long as it is wide.
+
+00:09:31.118 --> 00:09:33.888
+The actual strip is too
+narrow to see at this scale,
+
+00:09:33.888 --> 00:09:35.908
+so I’ve widened it in the drawing.
+
+00:09:35.908 --> 00:09:39.798
+Multiply its full width
+by the roller length.
+
+00:09:39.798 --> 00:09:41.948
+That gives just under
+half a square millimeter.
+
+00:09:42.743 --> 00:09:45.933
+For a quick check, divide fifty
+newtons by the strip area.
+
+00:09:45.933 --> 00:09:48.653
+About a hundred and four
+newtons per square millimeter,
+
+00:09:48.653 --> 00:09:51.023
+or a hundred and four megapascals.
+
+00:09:51.023 --> 00:09:52.713
+The peak must be higher than that.
+
+00:09:53.637 --> 00:09:57.487
+Use the peak formula now.
+Put the half width in the denominator.
+
+00:09:57.487 --> 00:10:00.897
+Two times fifty goes on top.
+
+00:10:00.897 --> 00:10:04.507
+Pi times zero point zero two four
+zero seven times ten goes underneath.
+
+00:10:05.505 --> 00:10:07.965
+That gives a peak
+contact pressure of about
+
+00:10:07.965 --> 00:10:09.865
+a hundred and thirty two megapascals.
+
+00:10:10.558 --> 00:10:13.618
+Check the ratio. The peak
+is about one point two
+
+00:10:13.618 --> 00:10:16.668
+seven times the average,
+as it should be for a roller.
+
+00:10:17.300 --> 00:10:20.120
+Suppose we had used
+the projected rectangle instead.
+
+00:10:20.120 --> 00:10:22.510
+Twenty millimeters times ten millimeters
+
+00:10:22.510 --> 00:10:24.590
+gives two hundred square millimeters.
+
+00:10:24.590 --> 00:10:27.700
+We’d predict a quarter of a megapascal.
+
+00:10:27.700 --> 00:10:30.880
+That calculation misses
+the local peak by a huge margin.
+
+00:10:31.580 --> 00:10:33.520
+Replace the roller with a steel ball.
+
+00:10:33.520 --> 00:10:36.390
+Keep the diameter,
+load and plate the same.
+
+00:10:36.390 --> 00:10:39.140
+Which do you think has
+the higher peak pressure?
+
+00:10:39.140 --> 00:10:41.310
+Think about the shape of each footprint.
+
+00:10:44.798 --> 00:10:47.198
+The sphere formula has no roller length.
+
+00:10:47.198 --> 00:10:49.258
+It gives the radius of the disk.
+
+00:10:49.258 --> 00:10:52.358
+Multiply three eighths
+of the load by the same material
+
+00:10:52.358 --> 00:10:56.168
+and geometry fraction as before.
+This time take a cube root.
+
+00:10:56.840 --> 00:10:59.110
+First calculate the cube of the radius.
+
+00:10:59.110 --> 00:11:01.560
+Three times fifty divided by eight.
+
+00:11:01.560 --> 00:11:05.380
+Multiply by nine point one
+times ten to the negative six,
+
+00:11:05.380 --> 00:11:07.430
+divided by zero point zero five.
+
+00:11:08.220 --> 00:11:10.870
+The number under the root
+is about zero point
+
+00:11:10.870 --> 00:11:13.350
+zero zero three four
+one cubic millimeters.
+
+00:11:13.350 --> 00:11:17.950
+Its cube root gives a radius of about
+zero point one five millimeters.
+
+00:11:17.950 --> 00:11:20.460
+Keep the unrounded value
+on your calculator.
+
+00:11:21.212 --> 00:11:23.872
+Square the radius and multiply by pi.
+
+00:11:23.872 --> 00:11:26.862
+That gives a disk area of about zero point
+
+00:11:26.862 --> 00:11:28.902
+zero seven one two square millimeters.
+
+00:11:29.800 --> 00:11:32.220
+The disk is wider than the roller strip,
+
+00:11:32.220 --> 00:11:35.700
+but the strip ran for ten
+millimeters along the roller.
+
+00:11:35.700 --> 00:11:37.320
+Compare their areas.
+
+00:11:37.320 --> 00:11:40.280
+The disk offers much less area
+for exactly the same load.
+
+00:11:41.005 --> 00:11:42.805
+First check the average for the ball.
+
+00:11:42.805 --> 00:11:46.225
+Divide fifty newtons by the disk area.
+
+00:11:46.225 --> 00:11:48.835
+That gives roughly seven
+hundred and two megapascals.
+
+00:11:49.587 --> 00:11:52.847
+For a disk, multiply
+this average by three halves.
+
+00:11:52.847 --> 00:11:55.187
+That’s the peak formula
+from the course sheet,
+
+00:11:55.187 --> 00:11:56.657
+written in terms of the average.
+
+00:11:57.470 --> 00:12:01.510
+The peak comes out near one thousand
+and fifty three megapascals.
+
+00:12:01.510 --> 00:12:03.760
+That’s just over one gigapascal.
+
+00:12:04.635 --> 00:12:06.885
+Here are both peaks on the same scale.
+
+00:12:06.885 --> 00:12:10.425
+The ball gives almost eight
+times the pressure at the center.
+
+00:12:10.425 --> 00:12:13.745
+Changing only the shape of a part
+can have a large effect.
+
+00:12:14.673 --> 00:12:18.063
+These numbers predict what happens
+if both parts stay elastic.
+
+00:12:18.063 --> 00:12:20.673
+To judge permanent
+damage we need the stress
+
+00:12:20.673 --> 00:12:22.713
+state in the material and its strength.
+
+00:12:22.713 --> 00:12:25.663
+A pressure value alone
+cannot make that decision.
+
+00:12:26.460 --> 00:12:29.660
+Look at the center of the ball contact.
+
+00:12:29.660 --> 00:12:32.560
+In our model every pressure arrow
+acts straight into the surface.
+
+00:12:32.560 --> 00:12:35.420
+There’s no frictional
+force along the surface.
+
+00:12:35.420 --> 00:12:38.878
+Does that rule out shear on
+every plane inside the solid?
+
+00:12:39.698 --> 00:12:42.428
+Measure depth straight down
+from the center of the patch.
+
+00:12:42.428 --> 00:12:44.258
+Call that distance z.
+
+00:12:44.258 --> 00:12:47.508
+Choose one point on that line,
+inside the material.
+
+00:12:47.508 --> 00:12:49.518
+We’ll examine the stress at this point.
+
+00:12:50.495 --> 00:12:54.055
+The principal directions here line
+up with the surface and its normal.
+
+00:12:54.055 --> 00:12:57.085
+The material is squeezed
+in all three directions,
+
+00:12:57.085 --> 00:12:59.525
+including the direction
+out of this drawing.
+
+00:12:59.525 --> 00:13:01.735
+The three compressions need not be equal.
+
+00:13:02.423 --> 00:13:04.393
+Cut the little element on a slant.
+
+00:13:04.393 --> 00:13:06.923
+Unequal compressions on the original faces
+
+00:13:06.923 --> 00:13:09.763
+can give a tangential
+force on this new face.
+
+00:13:09.763 --> 00:13:12.953
+That’s why we can have shear
+inside a frictionless contact.
+
+00:13:13.802 --> 00:13:17.862
+Use the largest and smallest signed
+principal stresses at this same depth.
+
+00:13:17.862 --> 00:13:21.962
+Subtract the smallest from
+the largest, then divide by two.
+
+00:13:21.962 --> 00:13:25.092
+That gives the maximum
+shear stress at this point.
+
+00:13:25.867 --> 00:13:28.407
+Let’s follow that shear
+down into one body.
+
+00:13:28.407 --> 00:13:31.747
+Zero on the horizontal
+axis is the surface.
+
+00:13:31.747 --> 00:13:35.457
+Deeper points are farther right.
+On the vertical axis,
+
+00:13:35.457 --> 00:13:39.117
+divide the maximum shear by
+the peak pressure for that contact.
+
+00:13:39.117 --> 00:13:42.967
+Both materials here have a Poisson’s
+ratio of zero point three.
+
+00:13:43.893 --> 00:13:46.343
+The solid red curve belongs to the ball.
+
+00:13:46.343 --> 00:13:48.693
+Use the disk radius as one unit of depth.
+
+00:13:48.693 --> 00:13:53.283
+At the surface the largest shear
+is about a tenth of the peak pressure.
+
+00:13:53.283 --> 00:13:55.863
+Move slightly deeper, and the shear grows.
+
+00:13:56.628 --> 00:13:59.128
+It reaches about thirty one
+percent of the peak pressure,
+
+00:13:59.128 --> 00:14:03.018
+at a depth of about zero point
+four eight times the disk radius.
+
+00:14:03.018 --> 00:14:06.953
+For our ball, that’s about seventy
+two micrometers below the surface.
+
+00:14:07.782 --> 00:14:10.022
+The dashed curve belongs to the roller.
+
+00:14:10.022 --> 00:14:13.712
+Read its depth using
+the half width of the strip.
+
+00:14:13.712 --> 00:14:18.142
+It peaks near zero point seven
+eight six times that half width.
+
+00:14:18.142 --> 00:14:21.922
+The shear there is about thirty percent
+of the roller’s own peak pressure.
+
+00:14:22.852 --> 00:14:25.292
+Multiply by the half
+width we found earlier.
+
+00:14:25.292 --> 00:14:29.572
+The physical depth is only about
+nineteen micrometers for our roller.
+
+00:14:29.572 --> 00:14:32.032
+Its peak appears farther
+right on the graph
+
+00:14:32.032 --> 00:14:34.472
+because the two curves use
+different length scales.
+
+00:14:35.373 --> 00:14:37.883
+The pressure is highest
+at the surface center.
+
+00:14:37.883 --> 00:14:40.513
+The largest shear occurs below that point.
+
+00:14:40.513 --> 00:14:44.373
+Repeated rolling can therefore
+damage material beneath the surface,
+
+00:14:44.373 --> 00:14:46.463
+even when the contact looks smooth.
+
+00:14:46.463 --> 00:14:49.843
+Friction or permanent deformation
+can change this picture.
+
+00:14:50.588 --> 00:14:53.268
+Let’s verify one point on that red curve.
+
+00:14:53.268 --> 00:14:57.798
+The Hertz solution gives these stress
+ratios at the depth we just marked.
+
+00:14:57.798 --> 00:15:00.838
+The two surface-parallel
+stresses are equal.
+
+00:15:00.838 --> 00:15:04.198
+The stress into the material
+is more compressive.
+
+00:15:04.198 --> 00:15:07.428
+Which number is smallest once
+you keep the minus signs?
+
+00:15:08.190 --> 00:15:11.350
+Negative zero point eight
+one three is the smallest.
+
+00:15:11.350 --> 00:15:14.650
+Subtract it from negative
+zero point one nine three.
+
+00:15:14.650 --> 00:15:17.230
+The gap is zero point six two.
+
+00:15:17.230 --> 00:15:21.390
+Half the gap gives zero point three one,
+just as we read from the graph.
+
+00:15:22.360 --> 00:15:24.950
+Multiply that fraction by
+the ball’s peak pressure,
+
+00:15:24.950 --> 00:15:28.290
+about one thousand and
+fifty three megapascals.
+
+00:15:28.290 --> 00:15:32.270
+The maximum shear
+at this depth is about three
+
+00:15:32.270 --> 00:15:33.980
+hundred and twenty six
+point four megapascals.
+
+00:15:34.933 --> 00:15:37.143
+All three normal stresses matter here.
+
+00:15:37.143 --> 00:15:40.873
+None is zero. Inserting
+a zero principal stress,
+
+00:15:40.873 --> 00:15:44.063
+as we did for plane stress,
+would make the gap too large.
+
+00:15:44.877 --> 00:15:48.147
+To choose a formula,
+sketch the two unloaded shapes.
+
+00:15:48.147 --> 00:15:50.997
+Straight parallel cylinders
+give line contact.
+
+00:15:50.997 --> 00:15:55.977
+Spheres give point contact.
+A plane can meet either one.
+
+00:15:55.977 --> 00:15:58.997
+A ball in a curved bearing groove may have
+
+00:15:58.997 --> 00:16:01.397
+an elliptical footprint and
+need a more general model.
+
+00:16:02.120 --> 00:16:04.220
+Next look at the second surface.
+
+00:16:04.220 --> 00:16:07.710
+For an external surface add
+its reciprocal diameter.
+
+00:16:07.710 --> 00:16:09.950
+For a flat one leave the term out.
+
+00:16:09.950 --> 00:16:13.300
+For an internal one
+subtract its magnitude.
+
+00:16:13.300 --> 00:16:15.990
+Those rules apply to both
+the roller and the ball.
+
+00:16:16.693 --> 00:16:19.573
+Try a pin pressed against
+a flat face of a beam.
+
+00:16:19.573 --> 00:16:22.563
+Its circular end might
+tempt you to use a ball.
+
+00:16:22.563 --> 00:16:26.353
+But the pin runs straight into
+the page. It’s a cylinder.
+
+00:16:26.353 --> 00:16:28.733
+Use the length actually touching the beam,
+
+00:16:28.733 --> 00:16:31.393
+and find the normal
+load at that pin first.
+
+00:16:32.270 --> 00:16:35.540
+A pin in a closely fitting
+hole is a different situation.
+
+00:16:35.540 --> 00:16:37.660
+Even with the correct negative sign,
+
+00:16:37.660 --> 00:16:40.850
+the footprint can become too
+wide for this approximation.
+
+00:16:40.850 --> 00:16:43.160
+Check the geometry before
+trusting the number.
+
+00:16:43.962 --> 00:16:46.902
+Take the twenty millimeter
+roller from our first test.
+
+00:16:46.902 --> 00:16:48.332
+Replace the flat plate by the inside
+
+00:16:48.332 --> 00:16:51.092
+of a forty millimeter cylindrical track.
+
+00:16:51.092 --> 00:16:53.942
+Hold the load, length and materials fixed.
+
+00:16:53.942 --> 00:16:57.209
+Which way should the width
+and the peak pressure change?
+
+00:17:01.077 --> 00:17:05.077
+Use the internal sign.
+One over twenty minus one over
+
+00:17:05.077 --> 00:17:06.817
+forty is zero point zero
+two five per millimeter.
+
+00:17:06.817 --> 00:17:10.507
+That’s half the value we
+had for the flat track.
+
+00:17:11.525 --> 00:17:14.675
+That number sits in the denominator
+under a square root.
+
+00:17:14.675 --> 00:17:19.205
+Halving it makes the half width
+grow by the square root of two.
+
+00:17:19.205 --> 00:17:21.855
+The full width grows by the same factor
+
+00:17:21.855 --> 00:17:24.815
+to about zero point zero
+six eight millimeters.
+
+00:17:25.788 --> 00:17:28.238
+The peak pressure varies inversely with
+
+00:17:28.238 --> 00:17:30.228
+half width for this fixed load and length.
+
+00:17:30.228 --> 00:17:33.108
+Divide the old peak by
+the square root of two.
+
+00:17:33.108 --> 00:17:36.838
+The pressure drops to about ninety
+three and a half megapascals.
+
+00:17:37.818 --> 00:17:39.828
+That matches the physical prediction.
+
+00:17:39.828 --> 00:17:42.758
+The same force spreads over a wider strip.
+
+00:17:42.758 --> 00:17:45.448
+Its half width, about
+thirty four micrometers,
+
+00:17:45.448 --> 00:17:47.718
+is still small compared
+with either radius.
+
+00:17:48.703 --> 00:17:51.093
+At the bearing, the surface
+load is concentrated
+
+00:17:51.093 --> 00:17:53.393
+because it enters
+through a tiny footprint.
+
+00:17:53.393 --> 00:17:56.873
+We started by finding the area
+that actually carries the load.
+
+00:17:57.810 --> 00:18:00.290
+Now follow the shaft
+away from that contact.
+
+00:18:00.290 --> 00:18:02.730
+The diameter changes at a shoulder.
+
+00:18:02.730 --> 00:18:04.930
+Even with no new force applied there,
+
+00:18:04.930 --> 00:18:07.980
+the stress can rise near
+this rounded corner, called a fillet.
+
+00:18:08.847 --> 00:18:11.677
+To describe that rise we’ll
+need a reference value.
+
+00:18:11.677 --> 00:18:15.297
+Which diameter should go into
+the ordinary stress calculation,
+
+00:18:15.297 --> 00:18:17.497
+and how much larger can
+the local stress get?
+
+00:18:17.497 --> 00:18:19.587
+That’s our next problem.
+
