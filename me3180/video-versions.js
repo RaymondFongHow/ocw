@@ -206,5 +206,9 @@ window.ocwVideoVersions = {
   "Studio/29 Cyclic loading, mean stress and alternating stress.mp4": {
     "version": 1,
     "sha256": "048286c6af4000bd6364562dc3069db92de57c2401bba9ef45ec74256c88ba84"
+  },
+  "Studio/30 Stress–life curves and cumulative damage.mp4": {
+    "version": 1,
+    "sha256": "dfa37db74bccbe70d9ff014443e15588e1c7a8865a37ec384b935f34deaea1d1"
   }
 };

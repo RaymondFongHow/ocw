@@ -1,0 +1,809 @@
+WEBVTT
+
+00:00:00.230 --> 00:00:03.090
+Return to the paint mark
+on a rotating shaft.
+
+00:00:03.090 --> 00:00:06.040
+This time use a polished
+bar in a test rig.
+
+00:00:06.040 --> 00:00:09.620
+Apply a steady bending moment
+and leave the torque off.
+
+00:00:10.417 --> 00:00:14.057
+At the mark the stress swings
+from tension to equal compression.
+
+00:00:14.057 --> 00:00:18.247
+We will call the amplitude S.
+The mean stress is zero.
+
+00:00:18.247 --> 00:00:20.647
+Two complete cycles are drawn below.
+
+00:00:21.588 --> 00:00:26.078
+For our example, set the amplitude
+to four hundred seventy six megapascals.
+
+00:00:26.078 --> 00:00:28.718
+Hold that amplitude constant
+throughout this test.
+
+00:00:29.382 --> 00:00:32.172
+Suppose the bar breaks
+after ten thousand cycles.
+
+00:00:32.172 --> 00:00:35.832
+The count at failure is N sub f.
+
+00:00:35.832 --> 00:00:38.012
+That is our first measurement of life.
+
+00:00:38.793 --> 00:00:40.533
+Keep those two numbers together.
+
+00:00:40.533 --> 00:00:44.433
+To run another test, take a fresh
+specimen made the same way.
+
+00:00:44.433 --> 00:00:46.943
+The first bar has already used its life.
+
+00:00:47.650 --> 00:00:51.150
+Read across for the cycle
+count and up for the amplitude.
+
+00:00:51.150 --> 00:00:54.830
+This is a stress life plot,
+often called an S N curve.
+
+00:00:54.830 --> 00:00:57.900
+We will unpack the spacing
+of the axes shortly.
+
+00:00:58.608 --> 00:01:00.508
+Find ten to the fourth cycles.
+
+00:01:00.508 --> 00:01:04.228
+Move straight up to four
+hundred seventy six megapascals.
+
+00:01:04.228 --> 00:01:07.008
+The blue dot represents
+our one broken bar.
+
+00:01:07.763 --> 00:01:12.013
+Two other bars at exactly the same
+amplitude failed earlier and later.
+
+00:01:12.013 --> 00:01:14.573
+That horizontal spread is scatter.
+
+00:01:14.573 --> 00:01:17.613
+A single dot cannot tell
+us the life of every bar.
+
+00:01:18.267 --> 00:01:20.777
+Lower the amplitude and
+repeat the experiment.
+
+00:01:20.777 --> 00:01:22.997
+Look where the group of dots moves.
+
+00:01:22.997 --> 00:01:27.107
+Down means less stress. Right
+means more cycles to failure.
+
+00:01:27.717 --> 00:01:29.877
+At the bottom, an arrow points right.
+
+00:01:29.877 --> 00:01:32.757
+We stopped the test with
+this bar still intact.
+
+00:01:32.757 --> 00:01:34.577
+That result is a runout.
+
+00:01:34.577 --> 00:01:37.257
+Its actual life exceeds
+the count we reached.
+
+00:01:37.942 --> 00:01:41.872
+Imagine drawing a linear axis
+from zero cycles to one million.
+
+00:01:41.872 --> 00:01:44.622
+The halfway mark is five hundred thousand.
+
+00:01:44.622 --> 00:01:46.742
+Equal steps add equal numbers.
+
+00:01:47.522 --> 00:01:49.122
+Where would one thousand go?
+
+00:01:49.122 --> 00:01:52.422
+It would sit one tenth of one
+percent of the way across.
+
+00:01:52.422 --> 00:01:55.382
+The short life tests
+would pile up at the left.
+
+00:01:56.168 --> 00:01:58.318
+Use a logarithmic scale instead.
+
+00:01:58.318 --> 00:02:03.098
+The lower axis starts at one thousand.
+Read the next labels aloud.
+
+00:02:03.098 --> 00:02:05.908
+Ten thousand, a hundred
+thousand, one million.
+
+00:02:06.608 --> 00:02:09.948
+Each equal step multiplies life by ten.
+
+00:02:09.948 --> 00:02:12.388
+The labels are powers of ten.
+
+00:02:12.388 --> 00:02:17.308
+Halfway from exponent three to exponent
+six, which exponent do you reach?
+
+00:02:20.073 --> 00:02:21.213
+Four and a half.
+
+00:02:21.213 --> 00:02:25.523
+Ten to that power is about thirty
+one thousand six hundred cycles.
+
+00:02:25.523 --> 00:02:29.533
+On a log axis the halfway
+value is the geometric mean,
+
+00:02:29.533 --> 00:02:31.153
+the square root of the product.
+
+00:02:31.918 --> 00:02:34.138
+Fit a simple model to the test trend.
+
+00:02:34.138 --> 00:02:37.148
+For this example steel,
+choose a short life anchor
+
+00:02:37.148 --> 00:02:40.378
+of six hundred megapascals
+at one thousand cycles.
+
+00:02:41.188 --> 00:02:43.438
+Choose a second point at a million cycles
+
+00:02:43.438 --> 00:02:45.948
+with amplitude three hundred megapascals.
+
+00:02:45.948 --> 00:02:48.568
+These are representative
+values for our example.
+
+00:02:49.415 --> 00:02:51.295
+Join the anchors with a straight line.
+
+00:02:51.295 --> 00:02:53.275
+Both axes use logarithmic scales.
+
+00:02:53.275 --> 00:02:55.595
+Moving equal distances vertically means
+
+00:02:55.595 --> 00:02:58.555
+multiplying stress by
+the same factor each time.
+
+00:02:59.395 --> 00:03:03.225
+At the horizontal midpoint,
+the vertical coordinate is also halfway.
+
+00:03:03.225 --> 00:03:06.105
+The geometric mean of six
+hundred and three hundred
+
+00:03:06.105 --> 00:03:08.515
+gives about four hundred
+twenty four megapascals.
+
+00:03:09.172 --> 00:03:12.972
+For this steel we assume a horizontal
+branch beyond a million cycles.
+
+00:03:12.972 --> 00:03:16.712
+Its height is the endurance
+limit, S sub e.
+
+00:03:16.712 --> 00:03:20.092
+Only use this branch when the material
+and conditions support it.
+
+00:03:20.785 --> 00:03:22.695
+Now read the line in one direction.
+
+00:03:22.695 --> 00:03:26.855
+Suppose the test bar must last ten
+thousand fully reversed cycles.
+
+00:03:26.855 --> 00:03:29.925
+We know the horizontal
+coordinate, capital N.
+
+00:03:30.660 --> 00:03:32.270
+Start at ten to the fourth.
+
+00:03:32.270 --> 00:03:36.510
+Travel vertically until you touch
+the fitted line. Freeze that height.
+
+00:03:37.172 --> 00:03:39.182
+Read across to the stress axis.
+
+00:03:39.182 --> 00:03:42.612
+We get about four hundred
+seventy six megapascals.
+
+00:03:42.612 --> 00:03:47.292
+S sub f of N denotes the fatigue
+strength at a specified life.
+
+00:03:47.953 --> 00:03:50.873
+This is the stress level on
+our fitted failure curve.
+
+00:03:50.873 --> 00:03:55.523
+A design needs its own margin and
+a decision about acceptable reliability.
+
+00:03:55.523 --> 00:03:56.993
+We have applied neither yet.
+
+00:03:57.805 --> 00:04:00.405
+Reverse the question.
+The stress analyst predicts
+
+00:04:00.405 --> 00:04:04.005
+an amplitude of three hundred
+seventy eight megapascals.
+
+00:04:04.005 --> 00:04:07.305
+Assume the same polished bar
+and fully reversed loading.
+
+00:04:08.123 --> 00:04:11.983
+Start at that stress. Follow
+the horizontal guide to the curve.
+
+00:04:11.983 --> 00:04:13.923
+Which axis should you read next?
+
+00:04:16.337 --> 00:04:18.517
+Drop straight down to the cycle axis.
+
+00:04:18.517 --> 00:04:21.157
+The fitted life is about
+a hundred thousand cycles.
+
+00:04:21.960 --> 00:04:25.150
+Compare the two blue points.
+Reducing the amplitude
+
+00:04:25.150 --> 00:04:29.080
+by roughly one fifth moves us
+one full decade to the right.
+
+00:04:29.080 --> 00:04:31.740
+That means about ten times as many cycles.
+
+00:04:32.492 --> 00:04:35.982
+If the plot is too small to read
+accurately, use its equation.
+
+00:04:35.982 --> 00:04:39.952
+Remember the equation of a straight line.
+
+00:04:39.952 --> 00:04:42.992
+Y equals the intercept, capital A,
+plus the slope b times X.
+
+00:04:43.762 --> 00:04:46.442
+Look at the axis scales. For this line,
+
+00:04:46.442 --> 00:04:50.812
+Y is the base ten logarithm of the
+numerical strength in megapascals.
+
+00:04:50.812 --> 00:04:53.082
+X is the logarithm of the cycle count.
+
+00:04:53.767 --> 00:04:59.047
+Write the intercept as the log
+of a positive constant, little a.
+
+00:04:59.047 --> 00:05:04.467
+Then log of the strength equals log
+of a, plus b times log of the count.
+
+00:05:05.140 --> 00:05:09.480
+Raise ten to both sides.
+The sum becomes a product.
+
+00:05:09.480 --> 00:05:11.930
+The slope becomes an exponent.
+
+00:05:11.930 --> 00:05:16.680
+Read the boxed equation as fatigue
+strength equals a times N to the power b.
+
+00:05:17.460 --> 00:05:21.540
+Our straight segment covers one
+thousand through one million cycles.
+
+00:05:21.540 --> 00:05:25.260
+Stay within that interval.
+A very short life can involve
+
+00:05:25.260 --> 00:05:27.730
+plastic deformation and
+require a different model.
+
+00:05:28.472 --> 00:05:32.062
+Move from left to right.
+First find the vertical change.
+
+00:05:32.062 --> 00:05:35.132
+Subtraction of logs
+gives the log of a ratio.
+
+00:05:35.132 --> 00:05:37.982
+Three hundred divided by
+six hundred gives one half.
+
+00:05:38.632 --> 00:05:43.072
+The horizontal change is the log
+of a million divided by a thousand.
+
+00:05:43.072 --> 00:05:46.742
+That ratio is a thousand,
+so the horizontal change is three.
+
+00:05:47.422 --> 00:05:50.912
+Divide the two changes.
+Take the logarithm of one half.
+
+00:05:50.912 --> 00:05:52.872
+Divide that result by three.
+
+00:05:52.872 --> 00:05:57.012
+The slope is about negative zero
+point one zero zero three four.
+
+00:05:57.012 --> 00:05:58.132
+That is little b.
+
+00:05:58.867 --> 00:06:00.847
+The sign makes physical sense.
+
+00:06:00.847 --> 00:06:04.497
+The more cycles you demand,
+the less stress the fitted bar can take.
+
+00:06:04.497 --> 00:06:07.047
+Keep the extra digits in your calculator.
+
+00:06:07.855 --> 00:06:11.905
+The slope fixes the tilt.
+Use the left anchor to fix the height.
+
+00:06:11.905 --> 00:06:15.955
+Six hundred equals a times one
+thousand raised to the power b.
+
+00:06:16.800 --> 00:06:19.870
+One thousand to the power
+b is ten raised to three b.
+
+00:06:19.870 --> 00:06:23.950
+We just found that three
+b is the log of one half.
+
+00:06:23.950 --> 00:06:25.640
+So this factor is exactly one half.
+
+00:06:26.338 --> 00:06:28.398
+Divide six hundred by one half.
+
+00:06:28.398 --> 00:06:31.678
+We get twelve hundred megapascals for a.
+
+00:06:31.678 --> 00:06:35.048
+This number positions
+the line on the plot.
+
+00:06:35.737 --> 00:06:37.897
+Check the right anchor
+without a calculator.
+
+00:06:37.897 --> 00:06:40.587
+One million is one thousand squared.
+
+00:06:40.587 --> 00:06:42.867
+What happens to the factor of one half?
+
+00:06:45.800 --> 00:06:49.950
+Square it. One quarter of twelve
+hundred is three hundred megapascals.
+
+00:06:49.950 --> 00:06:51.580
+We recovered the other anchor.
+
+00:06:52.257 --> 00:06:54.767
+You may see the same
+calculation in symbols.
+
+00:06:54.767 --> 00:06:57.777
+S sub u t is ultimate tensile strength.
+
+00:06:57.777 --> 00:07:01.847
+At a thousand cycles our steel estimate
+uses a fraction of that strength.
+
+00:07:02.747 --> 00:07:04.467
+Call the fraction little f.
+
+00:07:04.467 --> 00:07:08.217
+Choose it from appropriate data
+for the steel and strength range.
+
+00:07:08.217 --> 00:07:11.547
+Our example already supplied
+the short life strength directly.
+
+00:07:12.403 --> 00:07:16.293
+The lower anchor at a million cycles
+uses the applicable endurance limit.
+
+00:07:16.293 --> 00:07:19.773
+That is S sub e. We will build
+that estimate in the next lesson.
+
+00:07:20.473 --> 00:07:24.963
+Take the log of the high strength
+divided by the low strength.
+
+00:07:24.963 --> 00:07:29.053
+The order has flipped,
+so put a minus sign in front.
+
+00:07:29.053 --> 00:07:32.283
+Divide by three decades. That is b.
+
+00:07:32.883 --> 00:07:35.133
+The constant a equals
+the square of the short
+
+00:07:35.133 --> 00:07:38.723
+life strength divided
+by the endurance limit.
+
+00:07:38.723 --> 00:07:41.685
+Six hundred squared over three
+hundred recovers twelve hundred.
+
+00:07:42.338 --> 00:07:45.628
+Let’s put the fitted equation to work.
+
+00:07:45.628 --> 00:07:48.378
+For a target life,
+use the equation as written.
+
+00:07:48.378 --> 00:07:51.468
+Fatigue strength equals a times
+the cycle count raised to b.
+
+00:07:52.230 --> 00:07:54.060
+Substitute twelve hundred for a.
+
+00:07:54.060 --> 00:07:58.750
+Raise ten thousand to the negative
+exponent we just fitted. Then multiply.
+
+00:07:59.493 --> 00:08:02.773
+We get four hundred seventy
+six point two megapascals.
+
+00:08:02.773 --> 00:08:06.193
+Rounded to whole units, that
+is our first graphical reading.
+
+00:08:06.840 --> 00:08:09.640
+Before trusting a calculator,
+bracket the answer.
+
+00:08:09.640 --> 00:08:12.450
+This target life
+is between the two anchors.
+
+00:08:12.450 --> 00:08:16.440
+Its strength should be between three
+hundred and six hundred megapascals.
+
+00:08:17.150 --> 00:08:18.420
+Now solve backward.
+
+00:08:18.420 --> 00:08:21.770
+The fully reversed amplitude is three
+hundred seventy eight megapascals.
+
+00:08:21.770 --> 00:08:26.520
+At the failure point, set that
+amplitude equal to the fitted strength.
+
+00:08:27.243 --> 00:08:31.633
+Divide by a. Notice that both
+stresses are in megapascals.
+
+00:08:31.633 --> 00:08:34.933
+The ratio on the right is dimensionless.
+
+00:08:35.640 --> 00:08:40.420
+To undo the power b, raise both sides
+to the reciprocal, one divided by b.
+
+00:08:40.420 --> 00:08:43.080
+The two exponents on
+the left multiply to one.
+
+00:08:43.735 --> 00:08:46.445
+On the calculator,
+put parentheses around the entire
+
+00:08:46.445 --> 00:08:49.565
+stress ratio and around
+the reciprocal exponent.
+
+00:08:49.565 --> 00:08:53.645
+A number below one raised to a negative
+power gives what kind of result?
+
+00:08:56.233 --> 00:08:57.983
+It gives a number above one.
+
+00:08:57.983 --> 00:09:01.273
+Here we get about one
+hundred thousand cycles.
+
+00:09:01.273 --> 00:09:03.323
+Our pencil reading and
+the calculation agree.
+
+00:09:04.017 --> 00:09:08.087
+Try a fully reversed amplitude of two
+hundred seventy six megapascals.
+
+00:09:08.087 --> 00:09:11.877
+Follow the blue line. Where
+does it cross the fitted curve?
+
+00:09:14.597 --> 00:09:19.017
+It never does. The ideal
+endurance model predicts infinite
+
+00:09:19.017 --> 00:09:22.607
+fatigue life at this amplitude
+under the stated conditions.
+
+00:09:23.305 --> 00:09:26.885
+Extending the sloping branch
+would manufacture a finite answer.
+
+00:09:26.885 --> 00:09:29.015
+Stop that branch at the knee.
+
+00:09:29.015 --> 00:09:31.625
+For a material without
+a supported plateau,
+
+00:09:31.625 --> 00:09:33.785
+use suitable long life data instead.
+
+00:09:34.533 --> 00:09:39.423
+A tensile mean stress or a corrosive
+environment can change the result.
+
+00:09:39.423 --> 00:09:43.553
+Before using the plateau, check what
+the specimen was actually exposed to.
+
+00:09:44.263 --> 00:09:46.443
+Now change the loading during service.
+
+00:09:46.443 --> 00:09:50.153
+One duty block starts with two
+thousand high amplitude cycles.
+
+00:09:50.153 --> 00:09:53.663
+At that level, the fitted life
+would be ten thousand cycles.
+
+00:09:54.370 --> 00:09:57.790
+Then the machine runs thirty
+thousand lower amplitude cycles.
+
+00:09:57.790 --> 00:10:01.310
+That level alone would give
+a hundred thousand cycles.
+
+00:10:01.310 --> 00:10:04.190
+The sketch shows just
+a few waves at each level.
+
+00:10:05.000 --> 00:10:08.070
+We need two different
+counts for each level.
+
+00:10:08.070 --> 00:10:09.350
+Little n with a subscript i counts
+
+00:10:09.350 --> 00:10:12.290
+the cycles we actually applied at level i.
+
+00:10:13.073 --> 00:10:14.853
+Capital N with the same subscript gives
+
+00:10:14.853 --> 00:10:17.963
+the cycles to failure
+if that level ran alone.
+
+00:10:17.963 --> 00:10:21.533
+Pair each actual count with its own
+life before adding anything.
+
+00:10:22.403 --> 00:10:26.943
+Use Miner’s linear damage rule.
+D stands for accumulated damage.
+
+00:10:26.943 --> 00:10:30.813
+At each level divide the cycles
+used by the life at that level.
+
+00:10:30.813 --> 00:10:32.333
+Then add the fractions.
+
+00:10:33.045 --> 00:10:34.365
+Start with the high load.
+
+00:10:34.365 --> 00:10:37.895
+Two thousand divided by ten
+thousand gives zero point two.
+
+00:10:37.895 --> 00:10:39.625
+Shade one fifth of the bar.
+
+00:10:40.458 --> 00:10:43.508
+Now take thirty thousand
+divided by one hundred thousand.
+
+00:10:43.508 --> 00:10:46.558
+That fills another three tenths.
+
+00:10:46.558 --> 00:10:48.748
+How much of the bar is filled altogether?
+
+00:10:51.398 --> 00:10:55.078
+One half. The two portions have
+very different cycle counts,
+
+00:10:55.078 --> 00:10:57.838
+but now their effects are
+measured on the same scale.
+
+00:10:58.797 --> 00:11:02.217
+The model places nominal
+failure at a damage sum of one.
+
+00:11:02.217 --> 00:11:06.607
+That threshold is an estimate.
+Actual fatigue tests scatter.
+
+00:11:07.387 --> 00:11:10.057
+One block consumed half
+the predicted life.
+
+00:11:10.057 --> 00:11:12.847
+Repeat that block once and we reach one.
+
+00:11:12.847 --> 00:11:15.567
+The model predicts two
+blocks from a fresh start.
+
+00:11:16.320 --> 00:11:19.100
+Each block contains thirty
+two thousand cycles.
+
+00:11:19.100 --> 00:11:22.090
+That gives sixty four
+thousand cycles in all.
+
+00:11:22.090 --> 00:11:24.570
+What if we do the low
+load first in each block?
+
+00:11:27.328 --> 00:11:28.818
+The sum stays the same.
+
+00:11:28.818 --> 00:11:34.378
+Adding three tenths and two tenths in
+reverse order still gives one half.
+
+00:11:34.378 --> 00:11:36.378
+The equation cannot see the order.
+
+00:11:37.117 --> 00:11:40.817
+An overload can change the way
+a crack grows on later cycles.
+
+00:11:40.817 --> 00:11:44.547
+When the sequence matters, a simple
+linear sum can miss the effect.
+
+00:11:44.547 --> 00:11:47.017
+Look for test data for that history.
+
+00:11:47.853 --> 00:11:52.063
+Before using a test curve, check what
+the laboratory actually reproduced.
+
+00:11:52.063 --> 00:11:55.243
+Even the same steel needs
+a matching stress history.
+
+00:11:55.243 --> 00:11:58.103
+The curve here assumed
+fully reversed loading.
+
+00:11:58.837 --> 00:12:00.837
+Look at the small polished section.
+
+00:12:00.837 --> 00:12:03.407
+Now compare the larger
+shaft with machining marks.
+
+00:12:03.407 --> 00:12:06.587
+A surface crack sees
+a different starting point.
+
+00:12:07.440 --> 00:12:10.060
+We will use S prime sub
+e for the test specimen
+
+00:12:10.060 --> 00:12:12.770
+endurance limit, and S sub e for the part.
+
+00:12:12.770 --> 00:12:15.370
+The next lesson connects
+those two quantities.
+
+00:12:16.137 --> 00:12:17.807
+Keep two questions separate.
+
+00:12:17.807 --> 00:12:20.907
+What stress does the load
+produce in the shaft?
+
+00:12:20.907 --> 00:12:24.367
+And how much stress can
+this particular shaft endure?
+
+00:12:24.367 --> 00:12:27.227
+Changing the finish can change the second
+
+00:12:27.227 --> 00:12:28.947
+answer even when the first stays fixed.
+
