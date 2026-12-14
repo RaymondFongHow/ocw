@@ -135,6 +135,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "3dcf48b930a223a470a133ab2591d369aa93197e48927088ac5db7472fe5d14a"
   },
+  "Studio/12 Second moment of area and the parallel-axis theorem.mp4": {
+    "version": 1,
+    "sha256": "aab93b9aed9f4b451f4acf8d83d034878362e339a513125f67f9e78691ef67ad"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
