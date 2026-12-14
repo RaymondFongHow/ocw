@@ -1,0 +1,934 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:03.720
+Return to the small fabric
+winder from our first lecture.
+
+00:00:03.720 --> 00:00:06.190
+At the full radius of twenty centimeters,
+
+00:00:06.190 --> 00:00:08.470
+the fabric pulls with twenty newtons.
+
+00:00:08.470 --> 00:00:11.300
+The drum needs four newton
+meters to keep turning.
+
+00:00:12.085 --> 00:00:14.765
+We still want one meter
+of fabric every second.
+
+00:00:14.765 --> 00:00:17.485
+Divide that speed by the full radius.
+
+00:00:17.485 --> 00:00:20.215
+The drum turns at five radians per second.
+
+00:00:21.062 --> 00:00:24.962
+Torque times angular speed gives twenty
+watts of useful power at the drum.
+
+00:00:25.772 --> 00:00:29.042
+Our original motor could deliver
+only three newton meters.
+
+00:00:29.042 --> 00:00:31.962
+Directly coupled to the drum,
+it runs out of torque.
+
+00:00:32.652 --> 00:00:35.842
+Suppose we can let the motor
+turn twice as fast as the drum.
+
+00:00:35.842 --> 00:00:39.272
+At the same power, what happens
+to the torque we need from the motor?
+
+00:00:42.463 --> 00:00:45.093
+Keep the drum at five radians per second.
+
+00:00:45.093 --> 00:00:47.993
+Viewed from this end it
+must turn counterclockwise,
+
+00:00:47.993 --> 00:00:50.253
+so the top of the roll
+draws the fabric left.
+
+00:00:51.112 --> 00:00:54.102
+The smaller wheel on
+the motor turns twice as fast.
+
+00:00:54.102 --> 00:00:57.192
+Its target speed is ten
+radians per second.
+
+00:00:57.192 --> 00:00:58.912
+Ignore losses for a moment.
+
+00:00:59.740 --> 00:01:02.300
+Twenty watts divided by ten
+radians per second gives
+
+00:01:02.300 --> 00:01:05.820
+two newton meters at the motor.
+That looks promising.
+
+00:01:06.607 --> 00:01:08.167
+We chose the two speeds.
+
+00:01:08.167 --> 00:01:11.867
+How could the shapes of these wheels
+force the shafts to turn that way?
+
+00:01:12.678 --> 00:01:15.288
+Imagine smooth wheels rolling
+together without slipping.
+
+00:01:15.288 --> 00:01:17.448
+Follow the point where they meet.
+
+00:01:18.170 --> 00:01:19.600
+Start with the large wheel.
+
+00:01:19.600 --> 00:01:23.020
+Locate the blue dot on
+its left edge, at nine o’clock.
+
+00:01:23.823 --> 00:01:27.633
+Follow that point for an instant as
+the large wheel turns counterclockwise.
+
+00:01:27.633 --> 00:01:29.653
+Right here the surface moves down.
+
+00:01:30.508 --> 00:01:33.788
+The very same location is at three
+o’clock on the small wheel.
+
+00:01:33.788 --> 00:01:36.158
+Which rotation would
+move its surface down?
+
+00:01:39.167 --> 00:01:41.747
+Clockwise. Put your
+finger at the right edge
+
+00:01:41.747 --> 00:01:44.167
+of a clock face and
+follow the minute hand.
+
+00:01:45.080 --> 00:01:47.700
+These two wheels touch on
+their outside surfaces.
+
+00:01:47.700 --> 00:01:50.450
+An external pair turns
+in opposite directions.
+
+00:01:51.352 --> 00:01:53.332
+Call the small radius r one.
+
+00:01:53.332 --> 00:01:56.452
+Omega one is the angular
+velocity of the motor.
+
+00:01:56.452 --> 00:01:57.882
+Multiply the radius by the size of that
+
+00:01:57.882 --> 00:02:00.992
+angular velocity to get the surface speed.
+
+00:02:01.833 --> 00:02:03.723
+Use the same rule for the drum wheel.
+
+00:02:03.723 --> 00:02:07.673
+Its radius is r two and
+its angular velocity is omega two.
+
+00:02:08.378 --> 00:02:10.918
+For pure rolling those
+surface speeds match.
+
+00:02:10.918 --> 00:02:12.518
+Set the two products equal.
+
+00:02:13.303 --> 00:02:16.903
+Divide both sides by the large
+radius and by the motor speed.
+
+00:02:16.903 --> 00:02:19.063
+The output speed over
+the input speed equals
+
+00:02:19.063 --> 00:02:21.863
+the small radius over the large radius.
+
+00:02:22.697 --> 00:02:26.887
+Look at the order. The large radius
+sits underneath the fraction bar.
+
+00:02:26.887 --> 00:02:29.517
+Doubling that radius
+halves the output speed.
+
+00:02:30.152 --> 00:02:31.672
+Two smooth wheels could slip.
+
+00:02:31.672 --> 00:02:35.932
+Keep the circles in mind and look
+at what changes when we add teeth.
+
+00:02:36.780 --> 00:02:40.200
+The teeth of one wheel
+enter spaces in the other.
+
+00:02:40.200 --> 00:02:42.390
+Contact between the tooth
+surfaces carries the load.
+
+00:02:43.328 --> 00:02:46.488
+The dashed blue circles are
+the original rolling circles.
+
+00:02:46.488 --> 00:02:49.198
+For this standard pair
+at its nominal spacing,
+
+00:02:49.198 --> 00:02:50.768
+we call these the pitch circles.
+
+00:02:51.533 --> 00:02:54.933
+They touch at one point, the pitch point.
+
+00:02:54.933 --> 00:02:57.443
+The tooth tips extend beyond
+their own pitch circles.
+
+00:02:58.300 --> 00:03:00.870
+The rolling model gives the speed ratio.
+
+00:03:00.870 --> 00:03:03.840
+The actual tooth surfaces
+can slide against one another
+
+00:03:03.840 --> 00:03:07.450
+away from the pitch point.
+We will see why next time.
+
+00:03:08.452 --> 00:03:10.172
+Our shafts are parallel.
+
+00:03:10.172 --> 00:03:13.022
+A spur gear has straight teeth
+running parallel to its shaft.
+
+00:03:13.022 --> 00:03:16.362
+See the straight lines
+in the first side view.
+
+00:03:17.038 --> 00:03:20.358
+On parallel shafts, helical
+gears have slanted teeth.
+
+00:03:20.358 --> 00:03:24.466
+The slant introduces an axial force,
+so the thrust bearing matters.
+
+00:03:25.150 --> 00:03:26.940
+If the shaft centerlines intersect,
+
+00:03:26.940 --> 00:03:29.770
+bevel gears can transmit
+motion around that corner.
+
+00:03:30.743 --> 00:03:33.253
+For shafts that pass each
+other without intersecting,
+
+00:03:33.253 --> 00:03:38.033
+one option is a screw
+like worm driving a wheel.
+
+00:03:38.033 --> 00:03:41.013
+Our calculations today
+use straight spur teeth.
+
+00:03:41.815 --> 00:03:43.715
+Call the smaller member the pinion.
+
+00:03:43.715 --> 00:03:48.495
+Use capital N for tooth count.
+Our pinion carries twenty teeth.
+
+00:03:48.495 --> 00:03:51.475
+During one full turn,
+all twenty pass through the mesh.
+
+00:03:52.272 --> 00:03:55.742
+Each arriving tooth advances
+the larger gear by one space.
+
+00:03:55.742 --> 00:03:57.852
+The larger gear has forty teeth,
+
+00:03:57.852 --> 00:04:00.522
+so it advances by twenty
+of its forty spaces.
+
+00:04:01.303 --> 00:04:05.343
+That is half a turn. Now we can get
+the ratio simply by counting teeth.
+
+00:04:06.227 --> 00:04:09.657
+This only works if each tooth
+arrives in time for the next gap.
+
+00:04:09.657 --> 00:04:11.377
+The spacing must match.
+
+00:04:12.128 --> 00:04:14.108
+Where should we measure that spacing?
+
+00:04:14.108 --> 00:04:16.618
+Use the rolling circles
+we drew through the teeth.
+
+00:04:17.408 --> 00:04:21.568
+Zoom in on the pinion. Keep your
+eye on the dashed pitch circle.
+
+00:04:21.568 --> 00:04:23.598
+We are measuring along this arc.
+
+00:04:24.527 --> 00:04:26.617
+Start at the left edge of one tooth.
+
+00:04:26.617 --> 00:04:29.107
+Travel to the same edge on the next.
+
+00:04:29.107 --> 00:04:31.827
+That arc length is the
+circular pitch, little p.
+
+00:04:32.695 --> 00:04:36.545
+Now measure across the solid part
+of one tooth at the pitch circle.
+
+00:04:36.545 --> 00:04:38.355
+This is tooth thickness, little t.
+
+00:04:39.107 --> 00:04:42.907
+The remaining part is a space.
+Call its width s.
+
+00:04:42.907 --> 00:04:46.517
+One repeating distance contains
+one thickness and one space.
+
+00:04:47.353 --> 00:04:51.033
+In the ideal equal split
+each occupies half a pitch.
+
+00:04:51.033 --> 00:04:52.893
+Practical gears allow a small clearance
+
+00:04:52.893 --> 00:04:55.143
+between mating tooth flanks,
+called backlash.
+
+00:04:56.060 --> 00:04:58.870
+Call the diameter through
+the pitch circle little d.
+
+00:04:58.870 --> 00:05:00.920
+Its circumference is pi times d.
+
+00:05:01.758 --> 00:05:04.698
+Fit capital N equal pitches
+around that circumference.
+
+00:05:04.698 --> 00:05:08.218
+Divide the circumference
+by the tooth count.
+
+00:05:08.218 --> 00:05:12.508
+That gives the same little
+p we measured on the tooth.
+
+00:05:13.373 --> 00:05:15.213
+The diameter divided by
+the tooth count occurs so
+
+00:05:15.213 --> 00:05:19.333
+often that we give it a name.
+Module, little m.
+
+00:05:19.333 --> 00:05:21.953
+Use millimeters for
+the pitch diameter here.
+
+00:05:22.680 --> 00:05:26.380
+Replace d over N in our
+pitch equation by the module.
+
+00:05:26.380 --> 00:05:29.480
+Circular pitch equals pi times module.
+
+00:05:29.480 --> 00:05:33.830
+Rearrange the definition and diameter
+equals module times tooth count.
+
+00:05:34.695 --> 00:05:38.955
+Equal module gives equal tooth spacing
+even when the diameters differ.
+
+00:05:38.955 --> 00:05:41.265
+That is the first compatibility check.
+
+00:05:42.083 --> 00:05:45.023
+Choose a module of two
+millimeters for both gears.
+
+00:05:45.023 --> 00:05:49.093
+Each pitch spans about six point two
+eight millimeters along its circle.
+
+00:05:49.807 --> 00:05:51.577
+The pinion has twenty teeth.
+
+00:05:51.577 --> 00:05:55.437
+Module times tooth count gives
+a forty millimeter pitch diameter.
+
+00:05:56.340 --> 00:05:59.570
+The forty tooth gear has an eighty
+millimeter pitch diameter.
+
+00:06:00.475 --> 00:06:03.245
+Call the distance between
+shaft centers little a.
+
+00:06:03.245 --> 00:06:06.325
+At the standard spacing,
+the pitch circles touch.
+
+00:06:06.325 --> 00:06:09.805
+Add the two radii, or take half
+the sum of the pitch diameters.
+
+00:06:10.573 --> 00:06:12.583
+Forty plus eighty, divided by two,
+
+00:06:12.583 --> 00:06:15.213
+gives sixty millimeters
+between the shafts.
+
+00:06:15.213 --> 00:06:18.343
+That is the dimension we need
+to pass to the housing designer.
+
+00:06:19.105 --> 00:06:22.825
+Our pinion has twenty teeth and
+a forty millimeter pitch diameter.
+
+00:06:22.825 --> 00:06:26.615
+If you close calipers across opposite
+tooth tips, will they read forty?
+
+00:06:29.242 --> 00:06:31.452
+The tips lie above the pitch circle.
+
+00:06:31.452 --> 00:06:34.892
+The distance from that circle
+to a tip is the addendum.
+
+00:06:34.892 --> 00:06:39.592
+In this standard full depth example
+it equals one module on each side.
+
+00:06:40.407 --> 00:06:42.127
+Add two millimeters twice.
+
+00:06:42.127 --> 00:06:46.927
+Our twenty tooth pinion measures forty
+four millimeters across the tips.
+
+00:06:47.848 --> 00:06:51.238
+The ideal tooth thickness
+at the pitch circle is half of six
+
+00:06:51.238 --> 00:06:54.518
+point two eight, or about three
+point one four millimeters.
+
+00:06:55.343 --> 00:06:57.993
+The eighty millimeter gear
+has the same addendum.
+
+00:06:57.993 --> 00:07:00.213
+How wide is it across opposite tips?
+
+00:07:00.213 --> 00:07:02.543
+Keep that number for our housing.
+
+00:07:05.377 --> 00:07:08.937
+The larger gear measures eighty
+four millimeters across the tips.
+
+00:07:08.937 --> 00:07:11.707
+Its outside radius
+is forty two millimeters.
+
+00:07:12.552 --> 00:07:14.922
+Now look at the space
+needed inside the housing,
+
+00:07:14.922 --> 00:07:17.932
+from the far left of the pinion
+to the far right of the gear.
+
+00:07:18.770 --> 00:07:20.470
+Add the pinion outside radius,
+
+00:07:20.470 --> 00:07:23.860
+the distance between centers
+and the gear outside radius.
+
+00:07:23.860 --> 00:07:25.960
+Twenty two plus sixty plus forty two
+
+00:07:25.960 --> 00:07:28.000
+equals a hundred twenty four millimeters.
+
+00:07:28.923 --> 00:07:31.733
+That number only covers
+the rotating envelope.
+
+00:07:31.733 --> 00:07:35.483
+Allow extra clearance at both
+ends for tolerances and motion.
+
+00:07:36.152 --> 00:07:39.182
+Increase the room in
+the housing around the gears.
+
+00:07:39.182 --> 00:07:41.942
+Keep the shafts at the specified
+sixty millimeter spacing.
+
+00:07:42.632 --> 00:07:45.292
+In metric stock, module says how many
+
+00:07:45.292 --> 00:07:46.892
+millimeters of pitch
+diameter we get per tooth.
+
+00:07:47.558 --> 00:07:50.048
+An inch catalog often
+lists diametral pitch.
+
+00:07:50.048 --> 00:07:54.158
+Capital P means teeth per
+inch of pitch diameter.
+
+00:07:54.158 --> 00:07:57.288
+Read P as diametral pitch in this formula.
+
+00:07:57.288 --> 00:08:00.298
+We also use P for power
+in the energy balance.
+
+00:08:01.123 --> 00:08:03.153
+The order of the quantities reverses.
+
+00:08:03.153 --> 00:08:07.003
+Also, one inch equals twenty
+five point four millimeters.
+
+00:08:07.003 --> 00:08:11.153
+Put both changes together.
+Diametral pitch equals twenty five
+
+00:08:11.153 --> 00:08:14.393
+point four divided by the numerical
+module in millimeters.
+
+00:08:15.168 --> 00:08:18.808
+Our module two corresponds to twelve
+point seven teeth per inch.
+
+00:08:18.808 --> 00:08:21.358
+A twelve pitch gear would
+have different spacing.
+
+00:08:22.128 --> 00:08:25.628
+At the same diameter,
+a larger module fits fewer teeth.
+
+00:08:25.628 --> 00:08:28.598
+A larger diametral pitch fits more teeth.
+
+00:08:28.598 --> 00:08:30.628
+Check the units before choosing a pair.
+
+00:08:31.277 --> 00:08:33.777
+Draw the common tangent
+to the pitch circles.
+
+00:08:33.777 --> 00:08:36.357
+Here the tangent goes
+straight up and down.
+
+00:08:37.217 --> 00:08:39.537
+The force from a smooth tooth contact
+
+00:08:39.537 --> 00:08:42.117
+acts perpendicular to both tooth surfaces.
+
+00:08:42.117 --> 00:08:45.847
+Its slanted line through the pitch
+point is called the line of action.
+
+00:08:46.785 --> 00:08:50.975
+The angle between that line and
+the tangent is the pressure angle, phi.
+
+00:08:50.975 --> 00:08:53.785
+Our pair uses a pressure
+angle of twenty degrees.
+
+00:08:54.583 --> 00:08:57.883
+Choose mating stock with the same
+module and pressure angle.
+
+00:08:57.883 --> 00:09:00.823
+A twenty five degree
+gear can have the same
+
+00:09:00.823 --> 00:09:02.163
+module and a different tooth profile.
+
+00:09:02.970 --> 00:09:07.090
+For these standard spur gears we also
+check the tooth system and clearance.
+
+00:09:07.090 --> 00:09:10.580
+Next time we will construct
+the profile and check for interference.
+
+00:09:11.337 --> 00:09:14.447
+Take counterclockwise as
+positive at both shafts.
+
+00:09:14.447 --> 00:09:17.337
+Now write the angular
+velocities with signs.
+
+00:09:17.337 --> 00:09:19.867
+External contact gives the minus sign.
+
+00:09:20.787 --> 00:09:24.957
+Each pitch radius is half
+the module times tooth count.
+
+00:09:24.957 --> 00:09:26.227
+Substitute for both radii.
+
+00:09:26.227 --> 00:09:29.907
+The common module and
+the factors of two cancel.
+
+00:09:30.808 --> 00:09:33.358
+The signed output over
+input ratio is negative
+
+00:09:33.358 --> 00:09:35.588
+twenty over forty, or negative one half.
+
+00:09:36.197 --> 00:09:40.037
+To get positive five at the drum,
+divide by negative one half.
+
+00:09:40.037 --> 00:09:43.357
+The motor must run at negative
+ten radians per second.
+
+00:09:44.128 --> 00:09:47.688
+The negative sign specifies
+clockwise rotation in our view.
+
+00:09:47.688 --> 00:09:50.298
+Make sure the drive can
+run in that direction.
+
+00:09:51.095 --> 00:09:54.215
+Now use positive magnitudes
+for both shaft torques.
+
+00:09:54.215 --> 00:09:58.325
+In the ideal model the mechanical power
+entering equals the power leaving.
+
+00:09:58.945 --> 00:10:01.545
+Divide by input torque and output speed.
+
+00:10:01.545 --> 00:10:05.705
+The torque multiplication equals
+input speed divided by output speed.
+
+00:10:06.672 --> 00:10:09.662
+That is the driven tooth count
+over the driving tooth count.
+
+00:10:09.662 --> 00:10:12.772
+Forty over twenty gives
+twice the torque at the drum.
+
+00:10:13.693 --> 00:10:16.823
+For each turn at the drum,
+the motor makes two turns.
+
+00:10:16.823 --> 00:10:20.053
+Twice the torque through half
+the angle gives the same work.
+
+00:10:20.885 --> 00:10:22.595
+Look at the starting roll first.
+
+00:10:22.595 --> 00:10:24.845
+Its radius is only a tenth of a meter,
+
+00:10:24.845 --> 00:10:27.415
+so its shaft turns at ten
+radians per second.
+
+00:10:27.415 --> 00:10:29.555
+Double that speed at the motor.
+
+00:10:30.415 --> 00:10:32.795
+The starting roll needs two newton meters.
+
+00:10:32.795 --> 00:10:35.365
+Divide by the torque
+multiplication of two.
+
+00:10:35.365 --> 00:10:37.585
+The motor supplies one newton meter.
+
+00:10:38.287 --> 00:10:41.947
+Now cover the previous arithmetic.
+Work from the lower row.
+
+00:10:41.947 --> 00:10:45.317
+Which speed and torque must
+the motor supply for a full roll?
+
+00:10:48.817 --> 00:10:51.697
+Ten radians per second
+and two newton meters.
+
+00:10:51.697 --> 00:10:55.217
+The required motor speed has halved
+while the torque has doubled.
+
+00:10:56.112 --> 00:10:58.152
+Both points deliver twenty watts.
+
+00:10:58.152 --> 00:11:01.232
+A fixed gear ratio still
+needs a variable motor speed
+
+00:11:01.232 --> 00:11:04.022
+to keep the fabric moving
+at one meter per second.
+
+00:11:04.735 --> 00:11:07.385
+Suppose this gearbox
+delivers ninety percent
+
+00:11:07.385 --> 00:11:11.765
+of its incoming mechanical power.
+Call this efficiency eta.
+
+00:11:12.503 --> 00:11:16.393
+Output divided by input equals
+eta. We know the output.
+
+00:11:16.393 --> 00:11:20.853
+It still takes twenty
+watts to move the cloth.
+
+00:11:21.637 --> 00:11:24.777
+Divide the required twenty
+watts by zero point nine.
+
+00:11:24.777 --> 00:11:29.017
+The gearbox needs twenty two point
+two two watts at its input shaft.
+
+00:11:29.803 --> 00:11:33.633
+The difference, about two point two
+two watts, becomes heat in the gearbox.
+
+00:11:34.468 --> 00:11:37.068
+This efficiency belongs
+to the gearbox alone.
+
+00:11:37.068 --> 00:11:39.548
+To find electrical
+demand we would also need
+
+00:11:39.548 --> 00:11:41.728
+the efficiency of the motor and its drive.
+
+00:11:42.462 --> 00:11:45.632
+Read the horizontal axis
+as motor speed magnitude.
+
+00:11:45.632 --> 00:11:48.252
+The vertical axis gives motor torque.
+
+00:11:48.252 --> 00:11:51.332
+The two blue points show
+our ideal requirements.
+
+00:11:52.187 --> 00:11:55.037
+The full roll still requires
+a motor speed of ten.
+
+00:11:55.037 --> 00:11:59.017
+With losses, divide twenty two
+point two two watts by ten.
+
+00:11:59.017 --> 00:12:02.857
+The required torque moves up
+to two point two two newton meters.
+
+00:12:03.667 --> 00:12:05.367
+The start point moves up too.
+
+00:12:05.367 --> 00:12:08.967
+Divide by twenty and we get one
+point one one newton meters.
+
+00:12:09.792 --> 00:12:12.562
+Both demands lie below
+three newton meters.
+
+00:12:12.562 --> 00:12:15.542
+Is the single torque rating
+enough to approve this motor?
+
+00:12:18.845 --> 00:12:21.565
+We need the available
+torque at each speed.
+
+00:12:21.565 --> 00:12:24.745
+Check the full operating range
+and allow for acceleration.
+
+00:12:24.745 --> 00:12:28.335
+The three newton meter rating
+alone leaves that decision open.
+
+00:12:28.965 --> 00:12:31.705
+Here is an example
+of a continuous motor limit.
+
+00:12:31.705 --> 00:12:36.215
+The available torque stays at three,
+then falls as the speed rises.
+
+00:12:36.215 --> 00:12:39.305
+A demand point has to sit
+on or below this curve.
+
+00:12:40.245 --> 00:12:43.705
+At ten radians per second we
+can get three newton meters.
+
+00:12:43.705 --> 00:12:46.955
+That exceeds the full roll
+demand of two point two two.
+
+00:12:47.700 --> 00:12:50.270
+Now move right to twenty
+radians per second.
+
+00:12:50.270 --> 00:12:52.980
+Follow the vertical
+guide to the black curve.
+
+00:12:52.980 --> 00:12:56.830
+Which point is higher,
+the demand or the available torque?
+
+00:13:00.492 --> 00:13:02.462
+The red demand is slightly higher.
+
+00:13:02.462 --> 00:13:05.922
+At that speed the motor
+gives only one newton meter.
+
+00:13:05.922 --> 00:13:07.732
+We need one point one one.
+
+00:13:08.402 --> 00:13:11.602
+Reject this combination.
+The full roll passes,
+
+00:13:11.602 --> 00:13:14.372
+yet the small roll cannot maintain
+the required fabric speed.
+
+00:13:14.372 --> 00:13:17.822
+That is why we began with
+two operating points.
+
+00:13:18.505 --> 00:13:21.955
+Set the motor decision aside
+and consider the gear geometry.
+
+00:13:21.955 --> 00:13:25.315
+The original pair needs sixty
+millimeters between centers.
+
+00:13:26.045 --> 00:13:29.865
+Halve the module on both gears
+and keep both tooth counts.
+
+00:13:29.865 --> 00:13:31.575
+The ratio stays the same.
+
+00:13:32.465 --> 00:13:35.915
+The pitch diameters are now
+twenty and forty millimeters.
+
+00:13:35.915 --> 00:13:38.215
+The centers are thirty millimeters apart.
+
+00:13:38.215 --> 00:13:41.215
+The smaller teeth still
+need a strength check.
+
+00:13:42.192 --> 00:13:46.162
+Could we reach that same spacing
+while keeping the original tooth size?
+
+00:13:46.162 --> 00:13:49.042
+What tooth counts would
+give a two to one reduction?
+
+00:13:52.215 --> 00:13:54.725
+Ten and twenty teeth give
+the right arithmetic.
+
+00:13:54.725 --> 00:13:58.575
+But the tooth tip can dig into
+its neighbor near the root.
+
+00:13:58.575 --> 00:14:02.495
+We need to see how real tooth profiles
+work before accepting that pair.
+

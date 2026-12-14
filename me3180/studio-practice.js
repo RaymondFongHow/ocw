@@ -4830,5 +4830,147 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "The machine reaches the overhaul only when both supports survive. Write \\(0.98\\,R_B\\ge0.96\\). Solve for \\(R_B\\), then express it as a percentage."
     }
+  ],
+  "studio-40": [
+    {
+      "prompt": "A standard external spur pair has 24 and 60 teeth, both at module 1.5 mm. What nominal distance should separate their shafts?",
+      "unit": "mm",
+      "answer": 63,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Imagine replacing the gears with the two rolling pitch circles."
+        ],
+        [
+          "Setup",
+          "Use the pitch diameters to get two radii, then add them."
+        ]
+      ],
+      "solution": [
+        "\\(d_1=1.5(24)=36\\) mm and \\(d_2=1.5(60)=90\\) mm.",
+        "\\(a=(36+90)/2=63\\) mm. The tips extend beyond the pitch circles."
+      ],
+      "feedback": "The housing should locate the shafts from the pitch diameters.",
+      "mistakes": [
+        {
+          "value": 126,
+          "feedback": "That adds the diameters. Each gear contributes one radius."
+        },
+        {
+          "value": 66,
+          "feedback": "Subtract the two addenda from your result."
+        },
+        {
+          "value": 27,
+          "feedback": "A radius difference applies to an internal mesh."
+        }
+      ],
+      "tryAgain": "Imagine replacing the gears with the two rolling pitch circles. Use the pitch diameters to get two radii, then add them."
+    },
+    {
+      "prompt": "Use standard full-depth teeth for the same pair. The pitch diameters are 36 and 90 mm, the module is 1.5 mm, and the shaft spacing is 63 mm. What overall span do the two outside circles occupy on the line through the centers? Ignore housing clearance.",
+      "unit": "mm",
+      "answer": 129,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Sketch the left edge, two centers and right edge."
+        ],
+        [
+          "Setup",
+          "Add one outside radius, the center distance and the other outside radius."
+        ]
+      ],
+      "solution": [
+        "\\(r_{o1}=18+1.5=19.5\\) mm and \\(r_{o2}=45+1.5=46.5\\) mm.",
+        "The span is \\(19.5+63+46.5=129\\) mm. A housing must also allow running clearance."
+      ],
+      "feedback": "Each outer edge lies one module beyond its pitch circle.",
+      "mistakes": [
+        {
+          "value": 126,
+          "feedback": "The two outer tips project beyond their pitch circles."
+        },
+        {
+          "value": 132,
+          "feedback": "Adding the outside diameters counts the overlap between tip circles twice."
+        },
+        {
+          "value": 63,
+          "feedback": "The shafts sit inside the envelope."
+        }
+      ],
+      "tryAgain": "Sketch the left edge, two centers and right edge. Add one outside radius, the center distance and the other outside radius."
+    },
+    {
+      "prompt": "A gear at module 2 mm and pressure angle 20° needs a standard spur mate. Which specification passes the first two compatibility checks?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "12 teeth per inch at 20°",
+          "feedback": "The matching value is 25.4/2 = 12.7 teeth per inch."
+        },
+        {
+          "label": "Module 2 mm at 25°",
+          "feedback": "The pitch matches, but the tooth angle differs."
+        },
+        {
+          "label": "Module 2 mm at 20°",
+          "feedback": "The spacing and pressure angle match. Check the rest of the tooth system and installation before accepting it."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Convert diametral pitch and module using consistent units."
+        ],
+        [
+          "Setup",
+          "Look at tooth spacing and pressure angle separately."
+        ]
+      ],
+      "solution": [
+        "For \\(m=2\\) mm, \\(P=25.4/2=12.7\\) teeth per inch.",
+        "The pressure angle must also match for the standard pair in this exercise."
+      ]
+    },
+    {
+      "prompt": "A 2 to 1 reduction drives a spindle at 30 rad/s and delivers 18 N·m of torque. Gearbox efficiency is 90%. Find the required input torque magnitude.",
+      "unit": "N·m",
+      "answer": 10,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "Input and output shafts have different speeds. The gearbox dissipates some power."
+        ],
+        [
+          "Setup",
+          "Find the output power. Divide by efficiency, then by input angular speed."
+        ]
+      ],
+      "solution": [
+        "\\(P_{\\rm out}=18(30)=540\\) W and \\(P_{\\rm in}=540/0.90=600\\) W.",
+        "The input speed is \\(2(30)=60\\) rad/s. The required input torque is \\(600/60=10\\) N·m."
+      ],
+      "feedback": "The input torque exceeds the lossless value of 9 N·m.",
+      "mistakes": [
+        {
+          "value": 9,
+          "feedback": "This would work in a lossless gearbox."
+        },
+        {
+          "value": 8.1,
+          "feedback": "Losses increase the required mechanical input."
+        },
+        {
+          "value": 20,
+          "feedback": "The input shaft turns twice as fast as the output."
+        }
+      ],
+      "tryAgain": "Input and output shafts have different speeds. The gearbox dissipates some power. Find the output power. Divide by efficiency, then by input angular speed."
+    }
   ]
 });
