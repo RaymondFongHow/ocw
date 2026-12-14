@@ -12,24 +12,24 @@ window.ocwVideoVersions = {
     "sha256": "4af30938b958c3e73248f31302aa203ab32b5f30a41ffdbc60496fa3375ca892"
   },
   "04 Beam shear, bending and stress concentrations.mp4": {
-    "version": 2,
-    "sha256": "842ad11df3ffcac14d63aa85da836ce91681779b3d7d5ff75e7bad29c8a0922c"
+    "version": 3,
+    "sha256": "e78bb047657454f48a3c8970cace61d85d2724126d3e93184f34eb0aaf71aae2"
   },
   "05 Stress transformation and Mohr’s circle.mp4": {
-    "version": 2,
-    "sha256": "e862601c6e45d981eb5bcee83039473f61ac8d2e92ff6fe60dca4d03aa6dfa86"
+    "version": 3,
+    "sha256": "6537583a8ae8e0352d922fd8dc53c1176a9c0a59add287eb60853df499731007"
   },
   "06 Static failure and safety factors.mp4": {
-    "version": 2,
-    "sha256": "a311b2761046a125b61c352ed59d25ce0ca4c3e403896927f41eff090ff3789a"
+    "version": 3,
+    "sha256": "67c443ebd4c358794cac1187de5290926d9b1713f9657196ceec94aae24cbd2e"
   },
   "07 Axial deformation, twist and beam deflection.mp4": {
-    "version": 2,
-    "sha256": "1f35a147a5f40799bbffd07aa3489dbc2f909bf691a8c2b93d7360aa25648629"
+    "version": 3,
+    "sha256": "542a7ef78c4474efae7fe4c5fe94fd35efe87b3913642361595cbd8ddc4fb9ef"
   },
   "08 Stiffness, compatibility and Hertz contact.mp4": {
-    "version": 2,
-    "sha256": "8ca16af0fdf870a470484af1a02cd888126767c23f8ec434898e1559be41edd4"
+    "version": 3,
+    "sha256": "59b8ed74c9faa1252fe87fbac0000d0d48d0b7989b959781c75f73efe6ad10b3"
   },
   "09 Column buckling and combined design checks.mp4": {
     "version": 2,
