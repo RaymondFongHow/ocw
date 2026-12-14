@@ -1388,6 +1388,140 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "Trace the clear web height between the two flanges. Use \\(A_{\\rm web}=t_{\\rm web}(H-2t_{\\rm flange})\\), then \\(\\tau_{\\max}\\approx |V|/A_{\\rm web}\\)."
     }
   ],
+  "studio-15": [
+    {
+      "prompt": "The same internal torque acts at two sections of a uniform round shaft. A mark on the surface rotates 0.8° relative to the fixed end. A dot halfway out on that same cross section moves through what angle?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "0.4°",
+          "feedback": "Half the radius gives half the arc length. What happens to the angle?"
+        },
+        {
+          "label": "0.8°",
+          "feedback": "The whole circular section turns together. The halfway dot travels half the distance."
+        },
+        {
+          "label": "1.6°",
+          "feedback": "The smaller circle does not require extra rotation to stay attached to the outer material."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Sketch a radius passing through both points."
+        ],
+        [
+          "Setup",
+          "Rotate the radius once. Compare the angle and the two arcs."
+        ]
+      ],
+      "solution": [
+        "Both dots turn through \\(\\theta=0.8^\\circ\\).",
+        "Arc length \\(s=\\rho\\theta\\) uses radians. For a fixed angle the distance is proportional to radius."
+      ]
+    },
+    {
+      "prompt": "A straight solid 16 mm shaft transmits 18 N·m. What is the shear stress at the surface, away from changes of section?",
+      "unit": "MPa",
+      "answer": 22.381163872297783,
+      "tolerance": 0.04,
+      "hints": [
+        [
+          "Concept",
+          "Use 8 mm as the distance to the surface and 16 mm as the diameter."
+        ],
+        [
+          "Setup",
+          "Find \\(J=\\pi D^4/32\\), then \\(\\tau=TR/J\\)."
+        ]
+      ],
+      "solution": [
+        "The torque equals \\(18{,}000\\,\\mathrm{N\\,mm}\\). The polar second moment is \\(6433.98\\,\\mathrm{mm}^4\\).",
+        "At the surface \\(\\tau=18{,}000(8)/6433.98=22.38\\,\\mathrm{MPa}\\)."
+      ],
+      "feedback": "The stress is proportional to the distance from the center.",
+      "mistakes": [
+        {
+          "value": 44.76232774459557,
+          "feedback": "You used the diameter as the moment arm. Use the radius."
+        },
+        {
+          "value": 0.02238116387229778,
+          "feedback": "Convert torque to N·mm first."
+        },
+        {
+          "value": 11.190581936148892,
+          "feedback": "This is the stress halfway out, at a 4 mm radius."
+        }
+      ],
+      "tryAgain": "Use 8 mm as the distance to the surface and 16 mm as the diameter. Find \\(J=\\pi D^4/32\\), then \\(\\tau=TR/J\\)."
+    },
+    {
+      "prompt": "Keep the solid 16 mm shaft, 18 N·m torque and polar second moment of 6433.98 mm⁴. Over a 600 mm length, how many degrees does it twist if the shear modulus is 75 GPa?",
+      "unit": "degrees",
+      "answer": 1.2823462304733375,
+      "tolerance": 0.006,
+      "hints": [
+        [
+          "Concept",
+          "The stiffness of the material is needed for the twist."
+        ],
+        [
+          "Setup",
+          "Use \\(G=75{,}000\\,\\mathrm{MPa}\\) and \\(\\theta=TL/(GJ)\\) before converting units."
+        ]
+      ],
+      "solution": [
+        "The result in radians is \\((18{,}000)(600)/(75{,}000\\times6433.98)=0.02238\\).",
+        "Multiply by \\(180/\\pi\\) to get \\(1.282^\\circ\\)."
+      ],
+      "feedback": "The angle carries the full length dependence.",
+      "mistakes": [
+        {
+          "value": 0.02238116387229778,
+          "feedback": "The numerical answer you have is in radians. Convert it to degrees."
+        },
+        {
+          "value": 1282.3462304733375,
+          "feedback": "Check the conversion from gigapascals to megapascals."
+        }
+      ],
+      "tryAgain": "The stiffness of the material is needed for the twist. Use \\(G=75{,}000\\,\\mathrm{MPa}\\) and \\(\\theta=TL/(GJ)\\) before converting units."
+    },
+    {
+      "prompt": "The 16 mm solid round shaft is replaced by a rectangular bar in pure torsion. Which point on the rectangular section should you check first for peak shear, well away from the ends?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "A corner",
+          "feedback": "Two free edges meet there. A shear vector tangent to both must vanish."
+        },
+        {
+          "label": "Midpoint of a short side",
+          "feedback": "The long side carries the higher peak."
+        },
+        {
+          "label": "Midpoint of a long side",
+          "feedback": "Use a rectangular torsion relation with the longer dimension identified explicitly."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "The circular distribution relied on the section turning as a disk."
+        ],
+        [
+          "Setup",
+          "Mark the free boundaries and the midpoints of the long edges."
+        ]
+      ],
+      "solution": [
+        "Shear on the cross section runs parallel to each free boundary at its edge. At the corner two perpendicular edge directions meet.",
+        "For the solid rectangle, maximum shear occurs at the long-side midpoints. Choose the stress factor using the long-to-short aspect ratio."
+      ]
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
