@@ -4673,5 +4673,162 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "The static rating and thrust still select the same row. Recalculate the ratio with the new radial force."
     }
+  ],
+  "studio-39": [
+    {
+      "prompt": "A test rig runs a ball bearing at 750 rpm. A second test doubles the speed and keeps the bearing, equivalent dynamic load and lubrication conditions unchanged. Both speeds are allowed. What does the basic fatigue-life model predict?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Half as many revolutions and half as many hours",
+          "feedback": "The load and dynamic rating still set the same number of turns."
+        },
+        {
+          "label": "The same number of revolutions and hours",
+          "feedback": "A faster shaft uses up a fixed turn count more quickly."
+        },
+        {
+          "label": "The same number of revolutions and half as many hours",
+          "feedback": "Doubling speed doubles the revolutions in each hour."
+        },
+        {
+          "label": "One eighth of the hours",
+          "feedback": "The cubic penalty concerns doubling the equivalent load. This experiment changes the speed."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Ask first how many turns the bearing can sustain. Next ask how long the rig takes to complete those turns."
+        ],
+        [
+          "Setup",
+          "Use \\(L_{10}=L_R(C_{10}/F)^3\\) in revolutions. Divide by \\(60n\\) for hours at \\(n\\) rpm."
+        ]
+      ],
+      "solution": [
+        "The ratio \\(C_{10}/F\\) is fixed, so \\(L_{10}\\) in revolutions is unchanged.",
+        "At 750 rpm the rig makes 45,000 turns per hour. At 1,500 rpm it makes 90,000 turns per hour. The same turn count takes half as many hours."
+      ]
+    },
+    {
+      "prompt": "A ball bearing must last 6,000 h at 600 rpm with 90% survival. Its equivalent operating load is 1.20 kN before a 1.25 application factor. The catalog uses one million revolutions as its reference life. What minimum dynamic rating is required?",
+      "unit": "kN",
+      "answer": 9.0,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "Count turns using minutes per hour. Apply the impact allowance to the operating load once."
+        ],
+        [
+          "Setup",
+          "Use \\(C_{\\rm req}=a_f F_e(60n\\,t/10^6)^{1/3}\\)."
+        ]
+      ],
+      "solution": [
+        "The design load is \\(1.25(1.20)=1.50\\,\\mathrm{kN}\\). The required turn count is \\(600(60)(6000)=216\\,000\\,000\\).",
+        "There are 216 reference lives in this duty. The cube root is six, so \\(C_{\\rm req}=1.50(6)=9.00\\,\\mathrm{kN}\\).",
+        "A candidate at or above that rating still needs a bore, speed and static capacity check."
+      ],
+      "feedback": "The minimum dynamic rating is 9.00 kN for the specified reference life.",
+      "mistakes": [
+        {
+          "value": 7.2,
+          "feedback": "That uses the unadjusted operating load. Include the 1.25 allowance."
+        },
+        {
+          "value": 11.25,
+          "feedback": "That includes the same allowance twice."
+        },
+        {
+          "value": 7.524,
+          "feedback": "The three-tenths power belongs to roller bearings. This unit has balls."
+        },
+        {
+          "value": 2.299,
+          "feedback": "The speed is in revolutions per minute. Convert 6,000 hours to minutes."
+        }
+      ],
+      "tryAgain": "Count turns using minutes per hour. Apply the impact allowance to the operating load once. Use \\(C_{\\rm req}=a_f F_e(60n\\,t/10^6)^{1/3}\\)."
+    },
+    {
+      "prompt": "A parked fixture applies 2.0 kN radial load and 2.4 kN thrust to one bearing. Its specified static rule is \\(P_0=\\max(F_r,0.6F_r+0.5F_a)\\). A static safety factor of 2.5 is required. What minimum basic static rating would meet this one check?",
+      "unit": "kN",
+      "answer": 6.0,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Evaluate both candidates in the static rule. A stopped bearing can still experience permanent deformation."
+        ],
+        [
+          "Setup",
+          "Find \\(P_0\\) first, then use \\(C_{0,\\rm req}=2.5P_0\\)."
+        ]
+      ],
+      "solution": [
+        "The weighted load is \\(0.6(2.0)+0.5(2.4)=2.4\\,\\mathrm{kN}\\), larger than the radial floor of 2.0 kN.",
+        "Multiply the larger load by the required factor, \\(2.5(2.4)=6.0\\,\\mathrm{kN}\\).",
+        "A running-life check would need separate dynamic factors and a speed and duty specification."
+      ],
+      "feedback": "The 6.0 kN requirement is for the specified static case.",
+      "mistakes": [
+        {
+          "value": 5.0,
+          "feedback": "The weighted term now exceeds the radial floor."
+        },
+        {
+          "value": 2.4,
+          "feedback": "That is the equivalent static load before allowing for the required margin."
+        },
+        {
+          "value": 11.0,
+          "feedback": "Use the specified static combination. Adding radial and thrust magnitudes directly changes the model."
+        }
+      ],
+      "tryAgain": "Evaluate both candidates in the static rule. A stopped bearing can still experience permanent deformation. Find \\(P_0\\) first, then use \\(C_{0,\\rm req}=2.5P_0\\)."
+    },
+    {
+      "prompt": "Both bearings must survive to the overhaul. Assume independent failures and require 96% survival for the pair. One support has a predicted survival of 98%. What minimum survival percentage must the other support achieve? Give your answer to two decimal places.",
+      "unit": "%",
+      "answer": 97.95918367346938,
+      "tolerance": 0.015,
+      "hints": [
+        [
+          "Concept",
+          "The machine reaches the overhaul only when both supports survive."
+        ],
+        [
+          "Setup",
+          "Write \\(0.98\\,R_B\\ge0.96\\). Solve for \\(R_B\\), then express it as a percentage."
+        ]
+      ],
+      "solution": [
+        "For independent survival events, \\(R_{\\rm pair}=R_A R_B\\). Divide the system target by the known survival.",
+        "\\(R_B\\ge0.96/0.98=0.9795918\\ldots\\), or about 97.96%.",
+        "An individual 96% target on the other end gives only 94.08% for the pair. If the bearings have a common failure cause, reassess independence."
+      ],
+      "feedback": "The second bearing must reach about 97.96% survival at the same overhaul interval.",
+      "mistakes": [
+        {
+          "value": 0.9796,
+          "feedback": "Convert the probability to percent."
+        },
+        {
+          "value": 96,
+          "feedback": "The known bearing can fail too. Include its chance of survival in the product."
+        },
+        {
+          "value": 98,
+          "feedback": "That rounds upward to a workable target. Give the minimum more precisely, to two decimal places."
+        },
+        {
+          "value": 94.08,
+          "feedback": "That is the resulting pair survival if the second bearing reaches only 96%."
+        }
+      ],
+      "tryAgain": "The machine reaches the overhaul only when both supports survive. Write \\(0.98\\,R_B\\ge0.96\\). Solve for \\(R_B\\), then express it as a percentage."
+    }
   ]
 });

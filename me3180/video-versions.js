@@ -242,5 +242,9 @@ window.ocwVideoVersions = {
   "Studio/38 Bearing types, radial loads and thrust.mp4": {
     "version": 1,
     "sha256": "8605587cd7e2187681905482c1574a125199e242d198cf62162cee2799ca88d3"
+  },
+  "Studio/39 Bearing ratings, reliability and service life.mp4": {
+    "version": 1,
+    "sha256": "345010f0be50e7df46a6fda1f984931c67bda40659d3e131edae9eabe15cdf78"
   }
 };
