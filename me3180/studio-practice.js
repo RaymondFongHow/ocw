@@ -457,6 +457,121 @@ Object.assign(window.me3180PracticeQuestions, {
       ]
     }
   ],
+  "studio-07": [
+    {
+      "prompt": "Read a rail from left to right. Positive shear points down on the left piece and positive bending moment turns it counterclockwise. You cross a small fixture applying only a counterclockwise 4 N·m bending couple. What happens there?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "The shear drops by 4 N and the moment stays continuous.",
+          "feedback": "A couple has no net transverse force. Check which diagram has units of newton meters."
+        },
+        {
+          "label": "The moment jumps up by 4 N·m and the shear stays continuous.",
+          "feedback": "Keep the left piece. As the fixture enters that piece, the cut must supply an additional clockwise moment to balance it."
+        },
+        {
+          "label": "The moment jumps down by 4 N·m and the shear stays continuous.",
+          "feedback": "The counterclockwise couple adds no net force. The cut supplies its equal and opposite change in moment."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Take two cuts, one immediately before the fixture and the other immediately after. Compare free bodies of the left piece."
+        ],
+        [
+          "Setup",
+          "Let the gap between the cuts shrink to zero. The new fixture contributes +4 N·m to the balance of the larger piece."
+        ]
+      ],
+      "solution": [
+        "In the difference of the two force balances, no transverse load enters. The shear change is \\(\\Delta V=0\\).",
+        "The difference of the moment balances is \\(\\Delta M+4=0\\) in N·m. The internal moment changes by \\(-4\\,\\mathrm{N\\,m}\\). The lines keep the same slope on both sides if no other load changes there."
+      ]
+    },
+    {
+      "prompt": "A light 600 mm shelf rests on a pin and a roller at its two ends. It carries 80 N spread uniformly over its full length. What is the largest bending moment magnitude?",
+      "unit": "N·m",
+      "answer": 6,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Draw the shear graph first. Its sign tells you where the moment rises and falls."
+        ],
+        [
+          "Setup",
+          "Each reaction is 40 N. The shear falls linearly to zero halfway along. The change in moment equals the signed area under the shear graph."
+        ]
+      ],
+      "solution": [
+        "Symmetry gives an upward reaction of \\(40\\,\\mathrm{N}\\) at each end. The moment starts at zero. The shear goes from +40 N to −40 N, so the moment peaks at \\(x=0.300\\,\\mathrm m\\).",
+        "The positive triangular area is \\(\\tfrac12(0.300)(40)=6.00\\,\\mathrm{N\\,m}\\). The right triangle subtracts the same value, bringing the moment back to zero.",
+        "A cut at the center confirms this result. On the left half, 40 N acts downward at its midpoint. The cut moment is \\(40(0.300)-40(0.150)=6.00\\,\\mathrm{N\\,m}\\)."
+      ],
+      "feedback": "The triangle gives 6 N·m. A single central 80 N force would give twice as much.",
+      "mistakes": [
+        {
+          "value": 12,
+          "feedback": "That rectangular area would apply to a single weight at the center. The distributed load reduces the shear continuously."
+        },
+        {
+          "value": 6000,
+          "feedback": "This value is in N·mm. Convert the 300 mm base to meters."
+        },
+        {
+          "value": 0,
+          "feedback": "Zero shear identifies a smooth moment peak. The accumulated area up to that point is positive."
+        },
+        {
+          "value": 24,
+          "feedback": "Only half the span contributes to the positive area, and its graph is a triangle."
+        }
+      ],
+      "tryAgain": "Draw the shear graph first. Its sign tells you where the moment rises and falls. Each reaction is 40 N. The shear falls linearly to zero halfway along. The change in moment equals the signed area under the shear graph."
+    },
+    {
+      "prompt": "A rail is clamped at the left. A housing at x = 300 mm applies a 25 N sideways force, pointing right when seen looking back from the free end. It acts 60 mm above the rail center. There are no other applied loads. What is the signed internal torque at x = 200 mm? Use counterclockwise positive on the left piece as viewed from the free end.",
+      "unit": "N·m",
+      "answer": -1.5,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "If the force moved down to the center, which part of the equivalent loading would still cause twist?"
+        ],
+        [
+          "Setup",
+          "Look along the rail. Use the perpendicular height from its axis to the force line. The housing is to the right of the cut."
+        ]
+      ],
+      "solution": [
+        "The 25 N push acts to the right above the center, giving clockwise torque. Its magnitude is \\(25(0.060)=1.50\\,\\mathrm{N\\,m}\\).",
+        "The portion to the right transmits this clockwise twist to the left portion, so \\(T=-1.50\\,\\mathrm{N\\,m}\\). A cut beyond the housing would instead carry zero torque."
+      ],
+      "feedback": "The twist passes through every cut between the clamp and the housing.",
+      "mistakes": [
+        {
+          "value": 1.5,
+          "feedback": "The magnitude is correct. Looking back from the tip, a rightward push above the axis turns clockwise."
+        },
+        {
+          "value": -2.5,
+          "feedback": "The 100 mm along the rail is an arm for bending. Look at the 60 mm offset in the end view."
+        },
+        {
+          "value": 0,
+          "feedback": "The housing is still to the right of this cut. The unloaded region starts beyond 300 mm."
+        },
+        {
+          "value": -1500,
+          "feedback": "Use the offset in meters when the answer is in N·m."
+        }
+      ],
+      "tryAgain": "If the force moved down to the center, which part of the equivalent loading would still cause twist? Look along the rail. Use the perpendicular height from its axis to the force line. The housing is to the right of the cut."
+    }
+  ],
   "studio-11": [
     {
       "prompt": "A U-shaped section has a 90 mm wide, 10 mm thick base. Two 10 mm by 30 mm upright sides sit on top. For elastic bending of this uniform material without axial load, how high is the neutral axis above the bottom?",

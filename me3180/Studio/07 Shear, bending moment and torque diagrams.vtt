@@ -1,0 +1,803 @@
+WEBVTT
+
+00:00:00.070 --> 00:00:03.920
+Suppose you can inspect just one cross
+section of this rail for bending.
+
+00:00:03.920 --> 00:00:07.840
+Would you look under the load,
+at the clamp, or somewhere between them?
+
+00:00:07.840 --> 00:00:10.290
+Let’s use the cuts we
+already know to decide.
+
+00:00:12.842 --> 00:00:14.842
+This is our bench test again.
+
+00:00:14.842 --> 00:00:18.012
+A thirty newton force
+pulls down at the free end.
+
+00:00:18.012 --> 00:00:22.382
+The fixture also applies a clockwise
+bending couple of two newton meters.
+
+00:00:22.382 --> 00:00:24.552
+We’re still neglecting the rail’s weight.
+
+00:00:25.562 --> 00:00:29.642
+At the cut halfway along, the shear
+force is positive thirty newtons.
+
+00:00:29.642 --> 00:00:32.882
+The bending moment is negative
+eight newton meters.
+
+00:00:32.882 --> 00:00:35.142
+Keep the signs from the left piece.
+
+00:00:35.142 --> 00:00:38.162
+Positive shear points
+down on its cut face.
+
+00:00:38.162 --> 00:00:40.972
+Positive bending moment
+turns counterclockwise.
+
+00:00:41.958 --> 00:00:44.378
+Move the cut a hundred
+millimeters to the right.
+
+00:00:44.378 --> 00:00:48.088
+The shear stays the same,
+but the moment goes from negative
+
+00:00:48.088 --> 00:00:51.458
+eight to negative five
+newton meters. What changed?
+
+00:00:54.163 --> 00:00:57.713
+The arm of the force got shorter.
+The couple stayed the same.
+
+00:00:57.713 --> 00:01:01.363
+If we can express that arm for any cut,
+we can find the moment everywhere.
+
+00:01:02.535 --> 00:01:05.085
+We’ll draw two graphs
+directly under the rail.
+
+00:01:05.085 --> 00:01:08.995
+Every vertical slice of this page
+will describe one cross section.
+
+00:01:08.995 --> 00:01:13.215
+Measure position from the clamp
+to the right. Call that distance x.
+
+00:01:14.238 --> 00:01:18.238
+The upper graph gives the signed
+shear force at the cut, in newtons.
+
+00:01:18.238 --> 00:01:20.958
+Read V of x as the shear at position x.
+
+00:01:20.958 --> 00:01:24.128
+The letter in parentheses
+tells us where to look.
+
+00:01:25.297 --> 00:01:29.017
+At two hundred and three hundred
+millimeters, put a dot at positive thirty.
+
+00:01:29.017 --> 00:01:31.697
+A positive value goes above the zero line,
+
+00:01:31.697 --> 00:01:35.277
+even though our positive shear
+arrow points down on the left piece.
+
+00:01:36.270 --> 00:01:38.660
+Slide the cut anywhere inside the rail.
+
+00:01:38.660 --> 00:01:42.850
+The piece to its right still has
+the same thirty newtons pulling down.
+
+00:01:42.850 --> 00:01:45.830
+It needs the same upward shear at the cut.
+
+00:01:45.830 --> 00:01:47.990
+The left piece feels the opposite.
+
+00:01:47.990 --> 00:01:50.580
+So the entire shear graph is level.
+
+00:01:51.602 --> 00:01:53.932
+The lower graph gives the internal bending
+
+00:01:53.932 --> 00:01:56.382
+moment at the same position,
+in newton meters.
+
+00:01:56.382 --> 00:02:00.432
+Both known values are negative.
+Place them below zero.
+
+00:02:00.432 --> 00:02:04.362
+The point at minus five sits
+higher than the one at minus eight.
+
+00:02:05.295 --> 00:02:07.925
+Let’s find the moment for any cut.
+
+00:02:07.925 --> 00:02:10.775
+Call the full length L
+and the remaining arm d.
+
+00:02:10.775 --> 00:02:14.435
+Subtract the position
+of the cut from the full length.
+
+00:02:14.435 --> 00:02:16.825
+That gives d equals L minus x.
+
+00:02:16.825 --> 00:02:19.295
+Use meters to get
+a moment in newton meters.
+
+00:02:20.292 --> 00:02:23.022
+On the piece to the right,
+the downward force
+
+00:02:23.022 --> 00:02:26.042
+and the fixture both turn
+clockwise about the cut.
+
+00:02:26.042 --> 00:02:29.232
+That piece transmits a clockwise
+moment to the left piece.
+
+00:02:29.232 --> 00:02:32.622
+Read the equation as minus
+the force times the remaining arm,
+
+00:02:32.622 --> 00:02:34.592
+minus the magnitude of the tip couple.
+
+00:02:35.383 --> 00:02:39.103
+Just inside the clamp, the full
+arm is zero point four meters.
+
+00:02:39.103 --> 00:02:43.253
+Thirty times zero point four gives
+twelve newton meters clockwise.
+
+00:02:43.253 --> 00:02:45.593
+Add the two from the fixture.
+
+00:02:45.593 --> 00:02:47.603
+That gives negative
+fourteen newton meters.
+
+00:02:48.495 --> 00:02:51.135
+At the other end, the arm shrinks to zero.
+
+00:02:51.135 --> 00:02:53.075
+Does the bending moment vanish there?
+
+00:02:56.097 --> 00:02:59.907
+No. Just inside the free end
+we still carry the couple.
+
+00:02:59.907 --> 00:03:02.667
+That leaves negative two newton meters.
+
+00:03:02.667 --> 00:03:04.947
+Connect the dots with a straight line.
+
+00:03:04.947 --> 00:03:08.647
+Every equal step to the right
+shortens the arm by the same amount.
+
+00:03:09.625 --> 00:03:13.315
+Compare magnitudes. Fourteen
+at the clamp beats two at the tip.
+
+00:03:13.315 --> 00:03:17.505
+On this uniform rail, start
+the bending inspection at the clamp.
+
+00:03:17.505 --> 00:03:20.055
+The line is a graph of moment.
+
+00:03:20.055 --> 00:03:23.465
+Its shape says nothing directly
+about the bent shape of the rail.
+
+00:03:24.948 --> 00:03:28.778
+Look at the strip from zero point
+two to zero point three meters.
+
+00:03:28.778 --> 00:03:32.758
+Call the starting position x one,
+and the ending position x two.
+
+00:03:32.758 --> 00:03:37.228
+Going right, how much does the moment
+change? Keep the minus signs.
+
+00:03:39.628 --> 00:03:41.908
+The triangle symbol means change.
+
+00:03:41.908 --> 00:03:44.928
+Take the final value
+minus the initial value.
+
+00:03:44.928 --> 00:03:49.368
+Negative five minus negative eight
+gives positive three newton meters.
+
+00:03:49.368 --> 00:03:52.318
+The moment rises, even
+as its magnitude falls.
+
+00:03:53.243 --> 00:03:56.263
+Now look at the shaded
+rectangle in the shear graph.
+
+00:03:56.263 --> 00:03:58.803
+Its height represents thirty newtons.
+
+00:03:58.803 --> 00:04:01.673
+Its width represents one tenth of a meter.
+
+00:04:01.673 --> 00:04:05.803
+Multiply height by width.
+We get the same three newton meters.
+
+00:04:06.802 --> 00:04:10.422
+Why does that work? Move the cut
+to the right by that width.
+
+00:04:10.422 --> 00:04:14.212
+The force loses that much arm.
+With no change in the couple,
+
+00:04:14.212 --> 00:04:17.792
+the negative moment becomes less
+negative by the force times the width.
+
+00:04:18.843 --> 00:04:23.633
+Divide the rise of three newton meters
+by the run of one tenth of a meter.
+
+00:04:23.633 --> 00:04:26.163
+The slope is thirty newtons,
+exactly the shear.
+
+00:04:26.163 --> 00:04:31.553
+For a tiny step at any smooth point,
+we write this as d M over d x equals V.
+
+00:04:31.553 --> 00:04:33.773
+Positive shear makes the moment climb.
+
+00:04:34.620 --> 00:04:38.450
+To go from one cut to another,
+add the areas of thin strips.
+
+00:04:38.450 --> 00:04:43.100
+That’s what the integral means.
+Count area below zero as negative.
+
+00:04:43.100 --> 00:04:45.600
+This signed area gives
+the change in moment,
+
+00:04:45.600 --> 00:04:47.510
+provided we cross no concentrated couple.
+
+00:04:47.510 --> 00:04:49.930
+Let’s see what happens if we do.
+
+00:04:51.057 --> 00:04:53.727
+Slide the fixture’s clockwise
+couple to the middle.
+
+00:04:53.727 --> 00:04:57.797
+Leave the downward force at the tip.
+Which graph should change?
+
+00:04:57.797 --> 00:05:00.237
+Picture the two forces
+that make up a couple.
+
+00:05:03.423 --> 00:05:05.643
+A couple adds no net force.
+
+00:05:05.643 --> 00:05:08.653
+Every cut still carries
+thirty newtons of shear.
+
+00:05:08.653 --> 00:05:10.442
+The upper graph stays level.
+
+00:05:11.217 --> 00:05:13.777
+Cut just to the left of the fixture.
+
+00:05:13.777 --> 00:05:15.727
+The right piece still includes both loads.
+
+00:05:15.727 --> 00:05:20.307
+The force has an arm of zero point two
+meters and contributes negative six.
+
+00:05:20.307 --> 00:05:22.517
+The couple adds negative two.
+
+00:05:22.517 --> 00:05:25.017
+The moment is negative
+eight newton meters.
+
+00:05:25.902 --> 00:05:30.052
+Now cut just to the right.
+The force has practically the same arm,
+
+00:05:30.052 --> 00:05:32.552
+but the couple has left
+the piece we’re looking at.
+
+00:05:32.552 --> 00:05:35.182
+Only negative six newton meters remains.
+
+00:05:36.158 --> 00:05:40.698
+Reading from left to right, we jump
+from negative eight to negative six.
+
+00:05:40.698 --> 00:05:44.218
+That’s an upward step of two newton
+meters for this clockwise couple.
+
+00:05:44.218 --> 00:05:48.118
+The two open circles mean just
+before and just after the fixture.
+
+00:05:49.255 --> 00:05:52.235
+The slopes on either side
+still equal thirty newtons.
+
+00:05:52.235 --> 00:05:55.665
+On the right the line now
+reaches zero at the free end.
+
+00:05:55.665 --> 00:05:58.065
+There’s no longer a couple at the tip.
+
+00:05:58.065 --> 00:06:01.385
+The jump itself contributes
+no width to the shear area,
+
+00:06:01.385 --> 00:06:02.535
+so add it separately.
+
+00:06:03.598 --> 00:06:06.748
+For the next test, put the rail
+on two simple supports.
+
+00:06:06.748 --> 00:06:10.598
+Set the fixture aside.
+Hang a weight at the center.
+
+00:06:10.598 --> 00:06:12.818
+It pulls down with thirty newtons.
+
+00:06:12.818 --> 00:06:15.438
+We’ll keep the same four
+hundred millimeter span.
+
+00:06:16.437 --> 00:06:19.707
+Symmetry and equilibrium give
+fifteen newtons upward at each end.
+
+00:06:19.707 --> 00:06:23.177
+The pin and roller supply
+no bending couples.
+
+00:06:23.177 --> 00:06:26.117
+We’ll use the piece
+to the left of each cut.
+
+00:06:27.025 --> 00:06:28.745
+Cut anywhere before the weight.
+
+00:06:28.745 --> 00:06:31.865
+The left support pushes
+up with fifteen newtons.
+
+00:06:31.865 --> 00:06:34.355
+Positive shear points down on this piece,
+
+00:06:34.355 --> 00:06:37.415
+so the graph reads positive
+fifteen throughout this interval.
+
+00:06:38.207 --> 00:06:40.007
+Step just past the weight.
+
+00:06:40.007 --> 00:06:43.667
+Now the left piece also carries
+thirty newtons downward.
+
+00:06:43.667 --> 00:06:47.357
+At this new cut, should
+the shear arrow point up or down?
+
+00:06:49.967 --> 00:06:52.237
+It must point up with fifteen newtons.
+
+00:06:52.237 --> 00:06:55.547
+That makes the signed
+shear negative fifteen.
+
+00:06:55.547 --> 00:06:59.957
+The downward point force drops
+the shear graph by thirty newtons.
+
+00:06:59.957 --> 00:07:02.077
+At the right support, the upward reaction
+
+00:07:02.077 --> 00:07:04.127
+brings the running total back to zero.
+
+00:07:05.135 --> 00:07:06.955
+The moment starts at zero.
+
+00:07:06.955 --> 00:07:09.735
+The area under the first
+half of the shear graph
+
+00:07:09.735 --> 00:07:13.285
+is positive fifteen newtons
+times zero point two meters.
+
+00:07:13.285 --> 00:07:16.925
+The moment climbs in a straight line
+to positive three newton meters.
+
+00:07:17.917 --> 00:07:21.627
+Right as we cross the weight,
+its arm about the cut starts at zero.
+
+00:07:21.627 --> 00:07:24.507
+The moment cannot jump
+from that force alone.
+
+00:07:24.507 --> 00:07:26.877
+Instead its slope changes sign.
+
+00:07:26.877 --> 00:07:30.107
+The negative area on the right
+takes the moment back to zero.
+
+00:07:30.905 --> 00:07:33.905
+So the largest bending moment
+occurs under the weight.
+
+00:07:33.905 --> 00:07:37.975
+Did the shear have
+to equal zero at that spot?
+
+00:07:37.975 --> 00:07:41.085
+No. It jumped straight
+from positive to negative.
+
+00:07:41.085 --> 00:07:43.195
+Check corners as well as smooth peaks.
+
+00:07:44.653 --> 00:07:48.213
+Now spread the same thirty
+newtons evenly over the full span.
+
+00:07:48.213 --> 00:07:51.273
+Think of a uniform rail
+carrying its own weight.
+
+00:07:51.273 --> 00:07:53.643
+The total and its center have stayed put,
+
+00:07:53.643 --> 00:07:56.673
+so both reactions stay at fifteen newtons.
+
+00:07:56.673 --> 00:07:58.433
+Will the peak moment stay the same?
+
+00:08:02.132 --> 00:08:07.012
+We need a way to say how much
+weight we pick up with each meter.
+
+00:08:07.012 --> 00:08:10.312
+Call the signed force per unit
+length q. Take upward as positive.
+
+00:08:10.312 --> 00:08:14.142
+Divide negative thirty newtons
+by zero point four meters.
+
+00:08:14.142 --> 00:08:17.012
+That gives negative seventy
+five newtons per meter.
+
+00:08:18.100 --> 00:08:20.690
+At the left support we
+start at positive fifteen.
+
+00:08:20.690 --> 00:08:22.930
+Move a tenth of a meter to the right.
+
+00:08:22.930 --> 00:08:26.410
+You’ve taken in seven and a half
+newtons of downward weight.
+
+00:08:26.410 --> 00:08:29.680
+The shear has fallen to positive
+seven and a half newtons.
+
+00:08:30.547 --> 00:08:32.477
+Every equal step adds the same weight.
+
+00:08:32.477 --> 00:08:35.987
+The shear therefore falls
+along a straight line.
+
+00:08:35.987 --> 00:08:38.377
+It reaches zero at the middle and negative
+
+00:08:38.377 --> 00:08:40.137
+fifteen just inside the right support.
+
+00:08:41.348 --> 00:08:45.268
+The slope of the shear graph equals
+the signed load per unit length.
+
+00:08:45.268 --> 00:08:48.648
+Read that as d V over d x equals q.
+
+00:08:48.648 --> 00:08:51.128
+Here the load is constant and downward,
+
+00:08:51.128 --> 00:08:54.558
+so the slope stays at negative
+seventy five newtons per meter.
+
+00:08:55.482 --> 00:08:58.172
+Moment starts at zero and rises
+while the shear is positive.
+
+00:08:58.172 --> 00:09:01.042
+As we approach the middle,
+the slope gets smaller.
+
+00:09:01.042 --> 00:09:05.212
+That gives a curve that
+flattens out at the middle.
+
+00:09:05.212 --> 00:09:06.482
+How high should it go?
+
+00:09:08.973 --> 00:09:10.963
+Measure the triangle above zero.
+
+00:09:10.963 --> 00:09:13.803
+Half the base times
+the height gives one half
+
+00:09:13.803 --> 00:09:16.963
+times zero point two meters
+times fifteen newtons.
+
+00:09:16.963 --> 00:09:19.683
+That’s one point five
+newton meters at the peak.
+
+00:09:20.607 --> 00:09:24.267
+On the right, the triangle below
+zero subtracts the same amount.
+
+00:09:24.267 --> 00:09:26.967
+The moment slopes down
+more and more steeply,
+
+00:09:26.967 --> 00:09:29.307
+returning to zero at the right support.
+
+00:09:29.307 --> 00:09:32.117
+Linear shear gives
+a parabolic moment curve.
+
+00:09:33.065 --> 00:09:35.165
+Compare that curve with the old triangle.
+
+00:09:35.165 --> 00:09:38.105
+Same weight, same center, same supports.
+
+00:09:38.105 --> 00:09:41.045
+Yet spreading the weight
+halves the peak moment. Why?
+
+00:09:41.045 --> 00:09:45.905
+A cut at the center now has some
+of that downward weight on its left,
+
+00:09:45.905 --> 00:09:47.795
+opposing the support’s turning effect.
+
+00:09:49.332 --> 00:09:51.672
+One more test.
+Put the clamp back and mount
+
+00:09:51.672 --> 00:09:54.612
+the original bearing
+housing at the free end.
+
+00:09:54.612 --> 00:09:58.632
+The force now acts sideways,
+eighty millimeters above the rail.
+
+00:09:58.632 --> 00:10:01.082
+We want to know which
+sections carry twist.
+
+00:10:02.053 --> 00:10:04.873
+Look from the free end toward the clamp.
+
+00:10:04.873 --> 00:10:08.063
+The fifteen newton push
+to the right produces
+
+00:10:08.063 --> 00:10:10.663
+a clockwise turning effect
+about the long axis.
+
+00:10:10.663 --> 00:10:14.563
+Fifteen times zero point zero eight
+gives one point two newton meters.
+
+00:10:15.502 --> 00:10:18.392
+Move the force down to the center
+and keep that couple.
+
+00:10:18.392 --> 00:10:21.752
+The centered force still
+bends the rail sideways.
+
+00:10:21.752 --> 00:10:24.782
+Only the couple turns
+the rail about its length.
+
+00:10:24.782 --> 00:10:27.512
+We’ll give that twisting
+moment its own graph.
+
+00:10:28.560 --> 00:10:32.250
+Use T for the torque on
+the exposed face of the left piece.
+
+00:10:32.250 --> 00:10:36.200
+Aim your right thumb from the clamp
+to the tip, along positive x.
+
+00:10:36.200 --> 00:10:39.950
+Looking back from the tip,
+your fingers curl counterclockwise.
+
+00:10:39.950 --> 00:10:41.350
+That’s positive torque.
+
+00:10:42.193 --> 00:10:44.393
+Now cut anywhere before the housing.
+
+00:10:44.393 --> 00:10:49.073
+The housing twists the rail clockwise
+as we look back from the tip.
+
+00:10:49.073 --> 00:10:52.833
+The right piece transmits that same
+clockwise twist to the left piece.
+
+00:10:52.833 --> 00:10:56.753
+Plot negative one point two newton
+meters everywhere inside the rail.
+
+00:10:57.810 --> 00:10:59.380
+Move the housing to the middle.
+
+00:10:59.380 --> 00:11:03.290
+Leave the rest of the rail sticking
+out beyond it, completely unloaded.
+
+00:11:03.290 --> 00:11:05.350
+Which half still has to carry the twist?
+
+00:11:08.892 --> 00:11:11.452
+Only the half between
+the clamp and the housing.
+
+00:11:11.452 --> 00:11:15.002
+A cut to the right
+of the housing has no twisting
+
+00:11:15.002 --> 00:11:17.792
+load beyond it,
+so the torque there is zero.
+
+00:11:17.792 --> 00:11:21.222
+A cut to the left still carries
+negative one point two newton meters.
+
+00:11:22.148 --> 00:11:24.138
+Compare the two clockwise couples.
+
+00:11:24.138 --> 00:11:28.518
+The bench fixture turned in the side
+view, about an axis across the rail.
+
+00:11:28.518 --> 00:11:30.848
+That changed the bending moment.
+
+00:11:30.848 --> 00:11:34.498
+The housing turns in the end view,
+about the rail’s length.
+
+00:11:34.498 --> 00:11:38.388
+That changes torque. The units
+alone can’t tell us which.
+
+00:11:39.957 --> 00:11:42.527
+To choose sections for
+inspection, mark the ends,
+
+00:11:42.527 --> 00:11:46.107
+both sides of a jump and places
+where the slope changes sign.
+
+00:11:46.107 --> 00:11:50.597
+Compare magnitudes there. Also
+mark any change in cross section.
+
+00:11:50.597 --> 00:11:54.077
+A smaller section might have more
+trouble carrying a smaller moment.
+
+00:11:55.513 --> 00:11:57.833
+Take two steel ties of equal length.
+
+00:11:57.833 --> 00:12:01.213
+Both are two millimeters thick,
+but one is half as wide,
+
+00:12:01.213 --> 00:12:05.513
+so it has half the area.
+Pull each with two kilonewtons.
+
+00:12:05.513 --> 00:12:08.563
+Both carry two kilonewtons
+internally at every cut.
+
+00:12:09.462 --> 00:12:12.482
+If both ties return to their
+original length when released,
+
+00:12:12.482 --> 00:12:14.722
+which one stretches farther under load?
+
+00:12:14.722 --> 00:12:17.342
+To answer, we’ll have
+to see how much force
+
+00:12:17.342 --> 00:12:19.512
+each square millimeter
+of material carries.
+
