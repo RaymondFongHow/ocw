@@ -13,6 +13,8 @@
 #step-note .katex{white-space:normal;max-width:100%}
 #step-host #ocw-reader{scroll-margin-top:75px}
 #list h3{color:var(--wine)}
+.video-problems{display:block;border-top:1px solid var(--border);padding:14px 17px;min-height:44px}
+.video-problems:hover,.video-problems:focus-visible{background:var(--cream)}
 #step-host .katex-display{overflow-x:auto;overflow-y:hidden;padding-block:4px}
 @media(max-width:550px){
  .wrap{padding-inline:10px}
