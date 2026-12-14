@@ -1,0 +1,1422 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:02.480
+A belt drives a pulley on the left.
+
+00:00:02.480 --> 00:00:04.800
+The shaft turns a spool on the right.
+
+00:00:04.800 --> 00:00:07.850
+Two bearings support
+the solid steel shaft.
+
+00:00:07.850 --> 00:00:10.160
+Measure x to the right
+from the left bearing.
+
+00:00:10.920 --> 00:00:13.320
+At steady speed the belt pulls down.
+
+00:00:13.320 --> 00:00:18.080
+The wound strip pulls toward us,
+shown by a dot in a circle.
+
+00:00:18.080 --> 00:00:20.820
+Both loads bend the shaft,
+in different planes.
+
+00:00:21.547 --> 00:00:25.097
+A shoulder and a groove for
+a retaining ring interrupt the surface.
+
+00:00:25.097 --> 00:00:28.137
+We need a fatigue factor
+of at least one point five
+
+00:00:28.137 --> 00:00:30.707
+and a first cycle yield
+factor of at least two.
+
+00:00:31.732 --> 00:00:34.162
+Would you size the shaft at the pulley,
+
+00:00:34.162 --> 00:00:37.962
+or at that small groove
+near the right bearing?
+
+00:00:37.962 --> 00:00:41.932
+Ignore weight, thrust and
+friction for this example.
+
+00:00:41.932 --> 00:00:43.482
+Let the diagrams decide.
+
+00:00:45.880 --> 00:00:51.090
+The bearings are four hundred fifty
+millimeters apart. Call them A and B.
+
+00:00:51.090 --> 00:00:54.680
+They supply transverse reactions,
+with no reaction couples.
+
+00:00:55.490 --> 00:00:59.160
+Station P, at a hundred fifty
+millimeters, is the pulley center.
+
+00:00:59.160 --> 00:01:02.850
+Station H, at three hundred,
+is the center of the spool hub.
+
+00:01:03.608 --> 00:01:06.148
+Between them sits the small
+side of the shoulder,
+
+00:01:06.148 --> 00:01:08.488
+station S at two hundred ten.
+
+00:01:08.488 --> 00:01:11.338
+Station G marks the first
+root of the groove,
+
+00:01:11.338 --> 00:01:14.058
+about three hundred ninety
+millimeters from the left bearing.
+
+00:01:14.887 --> 00:01:16.287
+For this first sizing pass,
+
+00:01:16.287 --> 00:01:19.547
+concentrate each load and
+torque at its hub center.
+
+00:01:19.547 --> 00:01:22.447
+Treat the seats as smooth
+until we design a connection.
+
+00:01:23.162 --> 00:01:25.312
+Look along the shaft
+from the right bearing.
+
+00:01:25.312 --> 00:01:27.332
+Positive x points at you.
+
+00:01:27.332 --> 00:01:29.752
+Both belt runs pull
+downward on the pulley,
+
+00:01:29.752 --> 00:01:32.512
+one with nine hundred newtons
+and the other with three hundred.
+
+00:01:33.305 --> 00:01:35.885
+Add those pulls to get
+the transverse force.
+
+00:01:35.885 --> 00:01:38.335
+With y positive up, the vertical force on
+
+00:01:38.335 --> 00:01:40.485
+the shaft is negative
+twelve hundred newtons.
+
+00:01:41.223 --> 00:01:45.683
+For torque the two pulls turn
+the pulley opposite ways.
+
+00:01:45.683 --> 00:01:48.973
+The stronger pull on the left
+turns it counterclockwise.
+
+00:01:48.973 --> 00:01:50.973
+Subtract three hundred from nine hundred
+
+00:01:50.973 --> 00:01:53.763
+and multiply by the seventy
+five millimeter radius.
+
+00:01:54.583 --> 00:01:57.983
+Use zero point zero seven
+five meters for the radius.
+
+00:01:57.983 --> 00:02:01.663
+We get positive forty five newton
+meters about the shaft axis.
+
+00:02:02.370 --> 00:02:04.230
+Keep looking from the same bearing.
+
+00:02:04.230 --> 00:02:06.260
+The strip leaves the bottom of the spool
+
+00:02:06.260 --> 00:02:08.560
+and pulls left with nine hundred newtons.
+
+00:02:08.560 --> 00:02:10.960
+In this end view, left is positive z.
+
+00:02:11.912 --> 00:02:15.972
+At a radius of fifty millimeters,
+that force turns the spool clockwise.
+
+00:02:15.972 --> 00:02:17.882
+Its torque is negative about x.
+
+00:02:18.740 --> 00:02:21.870
+Nine hundred times zero point
+zero five gives forty five
+
+00:02:21.870 --> 00:02:24.620
+newton meters in the opposite
+direction to the drive.
+
+00:02:25.380 --> 00:02:28.520
+The two applied torques sum
+to zero at steady speed.
+
+00:02:28.520 --> 00:02:31.360
+The shaft between them
+still carries torque.
+
+00:02:31.360 --> 00:02:33.840
+A torque diagram will show exactly where.
+
+00:02:34.678 --> 00:02:36.748
+Take the vertical projection.
+
+00:02:36.748 --> 00:02:38.968
+The spool pull points out of this plane.
+
+00:02:38.968 --> 00:02:41.778
+Only the twelve hundred newton downward
+
+00:02:41.778 --> 00:02:43.668
+belt load enters
+this reaction calculation.
+
+00:02:44.370 --> 00:02:46.340
+Take moments about the left bearing.
+
+00:02:46.340 --> 00:02:50.590
+The right vertical reaction has four
+hundred fifty millimeters of lever arm.
+
+00:02:50.590 --> 00:02:52.590
+The belt has only a hundred fifty.
+
+00:02:53.267 --> 00:02:55.007
+Divide by four hundred fifty.
+
+00:02:55.007 --> 00:02:57.577
+The right bearing takes
+one third of the load,
+
+00:02:57.577 --> 00:02:59.137
+or four hundred newtons upward.
+
+00:02:59.880 --> 00:03:01.530
+Subtract that from the total.
+
+00:03:01.530 --> 00:03:04.610
+The left bearing supplies
+eight hundred newtons upward,
+
+00:03:04.610 --> 00:03:06.330
+as expected for the closer support.
+
+00:03:07.208 --> 00:03:10.948
+Turn the projection so
+positive z points up the page.
+
+00:03:10.948 --> 00:03:13.818
+The strip now pulls up with nine hundred
+
+00:03:13.818 --> 00:03:15.368
+newtons at three hundred millimeters.
+
+00:03:15.368 --> 00:03:17.748
+Leave out the vertical
+belt force in this view.
+
+00:03:18.673 --> 00:03:21.233
+Balance moments around
+the same left bearing.
+
+00:03:21.233 --> 00:03:24.433
+Use the signed right reaction
+times four hundred fifty
+
+00:03:24.433 --> 00:03:27.583
+plus nine hundred times three
+hundred, all equal to zero.
+
+00:03:28.558 --> 00:03:32.378
+The right bearing reaction along
+z is negative six hundred newtons.
+
+00:03:32.378 --> 00:03:34.498
+Here negative means down the page.
+
+00:03:35.253 --> 00:03:38.553
+The left reaction supplies
+the remaining negative three hundred.
+
+00:03:38.553 --> 00:03:42.043
+We have a separate bending diagram
+for each of these two views.
+
+00:03:42.775 --> 00:03:46.765
+For a cut before the pulley,
+the upward left
+
+00:03:46.765 --> 00:03:49.315
+reaction is the only
+vertical force to its left.
+
+00:03:49.315 --> 00:03:51.575
+It creates a bending moment about z with
+
+00:03:51.575 --> 00:03:53.955
+magnitude eight hundred
+times the cut distance.
+
+00:03:54.652 --> 00:03:57.872
+At the pulley, multiply
+by zero point one five
+
+00:03:57.872 --> 00:03:59.992
+meters to get a hundred
+twenty newton meters.
+
+00:03:59.992 --> 00:04:03.272
+Draw straight segments back
+to zero at the bearings.
+
+00:04:03.272 --> 00:04:05.812
+The shear is constant on each segment.
+
+00:04:06.537 --> 00:04:10.097
+In the second plane the negative
+z reaction bends about y.
+
+00:04:10.097 --> 00:04:12.617
+Its magnitude is three hundred newtons.
+
+00:04:12.617 --> 00:04:14.847
+Multiply by zero point three meters
+
+00:04:14.847 --> 00:04:16.787
+to get ninety newton meters at the spool.
+
+00:04:17.555 --> 00:04:21.615
+One peak sits under the pulley.
+The other sits under the spool.
+
+00:04:21.615 --> 00:04:23.773
+Keep them at their actual positions.
+
+00:04:24.423 --> 00:04:26.783
+For torque, mark the positive forty five
+
+00:04:26.783 --> 00:04:29.803
+at the pulley and negative
+forty five at the spool.
+
+00:04:29.803 --> 00:04:33.023
+Use our left piece convention
+for the internal torque.
+
+00:04:33.715 --> 00:04:35.975
+Cut between the left
+bearing and the pulley.
+
+00:04:35.975 --> 00:04:40.545
+No applied torque acts on that piece.
+The diagram starts at zero.
+
+00:04:41.295 --> 00:04:45.015
+Between the hubs, the left piece
+contains positive forty five.
+
+00:04:45.015 --> 00:04:47.985
+To balance it,
+the internal torque on the cut
+
+00:04:47.985 --> 00:04:50.035
+must be negative forty five newton meters.
+
+00:04:50.777 --> 00:04:52.507
+Cut again after the spool.
+
+00:04:52.507 --> 00:04:56.467
+Both applied torques now lie
+on the left piece and cancel.
+
+00:04:56.467 --> 00:05:00.097
+The groove at the right sees bending
+with zero torque in this model.
+
+00:05:00.828 --> 00:05:04.688
+Read the diagrams as a stack.
+Are we allowed to combine
+
+00:05:04.688 --> 00:05:06.808
+the largest bending values
+of a hundred twenty and ninety?
+
+00:05:08.867 --> 00:05:11.407
+Follow the blue line
+straight down at the pulley.
+
+00:05:11.407 --> 00:05:14.217
+The moment about z is a hundred twenty.
+
+00:05:14.217 --> 00:05:18.227
+The moment about y there is only
+forty five, half of the later peak.
+
+00:05:19.003 --> 00:05:22.603
+These perpendicular bending
+components produce one resultant.
+
+00:05:22.603 --> 00:05:26.293
+Square each, add the squares
+and take the square root.
+
+00:05:26.293 --> 00:05:29.023
+The steady bending field
+makes that resultant
+
+00:05:29.023 --> 00:05:31.743
+the alternating moment
+amplitude as the shaft rotates.
+
+00:05:32.553 --> 00:05:36.383
+A hundred twenty squared
+plus forty five squared gives
+
+00:05:36.383 --> 00:05:39.893
+a resultant near a hundred twenty
+eight point two newton meters.
+
+00:05:39.893 --> 00:05:42.413
+Take the cut immediately to the right
+
+00:05:42.413 --> 00:05:46.113
+of the pulley to include
+the transmitted torque.
+
+00:05:46.878 --> 00:05:50.408
+Keep the steady torque magnitude
+of forty five separate.
+
+00:05:50.408 --> 00:05:51.668
+Torque produces shear.
+
+00:05:51.668 --> 00:05:54.558
+It does not belong inside
+that bending resultant.
+
+00:05:55.277 --> 00:05:56.817
+Move the line to the shoulder.
+
+00:05:56.817 --> 00:05:59.607
+It lies after the pulley
+and before the spool.
+
+00:05:59.607 --> 00:06:03.247
+Use whichever side of a cut
+contains fewer forces in that plane.
+
+00:06:04.023 --> 00:06:06.663
+For the vertical loading, look right.
+
+00:06:06.663 --> 00:06:09.113
+The right bearing is two
+hundred forty millimeters away.
+
+00:06:09.113 --> 00:06:12.373
+Four hundred newtons
+times zero point two four
+
+00:06:12.373 --> 00:06:14.763
+meters gives ninety six
+newton meters about z.
+
+00:06:15.483 --> 00:06:17.713
+For the horizontal loading, look left.
+
+00:06:17.713 --> 00:06:20.003
+Three hundred times zero point two one
+
+00:06:20.003 --> 00:06:22.283
+gives sixty three newton meters about y.
+
+00:06:23.105 --> 00:06:27.305
+Square ninety six and sixty three,
+add, then take the square root.
+
+00:06:27.305 --> 00:06:31.375
+The resultant is about a hundred
+fourteen point eight newton meters.
+
+00:06:32.248 --> 00:06:35.428
+The torque diagram still
+shows forty five in magnitude.
+
+00:06:35.428 --> 00:06:38.428
+The shoulder sees slightly
+less bending than the pulley,
+
+00:06:38.428 --> 00:06:39.888
+but it has a concentration.
+
+00:06:40.750 --> 00:06:43.760
+At the groove, both applied
+loads are to the left.
+
+00:06:43.760 --> 00:06:47.630
+Only the right bearing lies beyond
+the cut, sixty millimeters away.
+
+00:06:48.480 --> 00:06:51.800
+Use the same lever arm for
+its two reaction components.
+
+00:06:51.800 --> 00:06:55.550
+Four hundred times zero point
+zero six gives twenty four.
+
+00:06:55.550 --> 00:06:59.190
+Six hundred times zero point
+zero six gives thirty six.
+
+00:07:00.002 --> 00:07:03.882
+The resultant moment is about forty
+three point three newton meters.
+
+00:07:03.882 --> 00:07:06.392
+That is roughly a third
+of the bending at the pulley.
+
+00:07:07.300 --> 00:07:08.980
+The torque has vanished here.
+
+00:07:08.980 --> 00:07:12.340
+The remaining question is how
+much material the groove
+
+00:07:12.340 --> 00:07:14.180
+removes and how sharply
+it turns the stress.
+
+00:07:14.902 --> 00:07:19.322
+Collect the local values. The pulley
+has the largest bending moment.
+
+00:07:19.322 --> 00:07:22.822
+The shoulder carries less
+bending but the same torque.
+
+00:07:22.822 --> 00:07:25.482
+The groove has only
+the smaller bending load.
+
+00:07:26.153 --> 00:07:28.663
+Include the spool too. Just to its left,
+
+00:07:28.663 --> 00:07:32.363
+sixty and ninety newton meters
+combine to about a hundred eight.
+
+00:07:32.363 --> 00:07:35.593
+The steady torque is still
+present on that side.
+
+00:07:36.458 --> 00:07:39.498
+At every station, rotating
+bending has zero mean.
+
+00:07:39.498 --> 00:07:42.728
+A steady torque has zero
+alternating component.
+
+00:07:42.728 --> 00:07:45.558
+Those two zeros simplify
+the sizing equation.
+
+00:07:46.367 --> 00:07:48.377
+We still need local diameters.
+
+00:07:48.377 --> 00:07:51.577
+The large moment at the pulley
+may act on a much thicker section.
+
+00:07:51.577 --> 00:07:55.707
+The smooth spool seat needs another
+check if we cut a keyseat there.
+
+00:07:56.563 --> 00:08:01.103
+Choose machined steel with six
+hundred megapascals ultimate
+
+00:08:01.103 --> 00:08:05.253
+strength and four hundred
+megapascals yield strength.
+
+00:08:06.083 --> 00:08:10.473
+Diameter affects the endurance estimate,
+yet diameter is the unknown.
+
+00:08:10.473 --> 00:08:13.113
+Start with our earlier thirty millimeter
+
+00:08:13.113 --> 00:08:15.333
+estimate of a hundred sixty megapascals.
+
+00:08:16.208 --> 00:08:19.988
+Use a target fatigue factor of one
+point five to size the shaft.
+
+00:08:19.988 --> 00:08:22.838
+Check for a yield factor
+of at least two separately.
+
+00:08:23.668 --> 00:08:25.778
+Start with one at the smooth seats.
+
+00:08:25.778 --> 00:08:28.998
+For the rounded shoulder,
+use theoretical estimates of one
+
+00:08:28.998 --> 00:08:32.158
+point seven in bending and
+one point five in torsion.
+
+00:08:32.158 --> 00:08:36.498
+For a ring groove, use five in
+bending. We have no torque there.
+
+00:08:37.415 --> 00:08:38.815
+These are temporary inputs.
+
+00:08:38.815 --> 00:08:41.945
+We need actual geometry before we can read
+
+00:08:41.945 --> 00:08:44.535
+the appropriate charts and
+recalculate the size effect.
+
+00:08:45.335 --> 00:08:49.615
+Here is the alternating term
+inside two shaft sizing equations.
+
+00:08:49.615 --> 00:08:52.965
+Check which concentration factors
+the equation already includes.
+
+00:08:53.772 --> 00:08:56.882
+The course formula sheet
+prints the theoretical factors.
+
+00:08:56.882 --> 00:09:00.862
+Use them once on the original
+moments for our main calculation.
+
+00:09:00.862 --> 00:09:03.842
+The textbook uses fatigue factors instead.
+
+00:09:03.842 --> 00:09:06.012
+We will compare that convention afterward.
+
+00:09:06.933 --> 00:09:09.073
+Our alternating torque is zero.
+
+00:09:09.073 --> 00:09:13.183
+In the sheet expression only four times
+the squared bending term survives.
+
+00:09:13.183 --> 00:09:16.693
+Take its square root to get
+twice the theoretical
+
+00:09:16.693 --> 00:09:18.333
+bending factor times
+the alternating moment.
+
+00:09:19.298 --> 00:09:22.308
+For the mean term it is the
+bending moment that vanishes.
+
+00:09:22.308 --> 00:09:26.878
+What remains is the square root
+of three times the theoretical
+
+00:09:26.878 --> 00:09:29.248
+shear factor times
+the steady torque magnitude.
+
+00:09:29.863 --> 00:09:33.413
+Begin with bending.
+For the solid round section,
+
+00:09:33.413 --> 00:09:36.673
+the alternating equivalent
+stress is thirty two times
+
+00:09:36.673 --> 00:09:40.683
+the concentrated moment over
+pi times diameter cubed.
+
+00:09:41.462 --> 00:09:43.972
+The mean stress state is pure shear.
+
+00:09:43.972 --> 00:09:46.352
+Multiply the steady
+torsional shear by the square
+
+00:09:46.352 --> 00:09:50.052
+root of three to get
+its distortion energy equivalent.
+
+00:09:50.945 --> 00:09:54.015
+Use modified Goodman with
+both loads scaling together.
+
+00:09:54.015 --> 00:09:56.735
+Divide alternating stress
+by the endurance limit.
+
+00:09:56.735 --> 00:10:00.255
+Add mean stress divided
+by ultimate strength.
+
+00:10:00.255 --> 00:10:02.645
+The sum equals one over
+the fatigue factor.
+
+00:10:03.298 --> 00:10:05.218
+Substitute those two stresses.
+
+00:10:05.218 --> 00:10:10.158
+Pull out the common sixteen
+over pi times diameter cubed.
+
+00:10:10.158 --> 00:10:12.658
+The bending term keeps a two.
+
+00:10:12.658 --> 00:10:17.258
+The torque term keeps
+the square root of three.
+
+00:10:18.123 --> 00:10:21.583
+Multiply through by diameter
+cubed and by the target factor.
+
+00:10:21.583 --> 00:10:23.353
+Then take the cube root.
+
+00:10:23.353 --> 00:10:27.063
+With moments in newton millimeters
+and strengths in megapascals,
+
+00:10:27.063 --> 00:10:28.933
+the result comes out in millimeters.
+
+00:10:29.642 --> 00:10:33.742
+Start at the shoulder. Convert
+both moments to newton millimeters.
+
+00:10:33.742 --> 00:10:35.632
+The alternating bending
+moment is a hundred
+
+00:10:35.632 --> 00:10:38.642
+fourteen thousand eight
+hundred twenty six.
+
+00:10:38.642 --> 00:10:41.582
+The steady torque magnitude
+is forty five thousand.
+
+00:10:42.278 --> 00:10:45.008
+For bending, multiply by twice one point
+
+00:10:45.008 --> 00:10:46.948
+seven and divide by a hundred sixty.
+
+00:10:46.948 --> 00:10:50.268
+That gives about twenty four
+hundred forty cubic millimeters.
+
+00:10:51.205 --> 00:10:54.015
+For torque, multiply by
+the square root of three
+
+00:10:54.015 --> 00:10:57.715
+and one point five,
+then divide by six hundred.
+
+00:10:57.715 --> 00:11:00.815
+That adds about a hundred
+ninety five cubic millimeters.
+
+00:11:01.667 --> 00:11:05.597
+Add those contributions.
+Multiply the sum by sixteen
+
+00:11:05.597 --> 00:11:08.507
+times our target factor of one
+point five, divided by pi.
+
+00:11:09.233 --> 00:11:12.623
+Take the cube root of about twenty
+thousand one hundred twenty nine.
+
+00:11:12.623 --> 00:11:15.253
+The minimum small diameter
+at the shoulder is roughly
+
+00:11:15.253 --> 00:11:18.643
+twenty seven point two
+millimeters in this first pass.
+
+00:11:19.430 --> 00:11:23.120
+Next look at the groove.
+The torque term disappears.
+
+00:11:23.120 --> 00:11:24.630
+Use forty three thousand two hundred
+
+00:11:24.630 --> 00:11:27.130
+sixty seven newton millimeters of bending.
+
+00:11:27.898 --> 00:11:30.188
+The estimated concentration is five.
+
+00:11:30.188 --> 00:11:33.198
+Twice five times the moment
+divided by a hundred sixty
+
+00:11:33.198 --> 00:11:36.258
+gives about twenty seven
+hundred four cubic millimeters.
+
+00:11:36.258 --> 00:11:38.728
+That already exceeds
+the sum at the shoulder.
+
+00:11:39.643 --> 00:11:43.263
+Multiply by the same sixteen
+times one point five over pi.
+
+00:11:44.165 --> 00:11:47.595
+The cube root gives twenty seven
+point four four millimeters.
+
+00:11:47.595 --> 00:11:50.105
+Look at where the dimension line ends.
+
+00:11:50.105 --> 00:11:53.225
+We need that much solid metal
+at the bottom of the groove.
+
+00:11:54.002 --> 00:11:56.122
+The surrounding seat must be larger.
+
+00:11:56.122 --> 00:12:01.412
+A radial groove depth t removes material
+from both sides of the diameter.
+
+00:12:01.412 --> 00:12:04.592
+Add twice that depth
+to the required root diameter.
+
+00:12:05.387 --> 00:12:08.287
+Repeat the estimate
+at the two smooth hub seats.
+
+00:12:08.287 --> 00:12:11.547
+The pulley needs twenty three
+point six five millimeters
+
+00:12:11.547 --> 00:12:14.507
+and the spool needs twenty
+two point four five.
+
+00:12:14.507 --> 00:12:17.107
+The shoulder needs more
+than either smooth seat.
+
+00:12:18.028 --> 00:12:20.608
+Now allow one millimeter
+of radial groove depth.
+
+00:12:20.608 --> 00:12:23.768
+Twenty seven point four
+four plus two gives twenty
+
+00:12:23.768 --> 00:12:26.568
+nine point four four
+millimeters of seat diameter.
+
+00:12:26.568 --> 00:12:29.408
+That is the largest requirement.
+
+00:12:30.392 --> 00:12:33.512
+Here are the compatible seat
+sizes our shop has available.
+
+00:12:33.512 --> 00:12:35.782
+Which is the first size
+the groove permits?
+
+00:12:38.058 --> 00:12:39.738
+Choose thirty millimeters.
+
+00:12:39.738 --> 00:12:43.138
+Cutting the groove leaves
+a twenty eight millimeter root.
+
+00:12:43.138 --> 00:12:46.358
+The pulley fits a forty
+five millimeter section.
+
+00:12:46.358 --> 00:12:49.698
+Start with a larger blank and
+turn down the smaller seat.
+
+00:12:50.452 --> 00:12:52.542
+Now we can draw the actual shoulder.
+
+00:12:52.542 --> 00:12:55.832
+Use a three millimeter fillet
+radius to blend the forty
+
+00:12:55.832 --> 00:12:58.742
+five millimeter section into
+the thirty millimeter seat.
+
+00:12:59.573 --> 00:13:02.503
+The diameter ratio is one point five.
+
+00:13:02.503 --> 00:13:06.363
+The radius over the smaller
+diameter is zero point one.
+
+00:13:06.363 --> 00:13:08.913
+These are the ratios
+from our notch lesson.
+
+00:13:09.762 --> 00:13:13.402
+The bending chart gives a theoretical
+factor near one point six eight.
+
+00:13:14.330 --> 00:13:17.760
+The torsion chart gives
+about one point four two.
+
+00:13:17.760 --> 00:13:21.170
+Replace both trial factors.
+Continue to use the smaller
+
+00:13:21.170 --> 00:13:23.650
+thirty millimeter section
+for the nominal stresses.
+
+00:13:24.460 --> 00:13:28.560
+Use the flat bottom groove
+chart for this feature.
+
+00:13:28.560 --> 00:13:31.470
+The width is one point four millimeters,
+
+00:13:31.470 --> 00:13:36.850
+the radial depth is one and
+the corner radius is zero point two.
+
+00:13:37.738 --> 00:13:40.648
+Both ratios use depth in the denominator.
+
+00:13:40.648 --> 00:13:43.288
+Width over depth is one point four.
+
+00:13:43.288 --> 00:13:45.838
+Radius over depth is zero point two.
+
+00:13:46.647 --> 00:13:49.627
+Where that width ratio meets
+the zero point two curve,
+
+00:13:49.627 --> 00:13:53.667
+read a theoretical bending
+factor of about four point three.
+
+00:13:53.667 --> 00:13:56.257
+This replaces the initial
+estimate of five.
+
+00:13:56.975 --> 00:13:58.365
+Check the chart sketch.
+
+00:13:58.365 --> 00:14:02.345
+Its nominal bending stress
+uses the diameter at the root.
+
+00:14:02.345 --> 00:14:05.755
+Thirty minus twice one leaves
+twenty eight millimeters.
+
+00:14:05.755 --> 00:14:07.815
+Cube twenty eight in the stress equation.
+
+00:14:08.627 --> 00:14:11.837
+Keep the machined surface
+correction and the ninety nine
+
+00:14:11.837 --> 00:14:14.837
+percent reliability target
+from our endurance calculation.
+
+00:14:14.837 --> 00:14:18.727
+The smooth test specimen limit
+was three hundred megapascals.
+
+00:14:19.662 --> 00:14:22.542
+The size factor still depends
+on the local diameter.
+
+00:14:22.542 --> 00:14:25.152
+Divide by seven point six
+two millimeters and raise
+
+00:14:25.152 --> 00:14:28.882
+the ratio to negative
+zero point one zero seven.
+
+00:14:28.882 --> 00:14:31.332
+All three sizes fall within this branch.
+
+00:14:32.207 --> 00:14:36.107
+At the thirty millimeter seat, multiply
+the factors by the specimen limit.
+
+00:14:36.107 --> 00:14:39.377
+The result stays near
+a hundred sixty megapascals.
+
+00:14:40.230 --> 00:14:44.610
+At the groove root it rises slightly
+to a hundred sixty one point two.
+
+00:14:44.610 --> 00:14:47.100
+At the forty five
+millimeter pulley section
+
+00:14:47.100 --> 00:14:49.610
+it drops to a hundred
+fifty three point two.
+
+00:14:49.610 --> 00:14:52.230
+Pair each result with its own row.
+
+00:14:52.943 --> 00:14:54.923
+Rebuild the two shoulder stresses.
+
+00:14:54.923 --> 00:14:58.993
+The target factor and the trial
+estimates have served their purpose.
+
+00:14:58.993 --> 00:15:02.783
+Now use the chosen dimensions
+and the actual geometry readings.
+
+00:15:03.555 --> 00:15:06.025
+For bending, insert one point six eight,
+
+00:15:06.025 --> 00:15:09.985
+the local moment in newton millimeters
+and a thirty millimeter diameter.
+
+00:15:09.985 --> 00:15:14.615
+The alternating normal stress is about
+seventy two point eight megapascals.
+
+00:15:15.440 --> 00:15:19.940
+For steady torsion use sixteen
+times one point four two
+
+00:15:19.940 --> 00:15:23.830
+times forty five thousand
+over pi times thirty cubed.
+
+00:15:23.830 --> 00:15:28.030
+The shear magnitude
+is about twelve megapascals.
+
+00:15:28.775 --> 00:15:32.605
+For Goodman, the alternating equivalent
+stress is the bending amplitude.
+
+00:15:32.605 --> 00:15:35.845
+The mean equivalent stress
+is the shear magnitude times
+
+00:15:35.845 --> 00:15:40.045
+the square root of three, about
+twenty point nine megapascals.
+
+00:15:40.905 --> 00:15:43.075
+Use modified Goodman for fatigue.
+
+00:15:43.075 --> 00:15:46.905
+Divide the alternating equivalent
+stress by the endurance
+
+00:15:46.905 --> 00:15:50.725
+limit and the mean equivalent
+stress by the ultimate strength.
+
+00:15:51.523 --> 00:15:55.443
+That sum is about zero point
+four nine. Invert the sum.
+
+00:15:55.443 --> 00:15:58.243
+The fatigue factor is two point zero four,
+
+00:15:58.243 --> 00:16:00.033
+above the target of one point five.
+
+00:16:00.775 --> 00:16:03.655
+For first cycle yield,
+inspect a single instant.
+
+00:16:03.655 --> 00:16:09.175
+At maximum bending,
+the steady shear is still acting.
+
+00:16:09.175 --> 00:16:11.955
+Combine the actual normal and
+shear stresses using von Mises.
+
+00:16:12.732 --> 00:16:16.602
+Square seventy two point seven
+eight and add three times
+
+00:16:16.602 --> 00:16:20.062
+twelve point zero five squared.
+Take the square root.
+
+00:16:20.062 --> 00:16:23.662
+The peak is about seventy
+five point seven megapascals.
+
+00:16:24.420 --> 00:16:27.200
+Divide the yield strength
+of four hundred by the peak.
+
+00:16:27.200 --> 00:16:30.980
+The yield factor is five point two
+eight, above the target of two.
+
+00:16:31.813 --> 00:16:34.823
+At the groove, start with
+the local nominal amplitude.
+
+00:16:34.823 --> 00:16:38.423
+Put forty three thousand two hundred
+sixty seven newton millimeters
+
+00:16:38.423 --> 00:16:42.313
+over the section modulus
+of the twenty eight millimeter root.
+
+00:16:42.313 --> 00:16:44.183
+That gives about twenty megapascals.
+
+00:16:44.962 --> 00:16:47.942
+Multiply by four point three once.
+
+00:16:47.942 --> 00:16:53.202
+The concentrated amplitude is about
+eighty six point three megapascals.
+
+00:16:53.812 --> 00:16:57.092
+There is no torque,
+so the mean term vanishes.
+
+00:16:57.092 --> 00:16:59.342
+Endurance divided by that amplitude gives
+
+00:16:59.342 --> 00:17:02.025
+a fatigue factor near
+one point eight seven.
+
+00:17:02.743 --> 00:17:04.523
+Yield strength over the same peak gives
+
+00:17:04.523 --> 00:17:07.273
+a yield factor of about
+four point six three.
+
+00:17:08.215 --> 00:17:11.215
+Using the thirty millimeter
+seat instead would lower
+
+00:17:11.215 --> 00:17:14.835
+the calculated stress
+to about seventy megapascals.
+
+00:17:14.835 --> 00:17:18.555
+The extra metal counted by that
+calculation has been machined away.
+
+00:17:19.267 --> 00:17:21.917
+Run the same checks on both smooth seats.
+
+00:17:21.917 --> 00:17:24.627
+The pulley has the largest bending moment.
+
+00:17:24.627 --> 00:17:28.517
+Its forty five millimeter diameter
+keeps the nominal stresses low.
+
+00:17:29.483 --> 00:17:31.893
+The smaller diameter and the fillet
+
+00:17:31.893 --> 00:17:33.553
+at the shoulder reduce
+both factors sharply.
+
+00:17:34.517 --> 00:17:36.977
+At the groove, the combination
+of a reduced section
+
+00:17:36.977 --> 00:17:40.607
+and a severe local concentration
+outweighs the lower moment.
+
+00:17:40.607 --> 00:17:42.977
+This row has the smallest margins in our
+
+00:17:42.977 --> 00:17:45.367
+calculation with the course formula sheet.
+
+00:17:46.188 --> 00:17:48.028
+All four rows clear both targets.
+
+00:17:48.028 --> 00:17:51.478
+Keep the thirty millimeter
+seat for this strength screen.
+
+00:17:51.478 --> 00:17:55.668
+Deflection, alignment, speed limits and
+the connection still need attention.
+
+00:17:56.552 --> 00:17:59.452
+Would the groove still
+govern fatigue if we
+
+00:17:59.452 --> 00:18:01.132
+used the textbook notch sensitivity model?
+
+00:18:01.132 --> 00:18:05.462
+Replace the factors, using the excess
+over one as in our notch lesson.
+
+00:18:06.312 --> 00:18:09.212
+The same shoulder ratios and
+steel from that lesson give
+
+00:18:09.212 --> 00:18:12.352
+a fatigue bending factor
+of one point five five eight,
+
+00:18:12.352 --> 00:18:15.362
+and a torsion factor
+of about one point three six.
+
+00:18:16.178 --> 00:18:20.138
+The groove has a much smaller radius
+of zero point two millimeters.
+
+00:18:20.138 --> 00:18:22.928
+Use the metric bending
+constant from before.
+
+00:18:22.928 --> 00:18:26.478
+The sensitivity is about
+zero point five four two.
+
+00:18:26.478 --> 00:18:31.098
+That turns four point three into a fatigue
+factor near two point seven nine.
+
+00:18:31.877 --> 00:18:35.047
+Repeat the fatigue arithmetic
+at the same diameters.
+
+00:18:35.047 --> 00:18:38.357
+The shoulder factor of safety
+rises to two point two.
+
+00:18:38.357 --> 00:18:41.307
+The groove factor rises
+to two point eight eight.
+
+00:18:42.107 --> 00:18:44.047
+The shoulder now limits fatigue.
+
+00:18:44.047 --> 00:18:46.457
+Both locations still clear the target.
+
+00:18:46.457 --> 00:18:49.217
+Name your model when you
+report a controlling section,
+
+00:18:49.217 --> 00:18:51.497
+and keep the full elastic
+yield screen separate.
+
+00:18:52.247 --> 00:18:57.297
+Try one change. Move the pulley to ninety
+millimeters from the left bearing.
+
+00:18:57.297 --> 00:19:01.037
+Keep both belt pulls,
+the strip pull and all radii.
+
+00:19:01.037 --> 00:19:04.387
+The dashed diagrams show the old
+case. Which diagrams change?
+
+00:19:07.913 --> 00:19:09.863
+The belt moment arm shortens.
+
+00:19:09.863 --> 00:19:13.213
+The right vertical reaction
+becomes twelve hundred times
+
+00:19:13.213 --> 00:19:16.533
+ninety over four hundred fifty,
+or two hundred forty newtons.
+
+00:19:16.533 --> 00:19:19.553
+The vertical bending peak
+falls and moves left.
+
+00:19:20.417 --> 00:19:22.367
+The strip is still in the same place.
+
+00:19:22.367 --> 00:19:26.187
+Its reactions and the bending
+diagram about y stay unchanged.
+
+00:19:27.012 --> 00:19:30.112
+The torque magnitude remains
+forty five newton meters.
+
+00:19:30.112 --> 00:19:32.762
+It now enters the shaft farther left.
+
+00:19:32.762 --> 00:19:35.472
+The segment carrying torque grows longer.
+
+00:19:36.453 --> 00:19:39.473
+The groove stays sixty millimeters
+from the right bearing.
+
+00:19:39.473 --> 00:19:43.713
+Its new vertical plane moment falls
+to fourteen point four newton meters.
+
+00:19:44.532 --> 00:19:48.752
+The other component remains thirty
+six. Combine them at the groove.
+
+00:19:48.752 --> 00:19:52.322
+The new resultant is about thirty
+eight point eight newton meters.
+
+00:19:53.127 --> 00:19:56.097
+Same material, same
+diameter and same notch.
+
+00:19:56.097 --> 00:19:59.937
+Scale the old stress by the ratio
+of the new moment to the old.
+
+00:19:59.937 --> 00:20:03.837
+The groove amplitude drops
+to about seventy seven megapascals.
+
+00:20:04.598 --> 00:20:08.358
+The groove fatigue factor rises
+to about two point zero eight.
+
+00:20:08.358 --> 00:20:10.868
+Its yield factor rises to about five point
+
+00:20:10.868 --> 00:20:13.448
+one seven under our original convention.
+
+00:20:14.272 --> 00:20:18.892
+This change helped the groove.
+Repeat the checks at the other
+
+00:20:18.892 --> 00:20:22.072
+stations and the bearings
+before accepting the new layout.
+
+00:20:22.072 --> 00:20:23.672
+A longer torque path also adds twist.
+
+00:20:24.482 --> 00:20:28.092
+Return to the original drive.
+The spool hub is sixty
+
+00:20:28.092 --> 00:20:31.362
+millimeters long and sits on
+the thirty millimeter shaft.
+
+00:20:31.362 --> 00:20:33.812
+It must receive forty five newton meters.
+
+00:20:34.727 --> 00:20:38.297
+Spacers fill the nominal sixty
+millimeter gaps on each side,
+
+00:20:38.297 --> 00:20:40.547
+between the shoulder
+and the retaining ring.
+
+00:20:40.547 --> 00:20:44.467
+Provide relief at the fillet
+and allow for end play.
+
+00:20:44.467 --> 00:20:46.987
+These parts locate
+the hub along the shaft.
+
+00:20:47.833 --> 00:20:51.443
+Look from the right bearing.
+An ideal smooth sliding fit
+
+00:20:51.443 --> 00:20:54.713
+without friction would let
+the shaft turn inside the hub.
+
+00:20:54.713 --> 00:20:57.673
+What carries the torque across
+that circular interface?
+
+00:20:58.460 --> 00:21:01.060
+A key can bridge the shaft and the hub.
+
+00:21:01.060 --> 00:21:04.950
+Cutting its seat changes the very
+section we treated as smooth.
+
+00:21:04.950 --> 00:21:08.350
+We now need to design that
+connection and recheck the shaft.
+

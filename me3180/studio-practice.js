@@ -4123,5 +4123,152 @@ Object.assign(window.me3180PracticeQuestions, {
         "Compare the maximum with yield strength. A separate fatigue analysis must account for the phase difference."
       ]
     }
+  ],
+  "studio-35": [
+    {
+      "prompt": "Two vertical belt runs leave a pulley in the same downward direction. Their pulls are 700 and 200 N, with a 60 mm pulley radius. A separate spool balances the drive torque. Which magnitudes enter the pulley station on the bending and torque diagrams?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "500 N and 30 N·m",
+          "feedback": "The difference gives the tangential effort for torque. Both vertical forces still pull down."
+        },
+        {
+          "label": "900 N and 30 N·m",
+          "feedback": "The transverse force adds the two pulls. Their moments about the axis oppose."
+        },
+        {
+          "label": "900 N and 54 N·m",
+          "feedback": "The moment arms are on opposite sides, so use the difference for torque."
+        },
+        {
+          "label": "500 N and 54 N·m",
+          "feedback": "Trace the arrows at opposite sides of the pulley. Their force effects add and their moments oppose."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Sketch both arrows where the belt leaves the pulley. Sum force first, then take moments about the center."
+        ],
+        [
+          "Setup",
+          "Use \\(F=F_1+F_2\\) for the common force direction and \\(|T|=(F_1-F_2)r\\) with the larger pull first."
+        ]
+      ],
+      "solution": [
+        "The transverse magnitude is \\(700+200=900\\,\\mathrm N\\).",
+        "The torque magnitude is \\((700-200)(0.060)=30\\,\\mathrm{N\\,m}\\). It acts in the interval between input and output."
+      ]
+    },
+    {
+      "prompt": "The two bending diagrams peak at 90 N·m and 120 N·m at different hub centers. At a shoulder between them, the signed bending readings are +72 N·m and −54 N·m. The shaft transmits 48 N·m of steady torque there. What is the alternating bending moment amplitude at that shoulder under steady transverse loading and shaft rotation?",
+      "unit": "N·m",
+      "answer": 90,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Drop a line through the shoulder and take only the bending readings touched by it."
+        ],
+        [
+          "Setup",
+          "For rotating bending use \\(M_a=\\sqrt{M_y^2+M_z^2}\\) at one position. Torque belongs to a separate stress component."
+        ]
+      ],
+      "solution": [
+        "The resultant at the shoulder is \\(\\sqrt{72^2+(-54)^2}=\\sqrt{8100}=90\\,\\mathrm{N\\,m}\\).",
+        "The fixed bending field fully reverses at a material point passing through opposite sides. Treat the steady torque separately in the mean shear term."
+      ],
+      "feedback": "The local bending amplitude is 90 N·m. The two remote maxima cannot occur at that shoulder.",
+      "mistakes": [
+        {
+          "value": 150,
+          "feedback": "That combines the two highest readings from different stations."
+        },
+        {
+          "value": 102,
+          "feedback": "That includes torque in the bending resultant. Keep the 48 N·m as steady torque."
+        },
+        {
+          "value": 18,
+          "feedback": "Perpendicular moments combine as a vector. Do not add signed components as if they lay on one axis."
+        }
+      ],
+      "tryAgain": "Drop a line through the shoulder and take only the bending readings touched by it. For rotating bending use \\(M_a=\\sqrt{M_y^2+M_z^2}\\) at one position. Torque belongs to a separate stress component."
+    },
+    {
+      "prompt": "A ring groove carries 35 N·m of fully reversed bending and zero torque. Use the printed-factor model with \\(K_t=4.0\\), \\(S_e=160\\) MPa and target fatigue factor 1.50. The groove depth is 1.00 mm radially. Choose the smallest compatible seat in the series 24, 25, 26, 28, 30 mm.",
+      "unit": "mm",
+      "answer": 26,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Solve for the root diameter first. Add back the stock removed on each side before rounding the seat upward."
+        ],
+        [
+          "Setup",
+          "Use \\(d_{\\rm root}^3=32n_f K_tM_a/(\\pi S_e)\\) with the moment in N·mm. The seat must be at least \\(d_{\\rm root}+2t\\)."
+        ]
+      ],
+      "solution": [
+        "Use \\(M_a=35\\,000\\,\\mathrm{N\\,mm}\\). The required root is \\([32(1.50)(4)(35\\,000)/(\\pi\\,160)]^{1/3}=23.734\\,\\mathrm{mm}\\).",
+        "Add \\(2(1.00)\\) mm for the cut. The seat needs at least \\(25.734\\) mm, so choose 26 mm.",
+        "The actual root is 24 mm. With the given factors, \\(32(4)(35\\,000)/[\\pi(24)^3]=103.16\\,\\mathrm{MPa}\\), giving \\(n_f=160/103.16\\approx1.55\\)."
+      ],
+      "feedback": "Rounding the seat to 26 mm leaves 24 mm at the groove root.",
+      "mistakes": [
+        {
+          "value": 24,
+          "feedback": "The required 23.734 mm applies at the root. A 24 mm seat would leave only 22 mm."
+        },
+        {
+          "value": 25,
+          "feedback": "Add the radial depth twice before rounding."
+        },
+        {
+          "value": 25.734,
+          "feedback": "That is the continuous minimum. Choose one of the offered sizes."
+        },
+        {
+          "value": 28,
+          "feedback": "That size works, but the 26 mm seat already clears the stated limit."
+        }
+      ],
+      "tryAgain": "Solve for the root diameter first. Add back the stock removed on each side before rounding the seat upward. Use \\(d_{\\rm root}^3=32n_f K_tM_a/(\\pi S_e)\\) with the moment in N·mm. The seat must be at least \\(d_{\\rm root}+2t\\)."
+    },
+    {
+      "prompt": "A pulley slides closer to the left bearing. The tape spool remains to its right. The original belt pulls, radii, tape pull and bearing span stay fixed. Which diagrams must change?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Only the belt-plane bending diagram",
+          "feedback": "The torque magnitude stays the same, but its left endpoint follows the input pulley."
+        },
+        {
+          "label": "Both bending diagrams and the torque magnitude",
+          "feedback": "The spool force stays at its original position in its separate plane. The belt pulls and radius still give the same torque."
+        },
+        {
+          "label": "The belt-plane bending diagram and the length of the torque plateau",
+          "feedback": "The belt moment arm changes. Torque starts farther left while the strip plane stays unchanged."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Track the application point of each transverse force and the two endpoints of the transmitted torque."
+        ],
+        [
+          "Setup",
+          "If \\(p\\) is the pulley location from the left, the right vertical reaction is \\(F p/L\\). The torque-carrying length runs from \\(p\\) to the unchanged spool."
+        ]
+      ],
+      "solution": [
+        "Moving the pulley toward the left bearing shortens the belt moment arm and changes the vertical reactions. The perpendicular spool force has the same moment arm as before.",
+        "The unchanged applied torques balance over a longer segment. Recheck the new bending at each feature and the resulting angle of twist."
+      ]
+    }
   ]
 });

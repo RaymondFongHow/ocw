@@ -226,5 +226,9 @@ window.ocwVideoVersions = {
   "Studio/34 Multiaxial fatigue and first-cycle yielding.mp4": {
     "version": 1,
     "sha256": "7fcdba465a4de6ad0a9b762b88c8f36db8f092ddb6f55d154a0a7558f252f421"
+  },
+  "Studio/35 Shaft loading and diameter selection.mp4": {
+    "version": 1,
+    "sha256": "f16cfa3a5a9d08f82d22df523cc51b7bd897574ea0c5f1f84e50f6866651a574"
   }
 };
