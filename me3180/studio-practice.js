@@ -4972,5 +4972,163 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "Input and output shafts have different speeds. The gearbox dissipates some power. Find the output power. Divide by efficiency, then by input angular speed."
     }
+  ],
+  "studio-41": [
+    {
+      "prompt": "A pair of external involute spur gears runs on slightly wider centers than intended. The gears still have continuous contact. What changes when the shaft spacing increases and both tooth profiles stay the same?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "The ratio magnitude increases because the two working pitch radii grow.",
+          "feedback": "Both working pitch radii grow in the same proportion. Their ratio stays fixed."
+        },
+        {
+          "label": "The pressure angle rises, the speed ratio stays fixed and the contact path shortens.",
+          "feedback": "The base circles are unchanged. A larger spacing reduces the cosine of the operating pressure angle and uses up more of the available tip reach."
+        },
+        {
+          "label": "Pressure angle falls and contact length grows.",
+          "feedback": "The sum of the base radii stays fixed. Dividing by a larger spacing gives a smaller cosine."
+        },
+        {
+          "label": "The speed ratio changes sign.",
+          "feedback": "External contact still makes the two shafts turn in opposite directions."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Identify which two circles are built into the tooth profiles and which two circles depend on installation."
+        ],
+        [
+          "Setup",
+          "Use \\(\\cos\\phi_w=(r_{b1}+r_{b2})/a\\) and \\(L=u_1+u_2-\\sqrt{a^2-(r_{b1}+r_{b2})^2}\\)."
+        ]
+      ],
+      "solution": [
+        "The base radii and tip reaches are unchanged. Increasing \\(a\\) decreases the cosine and increases \\(\\phi_w\\).",
+        "The span between tangency points grows. Less of the two tip reaches overlaps.",
+        "The signed speed ratio still equals \\(-N_1/N_2\\) for the external mesh."
+      ]
+    },
+    {
+      "prompt": "Standard, unshifted 20° full-depth spur gears must give exactly a four-to-one reduction. Use \\(G=4,\\ k=1,\\ s=(1+2G)\\sin^2\\phi\\). Find the smallest whole pinion count for the ideal mating pair only. Check rack generation separately afterward.",
+      "unit": "teeth",
+      "answer": 16,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "This is the finite gear-pair limit. Round the calculated minimum upward."
+        ],
+        [
+          "Setup",
+          "Use \\(N_{\\rm pinion}\\ge2k(G+\\sqrt{G^2+s})/s\\). Use degrees for the sine."
+        ]
+      ],
+      "solution": [
+        "\\(s=9\\sin^220^\\circ\\approx1.0528\\). The limiting count is \\(2(4+\\sqrt{16+s})/s\\approx15.444\\).",
+        "Choose 16 teeth for the pinion and 64 for its mate. Fifteen falls below the limit.",
+        "Standard unshifted rack generation gives \\(2/\\sin^220^\\circ\\approx17.10\\). If that limit applies, choose at least 18 teeth and revisit the gear count."
+      ],
+      "feedback": "Sixteen teeth clears the ideal mating-pair limit only.",
+      "mistakes": [
+        {
+          "value": 15,
+          "feedback": "The fractional limit exceeds fifteen. Round upward."
+        },
+        {
+          "value": 18,
+          "feedback": "That is the separate standard rack limit. Apply the finite pair expression first."
+        },
+        {
+          "value": 64,
+          "feedback": "That is the larger gear. Enter the pinion count."
+        },
+        {
+          "value": 15.444,
+          "feedback": "The pinion must complete a full revolution with a whole number of teeth."
+        }
+      ],
+      "tryAgain": "This is the finite gear-pair limit. Round the calculated minimum upward. Use \\(N_{\\rm pinion}\\ge2k(G+\\sqrt{G^2+s})/s\\). Use degrees for the sine."
+    },
+    {
+      "prompt": "Gear 1 has 24 teeth and runs at −750 rpm. It drives a 60 tooth gear 2 externally. Gear 3 has 20 teeth and is locked to the shaft of gear 2. It drives an 80 tooth internal ring with a fixed center. Find the signed speed of the ring, counterclockwise positive.",
+      "unit": "rpm",
+      "answer": 75,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Mark the sign at each contact. Crossing a rigid shaft preserves the angular speed."
+        ],
+        [
+          "Setup",
+          "Use \\(n_2=-(24/60)n_1,\\ n_3=n_2,\\ n_4=+(20/80)n_3\\)."
+        ]
+      ],
+      "solution": [
+        "The first contact gives \\(n_2=-(24/60)(-750)=+300\\) rpm. Gear 3 also turns at +300 rpm.",
+        "The internal contact preserves direction, giving \\(n_4=+(20/80)(300)=+75\\) rpm.",
+        "The 60 tooth and 20 tooth counts belong to different gears. They share angular speed but have different pitch radii."
+      ],
+      "feedback": "The ring turns counterclockwise at 75 rpm.",
+      "mistakes": [
+        {
+          "value": -75,
+          "feedback": "Only the external contact reverses the sign."
+        },
+        {
+          "value": 225,
+          "feedback": "The two middle gears are locked to each other. Their different tooth counts cannot cancel as an idler."
+        },
+        {
+          "value": 300,
+          "feedback": "This is the intermediate shaft speed. Include the internal mesh."
+        },
+        {
+          "value": 1200,
+          "feedback": "Use the driving gear count over the driven count at the internal mesh."
+        }
+      ],
+      "tryAgain": "Mark the sign at each contact. Crossing a rigid shaft preserves the angular speed. Use \\(n_2=-(24/60)n_1,\\ n_3=n_2,\\ n_4=+(20/80)n_3\\)."
+    },
+    {
+      "prompt": "A simple planetary gear train has a 24 tooth sun, 24 tooth planet and 72 tooth internal ring. The ring is held fixed. The sun turns at −480 rpm. What is the signed carrier speed, counterclockwise positive?",
+      "unit": "rpm",
+      "answer": -120,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Imagine the camera turning with the carrier. The fixed ring then appears to turn opposite to the carrier."
+        ],
+        [
+          "Setup",
+          "Use \\((n_R-n_C)/(n_S-n_C)=-N_S/N_R\\). Both numerator and denominator are speeds relative to the same carrier."
+        ]
+      ],
+      "solution": [
+        "Insert the stationary ring and the signed sun speed. \\((0-n_C)/(-480-n_C)=-24/72=-1/3\\).",
+        "Cross multiply to get \\(-3n_C=480+n_C\\). Thus \\(n_C=-120\\) rpm.",
+        "In the carrier view the ring turns at +120 rpm and the sun at −360 rpm. The relative ratio is \\(-1/3\\) as required."
+      ],
+      "feedback": "The carrier runs clockwise at 120 rpm.",
+      "mistakes": [
+        {
+          "value": 120,
+          "feedback": "A fixed ring makes this carrier follow the sun. Keep the negative sign on the sun speed."
+        },
+        {
+          "value": 160,
+          "feedback": "The fixed-centers mesh ratio describes relative speeds. Subtract the carrier speed from both ground speeds."
+        },
+        {
+          "value": 0,
+          "feedback": "The ring is locked. The carrier can move."
+        }
+      ],
+      "tryAgain": "Imagine the camera turning with the carrier. The fixed ring then appears to turn opposite to the carrier. Use \\((n_R-n_C)/(n_S-n_C)=-N_S/N_R\\). Both numerator and denominator are speeds relative to the same carrier."
+    }
   ]
 });
