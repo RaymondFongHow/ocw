@@ -202,5 +202,9 @@ window.ocwVideoVersions = {
   "Studio/28 Structural design, tolerances and material selection.mp4": {
     "version": 1,
     "sha256": "93448e034df2092e6635683906c07f283c24e5f726cad4403da5302bb93aea83"
+  },
+  "Studio/29 Cyclic loading, mean stress and alternating stress.mp4": {
+    "version": 1,
+    "sha256": "048286c6af4000bd6364562dc3069db92de57c2401bba9ef45ec74256c88ba84"
   }
 };
