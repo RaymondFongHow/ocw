@@ -1,215 +1,357 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:04.748
-The T section consists of two rectangles
-with no double-counted overlap. The
+00:00:00.250 --> 00:00:03.876
+Imagine cutting this capital
+T out of uniform cardboard.
 
 2
-00:00:04.748 --> 00:00:09.839
-eighty-by-twelve millimetre flange has area
-nine hundred sixty square millimetres. The
+00:00:03.876 --> 00:00:07.697
+The horizontal strip is the
+flange. The upright is the web.
 
 3
-00:00:09.839 --> 00:00:13.390
-twelve-by-forty-eight web has area five
-hundred seventy-six.
+00:00:07.697 --> 00:00:13.072
+Stop the web at the underside of the flange
+so we count every bit of material once.
 
 4
-00:00:13.792 --> 00:00:18.595
-The dashed guides show where each
-rectangle’s own centroid lies. Measure from
+00:00:13.072 --> 00:00:16.569
+Would the balance point be
+above or below half height?
 
 5
-00:00:18.595 --> 00:00:23.772
-the same bottom datum. Multiply each area by
-its height, add the two products, then
+00:00:19.958 --> 00:00:24.885
+Start at the bottom. The web centre lies
+halfway up forty eight, at twenty four
 
 6
-00:00:23.772 --> 00:00:25.332
-divide by the total area.
+00:00:24.885 --> 00:00:29.750
+millimetres. The flange centre is six
+above the top of the web, at fifty four.
 
 7
-00:00:25.708 --> 00:00:30.333
-The whole section centroid is forty-two
-point seven five millimetres above the
+00:00:29.750 --> 00:00:34.677
+Weight each height by its rectangle’s
+area, then divide by their combined area.
 
 8
-00:00:30.333 --> 00:00:35.313
-bottom. Draw the centroidal axis at this
-height. The wider flange pulls the combined
+00:00:35.083 --> 00:00:39.844
+The balance point sits forty two point
+seven five millimetres above the base.
 
 9
-00:00:35.313 --> 00:00:36.736
-centroid toward the top.
+00:00:39.844 --> 00:00:43.802
+That is well above half height.
+The flange has the greater area.
 
 10
-00:00:37.125 --> 00:00:42.147
-For bending inertia about that axis, take
-each rectangle’s own centroidal inertia and
+00:00:43.802 --> 00:00:48.501
+Which rectangle now has its own centre
+farther from the new horizontal axis?
 
 11
-00:00:42.147 --> 00:00:47.110
-add its area times the squared distance to
-the new axis. Sum the two shifted values.
+00:00:51.917 --> 00:00:55.107
+The web. Measure from
+each dot to the new axis.
 
 12
-00:00:47.110 --> 00:00:51.778
-The result is four hundred forty-six
-thousand one hundred twelve millimetres to
+00:00:55.107 --> 00:00:59.519
+Subtract twenty four from forty
+two point seven five for the web.
 
 13
-00:00:51.778 --> 00:00:52.782
-the fourth power.
+00:00:59.519 --> 00:01:04.067
+Subtract forty two point seven five
+from fifty four for the flange.
 
 14
-00:00:53.833 --> 00:00:59.117
-The axes pass through the centroid of this
-rectangle. The width is parallel to z, and
+00:01:04.067 --> 00:01:07.937
+Keep those offsets. You’ll
+see why distance matters next.
 
 15
-00:00:59.117 --> 00:01:04.462
-the height is parallel to y. When you pick a
-bending axis, identify the dimension that
+00:01:09.000 --> 00:01:12.421
+Choose the horizontal z axis
+through the balance point.
 
 16
-00:01:04.462 --> 00:01:05.395
-runs across it.
+00:01:12.421 --> 00:01:16.401
+We want to know how the section
+resists bending about this axis.
 
 17
-00:01:05.792 --> 00:01:11.229
-Both highlighted patches have the same area.
-For inertia about the horizontal z axis, the
+00:01:16.401 --> 00:01:20.817
+Its second moment of area, I sub z,
+depends on where the material sits.
 
 18
-00:01:11.229 --> 00:01:16.300
-upper patch contributes more because its
-squared distance is larger. Integrate that
+00:01:21.208 --> 00:01:23.725
+Imagine two tiny squares of equal area.
 
 19
-00:01:16.300 --> 00:01:18.377
-contribution over the entire area.
+00:01:23.725 --> 00:01:28.694
+Read the integral as adding up each area
+times its vertical distance squared.
 
 20
-00:01:18.792 --> 00:01:24.631
-For the z axis, integrate across the height
-to obtain width times height cubed divided
+00:01:28.694 --> 00:01:33.922
+The upper square is twice as far from the
+axis. How much more does it contribute?
 
 21
-00:01:24.631 --> 00:01:30.539
-by twelve. For the y axis, interchange width
-and height. The dimension perpendicular to
+00:01:37.333 --> 00:01:40.561
+Four times as much. For a
+rectangle, adding all those
 
 22
-00:01:30.539 --> 00:01:31.761
-the axis is cubed.
+00:01:40.561 --> 00:01:44.094
+squares gives width times
+height cubed, divided by twelve.
 
 23
-00:01:32.167 --> 00:01:36.530
+00:01:44.094 --> 00:01:47.079
+Turn your attention to
+the vertical axis instead.
+
+24
+00:01:47.079 --> 00:01:51.647
+Now the width is the perpendicular
+distance dimension, so it gets the cube.
+
+25
+00:01:52.042 --> 00:01:56.432
 A concentric hole removes material that
 would otherwise contribute to inertia.
 
-24
-00:01:36.530 --> 00:01:41.509
-Compute the outer and inner shapes about the
-same axis, then subtract the hole’s inertia.
-
-25
-00:01:42.583 --> 00:01:48.221
-The red forces pull this bar along its axis.
-A cut perpendicular to that axis gives a
-
 26
-00:01:48.221 --> 00:01:51.073
-face whose normal is parallel to the force.
+00:01:56.432 --> 00:01:59.527
+Compute the outer and inner
+shapes about the same axis,
 
 27
-00:01:51.458 --> 00:01:56.131
-Divide the axial load N by the
-cross-sectional area A. This is the average
+00:01:59.527 --> 00:02:01.384
+then subtract the hole’s inertia.
 
 28
-00:01:56.131 --> 00:02:01.055
-normal stress. The units are force per area,
-and tension is positive under the
+00:02:02.458 --> 00:02:06.465
+We want both rectangles measured
+about the same horizontal axis.
 
 29
-00:02:01.055 --> 00:02:02.508
-illustrated convention.
+00:02:06.465 --> 00:02:10.722
+The familiar rectangle formula
+belongs to the axis through each dot.
 
 30
-00:02:02.917 --> 00:02:08.102
-The pin joint on the right has a central
-plate pulling one way. The outer plates pull
+00:02:10.722 --> 00:02:14.415
+To move to the solid line, add
+the area times the square of
 
 31
-00:02:08.102 --> 00:02:12.922
-back through two contact planes. In this
-symmetric load split, each outer plate
+00:02:14.415 --> 00:02:17.796
+the distance moved. This is
+the parallel axis theorem.
 
 32
-00:02:12.922 --> 00:02:14.691
-carries half the total force.
+00:02:18.208 --> 00:02:21.688
+Start with the flange. Its
+vertical height is twelve.
 
 33
-00:02:15.083 --> 00:02:20.090
-Each potential shear plane through the pin
-has the circular area pi times diameter
+00:02:21.688 --> 00:02:25.496
+Cube that height, multiply by
+eighty and divide by twelve.
 
 34
-00:02:20.090 --> 00:02:25.463
-squared over four. Divide the force on each
-plane by that area. The average double-shear
+00:02:25.496 --> 00:02:29.698
+Then add nine hundred sixty times
+eleven point two five squared.
 
 35
-00:02:25.463 --> 00:02:28.821
-stress is therefore V over twice the area of
-one plane.
+00:02:29.698 --> 00:02:34.228
+That accounts for the flange. Which
+dimension gets cubed for the web?
 
 36
-00:02:29.875 --> 00:02:35.412
-View the circular shaft end-on. The radial
-coordinate begins at the centre and ends at
+00:02:37.625 --> 00:02:40.634
+Forty eight. That is the
+height of the web alone.
 
 37
-00:02:35.412 --> 00:02:40.434
-the outer radius. We will track how twisting
-stress changes along that radius.
+00:02:40.634 --> 00:02:44.258
+The axis shift is larger too.
+The web contributes more than
 
 38
-00:02:40.833 --> 00:02:46.436
-Torque turns a cross section about the shaft
-axis. The rotation is theta. For a solid
+00:02:44.258 --> 00:02:48.312
+the flange in this example, even
+though it contains less material.
 
 39
-00:02:46.436 --> 00:02:51.840
-round shaft, the polar area moment J is pi
-times diameter to the fourth power over
+00:02:48.708 --> 00:02:52.778
+Add the two rows. Each term carries
+millimetres to the fourth power,
 
 40
-00:02:51.840 --> 00:02:52.565
-thirty-two.
+00:02:52.778 --> 00:02:55.412
+since an area multiplies a distance squared.
 
 41
-00:02:52.958 --> 00:02:57.955
-A point farther from the centre travels a
-larger tangential distance for the same
+00:02:55.412 --> 00:02:58.584
+How would our answer change
+if we forgot both shifts?
 
 42
-00:02:57.955 --> 00:03:02.827
-twist angle. The elastic shear stress
-therefore increases linearly from zero at
+00:03:02.000 --> 00:03:05.016
+We would get only about a
+quarter of the right answer.
 
 43
-00:03:02.827 --> 00:03:05.480
-the centre to its highest value at the rim.
+00:03:05.016 --> 00:03:08.536
+The mistake would make us think
+the beam bends much more easily
 
 44
-00:03:05.875 --> 00:03:10.801
-The slope of the stress plot is torque
-divided by J. Multiply by the radius of the
+00:03:08.536 --> 00:03:12.111
+than it actually does. Always
+check which axis the formula uses.
 
 45
-00:03:10.801 --> 00:03:16.028
-point you want. The tangential arrow at the
-rim shows the direction of the local shear.
+00:03:13.167 --> 00:03:16.085
+The red forces pull this bar along its axis.
+
+46
+00:03:16.085 --> 00:03:21.656
+A cut perpendicular to that axis gives a
+face whose normal is parallel to the force.
+
+47
+00:03:22.042 --> 00:03:25.754
+Divide the axial load N by
+the cross-sectional area A.
+
+48
+00:03:25.754 --> 00:03:30.154
+This is the average normal stress.
+The units are force per area,
+
+49
+00:03:30.154 --> 00:03:34.072
+and tension is positive under
+the illustrated convention.
+
+50
+00:03:34.458 --> 00:03:37.495
+On the right, the middle
+plate pulls the pin one way.
+
+51
+00:03:37.495 --> 00:03:40.991
+The outer plates pull the other
+way. Imagine the middle plate
+
+52
+00:03:40.991 --> 00:03:44.085
+sliding right, carrying the
+centre of the pin with it.
+
+53
+00:03:44.085 --> 00:03:47.065
+How many places would the
+pin have to shear through?
+
+54
+00:03:50.458 --> 00:03:55.073
+Two circles at the red lines. Call
+the area of one circle A sub s.
+
+55
+00:03:55.073 --> 00:03:59.198
+Divide the force by twice that
+area for equal load sharing.
+
+56
+00:03:59.198 --> 00:04:03.812
+With six thousand newtons and fifty
+square millimetres per circle,
+
+57
+00:04:03.812 --> 00:04:08.846
+we get sixty megapascals. One plane
+alone would carry twice that stress.
+
+58
+00:04:09.917 --> 00:04:13.440
+Look straight down the end
+of this solid circular shaft.
+
+59
+00:04:13.440 --> 00:04:18.537
+Start at its centre and move to the rim.
+We call your distance from the centre r.
+
+60
+00:04:18.537 --> 00:04:21.179
+At the outside, r equals the outer radius.
+
+61
+00:04:21.583 --> 00:04:23.503
+A torque, T, twists the shaft.
+
+62
+00:04:23.503 --> 00:04:27.087
+The marked radius rotates
+through an angle called theta.
+
+63
+00:04:27.087 --> 00:04:31.950
+The polar second moment, J, measures
+how the whole section resists twisting.
+
+64
+00:04:31.950 --> 00:04:37.134
+For this solid circle, use pi times diameter
+to the fourth divided by thirty two.
+
+65
+00:04:37.542 --> 00:04:41.485
+A point on the centreline stays
+still as the section turns.
+
+66
+00:04:41.485 --> 00:04:45.896
+A point on the rim sweeps out the
+longest arc. In elastic torsion,
+
+67
+00:04:45.896 --> 00:04:51.376
+shear stress rises linearly from zero at
+the centre to its maximum at the surface.
+
+68
+00:04:51.376 --> 00:04:54.116
+The red arrow is tangent to that surface.
+
+69
+00:04:54.500 --> 00:04:59.118
+Read the lower equation as torque times
+the radius of the point, divided by J for
+
+70
+00:04:59.118 --> 00:05:03.395
+the whole shaft. What fraction of the
+outer stress acts halfway to the rim?
+
+71
+00:05:06.792 --> 00:05:09.767
+Half. Follow the dashed guides up and left.
+
+72
+00:05:09.767 --> 00:05:12.812
+The point radius changed but J stayed fixed.
+
+73
+00:05:12.812 --> 00:05:18.417
+If you changed the shaft diameter instead,
+you would have to recompute J as well.

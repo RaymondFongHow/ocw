@@ -1,15 +1,15 @@
 window.ocwVideoVersions = {
   "01 Loads, units and material response.mp4": {
-    "version": 1,
-    "sha256": "3fe70c19d4656edb35b9c0796e089a3dbd30397cceb81110ee9a97eca093d1d7"
+    "version": 2,
+    "sha256": "2f0247f0f654383b2da503eef4461106a7f0c5f683eb0b0224eda0b96d8edb37"
   },
   "02 Free-body diagrams and support reactions.mp4": {
-    "version": 1,
-    "sha256": "3be343aa802e07cc8add979d3aaf508df1c4b3263f90b181e10cf78e3f1cae1b"
+    "version": 2,
+    "sha256": "3cc9aa211057247eb04b06af234d68b9ab172440688c30e1c1646e3a6e6867ae"
   },
   "03 Section properties, axial stress and torsion.mp4": {
-    "version": 1,
-    "sha256": "a14e36deb1aa1d049361ab1fbcdc402789048e737fa9d1c7797da4af2656b786"
+    "version": 2,
+    "sha256": "426d99babe0527ceaed2590ad33bbe134a58740032d73c6c1e5feff28aea77b0"
   },
   "04 Beam shear, bending and stress concentrations.mp4": {
     "version": 1,

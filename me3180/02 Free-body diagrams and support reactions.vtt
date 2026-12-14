@@ -1,164 +1,321 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:05.071
-All three sketches show the same beam
-idealization. Look at the connection on the
+00:00:00.250 --> 00:00:05.533
+Push the beam to the right. Lift it. Try
+turning it. At the left end of each sketch,
 
 2
-00:00:05.071 --> 00:00:09.653
-left of each beam. Predict which
-translations or rotations the connection can
+00:00:05.533 --> 00:00:09.998
+which of these motions does the
+connection prevent? Start with the pin.
 
 3
-00:00:09.653 --> 00:00:12.153
-resist before drawing the reaction arrows.
+00:00:13.375 --> 00:00:17.433
+A pin holds its attachment point
+in both directions in this plane.
 
 4
-00:00:12.542 --> 00:00:17.550
-A pin holds its attachment point in both
-directions in this plane. Draw horizontal
+00:00:17.433 --> 00:00:20.814
+Draw horizontal and vertical
+reactions through the pin.
 
 5
-00:00:17.550 --> 00:00:21.948
-and vertical reactions through the pin. The
-beam can still rotate there.
+00:00:20.814 --> 00:00:22.782
+The beam can still rotate there.
 
 6
-00:00:22.333 --> 00:00:27.225
-A smooth roller resists movement normal to
-the surface. Here that means a vertical
+00:00:23.167 --> 00:00:26.448
+A smooth roller resists
+movement normal to the surface.
 
 7
-00:00:27.225 --> 00:00:32.177
-reaction. The roller can move along the
-surface, so the horizontal arrow underneath
+00:00:26.448 --> 00:00:30.922
+Here that means a vertical reaction.
+The roller can move along the surface,
 
 8
-00:00:32.177 --> 00:00:33.788
+00:00:30.922 --> 00:00:34.621
+so the horizontal arrow underneath
 indicates permitted motion.
 
 9
-00:00:34.167 --> 00:00:39.310
-A fixed support holds both translations and
-rotation. Add two forces and a reaction
+00:00:35.000 --> 00:00:38.300
+A fixed support holds both
+translations and rotation.
 
 10
-00:00:39.310 --> 00:00:44.514
-moment at the support. The directions shown
-are assumptions. A negative answer would
+00:00:38.300 --> 00:00:41.537
+Add two forces and a reaction
+moment at the support.
 
 11
-00:00:44.514 --> 00:00:47.179
-tell us to reverse the corresponding arrow.
+00:00:41.537 --> 00:00:43.841
+The directions shown are assumptions.
 
 12
-00:00:48.250 --> 00:00:53.604
-Isolate the beam from both supports. The
-downward point load is six kilonewtons. It
+00:00:43.841 --> 00:00:48.012
+A negative answer would tell us to
+reverse the corresponding arrow.
 
 13
-00:00:53.604 --> 00:00:59.022
-sits one metre from pin A and two metres
-from roller B, so the span is three metres.
+00:00:49.083 --> 00:00:52.821
+Now move the roller from the
+floor to a smooth vertical wall.
 
 14
-00:00:59.417 --> 00:01:04.331
-Replace the supports with their reactions.
-The pin provides two components and the
+00:00:52.821 --> 00:00:56.498
+Keep the contact on the right.
+Sketch the force the wall can
 
 15
-00:01:04.331 --> 00:01:09.066
-roller provides one. Since there is no
-applied horizontal force, the horizontal
+00:00:56.498 --> 00:00:59.685
+exert on the roller. Which
+direction did you choose?
 
 16
-00:01:09.066 --> 00:01:10.445
-component at A is zero.
+00:01:04.083 --> 00:01:08.426
+The roller can move along the wall,
+so the smooth contact supplies no
 
 17
-00:01:10.833 --> 00:01:16.360
-Take moments about A, with counterclockwise
-positive. The reaction at B has a lever arm
+00:01:08.426 --> 00:01:13.084
+vertical force. The wall blocks motion
+into it. The red arrow points left,
 
 18
-00:01:16.360 --> 00:01:21.378
-of three metres. The applied force has a
-one-metre arm and turns the other way.
+00:01:13.084 --> 00:01:16.861
+perpendicular to the wall. What
+if the roller loses contact?
 
 19
-00:01:21.378 --> 00:01:25.253
-Solving the moment balance gives two
-kilonewtons upward at B.
+00:01:20.250 --> 00:01:24.101
+Then the force disappears. This
+support can push, but it cannot
 
 20
-00:01:25.667 --> 00:01:30.658
-Use vertical equilibrium to finish. The two
-reactions together must equal the
+00:01:24.101 --> 00:01:28.441
+pull the roller back. Let’s use that
+same rule on a horizontal surface.
 
 21
-00:01:30.658 --> 00:01:36.167
-six-kilonewton applied load. A therefore
-carries four kilonewtons. The nearer support
+00:01:29.500 --> 00:01:33.597
+The pin on the left is support A.
+The roller on the right is support B.
 
 22
-00:01:36.167 --> 00:01:39.084
-carries more, as the load placement
-suggests.
+00:01:33.597 --> 00:01:37.463
+A six kilonewton force sits one
+metre from A and two metres from B.
 
 23
-00:01:40.167 --> 00:01:45.019
-The load intensity on the beam grows
-linearly along the highlighted segment. Each
+00:01:37.463 --> 00:01:40.464
+Before calculating, which
+support should carry more?
 
 24
-00:01:45.019 --> 00:01:49.752
-downward arrow represents part of a
-distributed load. The graph height is force
+00:01:43.875 --> 00:01:47.271
+A should carry more because
+the load is closer to it.
 
 25
-00:01:49.752 --> 00:01:52.688
-per unit length, so the area under it is a
-force.
+00:01:47.271 --> 00:01:51.436
+Replace the supports with arrows.
+That gives a free body diagram.
 
 26
-00:01:53.083 --> 00:01:57.835
-Replace the triangle by one resultant. Its
-magnitude is half the loaded length times
+00:01:51.436 --> 00:01:56.306
+Nothing else pulls sideways, so the
+horizontal reaction at the pin vanishes.
 
 27
-00:01:57.835 --> 00:02:02.757
-the peak intensity. Apply it two thirds of
-the loaded length from the zero end, through
+00:01:56.306 --> 00:02:00.599
+Which point can we take moments
+about to eliminate both pin forces?
 
 28
-00:02:02.757 --> 00:02:04.794
-the centroid of the triangular area.
+00:02:04.000 --> 00:02:07.687
+Take moments about A, with
+counterclockwise positive.
 
 29
-00:02:05.208 --> 00:02:09.923
-Now make a cut through a member. The
-remaining piece needs an axial force, a
+00:02:07.687 --> 00:02:11.165
+The reaction at B has a
+lever arm of three metres.
 
 30
-00:02:09.923 --> 00:02:15.444
-transverse force and a bending moment at the
-cut to balance its external loads. Draw them
+00:02:11.165 --> 00:02:15.478
+The applied force has a one-metre
+arm and turns the other way.
 
 31
-00:02:15.444 --> 00:02:16.684
-on the exposed face.
+00:02:15.478 --> 00:02:19.721
+Solving the moment balance gives
+two kilonewtons upward at B.
 
 32
-00:02:17.083 --> 00:02:21.759
-If you move a force away from its original
-line of action, add the moment given by the
+00:02:20.125 --> 00:02:25.462
+The upward forces must add to six.
+Subtract the two already carried at B.
 
 33
-00:02:21.759 --> 00:02:26.327
-position vector cross the force. In three
-dimensions, a complete cut can carry three
+00:02:25.462 --> 00:02:29.629
+That leaves four kilonewtons
+at A. Our prediction worked.
 
 34
-00:02:26.327 --> 00:02:28.175
-force and three moment components.
+00:02:29.629 --> 00:02:34.673
+Keep this result. We can use it to
+find what the beam carries inside.
+
+35
+00:02:35.750 --> 00:02:38.626
+Picture sawing through our
+beam at the dashed line.
+
+36
+00:02:38.626 --> 00:02:42.969
+We want the force and the turning effect
+transmitted by the missing material.
+
+37
+00:02:42.969 --> 00:02:45.733
+Keep only the short piece
+to the left of the saw.
+
+38
+00:02:46.125 --> 00:02:50.283
+The load at A pushes this piece
+upward with four kilonewtons.
+
+39
+00:02:50.283 --> 00:02:53.895
+The six kilonewton arrow
+lies on the discarded piece.
+
+40
+00:02:53.895 --> 00:02:57.644
+What force must the cut supply
+to keep our piece still?
+
+41
+00:03:01.042 --> 00:03:04.956
+Four kilonewtons downward. Call
+that internal shear force V.
+
+42
+00:03:04.956 --> 00:03:09.392
+These two forces balance vertically
+but they act on different lines.
+
+43
+00:03:09.392 --> 00:03:13.371
+About the cut, which way would
+the left force turn the piece?
+
+44
+00:03:16.750 --> 00:03:21.408
+Clockwise. The cut must supply a
+counterclockwise bending moment, M.
+
+45
+00:03:21.408 --> 00:03:25.930
+Multiply four kilonewtons by the
+half metre arm. The answer is two
+
+46
+00:03:25.930 --> 00:03:30.999
+kilonewton metres. If we move the cut
+a little to the right, what changes?
+
+47
+00:03:34.375 --> 00:03:39.450
+The force stays at four. The lever arm
+grows, so the moment grows with distance.
+
+48
+00:03:39.450 --> 00:03:43.003
+We can use four times x until
+we reach the applied load.
+
+49
+00:03:43.003 --> 00:03:46.619
+Beyond that load, the left
+piece includes an extra force.
+
+50
+00:03:47.667 --> 00:03:52.362
+Here the loading grows steadily from
+zero on the left to a peak on the right.
+
+51
+00:03:52.362 --> 00:03:57.180
+The height is force per unit length. The
+area beneath it gives the total force.
+
+52
+00:03:57.180 --> 00:04:00.534
+Think of balancing this shaded
+triangle on a fingertip.
+
+53
+00:04:00.534 --> 00:04:03.217
+Which end pulls its balance point toward it?
+
+54
+00:04:06.625 --> 00:04:11.521
+The tall end. The resultant, R, acts
+two thirds of the way from the zero end.
+
+55
+00:04:11.521 --> 00:04:15.653
+Take half the peak intensity times
+the span to get its magnitude.
+
+56
+00:04:15.653 --> 00:04:18.260
+This replacement preserves the reactions.
+
+57
+00:04:18.260 --> 00:04:22.965
+For a cut inside the triangle, use
+only the loading on the piece you keep.
+
+58
+00:04:23.375 --> 00:04:26.329
+A general plane cut can carry three actions.
+
+59
+00:04:26.329 --> 00:04:30.559
+N pulls across the face. V slides
+along it. M tries to turn it.
+
+60
+00:04:30.559 --> 00:04:33.647
+In the previous example
+N happened to be zero.
+
+61
+00:04:33.647 --> 00:04:37.944
+In three dimensions you can have
+three forces and three moments.
+
+62
+00:04:38.333 --> 00:04:41.375
+To move a force to a point
+O off its line of action,
+
+63
+00:04:41.375 --> 00:04:44.944
+keep the force and add a couple.
+Read this as the vector from
+
+64
+00:04:44.944 --> 00:04:48.453
+O to the original application
+point, crossed with the force.
+
+65
+00:04:48.453 --> 00:04:51.729
+That extra couple preserves
+the original turning effect.
