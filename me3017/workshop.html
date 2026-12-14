@@ -1,0 +1,106 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Hao Fang">
+<meta name="description" content="Practice system dynamics with worked homework and exam examples. Search by problem, follow the equations one step at a time or try a mock midterm.">
+<title>ME 3017 · Exam prep and worked problems | Hao Fang</title>
+<link rel="stylesheet" href="../assets/ocw-player.css?v=2">
+<link rel="stylesheet" href="../assets/ocw-navigation.css">
+<link rel="stylesheet" href="../assets/ocw-footer.css">
+<link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
+<link rel="stylesheet" href="studio/practice.css?v=4a088b7bd044">
+<link rel="stylesheet" href="studio/reader.css?v=5f9b499c0d70">
+<link rel="stylesheet" href="studio/course.css?v=b4a296553198">
+<link rel="stylesheet" href="workshop/problems.css?v=1b279a47c85e">
+</head>
+<body>
+<a class="skip" href="#catalog">Find a problem</a>
+<div class="wrap">
+<header>
+<a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a> · <a href="./">ME 3017 lectures</a>
+<h1>Exam prep and worked problems</h1>
+<div class="byline"><p>Hao Fang · 88 walkthroughs · 548 steps</p>
+<a href="#resources">Mock papers, solutions and formulas</a></div>
+</header>
+<div class="layout">
+<main class="viewer" aria-labelledby="title">
+<div id="problem">
+<div class="line"><p class="tag" id="ref"></p><a href="#catalog" id="find">Find a problem</a></div>
+<h2 id="title" tabindex="-1"></h2>
+<p id="ask"></p>
+<div class="line actions"><button type="button" id="try" aria-controls="steps" aria-expanded="true">Hide solution</button>
+<a id="answer" href="#solution">Full solution</a><a href="#practice" id="test">Practice</a>
+</div>
+</div>
+<div id="steps">
+<div id="step-host"></div>
+<details class="chapter-panel" id="solution">
+<summary>Full solution</summary>
+<ol id="worked"></ol>
+</details>
+</div>
+<div class="meta">
+<p class="tag">Related lesson</p>
+<a id="lesson"></a>
+<div class="links"><a id="formula">Relevant formulas</a><a id="apply" hidden>Exam workshop</a><a id="again">Start over</a></div>
+<details class="chapter-panel practice" id="practice" hidden>
+<summary>More practice <span class="practice-count" id="practice-count"></span></summary>
+<div id="practice-questions"></div>
+</details>
+</div>
+</main>
+<aside id="catalog" tabindex="-1" aria-label="Problem index">
+<h2>Find a problem</h2>
+<div class="filter">
+<label for="set">Paper or assignment</label>
+<select id="set"><option value="">All problems</option></select>
+<label for="search">Question or skill</label>
+<input type="search" id="search" placeholder="e.g. HW 5 Q1, Bode, pitch">
+<div class="line"><span id="found" role="status"></span><button type="button" id="clear">Clear</button></div>
+</div>
+<nav id="list" aria-label="Worked problems"></nav>
+</aside>
+</div>
+<section id="resources" tabindex="-1">
+<h2>Practice and resources</h2>
+<div class="resources">
+<section><h3>Mock midterms</h3>
+<p>Try a paper before revealing the working. The walkthroughs use the same values as these original papers.</p>
+<p><a href="workshop/Mock-A.pdf">Mock A</a> · <a href="workshop/Mock-B.pdf">Mock B</a> · <a href="workshop/Solutions.pdf">Worked solutions</a></p>
+</section>
+<section><h3>Practice final</h3>
+<p>Start with <a href="#f1q1/1">11 short questions</a>. Then connect models in <a href="#f2/1">hydraulics</a>, <a href="#f3/1">bounce and pitch</a>, <a href="#f4/1">PD control</a> and <a href="#f5/1">inverse Bode analysis</a>.</p>
+<p><a href="./#studio-21/1">Initial conditions</a> · <a href="./#studio-22/1">Cumulative workshop</a></p>
+</section>
+<section><h3>Course references</h3>
+<p><a href="studio/Formulas.pdf">Formula guide</a> · <a href="studio/Layouts.pdf">Completed lecture boards</a></p>
+<p><a href="./">Self-paced lessons</a> · <a href="videos.html">Narrated edition</a></p>
+</section>
+</div>
+<details class="chapter-panel" id="coverage">
+<summary>What the question numbers cover</summary>
+<p>Homework, midterm and practice-final numbers identify the source skill. The exercises here use original setups and values. Use your own givens when transferring a method. The two mock midterms are independent practice papers by Hao Fang.</p>
+<p>The <a href="#t1/1">12 midterm variants</a> follow the numbered questions. The shared tank schematic leads to two separate problems on analogy and steady pressure. The practice final has 11 short tasks and four longer model-to-result problems.</p>
+<p>All 44 numbered problems in HW 1–9 have a counterpart. Some parts share a method. <a href="#h1q5a/1">HW 1 Q5a and d</a> use the same pole expansion with a delay. <a href="#h1q6b/1">Q6b and c</a> combine a ramp with a kick. Longer suspension work splits into <a href="#h3q2a/1">modeling</a> and <a href="#h3q2b/1">ride evaluation</a>.</p>
+<p>HW 3 and 4 emphasize building and checking models. For software assignments, use the equations and numerical checks to test your own implementation. Your simulation files, plots and parameter sweeps are separate deliverables.</p>
+<p>Use the lectures for the underlying laws. The worked problems add the choices that link those laws, such as which side of a piston sets the flow, when an integrator preserves a constant offset and how a controller zero changes settling.</p>
+</details>
+</section>
+{% capture course_resources %}<a href="../">OCW Home</a><a href="./">ME 3017 lectures</a><a href="studio/Formulas.pdf">Formula guide</a>{% endcapture %}
+{% include ocw-footer.html resources=course_resources %}
+</div>
+<script src="../assets/katex-0.19.1/katex.min.js"></script>
+<script src="../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
+<script src="studio/practice-bank.js?v=bdac13878811"></script>
+<script src="studio/practice.js?v=85232590e060"></script>
+<script src="studio/math.js?v=fc44418cb7e9"></script>
+<script src="studio/reader.js?v=5879f78eba6a"></script>
+<script src="workshop/data.js?v=faf93da62e49"></script>
+<script src="workshop/problems.js?v=ad5691199cc5"></script>
+</body>
+</html>

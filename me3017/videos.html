@@ -10,13 +10,24 @@ runtime_seconds: 4976
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Hao Fang">
-<meta name="description" content="Watch the ME 3017 System Dynamics video lectures with English captions and chapter navigation.">
+<meta name="description" content="Watch the ME 3017 System Dynamics video lectures with English captions, or study the matching steps at your own pace.">
 <title>ME 3017 System Dynamics | Hao Fang</title>
 <link rel="stylesheet" href="../assets/ocw-player.css?v=2">
 <link rel="stylesheet" href="../assets/ocw-navigation.css">
 <link rel="stylesheet" href="../assets/ocw-footer.css">
 <link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
 <link rel="stylesheet" href="practice.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+<link rel="stylesheet" href="studio/reader.css?v=5f9b499c0d70">
+<style>
+.wrap{padding-block:clamp(14px,2.2vw,28px)}
+#view-modes{display:flex;align-items:center;gap:4px;padding:8px 2.7%;border-bottom:1px solid var(--border)}
+#view-modes button{border:1px solid transparent;color:var(--wine);background:white;border-radius:5px;font-size:.94rem;font-weight:650;min-height:44px;padding:.4rem .85rem;cursor:pointer}
+#view-modes button:hover{background:var(--warm)}
+#view-modes button[aria-pressed=true]{background:var(--wine);color:white}
+#view-modes button:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+#position{margin-left:auto;font-size:.88rem;font-variant-numeric:tabular-nums;color:var(--muted);text-align:right}
+@media(max-width:550px){.wrap{padding-inline:10px}#view-modes button{padding-inline:.55rem}#position{font-size:.79rem}}
+</style>
 </head>
 <body>
 <a class="skip" href="#player-heading">Skip to player</a>
@@ -24,10 +35,16 @@ runtime_seconds: 4976
 <header>
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a>
 <h1>ME 3017 System Dynamics</h1>
-<p><a href="./">Self-paced lessons</a> · Video lectures by Hao Fang <span id="course-runtime"></span></p>
+<p><a href="./">Newer 22-lesson course</a> · Narrated edition by Hao Fang <span id="course-runtime"></span></p>
 </header>
 <div class="layout">
 <main class="viewer" aria-labelledby="player-heading">
+<div id="view-modes" role="group" aria-label="Lesson view" hidden>
+<button type="button" id="watch" aria-controls="player" aria-pressed="true">Video</button>
+<button type="button" id="read" aria-controls="step-host" aria-pressed="false">Storyboard</button>
+<span id="position"></span>
+</div>
+<div id="step-host" hidden></div>
 <video id="player" controls playsinline preload="metadata" aria-labelledby="player-heading" hidden>
 Your browser does not support this video player.
 </video>
@@ -55,12 +72,15 @@ Your browser does not support this video player.
 </main>
 <aside aria-label="Lecture list">
 <h2>Lectures</h2><nav id="lecture-list" aria-label="Course episodes"></nav>
+<p style="padding:1rem;border-top:1px solid var(--border)"><a href="workshop.html">Exam prep and worked problems</a></p>
 </aside>
 </div>
 {% capture course_resources %}<a href="Review/ME%203017%20Board%20Layouts.pdf">Board layouts PDF</a><a href="Review/ME%203017%20Storyboard.pdf">Full storyboard PDF</a>{% endcapture %}
 {% include ocw-footer.html resources=course_resources video=true %}
 </div>
 <script src="lectures.js"></script>
+<script src="studio/reader.js?v=5879f78eba6a"></script>
+<script src="companion/lessons.js?v=bf210ad7e027"></script>
 {% include ocw-video-scripts.html %}
 <script src="../assets/katex-0.19.1/katex.min.js"></script>
 <script src="../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
@@ -130,7 +150,7 @@ Your browser does not support this video player.
   function episodeUrl(id) {
     const url = new URL(window.location.href);
     url.searchParams.set('episode', id);
-    return url.search + url.hash;
+    return url.search;
   }
 
   function buildLectureList() {
@@ -160,8 +180,8 @@ Your browser does not support this video player.
         link.addEventListener('click', (event) => {
           if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
           event.preventDefault();
-          chooseEpisode(index, false, true);
-          player.scrollIntoView?.({block: 'nearest'});
+          if (index !== activeIndex) choose(index, reading, 1);
+          focusView();
         });
         lectureLinks.set(episode.id, link);
         item.append(link);
@@ -184,13 +204,16 @@ Your browser does not support this video player.
     const index = activeIndex;
     const attempt = player.play();
     if (attempt) attempt.catch((error) => {
-      if (index === activeIndex && error.name !== 'AbortError') {
+      if (!reading && index === activeIndex && error.name !== 'AbortError') {
         status.textContent = 'Press play to continue.';
       }
     });
   }
 
   function markChapter() {
+    if (reading || videoIndex !== activeIndex) return;
+    const row = notes[episodes[activeIndex].id];
+    if (row) get('position').textContent = 'Step ' + cue(row, pendingSeek ?? player.currentTime) + ' / ' + row.starts.length;
     let current = -1;
     for (const [index, start] of chapterStarts.entries()) {
       if (start > player.currentTime + 0.02) break;
@@ -241,72 +264,144 @@ Your browser does not support this video player.
     }
   }
 
-  function chooseEpisode(index, start, updateUrl) {
+  const notes = window.videoNotes3017 || {};
+  const watch = get('watch'), read = get('read'), host = get('step-host');
+  let videoIndex = -1, reading = false, resumeAt = 0;
+  // Boundaries are original cue frames, independent of the MP4's variable frame rate.
+  function cue(row, time) {
+    const next = row.starts.findIndex(frame => frame > time * row.fps + 0.001);
+    return next < 0 ? row.starts.length : Math.max(1, next);
+  }
+  function focusView() {
+    if (reading) reader.focus();
+    else player.focus({preventScroll: true});
+    get('view-modes').scrollIntoView({block: 'start'});
+  }
+  const reader = window.OCWReader?.mount(host, {
+    onChange({key, step}) {
+      const row = notes[key];
+      if (cue(row, resumeAt) !== step) resumeAt = row.starts[step - 1] / row.fps + (step > 1 ? 0.001 : 0);
+      get('position').textContent = 'Video ' + timestamp(resumeAt);
+      if (!storyboard.hidden) storyboard.href = episodes[activeIndex].storyboard + '#page=' + step;
+      document.title = key + ' · Step ' + step + ' · ' + episodes[activeIndex].title + ' | ME 3017';
+    },
+    onBoundary(delta) {
+      const next = activeIndex + delta;
+      if (next === episodes.length) {
+        const panel = get('practice');
+        panel.open = true;
+        panel.querySelector('summary').focus({preventScroll: true});
+        panel.scrollIntoView({block:'start'});
+      } else if (episodes[next]) {
+        choose(next, true, delta > 0 ? 1 : notes[episodes[next].id].starts.length);
+        focusView();
+      }
+    }
+  });
+  function choose(index, story = false, step = 1, start = false, initial = false) {
     const episode = episodes[index];
-    if (!episode || activeIndex === index) return;
-
-    const showCaptions = !captions || captions.track.mode === 'showing';
-    const filePath = 'Videos/' + encodeURIComponent(episode.file);
-    const videoPath = window.ocwVersionedVideo?.(filePath) ?? filePath;
-    const captionPath = 'Videos/' + encodeURIComponent(episode.file.replace(/\.mp4$/i, '.vtt'));
-    if (activeIndex >= 0) lectureLinks.get(episodes[activeIndex].id)?.removeAttribute('aria-current');
-    lectureLinks.get(episode.id)?.setAttribute('aria-current', 'true');
-    activeIndex = index;
-    pendingSeek = null;
-    status.textContent = '';
+    if (!episode) return;
+    const id = episode.id, row = notes[id], changed = index !== activeIndex;
+    const wasReading = reading;
+    reading = Boolean(story && row && reader);
+    if (changed) {
+      resumeAt = 0;
+      if (activeIndex >= 0) lectureLinks.get(episodes[activeIndex].id).removeAttribute('aria-current');
+      activeIndex = index;
+      lectureLinks.get(id).setAttribute('aria-current', 'true');
+      title.textContent = episode.title;
+      episodeNumber.textContent = id + ' · ' + timestamp(episode.seconds);
+      episodeNumber.hidden = controls.hidden = false;
+      const path = 'Videos/' + encodeURIComponent(episode.file);
+      videoLink.href = window.ocwVersionedVideo?.(path) ?? path;
+      videoLink.download = episode.file;
+      captionLink.href = path.replace(/\.mp4$/i, '.vtt');
+      captionLink.download = episode.file.replace(/\.mp4$/i, '.vtt');
+      storyboard.hidden = episode.storyboard !== 'Review/Storyboards/' + id + '.pdf';
+      buildChapters(episode.chapters, episode.seconds);
+      get('practice').open = false;
+      window.me3017Practice?.show(id);
+    } else if (!wasReading) {
+      resumeAt = pendingSeek ?? player.currentTime;
+    }
     player.pause();
-    if (captions) captions.remove();
-    captions = document.createElement('track');
-    captions.kind = 'captions';
-    captions.label = 'English';
-    captions.srclang = 'en';
-    captions.src = captionPath;
-    captions.default = showCaptions;
-    player.src = videoPath;
-    player.append(captions);
-    captions.track.mode = showCaptions ? 'showing' : 'disabled';
-    player.hidden = false;
-    controls.hidden = false;
-    player.load();
-
-    title.textContent = episode.title;
-    episodeNumber.textContent = [episode.id, Number.isFinite(episode.seconds) ? timestamp(episode.seconds) : ''].filter(Boolean).join(' · ');
-    episodeNumber.hidden = false;
-    videoLink.href = videoPath;
-    videoLink.download = episode.file;
-    captionLink.href = captionPath;
-    captionLink.download = episode.file.replace(/\.mp4$/i, '.vtt');
-    // Accept only storyboard files from this course's public review directory.
-    const expectedStoryboard = 'Review/Storyboards/' + episode.id + '.pdf';
-    storyboard.hidden = episode.storyboard !== expectedStoryboard;
-    if (storyboard.hidden) storyboard.removeAttribute('href');
-    else storyboard.href = expectedStoryboard;
-
-    buildChapters(episode.chapters, episode.seconds);
-    window.me3017Practice?.show(episode.id);
-    if (updateUrl) window.history.replaceState(null, '', episodeUrl(episode.id));
+    pendingSeek = null;
+    status.textContent = get('position').textContent = '';
+    get('view-modes').hidden = !(row && reader);
+    host.hidden = !reading;
+    player.hidden = autoplay.parentElement.hidden = reading;
+    chapterPanel.hidden = reading || !chapterButtons.length;
+    watch.setAttribute('aria-pressed', String(!reading));
+    read.setAttribute('aria-pressed', String(reading));
+    for (const [key, link] of lectureLinks)
+      link.href = episodeUrl(key) + (reading ? '#' + key + '/1' : '');
+    if (!storyboard.hidden) storyboard.href = episode.storyboard;
+    if (!initial || reading) history.replaceState(null, '', episodeUrl(id) + (reading ? '#' + id + '/' + step : ''));
+    if (reading) {
+      step = Math.max(1, Math.min(step, row.starts.length));
+      if (cue(row, resumeAt) !== step) resumeAt = row.starts[step - 1] / row.fps + (step > 1 ? 0.001 : 0);
+      reader.open({
+        ...row, key: id, label: id, title: episode.title,
+        pdf: storyboard.hidden ? null : episode.storyboard,
+        image: n => 'companion/' + id + '/' + String(n).padStart(2, '0') + '.webp?v=' + row.version,
+        previous: episodes[index - 1]?.id, next: episodes[index + 1]?.id
+      }, step);
+      return;
+    }
+    reader?.close();
+    document.title = id + ' · ' + episode.title + ' | ME 3017';
+    if (index !== videoIndex) {
+      videoIndex = index;
+      const showCaptions = !captions || captions.track.mode === 'showing';
+      captions?.remove();
+      captions = document.createElement('track');
+      captions.kind = 'captions';
+      captions.label = 'English';
+      captions.srclang = 'en';
+      captions.src = captionLink.href;
+      captions.default = showCaptions;
+      player.src = videoLink.href;
+      player.append(captions);
+      captions.track.mode = showCaptions ? 'showing' : 'disabled';
+      player.load();
+    }
+    if (player.readyState < 1) pendingSeek = resumeAt;
+    else if (Math.abs(player.currentTime - resumeAt) > 1e-5) player.currentTime = resumeAt;
+    markChapter();
     if (start) tryPlay();
   }
-
+  read.addEventListener('click', () => {
+    if (!reading) choose(activeIndex, true, cue(notes[episodes[activeIndex].id], pendingSeek ?? player.currentTime));
+  });
+  watch.addEventListener('click', () => { if (reading) choose(activeIndex); });
   player.addEventListener('loadedmetadata', () => {
-    if (pendingSeek !== null) {
-      player.currentTime = pendingSeek;
-      pendingSeek = null;
-    }
+    if (reading || videoIndex !== activeIndex) return;
+    if (pendingSeek !== null && pendingSeek > 0) player.currentTime = pendingSeek;
+    pendingSeek = null;
     markChapter();
   });
   player.addEventListener('timeupdate', markChapter);
-  player.addEventListener('playing', () => { status.textContent = ''; });
-  player.addEventListener('error', () => { status.textContent = 'This episode could not load. Try the download link.'; });
-  player.addEventListener('ended', () => {
-    const next = activeIndex + 1;
-    if (autoplay.checked && next < episodes.length) chooseEpisode(next, true, true);
+  player.addEventListener('playing', () => {
+    if (reading) player.pause();
+    else status.textContent = '';
   });
-
+  player.addEventListener('error', () => {
+    if (!reading) status.textContent = 'This episode could not load. Try the download link.';
+  });
+  player.addEventListener('ended', () => {
+    if (!reading && autoplay.checked && activeIndex + 1 < episodes.length) choose(activeIndex + 1, false, 1, true);
+  });
+  function route(initial) {
+    const hash = /^#(E\d\d)(?:\/(\d+))?$/i.exec(location.hash);
+    if (!initial && location.hash && !hash) return;
+    const id = (hash?.[1] || new URLSearchParams(location.search).get('episode') || '').toUpperCase();
+    const index = episodes.findIndex(e => e.id === id);
+    choose(Math.max(0,index), index >= 0 && Boolean(hash?.[2]), Number(hash?.[2]) || 1, false, initial);
+    if (!initial) focusView();
+  }
   buildLectureList();
-  const requested = new URLSearchParams(window.location.search).get('episode');
-  const requestedIndex = episodes.findIndex((episode) => episode.id === requested);
-  chooseEpisode(Math.max(0, requestedIndex), false, false);
+  window.addEventListener('hashchange', () => route(false));
+  route(true);
 })();
 </script>
 </body>
