@@ -1,0 +1,487 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.520
+Here’s the pin at the end of our link.
+The link pulls to the right.
+
+00:00:04.520 --> 00:00:08.360
+Two things could go wrong.
+The pin could shear across.
+
+00:00:08.360 --> 00:00:11.140
+Or the pin could press a dent
+into the wall of the hole.
+
+00:00:11.963 --> 00:00:13.203
+Look along the pin.
+
+00:00:13.203 --> 00:00:16.453
+The link moves a little to the right
+before it touches the pin.
+
+00:00:16.453 --> 00:00:18.573
+Which side of the hole closes the gap?
+
+00:00:21.537 --> 00:00:25.787
+The left side. The wall of the hole
+pushes the pin to the right.
+
+00:00:25.787 --> 00:00:28.297
+The pin pushes the link to the left.
+
+00:00:28.297 --> 00:00:30.467
+Those forces act on different bodies.
+
+00:00:31.247 --> 00:00:35.037
+Now look from the edge.
+The pin runs from top to bottom.
+
+00:00:35.037 --> 00:00:39.447
+The link lies on a fixed
+backing plate. Call the pull P.
+
+00:00:39.447 --> 00:00:42.207
+In our test it’s two thousand
+four hundred newtons.
+
+00:00:43.067 --> 00:00:44.807
+Follow that load through the pin.
+
+00:00:44.807 --> 00:00:47.397
+The link pushes right on the upper part.
+
+00:00:47.397 --> 00:00:50.057
+The backing plate pushes
+left on the lower part.
+
+00:00:50.057 --> 00:00:53.617
+Where would the two parts
+of the pin slide past each other?
+
+00:00:56.568 --> 00:00:58.598
+Mark the interface between the plates.
+
+00:00:58.598 --> 00:01:02.778
+The pin crosses it once.
+Imagine cutting the pin right there.
+
+00:01:02.778 --> 00:01:04.888
+We call this arrangement single shear.
+
+00:01:05.773 --> 00:01:07.413
+Keep the upper piece of the pin.
+
+00:01:07.413 --> 00:01:10.803
+The link still pushes it to the right.
+
+00:01:10.803 --> 00:01:15.133
+For balance in that direction the cut
+has to push left with the full load.
+
+00:01:15.133 --> 00:01:17.113
+That sideways force
+is the internal shear, V.
+
+00:01:18.113 --> 00:01:21.893
+What area carries V?
+Look straight at the cut.
+
+00:01:21.893 --> 00:01:26.213
+The pin is solid and round.
+Its diameter, d, is eight millimeters.
+
+00:01:27.247 --> 00:01:30.017
+Call the area of this circle A sub pin.
+
+00:01:30.017 --> 00:01:32.807
+The radius is half the diameter.
+
+00:01:32.807 --> 00:01:36.387
+So pi times radius squared gives
+pi times d squared over four.
+
+00:01:37.233 --> 00:01:39.843
+Substitute eight millimeters
+for the diameter.
+
+00:01:39.843 --> 00:01:42.213
+We get sixteen pi square millimeters,
+
+00:01:42.213 --> 00:01:44.493
+or about fifty point
+three square millimeters.
+
+00:01:45.297 --> 00:01:47.507
+Divide the shear force by that area.
+
+00:01:47.507 --> 00:01:50.907
+The Greek letter tau
+stands for shear stress.
+
+00:01:50.907 --> 00:01:54.567
+The bar over it means we’re
+taking an average across one cut.
+
+00:01:55.460 --> 00:01:57.690
+Keep the exact area in the denominator.
+
+00:01:57.690 --> 00:02:01.720
+Two thousand four hundred newtons
+divided by sixteen pi square
+
+00:02:01.720 --> 00:02:05.260
+millimeters gives forty seven point
+seven newtons per square millimeter.
+
+00:02:05.260 --> 00:02:08.180
+That’s forty seven
+point seven megapascals.
+
+00:02:09.513 --> 00:02:12.343
+This calculation gives
+a useful first estimate.
+
+00:02:12.343 --> 00:02:15.433
+The offset pushes can also bend the pin.
+
+00:02:15.433 --> 00:02:18.523
+We’ve calculated only
+the average direct shear.
+
+00:02:18.523 --> 00:02:20.833
+What would a second backing plate change?
+
+00:02:23.923 --> 00:02:25.643
+Add a matching plate on top.
+
+00:02:25.643 --> 00:02:29.063
+The two outer plates form
+a fork around the loaded link.
+
+00:02:29.063 --> 00:02:31.763
+Each projecting plate with
+a hole is called a lug.
+
+00:02:32.588 --> 00:02:35.398
+Keep the same pull and
+the same pin diameter.
+
+00:02:35.398 --> 00:02:39.498
+Mark each place where the link
+could slide past an outer lug.
+
+00:02:39.498 --> 00:02:42.098
+How many circular sections must now shear?
+
+00:02:45.005 --> 00:02:49.615
+Two. This is double shear. Both
+cuts pass through the same pin.
+
+00:02:49.615 --> 00:02:52.095
+Counting pins would give the wrong answer.
+
+00:02:53.192 --> 00:02:56.312
+The center link still pushes
+the pin with the full load.
+
+00:02:56.312 --> 00:02:59.502
+The two lugs together must
+push back with that much.
+
+00:02:59.502 --> 00:03:03.902
+Assume identical lugs, a centered pull,
+and equal contact on both sides.
+
+00:03:04.833 --> 00:03:07.323
+By symmetry each lug
+carries half the pull.
+
+00:03:07.323 --> 00:03:09.313
+Cut off the top end of the pin.
+
+00:03:09.313 --> 00:03:13.653
+To balance that lug, the shear
+across this cut must be half of P.
+
+00:03:13.653 --> 00:03:15.993
+The other cut carries the same magnitude.
+
+00:03:16.787 --> 00:03:20.717
+Each plane carries twelve hundred newtons
+across the original circular area.
+
+00:03:20.717 --> 00:03:23.687
+Divide by sixteen pi square millimeters.
+
+00:03:23.687 --> 00:03:28.227
+The new average shear stress is twenty
+three point nine megapascals.
+
+00:03:29.573 --> 00:03:32.003
+We halved the average shear in the pin.
+
+00:03:32.003 --> 00:03:35.403
+Did we also cut the pressure
+on the center link in half?
+
+00:03:35.403 --> 00:03:37.743
+Look at the force still
+entering that one hole.
+
+00:03:41.067 --> 00:03:42.557
+Follow the center link.
+
+00:03:42.557 --> 00:03:45.847
+The pin presses against
+its hole with the full pull.
+
+00:03:45.847 --> 00:03:49.897
+We call the compression where one part
+presses on another bearing stress.
+
+00:03:51.025 --> 00:03:52.885
+Here’s the curved wall of the hole.
+
+00:03:52.885 --> 00:03:56.525
+The solid arrows show local
+pushes in different directions.
+
+00:03:56.525 --> 00:04:00.015
+Together they give the single
+force shown by the dashed arrow.
+
+00:04:00.878 --> 00:04:03.838
+For a simple comparison,
+look straight along the load.
+
+00:04:03.838 --> 00:04:08.078
+Imagine the pin casting a shadow
+on a flat screen across the link.
+
+00:04:08.078 --> 00:04:10.618
+Which two lengths set
+the size of that shadow?
+
+00:04:13.668 --> 00:04:16.808
+Across the link, the shadow
+spans one pin diameter, d.
+
+00:04:16.808 --> 00:04:20.668
+Through the link, it spans
+the plate thickness, t.
+
+00:04:20.668 --> 00:04:22.628
+The shadow is a rectangle.
+
+00:04:23.663 --> 00:04:26.433
+We call this rectangle
+the projected bearing area.
+
+00:04:26.433 --> 00:04:28.813
+Its area is d times t.
+
+00:04:28.813 --> 00:04:32.493
+Wrapping a tape around the hole would
+measure a curved surface instead.
+
+00:04:33.428 --> 00:04:36.898
+Use F for the force on
+the plate you’re checking.
+
+00:04:36.898 --> 00:04:39.908
+Divide F by the product of d and t.
+
+00:04:39.908 --> 00:04:42.268
+We’ll call this positive
+magnitude p sub b.
+
+00:04:42.268 --> 00:04:44.238
+The stress itself is compressive.
+
+00:04:45.298 --> 00:04:47.668
+The center link is six millimeters thick.
+
+00:04:47.668 --> 00:04:52.458
+Its projected area is eight times six,
+or forty eight square millimeters.
+
+00:04:52.458 --> 00:04:56.918
+The full twenty four hundred newtons
+over that area gives fifty megapascals.
+
+00:04:58.400 --> 00:05:01.610
+That answers our question.
+Adding an outer lug changed
+
+00:05:01.610 --> 00:05:06.600
+neither the force on the center
+link nor the size of its hole.
+
+00:05:06.600 --> 00:05:10.270
+The center link still sees fifty
+megapascals of nominal bearing stress.
+
+00:05:11.537 --> 00:05:15.307
+Now check just one outer lug.
+Each is four millimeters thick.
+
+00:05:15.307 --> 00:05:18.537
+Which force belongs over
+this smaller projected area?
+
+00:05:21.615 --> 00:05:23.805
+One lug carries twelve hundred newtons.
+
+00:05:23.805 --> 00:05:29.135
+Its projected area is eight times four,
+or thirty two square millimeters.
+
+00:05:29.135 --> 00:05:31.645
+That gives thirty seven
+point five megapascals
+
+00:05:31.645 --> 00:05:33.765
+of bearing stress in each outer lug.
+
+00:05:34.610 --> 00:05:37.440
+Suppose we save material by making both
+
+00:05:37.440 --> 00:05:38.890
+outer lugs just two millimeters thick.
+
+00:05:38.890 --> 00:05:41.860
+Keep the centered pull and equal sharing.
+
+00:05:41.860 --> 00:05:46.070
+Predict what changes in the pin,
+the center link, and each outer lug.
+
+00:05:49.978 --> 00:05:52.748
+The same pin still has two shear planes.
+
+00:05:52.748 --> 00:05:56.968
+The center link still carries the full
+pull through the same thickness.
+
+00:05:56.968 --> 00:05:59.408
+Neither of those average stresses changes.
+
+00:06:00.273 --> 00:06:04.293
+Each outer lug now has only sixteen
+square millimeters of projected area.
+
+00:06:04.293 --> 00:06:08.793
+Twelve hundred divided by sixteen
+gives seventy five megapascals.
+
+00:06:08.793 --> 00:06:11.703
+The thinner lugs now have
+the larger bearing stress.
+
+00:06:13.097 --> 00:06:15.477
+If we’re worried about
+a dent in an outer lug,
+
+00:06:15.477 --> 00:06:17.627
+restoring its thickness would help.
+
+00:06:17.627 --> 00:06:21.217
+That change leaves
+the circular shear area alone.
+
+00:06:21.217 --> 00:06:23.727
+A final design also needs material limits
+
+00:06:23.727 --> 00:06:26.257
+and checks for bending
+and tearing near the hole.
+
+00:06:27.708 --> 00:06:30.548
+Does the wall of the hole feel
+the same pressure everywhere?
+
+00:06:30.548 --> 00:06:33.088
+The unloaded side can have a gap.
+
+00:06:33.088 --> 00:06:36.118
+Even on the loaded side,
+the pressure varies.
+
+00:06:36.118 --> 00:06:40.158
+Our rectangle gives a nominal value.
+It cannot tell us the peak.
+
+00:06:41.115 --> 00:06:44.225
+Consider two ways of pulling
+a long, straight strip.
+
+00:06:44.225 --> 00:06:47.325
+One end carries a narrow, centered pull.
+
+00:06:47.325 --> 00:06:51.835
+The other drawing spreads the same
+total force evenly across the end.
+
+00:06:51.835 --> 00:06:53.975
+Both have zero moment about the center.
+
+00:06:54.737 --> 00:06:58.007
+Close to the end, the narrow
+pull concentrates the load.
+
+00:06:58.007 --> 00:07:01.727
+Farther along the strip, the two
+stress patterns become similar.
+
+00:07:01.727 --> 00:07:03.907
+This is Saint-Venant’s principle.
+
+00:07:03.907 --> 00:07:07.477
+The details of equivalent end
+loads matter less with distance.
+
+00:07:08.580 --> 00:07:11.800
+Try that idea on our six
+millimeter thick link.
+
+00:07:11.800 --> 00:07:16.050
+A straight section far from the hole
+is thirty two millimeters wide.
+
+00:07:16.050 --> 00:07:19.250
+Which area would you use for
+the average axial stress there?
+
+00:07:22.650 --> 00:07:24.690
+Cut square across the full width.
+
+00:07:24.690 --> 00:07:28.910
+Six times thirty two gives a hundred
+ninety two square millimeters.
+
+00:07:28.910 --> 00:07:34.100
+The pull divided by that area is twelve
+point five megapascals in tension.
+
+00:07:34.100 --> 00:07:37.390
+The hole needed a different area
+because we were checking contact.
+
+00:07:38.785 --> 00:07:40.725
+Now return to the winding machine.
+
+00:07:40.725 --> 00:07:43.035
+Stop the motor and leave the fabric slack.
+
+00:07:43.035 --> 00:07:46.385
+To measure bending from
+the added weight of the roll,
+
+00:07:46.385 --> 00:07:48.935
+put a gauge between the feet,
+away from the contacts.
+
+00:07:48.935 --> 00:07:52.095
+Would you put it on
+the top face or the bottom?
+

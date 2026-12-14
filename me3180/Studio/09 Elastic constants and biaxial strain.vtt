@@ -1,0 +1,788 @@
+WEBVTT
+
+00:00:00.330 --> 00:00:03.690
+Our steel strip grew five hundredths
+of a millimeter in length.
+
+00:00:03.690 --> 00:00:08.090
+Its sides moved inward.
+The sketch exaggerates both changes.
+
+00:00:08.090 --> 00:00:10.280
+How could we measure
+the one across the width?
+
+00:00:11.112 --> 00:00:14.662
+Let’s name our two directions.
+Follow the pull to the right.
+
+00:00:14.662 --> 00:00:18.742
+Call that the x direction.
+Across the strip, we’ll use y.
+
+00:00:18.742 --> 00:00:21.942
+The horizontal force produces
+motion in both directions.
+
+00:00:22.697 --> 00:00:26.937
+Bond two tiny gauges to the flat
+face, one along each blue line.
+
+00:00:26.937 --> 00:00:31.017
+A gauge measures the fractional
+change in length along its own line.
+
+00:00:31.017 --> 00:00:32.947
+Which gauge gives a negative reading?
+
+00:00:33.607 --> 00:00:37.137
+Zoom in on the gauges.
+The horizontal one stretches.
+
+00:00:37.137 --> 00:00:39.377
+Its strain, epsilon sub x,
+
+00:00:39.377 --> 00:00:43.007
+is the increase in length
+divided by the original length.
+
+00:00:43.007 --> 00:00:46.277
+We get positive zero
+point zero zero zero five.
+
+00:00:46.960 --> 00:00:48.720
+The upright gauge shortens.
+
+00:00:48.720 --> 00:00:53.290
+Suppose it reads negative zero
+point zero zero zero one five.
+
+00:00:53.290 --> 00:00:56.310
+We label this reading epsilon sub y.
+
+00:00:56.310 --> 00:00:59.350
+The minus sign tells us
+which way the width changed.
+
+00:01:00.033 --> 00:01:02.053
+Look at the upper and lower edges.
+
+00:01:02.053 --> 00:01:04.443
+Nothing pulls or pushes across them.
+
+00:01:04.443 --> 00:01:08.033
+Away from the grips, the normal
+stress in the y direction is zero.
+
+00:01:08.662 --> 00:01:10.322
+Read those two lines together.
+
+00:01:10.322 --> 00:01:14.442
+Zero sideways stress can go
+with a nonzero sideways strain.
+
+00:01:14.442 --> 00:01:17.092
+One tells us about force on an area.
+
+00:01:17.092 --> 00:01:20.342
+The other tells us what happened
+to the distance between marks.
+
+00:01:20.943 --> 00:01:23.913
+Let’s trade long decimals
+for a convenient scale.
+
+00:01:23.913 --> 00:01:26.953
+One microstrain is one part in a million.
+
+00:01:26.953 --> 00:01:30.603
+Our five hundred millionths
+become five hundred microstrain.
+
+00:01:30.603 --> 00:01:33.543
+One little square represents
+fifty microstrain.
+
+00:01:34.302 --> 00:01:38.062
+The sideways gauge reads negative
+one hundred fifty microstrain.
+
+00:01:38.062 --> 00:01:41.662
+That’s three squares of contraction
+for every ten squares of extension.
+
+00:01:42.405 --> 00:01:45.175
+Divide the sideways reading
+by the lengthwise reading.
+
+00:01:45.175 --> 00:01:49.475
+The units cancel. The fraction
+comes out negative zero point three.
+
+00:01:50.208 --> 00:01:54.528
+By convention we put a minus
+sign in front of that fraction.
+
+00:01:54.528 --> 00:01:56.248
+We call the result Poisson’s ratio.
+
+00:01:56.248 --> 00:02:01.018
+The Greek letter nu, shaped like
+a small v, stands for this ratio.
+
+00:02:01.018 --> 00:02:04.138
+For our specimen we get
+positive zero point three.
+
+00:02:05.005 --> 00:02:07.715
+That definition uses a test with only one
+
+00:02:07.715 --> 00:02:09.745
+direction loaded and
+the other direction free.
+
+00:02:09.745 --> 00:02:13.235
+We’re working at small
+strains in the elastic range.
+
+00:02:13.235 --> 00:02:16.705
+Later we’ll see what breaks if
+another force acts across the strip.
+
+00:02:17.448 --> 00:02:21.198
+Turn the coupon so its width runs
+left to right on this drawing.
+
+00:02:21.198 --> 00:02:25.738
+We know the sideways strain.
+Delta w means change in width.
+
+00:02:25.738 --> 00:02:29.288
+The original width,
+w naught, belongs underneath.
+
+00:02:30.112 --> 00:02:32.622
+Multiply both sides by the original width.
+
+00:02:32.622 --> 00:02:35.972
+Which length should you use here,
+ten millimeters or a hundred?
+
+00:02:39.220 --> 00:02:40.510
+Ten millimeters.
+
+00:02:40.510 --> 00:02:43.830
+That’s the dimension along
+the gauge that gave this reading.
+
+00:02:43.830 --> 00:02:46.770
+Multiply the signed
+strain by ten millimeters.
+
+00:02:47.610 --> 00:02:52.220
+The width changes by negative zero
+point zero zero one five millimeters.
+
+00:02:52.220 --> 00:02:55.150
+In other words, the strip
+loses one and a half
+
+00:02:55.150 --> 00:02:57.020
+micrometers across its entire width.
+
+00:02:57.722 --> 00:02:59.682
+Add the signed change to ten.
+
+00:02:59.682 --> 00:03:03.922
+The new width is nine point nine
+nine eight five millimeters.
+
+00:03:03.922 --> 00:03:07.652
+That tiny difference can matter
+when a part fits into a close slot.
+
+00:03:08.457 --> 00:03:11.817
+Now change the specimen to a flat
+sheet of the same steel.
+
+00:03:11.817 --> 00:03:14.637
+The marked square is well
+away from the grips.
+
+00:03:14.637 --> 00:03:17.727
+Pull left and right as before.
+
+00:03:17.727 --> 00:03:20.087
+The horizontal gauge reads
+five hundred microstrain.
+
+00:03:20.732 --> 00:03:22.522
+Keep that horizontal stress.
+
+00:03:22.522 --> 00:03:26.092
+Add a vertical tensile
+stress of forty megapascals.
+
+00:03:26.092 --> 00:03:29.772
+Imagine a second pair of grips
+pulling the sheet up and down.
+
+00:03:30.520 --> 00:03:33.240
+The blue gauge still
+measures horizontal strain.
+
+00:03:33.240 --> 00:03:36.220
+Will its reading rise,
+fall, or stay the same?
+
+00:03:36.220 --> 00:03:38.840
+Think about what a vertical
+pull does to the width.
+
+00:03:42.515 --> 00:03:44.695
+Run two imaginary experiments.
+
+00:03:44.695 --> 00:03:47.925
+On the left, only
+the horizontal stress acts.
+
+00:03:47.925 --> 00:03:52.645
+Divide one hundred megapascals by
+two hundred thousand megapascals.
+
+00:03:52.645 --> 00:03:56.345
+That gives the familiar five
+hundred microstrain along the pull.
+
+00:03:57.042 --> 00:03:59.662
+On the right, remove
+the horizontal stress.
+
+00:03:59.662 --> 00:04:02.092
+Pull only in the vertical direction.
+
+00:04:02.092 --> 00:04:05.702
+The original dashed square
+grows taller and gets narrower.
+
+00:04:06.277 --> 00:04:09.597
+First calculate the vertical
+strain from this second experiment.
+
+00:04:09.597 --> 00:04:11.797
+Forty divided by two
+hundred thousand gives two
+
+00:04:11.797 --> 00:04:15.047
+hundred microstrain upward
+and downward along the pull.
+
+00:04:15.772 --> 00:04:17.732
+We care about the horizontal gauge.
+
+00:04:17.732 --> 00:04:20.502
+Under this vertical
+load the gauge shortens.
+
+00:04:20.502 --> 00:04:23.502
+So its contribution to our
+answer must be negative.
+
+00:04:24.180 --> 00:04:28.860
+Take thirty percent of two hundred
+and give it that minus sign.
+
+00:04:28.860 --> 00:04:31.780
+This second experiment contributes
+negative sixty microstrain horizontally.
+
+00:04:32.380 --> 00:04:36.480
+Since we are in the linear elastic
+range, the two contributions add.
+
+00:04:36.480 --> 00:04:38.380
+This is superposition.
+
+00:04:38.380 --> 00:04:42.050
+Start with the horizontal stress
+divided by Young’s modulus.
+
+00:04:42.050 --> 00:04:44.450
+The top bar shows the extension it causes.
+
+00:04:45.087 --> 00:04:47.937
+Subtract the contraction
+caused by the vertical pull.
+
+00:04:47.937 --> 00:04:51.757
+That’s nu times the vertical
+stress divided by the same modulus.
+
+00:04:51.757 --> 00:04:54.407
+The short arrow points back sixty units.
+
+00:04:55.257 --> 00:04:58.237
+The answer is four
+hundred forty microstrain.
+
+00:04:58.237 --> 00:04:59.927
+The gauge still stretches,
+
+00:04:59.927 --> 00:05:02.637
+just less than it did when
+we pulled only horizontally.
+
+00:05:03.325 --> 00:05:07.105
+Both fractions have the same
+denominator. Collect them into one.
+
+00:05:07.105 --> 00:05:11.415
+In the numerator, start with
+the stress along the gauge.
+
+00:05:11.415 --> 00:05:14.865
+Then subtract the transverse stress
+multiplied by Poisson’s ratio.
+
+00:05:15.525 --> 00:05:18.325
+For the vertical gauge, swap x and y.
+
+00:05:18.325 --> 00:05:20.515
+The vertical stress now
+causes direct extension.
+
+00:05:20.515 --> 00:05:23.705
+Can you work out the new vertical reading?
+
+00:05:28.060 --> 00:05:30.900
+The vertical pull adds
+two hundred microstrain.
+
+00:05:30.900 --> 00:05:34.220
+The horizontal pull takes
+away a hundred and fifty.
+
+00:05:34.220 --> 00:05:38.190
+The vertical gauge ends up
+at positive fifty microstrain.
+
+00:05:38.190 --> 00:05:40.360
+The sheet grows in both directions.
+
+00:05:41.193 --> 00:05:43.273
+What if guides grip the two long edges?
+
+00:05:43.273 --> 00:05:47.593
+The guides can slide along
+x but hold the width fixed.
+
+00:05:47.593 --> 00:05:51.193
+Keep the horizontal tensile
+stress at a hundred megapascals.
+
+00:05:51.193 --> 00:05:52.853
+What must the guides supply?
+
+00:05:53.503 --> 00:05:57.663
+The width can’t change. That
+means the vertical strain is zero.
+
+00:05:57.663 --> 00:06:00.093
+Does that also make
+the vertical stress zero?
+
+00:06:03.168 --> 00:06:07.548
+Use the vertical strain equation.
+Replace its left side by zero.
+
+00:06:07.548 --> 00:06:10.668
+The two effects in the numerator
+must cancel one another.
+
+00:06:11.375 --> 00:06:13.045
+Multiply by the modulus.
+
+00:06:13.045 --> 00:06:16.185
+Then move the contraction
+term to the other side.
+
+00:06:16.185 --> 00:06:20.575
+Multiply the horizontal stress
+by the ratio we measured, nu.
+
+00:06:20.575 --> 00:06:22.925
+That gives the required vertical stress.
+
+00:06:23.717 --> 00:06:26.107
+Thirty percent of a hundred
+megapascals gives thirty megapascals.
+
+00:06:26.107 --> 00:06:31.147
+The sign is positive.
+So the guides have to pull outward.
+
+00:06:31.797 --> 00:06:33.897
+You can see why the attachment matters.
+
+00:06:33.897 --> 00:06:36.797
+A loose wall could let
+the sheet pull away from it.
+
+00:06:36.797 --> 00:06:40.357
+To prevent narrowing, each guide
+has to hold on to its edge.
+
+00:06:41.023 --> 00:06:43.023
+Return to the sheet with the two pulls.
+
+00:06:43.023 --> 00:06:46.023
+Tilt it so we can see the thickness.
+
+00:06:46.023 --> 00:06:49.613
+Call this third direction z.
+The broad faces are free.
+
+00:06:49.613 --> 00:06:52.883
+With only in-plane loading
+and negligible stress through
+
+00:06:52.883 --> 00:06:55.613
+the thickness, we use
+a model called plane stress.
+
+00:06:56.223 --> 00:07:00.243
+Think of each pull separately.
+What do they do to the thickness?
+
+00:07:00.243 --> 00:07:02.853
+Do those effects compete
+or reinforce each other?
+
+00:07:05.885 --> 00:07:07.915
+Both pulls make this sheet thinner.
+
+00:07:07.915 --> 00:07:10.975
+The lateral strain from
+either pull is negative.
+
+00:07:10.975 --> 00:07:14.815
+Add the two contributions
+to obtain epsilon sub z.
+
+00:07:14.815 --> 00:07:18.075
+That’s minus nu times the sum
+of the two normal stresses,
+
+00:07:18.075 --> 00:07:19.245
+divided by the modulus.
+
+00:07:19.848 --> 00:07:22.608
+One hundred megapascals
+horizontally plus forty
+
+00:07:22.608 --> 00:07:26.028
+vertically gives a sum of one
+hundred forty megapascals.
+
+00:07:26.028 --> 00:07:28.688
+Multiply by negative zero point three,
+
+00:07:28.688 --> 00:07:31.348
+then divide by two hundred
+thousand megapascals.
+
+00:07:31.973 --> 00:07:35.273
+We get negative two hundred ten
+microstrain through the thickness.
+
+00:07:35.273 --> 00:07:37.983
+The third stress was zero,
+yet the third strain
+
+00:07:37.983 --> 00:07:40.233
+is larger in magnitude
+than our vertical reading.
+
+00:07:40.808 --> 00:07:43.738
+The two normal stresses
+changed the side lengths.
+
+00:07:43.738 --> 00:07:46.768
+Now push sideways across
+the top of a small block.
+
+00:07:46.768 --> 00:07:49.958
+Shear stress acts along a face.
+
+00:07:49.958 --> 00:07:52.368
+We write it with the Greek letter tau.
+
+00:07:52.368 --> 00:07:56.108
+The arrows on the other faces keep
+this little element in balance.
+
+00:07:56.963 --> 00:08:00.123
+Measure the top shift, u,
+relative to the bottom.
+
+00:08:00.123 --> 00:08:02.363
+Measure the original height, h.
+
+00:08:02.363 --> 00:08:05.733
+Imagine drawing a vertical line
+on the block before we push.
+
+00:08:06.428 --> 00:08:10.148
+Follow the sloping left edge.
+The angle it turns through
+
+00:08:10.148 --> 00:08:13.058
+measures how much the original
+right angle has changed.
+
+00:08:13.058 --> 00:08:17.838
+That change is called engineering
+shear strain. Its symbol is gamma.
+
+00:08:18.693 --> 00:08:22.193
+This edge forms a right triangle
+with the dashed vertical line.
+
+00:08:22.193 --> 00:08:27.103
+The opposite side is the shift.
+The adjacent side is the height.
+
+00:08:27.103 --> 00:08:29.923
+Their ratio is the tangent of gamma.
+
+00:08:30.807 --> 00:08:32.787
+For a small angle measured in radians,
+
+00:08:32.787 --> 00:08:35.677
+its tangent nearly
+equals the angle itself.
+
+00:08:35.677 --> 00:08:39.077
+That gives us shear strain
+as shift divided by height.
+
+00:08:39.902 --> 00:08:41.932
+In a small elastic shear test,
+
+00:08:41.932 --> 00:08:45.072
+double the shear stress and
+the angle change doubles.
+
+00:08:45.072 --> 00:08:47.612
+Their ratio is the shear
+modulus, capital G.
+
+00:08:47.612 --> 00:08:51.452
+A large value means it’s
+hard to change the angle.
+
+00:08:52.168 --> 00:08:53.858
+Our model steel is isotropic.
+
+00:08:53.858 --> 00:08:58.898
+That means it has the same elastic
+properties whichever direction we test.
+
+00:08:58.898 --> 00:09:01.888
+For this model, the three
+constants are linked.
+
+00:09:01.888 --> 00:09:06.398
+Divide Young’s modulus by twice
+the quantity one plus Poisson’s ratio.
+
+00:09:07.125 --> 00:09:09.915
+Use two hundred gigapascals
+for Young’s modulus.
+
+00:09:09.915 --> 00:09:12.475
+Set nu equal to zero point three.
+
+00:09:12.475 --> 00:09:15.355
+The denominator becomes
+two times one point three.
+
+00:09:16.203 --> 00:09:20.493
+That gives a shear modulus of seventy
+six point nine gigapascals.
+
+00:09:20.493 --> 00:09:24.303
+The unit is a stress because
+the angle in radians is dimensionless.
+
+00:09:24.952 --> 00:09:26.992
+The relation uses isotropy.
+
+00:09:26.992 --> 00:09:30.532
+Wood and many layered composites
+have preferred directions.
+
+00:09:30.532 --> 00:09:34.412
+You need more information to describe
+how those materials respond to shear.
+
+00:09:35.195 --> 00:09:38.005
+Here are representative
+properties from the course text.
+
+00:09:38.005 --> 00:09:42.425
+Notice that the carbon steel row differs
+slightly from our rounded example.
+
+00:09:42.425 --> 00:09:45.695
+Keep the values supplied for
+a particular problem together.
+
+00:09:45.695 --> 00:09:48.265
+Start a fresh comparison using these rows.
+
+00:09:48.880 --> 00:09:51.950
+Suppose we pull two identical
+strips with equal force.
+
+00:09:51.950 --> 00:09:55.820
+One is carbon steel.
+The other is aluminum.
+
+00:09:55.820 --> 00:10:00.290
+Under one hundred megapascals of axial
+stress, which stretches farther?
+
+00:10:00.290 --> 00:10:01.830
+Choose the column you need.
+
+00:10:04.965 --> 00:10:07.175
+For stretching, use Young’s modulus.
+
+00:10:07.175 --> 00:10:09.925
+One gigapascal equals
+a thousand megapascals.
+
+00:10:09.925 --> 00:10:15.595
+The steel calculation is one hundred
+divided by two hundred seven thousand.
+
+00:10:15.595 --> 00:10:18.255
+That’s about four hundred
+eighty three microstrain.
+
+00:10:18.980 --> 00:10:21.550
+Aluminum has a lower elastic modulus.
+
+00:10:21.550 --> 00:10:26.320
+Divide the same stress by seventy one
+thousand seven hundred megapascals.
+
+00:10:26.320 --> 00:10:29.436
+We get about thirteen hundred
+ninety five microstrain.
+
+00:10:30.227 --> 00:10:32.887
+With equal starting lengths
+the aluminum strip stretches
+
+00:10:32.887 --> 00:10:36.607
+almost three times as far,
+assuming both stay elastic.
+
+00:10:36.607 --> 00:10:40.487
+This comparison alone tells us
+nothing about which one yields first.
+
+00:10:41.228 --> 00:10:44.558
+One last prediction.
+Go back to our model steel.
+
+00:10:44.558 --> 00:10:47.078
+Keep a hundred megapascals horizontally,
+
+00:10:47.078 --> 00:10:50.348
+but reduce the vertical
+pull to twenty megapascals.
+
+00:10:50.348 --> 00:10:54.368
+Will the blue vertical gauge grow longer,
+get shorter, or stay the same?
+
+00:10:58.647 --> 00:11:00.287
+Start with the vertical stress.
+
+00:11:00.287 --> 00:11:03.407
+Twenty megapascals pulls the gauge longer.
+
+00:11:03.407 --> 00:11:06.527
+The horizontal pull
+contributes a contraction
+
+00:11:06.527 --> 00:11:08.377
+equivalent to thirty megapascals.
+
+00:11:08.377 --> 00:11:10.687
+Twenty minus thirty gives negative ten.
+
+00:11:11.357 --> 00:11:13.977
+Divide that negative ten
+by two hundred thousand.
+
+00:11:13.977 --> 00:11:15.857
+Be careful about the units.
+
+00:11:15.857 --> 00:11:18.407
+We converted the modulus to megapascals.
+
+00:11:19.157 --> 00:11:21.737
+The reading is negative fifty microstrain.
+
+00:11:21.737 --> 00:11:24.317
+Even with a tensile stress in each
+direction, one gauge shortens.
+
+00:11:24.317 --> 00:11:28.607
+That’s why a single gauge reading can be
+
+00:11:28.607 --> 00:11:29.967
+misleading if we don’t
+know the other load.
+
+00:11:30.638 --> 00:11:33.458
+So far we’ve drawn an arrow
+at the end of a strip.
+
+00:11:33.458 --> 00:11:37.028
+On the machine, that pull might
+actually come through a pin.
+
+00:11:37.028 --> 00:11:40.088
+Here a single pin joins
+the link to the backing plate.
+
+00:11:40.783 --> 00:11:42.523
+The link tends to move right.
+
+00:11:42.523 --> 00:11:46.133
+Its hole presses against the pin
+on the left side of the hole.
+
+00:11:46.133 --> 00:11:49.243
+The blue arc marks where we
+should look for local compression.
+
+00:11:50.018 --> 00:11:53.028
+The two plates also tend
+to slide past one another.
+
+00:11:53.028 --> 00:11:57.358
+The pin has to resist that sliding
+across its own circular section.
+
+00:11:57.358 --> 00:11:59.998
+Which area belongs to each calculation?
+
+00:11:59.998 --> 00:12:01.728
+That’s where we’ll start next.
+
