@@ -123,6 +123,14 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "62cf2feb23b327769af173fbfadb43f57a742831e5fbea49ffd7562f9e48f953"
   },
+  "Studio/09 Elastic constants and biaxial strain.mp4": {
+    "version": 1,
+    "sha256": "7004c35b742a3c3ddd7189f70671fdc59a3fa854560e761c994d03f3890b6dc0"
+  },
+  "Studio/10 Direct shear and bearing stress.mp4": {
+    "version": 1,
+    "sha256": "25c0a7b47bacbe0e1cedd0439c536428597dce17af0aa2fea2a3f4beb0c43c60"
+  },
   "Studio/11 Centroids and neutral axes.mp4": {
     "version": 1,
     "sha256": "3dcf48b930a223a470a133ab2591d369aa93197e48927088ac5db7472fe5d14a"

@@ -654,6 +654,247 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "Only the solid material crosses the cut. First subtract the area of the opening from the outside area. Use \\(F=6{,}000\\,\\mathrm{N}\\), \\(E=200{,}000\\,\\mathrm{MPa}\\) and \\(\\Delta L=(F/A_0)(L_0/E)\\)."
     }
   ],
+  "studio-09": [
+    {
+      "prompt": "A steel strip stretches along its length. Its sides are completely free, and the strain gauge across the width reads a negative value. What can you infer far from the grips?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "The sides must be under compression.",
+          "feedback": "That would require a sideways load. A lengthwise pull can account for the contraction."
+        },
+        {
+          "label": "A free edge requires zero sideways strain.",
+          "feedback": "A free edge can move. Holding its position fixed would require a restraint."
+        },
+        {
+          "label": "The sideways stress can be zero while the strip narrows.",
+          "feedback": "The material couples a lengthwise extension to a transverse contraction."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "What does a free edge tell you about force?"
+        ],
+        [
+          "Setup",
+          "Imagine two marks on opposite sides. Must their separation stay fixed?"
+        ]
+      ],
+      "solution": [
+        "The unloaded side faces are free of traction. In a uniform tensile test the transverse stress is zero.",
+        "For a material with a positive Poisson ratio, \\(\\varepsilon_y=-\\nu\\varepsilon_x\\). The strip narrows under tension."
+      ]
+    },
+    {
+      "prompt": "A thin steel sheet is pulled in two directions. Horizontal stress is 80 MPa and vertical stress is 12 MPa. Use E = 200 GPa and ν = 0.30. A gauge runs vertically. Find its signed reading in microstrain.",
+      "unit": "µε",
+      "answer": -60,
+      "tolerance": 0.2,
+      "hints": [
+        [
+          "Concept",
+          "Separate direct extension from the sideways response to horizontal tension."
+        ],
+        [
+          "Setup",
+          "Use \\(\\varepsilon_y=(\\sigma_y-\\nu\\sigma_x)/E\\). Express the modulus in MPa."
+        ]
+      ],
+      "solution": [
+        "The vertical pull contributes \\(12/200{,}000=60\\,\\mu\\varepsilon\\).",
+        "The other pull contributes \\(-0.30(80)/200{,}000=-120\\,\\mu\\varepsilon\\). The combined reading is −60 µε."
+      ],
+      "feedback": "The horizontal pull causes enough contraction to overcome the vertical extension.",
+      "mistakes": [
+        {
+          "value": 60,
+          "feedback": "That includes the vertical stress alone. Include the narrowing from the horizontal pull."
+        },
+        {
+          "value": 382,
+          "feedback": "This is the horizontal reading. Start with the stress along the vertical gauge."
+        }
+      ],
+      "tryAgain": "Separate direct extension from the sideways response to horizontal tension. Use \\(\\varepsilon_y=(\\sigma_y-\\nu\\sigma_x)/E\\). Express the modulus in MPa."
+    },
+    {
+      "prompt": "Replace the vertical grips with guides that hold the width fixed while the sheet is pulled horizontally at 80 MPa. Keep ν = 0.30. What vertical normal stress must the guides supply? Use tension positive.",
+      "unit": "MPa",
+      "answer": 24,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "Fixed width sets the vertical strain to zero."
+        ],
+        [
+          "Setup",
+          "Set \\(\\sigma_y-\\nu\\sigma_x=0\\)."
+        ]
+      ],
+      "solution": [
+        "The guide must oppose the natural contraction. That takes tension.",
+        "The required transverse stress is \\(0.30(80)=24\\,\\mathrm{MPa}\\)."
+      ],
+      "feedback": "An attached guide can exert the needed outward pull.",
+      "mistakes": [
+        {
+          "value": 0,
+          "feedback": "Zero vertical stress would allow the width to shrink."
+        },
+        {
+          "value": -24,
+          "feedback": "A compressive load would narrow the sheet further."
+        }
+      ],
+      "tryAgain": "Fixed width sets the vertical strain to zero. Set \\(\\sigma_y-\\nu\\sigma_x=0\\)."
+    }
+  ],
+  "studio-10": [
+    {
+      "prompt": "A tow link fits between two identical outer plates. One solid pin passes through all three. A centered 6 kN pull enters the middle link, and the outside plates share the load equally. Which force belongs in each calculation?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Pin cut 6 kN, center hole 6 kN, each outer hole 3 kN",
+          "feedback": "Isolate the end of the pin that touches only one outer plate. Its cut balances that plate alone."
+        },
+        {
+          "label": "Pin cut 3 kN, center hole 3 kN, each outer hole 3 kN",
+          "feedback": "Two shear planes share the pull across the pin. The middle link still passes the full pull into its one hole."
+        },
+        {
+          "label": "Pin cut 3 kN, center hole 6 kN, each outer hole 3 kN",
+          "feedback": "Each outer plate takes half through one hole. Each nearby cut balances that same half. The center hole carries the full load."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Follow the force from the middle link through the pin to the two outer plates."
+        ],
+        [
+          "Setup",
+          "Sketch the pin by itself with one central force and two identical end forces. Then isolate one end."
+        ]
+      ],
+      "solution": [
+        "The two identical end forces must add to \\(6\\,\\mathrm{kN}\\), so each is \\(3\\,\\mathrm{kN}\\).",
+        "One cut separates each end from the rest of the pin. Shear on that cut balances the 3 kN end force. The center hole receives all 6 kN."
+      ]
+    },
+    {
+      "prompt": "A lifting link uses a solid 12 mm pin in symmetric double shear. The middle plate transmits 9.0 kN. Neglect pin bending. Find the average direct shear stress on one pin cut.",
+      "unit": "MPa",
+      "answer": 39.7887358,
+      "tolerance": 0.15,
+      "hints": [
+        [
+          "Concept",
+          "There are two shear planes and one central load. Either cut carries half of that load."
+        ],
+        [
+          "Setup",
+          "Use one circular area \\(A=\\pi d^2/4\\) and the force on one plane. Express kN in N."
+        ]
+      ],
+      "solution": [
+        "Each cut carries \\(9{,}000/2=4{,}500\\,\\mathrm N\\). Its area is \\(\\pi(12)^2/4=36\\pi\\,\\mathrm{mm^2}\\).",
+        "The average is \\(4{,}500/(36\\pi)=39.8\\,\\mathrm{N/mm^2}=39.8\\,\\mathrm{MPa}\\)."
+      ],
+      "feedback": "The two planes share the total load. They each have the full circular area.",
+      "mistakes": [
+        {
+          "value": 79.58,
+          "feedback": "The full load divided by one area gives single shear."
+        },
+        {
+          "value": 19.89,
+          "feedback": "Use half the load with one area. Dividing by two twice makes the stress too small."
+        },
+        {
+          "value": 0.03979,
+          "feedback": "Convert the load from kilonewtons to newtons."
+        }
+      ],
+      "tryAgain": "There are two shear planes and one central load. Either cut carries half of that load. Use one circular area \\(A=\\pi d^2/4\\) and the force on one plane. Express kN in N."
+    },
+    {
+      "prompt": "A 12 mm pin joins an 8 mm thick center link and two 3 mm thick outer plates. A 9.0 kN pull is shared equally by the two outer plates. Find the nominal compressive bearing stress magnitude in one outer plate.",
+      "unit": "MPa",
+      "answer": 125,
+      "tolerance": 0.2,
+      "hints": [
+        [
+          "Concept",
+          "Check one hole. Use the force carried by its own plate, along with that plate’s thickness."
+        ],
+        [
+          "Setup",
+          "Each outer plate carries \\(P/2\\). The projected area is pin diameter times that plate’s thickness."
+        ]
+      ],
+      "solution": [
+        "The outer plate carries \\(4{,}500\\,\\mathrm N\\). Its projected area is \\(12(3)=36\\,\\mathrm{mm^2}\\).",
+        "The nominal bearing stress is \\(4{,}500/36=125\\,\\mathrm{MPa}\\) in compression. The center plate has \\(9{,}000/[12(8)]=93.75\\,\\mathrm{MPa}\\).",
+        "Here the outer plates carry less force per hole, yet their thinner walls give higher nominal bearing stress."
+      ],
+      "feedback": "This is an average over the projected area. Actual pressure varies around the hole.",
+      "mistakes": [
+        {
+          "value": 250,
+          "feedback": "That puts the entire pull on one outer plate."
+        },
+        {
+          "value": 93.75,
+          "feedback": "That result belongs to the center link."
+        },
+        {
+          "value": 39.79,
+          "feedback": "The circular pin area belongs to the shear calculation."
+        },
+        {
+          "value": -125,
+          "feedback": "Compression is correct. Enter its positive magnitude here."
+        }
+      ],
+      "tryAgain": "Check one hole. Use the force carried by its own plate, along with that plate’s thickness. Each outer plate carries \\(P/2\\). The projected area is pin diameter times that plate’s thickness."
+    },
+    {
+      "prompt": "Two long, uniform strips have equal centered tensile forces, with zero applied moment about each end center. One load enters through a pin, the other through a broad grip. Which conclusion follows from Saint-Venant’s principle?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Both have the same peak pressure at the attachment.",
+          "feedback": "The contact shape influences local pressure, even when the total forces and moments agree."
+        },
+        {
+          "label": "Far from the attachments, the stress distributions become similar.",
+          "feedback": "Equivalent loading gives similar distant fields in the same geometry. The local details can differ."
+        },
+        {
+          "label": "The stresses are identical exactly one diameter from each pin.",
+          "feedback": "There is no universal distance at which every stress pattern becomes identical."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "What do the two loading arrangements have in common? What differs only near the load application?"
+        ],
+        [
+          "Setup",
+          "Compare the net forces and moments, then place an imaginary gauge on a long straight length away from either attachment."
+        ]
+      ],
+      "solution": [
+        "The loads are statically equivalent at a common reference section. Stress patterns nearby depend on contact details.",
+        "Farther into the same uniform strip the local differences decay. A gauge near the hole can still see a much larger or different strain."
+      ]
+    }
+  ],
   "studio-11": [
     {
       "prompt": "A U-shaped section has a 90 mm wide, 10 mm thick base. Two 10 mm by 30 mm upright sides sit on top. For elastic bending of this uniform material without axial load, how high is the neutral axis above the bottom?",
