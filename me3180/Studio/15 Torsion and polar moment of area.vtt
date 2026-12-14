@@ -1,0 +1,952 @@
+WEBVTT
+
+00:00:00.260 --> 00:00:03.890
+The beam carried shear because
+the bending moment changed along it.
+
+00:00:03.890 --> 00:00:06.250
+Now go back to our drive shaft.
+
+00:00:06.250 --> 00:00:10.330
+Clamp the left end and draw
+a straight ink line along the side.
+
+00:00:10.330 --> 00:00:12.110
+Call the shaft length L.
+
+00:00:12.873 --> 00:00:15.893
+Apply a turning moment
+about the shaft’s own axis.
+
+00:00:15.893 --> 00:00:17.763
+We call that torque, T.
+
+00:00:17.763 --> 00:00:20.943
+The clamp supplies an equal
+torque in the opposite direction.
+
+00:00:21.787 --> 00:00:24.507
+The right end turns a little
+relative to the clamp.
+
+00:00:24.507 --> 00:00:27.367
+The blue line shows
+the new path of the ink.
+
+00:00:27.367 --> 00:00:29.577
+We’ve exaggerated
+the twist so we can see it.
+
+00:00:30.295 --> 00:00:31.845
+Look toward the fixed end.
+
+00:00:31.845 --> 00:00:35.175
+Track one dot at the rim,
+and another halfway to the rim.
+
+00:00:35.175 --> 00:00:37.325
+Which travels farther as the end turns?
+
+00:00:40.402 --> 00:00:43.702
+The end of a round shaft
+turns as a disk in our model.
+
+00:00:43.702 --> 00:00:46.602
+The black radius turns
+to the blue position.
+
+00:00:46.602 --> 00:00:49.772
+The angle between them is theta,
+measured in radians.
+
+00:00:50.622 --> 00:00:55.092
+Call the outer radius R. The rim
+dot sweeps along the blue arc.
+
+00:00:55.092 --> 00:00:59.462
+Arc length equals radius times angle,
+so this distance is R times theta.
+
+00:01:00.300 --> 00:01:04.190
+The red dot, halfway out, turns
+through exactly the same angle.
+
+00:01:04.190 --> 00:01:08.610
+But its path has half the radius.
+Its travel is only half as far.
+
+00:01:09.423 --> 00:01:13.903
+Pick any point. The Greek letter rho
+gives its distance from the center.
+
+00:01:13.903 --> 00:01:17.523
+The distance it moves along
+its arc is rho times theta.
+
+00:01:17.523 --> 00:01:19.693
+At the center the distance is zero.
+
+00:01:20.398 --> 00:01:24.328
+Imagine peeling a thin cylindrical
+layer off the shaft and laying it flat.
+
+00:01:24.328 --> 00:01:26.788
+Its top edge is our original ink line.
+
+00:01:26.788 --> 00:01:30.178
+The length of that line
+before loading is L.
+
+00:01:31.007 --> 00:01:34.287
+The right end slides up by
+the arc length we just found.
+
+00:01:34.287 --> 00:01:37.157
+See how the right angle
+at the left changes?
+
+00:01:37.157 --> 00:01:40.957
+That little change in angle,
+gamma, measures shear strain.
+
+00:01:41.578 --> 00:01:46.508
+Trace the triangle. The rise is rho
+times theta and the run is the length.
+
+00:01:46.508 --> 00:01:49.318
+Rise over run gives the tangent of gamma.
+
+00:01:50.163 --> 00:01:54.073
+For a small angle in radians,
+the tangent is almost the angle itself.
+
+00:01:54.073 --> 00:01:57.813
+So our shear strain is radius
+times twist divided by length.
+
+00:01:58.643 --> 00:02:01.663
+All layers share the same
+total twist and length.
+
+00:02:01.663 --> 00:02:05.113
+Move twice as far from the center,
+and the shear strain doubles.
+
+00:02:05.985 --> 00:02:08.355
+We’ve seen the shear modulus G before.
+
+00:02:08.355 --> 00:02:12.565
+In a linear elastic material,
+multiply shear strain
+
+00:02:12.565 --> 00:02:14.895
+by G to find shear stress,
+which we call tau.
+
+00:02:15.517 --> 00:02:17.837
+Substitute the strain from the ink line.
+
+00:02:17.837 --> 00:02:21.497
+Everything before rho is constant
+over this cross section.
+
+00:02:21.497 --> 00:02:24.347
+That makes shear stress
+proportional to radius.
+
+00:02:25.203 --> 00:02:28.693
+At the right of the cut
+the red arrows point up.
+
+00:02:28.693 --> 00:02:31.783
+Each arrow lies tangent
+to a circle around the shaft axis.
+
+00:02:31.783 --> 00:02:34.743
+Their lengths grow in
+direct proportion to radius.
+
+00:02:35.400 --> 00:02:39.520
+On the left they point down.
+Together the two sides make a couple.
+
+00:02:39.520 --> 00:02:42.680
+Imagine how both sets
+of arrows would turn this disk.
+
+00:02:43.347 --> 00:02:47.557
+Zero at the center and largest
+at the rim. We know where to look.
+
+00:02:47.557 --> 00:02:50.307
+To calculate the stress
+from our applied torque,
+
+00:02:50.307 --> 00:02:52.307
+we still need the size of those arrows.
+
+00:02:53.022 --> 00:02:55.022
+Zoom in on the end of the shaft.
+
+00:02:55.022 --> 00:02:57.932
+Call the area of this little square d A,
+
+00:02:57.932 --> 00:03:01.062
+and the distance from its center
+to the shaft axis rho.
+
+00:03:01.942 --> 00:03:05.152
+Multiply the shear stress
+there by that small area.
+
+00:03:05.152 --> 00:03:08.172
+That gives the small
+tangential force on the square.
+
+00:03:08.807 --> 00:03:12.437
+Look at the blue arm. It’s
+at right angles to the force.
+
+00:03:12.437 --> 00:03:16.337
+Multiply the force by that arm to get
+the square’s contribution to torque.
+
+00:03:17.073 --> 00:03:20.743
+Add up contributions from every square,
+all the way across the cut.
+
+00:03:20.743 --> 00:03:23.823
+The integral is our instruction to add.
+
+00:03:23.823 --> 00:03:26.863
+The result must equal
+the internal torque at the cut.
+
+00:03:27.465 --> 00:03:29.385
+Notice why the direction matters.
+
+00:03:29.385 --> 00:03:33.905
+A force along the blue arm would pass
+through the axis and give zero torque.
+
+00:03:33.905 --> 00:03:37.305
+Each tangential force uses
+the full radius as its arm.
+
+00:03:37.902 --> 00:03:40.422
+In bending, we squared
+distance from a line.
+
+00:03:40.422 --> 00:03:43.522
+Here the torque balance contains
+one distance from a point,
+
+00:03:43.522 --> 00:03:47.252
+the center of the disk. Where might
+the second distance come from?
+
+00:03:47.910 --> 00:03:50.910
+Replace tau with the elastic
+stress we just found.
+
+00:03:50.910 --> 00:03:52.970
+There’s the additional radius.
+
+00:03:52.970 --> 00:03:57.160
+A point farther out sees greater
+stress as well as a longer moment arm.
+
+00:03:57.917 --> 00:04:01.397
+Pull the common shear modulus,
+angle and length outside.
+
+00:04:01.397 --> 00:04:03.967
+All the geometry is now
+captured by a single
+
+00:04:03.967 --> 00:04:06.017
+integral of radius squared over the area.
+
+00:04:06.620 --> 00:04:08.590
+Give this integral the name J.
+
+00:04:08.590 --> 00:04:11.370
+Look at the blue diagonal in the end view.
+
+00:04:11.370 --> 00:04:13.410
+We use its full length here.
+
+00:04:13.410 --> 00:04:16.340
+The vertical distance alone was
+the measurement for bending.
+
+00:04:17.115 --> 00:04:19.735
+We call J the polar second moment of area.
+
+00:04:19.735 --> 00:04:22.665
+Square a length and multiply by area.
+
+00:04:22.665 --> 00:04:24.925
+That gives millimeters to the fourth,
+
+00:04:24.925 --> 00:04:26.895
+just like the second moment for bending.
+
+00:04:27.817 --> 00:04:30.137
+Here’s the torque balance with J in place.
+
+00:04:30.137 --> 00:04:34.257
+This calculation assumes a uniform
+round shaft with constant torque,
+
+00:04:34.257 --> 00:04:36.607
+well away from where the load enters.
+
+00:04:36.607 --> 00:04:39.927
+Keep the material linearly
+elastic and the strains small.
+
+00:04:40.507 --> 00:04:44.097
+First find the end rotation.
+Multiply by the length.
+
+00:04:44.097 --> 00:04:47.237
+That leaves the angle
+multiplied by G times J.
+
+00:04:47.870 --> 00:04:50.000
+Divide both sides by that product.
+
+00:04:50.000 --> 00:04:52.540
+The total twist is torque
+times length divided
+
+00:04:52.540 --> 00:04:55.990
+by shear modulus times
+polar second moment.
+
+00:04:55.990 --> 00:04:57.940
+The answer comes out in radians.
+
+00:04:58.517 --> 00:05:00.057
+Now look at stress.
+
+00:05:00.057 --> 00:05:03.137
+We already know how stress
+depends on the angle of twist.
+
+00:05:03.915 --> 00:05:06.835
+Substitute the angle we
+just boxed on the left.
+
+00:05:06.835 --> 00:05:10.335
+Follow the letter G above
+and below the fraction bars.
+
+00:05:10.335 --> 00:05:12.065
+The length appears twice too.
+
+00:05:12.733 --> 00:05:15.163
+Cancel the shear modulus and the length.
+
+00:05:15.163 --> 00:05:17.363
+The stress at any chosen radius equals
+
+00:05:17.363 --> 00:05:20.653
+the applied torque times
+that radius divided by J.
+
+00:05:21.257 --> 00:05:25.127
+Set the radius to its largest
+value, the outside radius R.
+
+00:05:25.127 --> 00:05:27.727
+That gives the peak shear stress.
+
+00:05:27.727 --> 00:05:31.607
+Under the same applied torque
+a longer shaft twists farther,
+
+00:05:31.607 --> 00:05:33.687
+but the peak stress stays the same.
+
+00:05:34.428 --> 00:05:38.088
+How can we evaluate J without
+measuring thousands of little squares?
+
+00:05:38.088 --> 00:05:40.218
+Choose a thin ring instead.
+
+00:05:40.218 --> 00:05:43.748
+All the material around
+that ring shares one radius.
+
+00:05:43.748 --> 00:05:46.058
+Its circumference is two pi times rho.
+
+00:05:46.783 --> 00:05:49.283
+Imagine cutting it open
+and laying it flat.
+
+00:05:49.283 --> 00:05:52.613
+The thin strip has that
+circumference for its length.
+
+00:05:52.613 --> 00:05:56.323
+Multiply by the tiny radial thickness
+to get the area of the ring.
+
+00:05:56.913 --> 00:05:59.373
+Put that area into the definition of J.
+
+00:05:59.373 --> 00:06:03.943
+Add rings starting at radius zero
+and ending at the outer radius R.
+
+00:06:03.943 --> 00:06:06.833
+The integrand now contains
+three factors of rho.
+
+00:06:07.503 --> 00:06:11.043
+Integrate rho cubed to get
+the fourth power divided by four.
+
+00:06:11.043 --> 00:06:14.663
+The lower limit contributes zero.
+The two in front leaves
+
+00:06:14.663 --> 00:06:17.983
+us with pi times the outer
+radius to the fourth over two.
+
+00:06:18.650 --> 00:06:21.270
+Drawings usually specify diameter D.
+
+00:06:21.270 --> 00:06:23.310
+Substitute half
+the diameter for the radius.
+
+00:06:23.310 --> 00:06:25.540
+Two to the fourth is sixteen.
+
+00:06:25.540 --> 00:06:29.510
+Multiply that by the two
+already in the denominator.
+
+00:06:29.510 --> 00:06:30.890
+That gives thirty two.
+
+00:06:31.645 --> 00:06:34.395
+For the bench test we’ll
+apply forty newton meters.
+
+00:06:34.395 --> 00:06:37.595
+That’s ten times the torque
+at our original full roll.
+
+00:06:37.595 --> 00:06:41.155
+Convert to newton millimeters
+by multiplying by a thousand.
+
+00:06:41.947 --> 00:06:44.727
+The test shaft is five
+hundred millimeters long.
+
+00:06:44.727 --> 00:06:48.937
+Our model material has a shear
+modulus of eighty gigapascals.
+
+00:06:48.937 --> 00:06:51.657
+Write that as eighty thousand megapascals.
+
+00:06:52.418 --> 00:06:54.738
+The diameter is twenty millimeters.
+
+00:06:54.738 --> 00:06:57.848
+For the solid shaft, raise
+that twenty to the fourth,
+
+00:06:57.848 --> 00:07:00.408
+multiply by pi, and divide by thirty two.
+
+00:07:01.067 --> 00:07:02.937
+The polar second moment
+is about fifteen thousand
+
+00:07:02.937 --> 00:07:05.577
+seven hundred eight
+millimeters to the fourth.
+
+00:07:06.203 --> 00:07:08.163
+Now predict the largest stress.
+
+00:07:08.163 --> 00:07:10.873
+Do we multiply the torque
+by twenty millimeters,
+
+00:07:10.873 --> 00:07:13.263
+ten millimeters,
+or five hundred millimeters?
+
+00:07:17.053 --> 00:07:20.133
+Ten millimeters.
+The stress formula asks how far
+
+00:07:20.133 --> 00:07:23.823
+the point lies from the axis,
+so use half the diameter.
+
+00:07:23.823 --> 00:07:26.403
+Using twenty would double
+the predicted stress.
+
+00:07:27.127 --> 00:07:31.187
+Multiply forty thousand by ten and
+divide by the polar second moment.
+
+00:07:31.187 --> 00:07:34.907
+The numerator contains newtons
+times millimeters squared.
+
+00:07:34.907 --> 00:07:37.797
+Cancel two of the four
+millimeters in the denominator.
+
+00:07:38.702 --> 00:07:41.092
+That leaves newtons per square millimeter.
+
+00:07:41.092 --> 00:07:45.362
+At the surface we get twenty
+five point four six megapascals.
+
+00:07:45.362 --> 00:07:48.452
+At half that radius we’d
+read half that stress.
+
+00:07:49.218 --> 00:07:53.648
+Now move to the right. For the twist,
+use the full length of the shaft.
+
+00:07:53.648 --> 00:07:56.418
+We also need the shear
+modulus of the material.
+
+00:07:57.118 --> 00:07:59.868
+In the numerator multiply
+torque by five hundred.
+
+00:07:59.868 --> 00:08:02.668
+In the denominator multiply the shear
+
+00:08:02.668 --> 00:08:04.438
+modulus by the same polar second moment.
+
+00:08:05.218 --> 00:08:07.738
+The length units and force units cancel.
+
+00:08:07.738 --> 00:08:12.148
+The angle is about zero point
+zero one five nine two radians.
+
+00:08:12.867 --> 00:08:15.387
+To visualize that rotation,
+multiply the answer
+
+00:08:15.387 --> 00:08:18.557
+in radians by one hundred
+eighty degrees over pi.
+
+00:08:18.557 --> 00:08:21.157
+The free end turns just under one degree.
+
+00:08:21.837 --> 00:08:24.047
+Bore a ten millimeter
+hole along the center,
+
+00:08:24.047 --> 00:08:26.507
+leaving the outside diameter at twenty.
+
+00:08:26.507 --> 00:08:30.787
+The hole has half the diameter and
+therefore a quarter of the original area.
+
+00:08:30.787 --> 00:08:32.937
+We just removed a quarter of the mass.
+
+00:08:33.728 --> 00:08:36.518
+Did we also lose a quarter
+of the polar second moment?
+
+00:08:36.518 --> 00:08:38.958
+Think about the shear
+arrows near the center.
+
+00:08:42.422 --> 00:08:45.012
+Subtract the inner disk
+from the outer disk.
+
+00:08:45.012 --> 00:08:48.482
+The subscripts stand for
+outside and inside diameter.
+
+00:08:48.482 --> 00:08:51.662
+Each diameter goes to the fourth
+power before we subtract.
+
+00:08:52.417 --> 00:08:55.037
+Half raised to the fourth
+is one sixteenth.
+
+00:08:55.037 --> 00:08:57.247
+That’s the fraction of J removed.
+
+00:08:57.247 --> 00:09:01.125
+The material near the axis did
+relatively little to resist twisting.
+
+00:09:01.835 --> 00:09:05.215
+We keep fifteen sixteenths
+of J. That’s about fourteen
+
+00:09:05.215 --> 00:09:08.325
+thousand seven hundred twenty
+six millimeters to the fourth.
+
+00:09:08.325 --> 00:09:11.635
+We can now check what that
+costs in stress and rotation.
+
+00:09:12.447 --> 00:09:14.557
+Look at what changed in these fractions.
+
+00:09:14.557 --> 00:09:17.017
+Every term except J stayed the same.
+
+00:09:17.017 --> 00:09:20.117
+Since J sits in the denominator,
+both answers grow.
+
+00:09:20.825 --> 00:09:22.125
+Turn the fraction over.
+
+00:09:22.125 --> 00:09:26.185
+Sixteen over fifteen is about
+one point zero six seven.
+
+00:09:26.185 --> 00:09:30.995
+Peak stress and end rotation each
+increase by six point seven percent.
+
+00:09:31.870 --> 00:09:35.310
+The tube retains seventy five percent
+of the mass of the solid shaft.
+
+00:09:36.133 --> 00:09:39.793
+Multiply the original peak
+shear by sixteen fifteenths.
+
+00:09:39.793 --> 00:09:44.273
+The surface stress rises to twenty
+seven point one six megapascals.
+
+00:09:45.160 --> 00:09:47.130
+The angle grows by that same factor,
+
+00:09:47.130 --> 00:09:49.760
+to about zero point nine
+seven three degrees.
+
+00:09:50.330 --> 00:09:52.130
+Suppose an alignment requirement limits
+
+00:09:52.130 --> 00:09:54.880
+rotation to zero point nine five degrees.
+
+00:09:54.880 --> 00:09:57.140
+Can we adopt this lighter
+version as drawn?
+
+00:10:00.597 --> 00:10:05.767
+No. The solid shaft meets that
+limit. The tube just exceeds it.
+
+00:10:05.767 --> 00:10:08.637
+To keep a bore, we could
+reduce its diameter,
+
+00:10:08.637 --> 00:10:11.317
+or choose a material with
+a larger shear modulus.
+
+00:10:11.943 --> 00:10:16.153
+Switch back to solid shafts.
+Now we can enlarge the outside.
+
+00:10:16.153 --> 00:10:18.783
+Double the diameter with no change
+
+00:10:18.783 --> 00:10:20.333
+to the applied torque, length or material.
+
+00:10:20.973 --> 00:10:25.203
+How much do the peak stress and
+twist change? Which decreases more?
+
+00:10:25.203 --> 00:10:28.903
+Use the three equations and take
+a moment to predict both fractions.
+
+00:10:33.505 --> 00:10:37.495
+First change the geometry.
+The outside radius doubles.
+
+00:10:37.495 --> 00:10:41.685
+The polar second moment grows by two
+to the fourth, a factor of sixteen.
+
+00:10:42.377 --> 00:10:45.157
+For surface stress,
+the numerator doubles as well.
+
+00:10:45.157 --> 00:10:48.992
+Two divided by sixteen leaves one
+eighth of the original stress.
+
+00:10:49.748 --> 00:10:52.538
+The numerator in the twist
+formula has no radius.
+
+00:10:52.538 --> 00:10:55.458
+So the new twist is one
+sixteenth of the original.
+
+00:10:56.048 --> 00:10:59.598
+If you got one sixteenth for both,
+locate the outer point again.
+
+00:10:59.598 --> 00:11:03.008
+On the bigger shaft it lies
+twice as far from the center.
+
+00:11:03.008 --> 00:11:05.918
+Evaluating stress at that
+new position matters.
+
+00:11:06.787 --> 00:11:09.487
+What if the shaft has
+a rectangular section instead?
+
+00:11:09.487 --> 00:11:12.137
+The point farthest from
+the center is a corner.
+
+00:11:12.917 --> 00:11:15.827
+Our circular formula would
+put the largest shear there.
+
+00:11:15.827 --> 00:11:18.127
+Is that a safe prediction for a rectangle?
+
+00:11:21.080 --> 00:11:22.490
+Here’s a physical check.
+
+00:11:22.490 --> 00:11:26.660
+At a free boundary the shear on
+the cut must run along the edge.
+
+00:11:26.660 --> 00:11:29.780
+At a corner the two edges
+meet at right angles.
+
+00:11:29.780 --> 00:11:32.680
+The only shear that fits
+both directions is zero.
+
+00:11:33.458 --> 00:11:36.918
+The largest shear occurs halfway
+along the two long sides.
+
+00:11:36.918 --> 00:11:38.918
+Look at the two red arrows.
+
+00:11:38.918 --> 00:11:42.198
+Here the boundary directions
+allow the material to carry shear.
+
+00:11:42.908 --> 00:11:46.558
+The rectangular section can
+warp. That means some points
+
+00:11:46.558 --> 00:11:49.798
+move along the shaft relative
+to others in that section.
+
+00:11:49.798 --> 00:11:52.778
+In this view we’re looking
+at the end of the shaft.
+
+00:11:52.778 --> 00:11:55.228
+The cross marks motion away from us.
+
+00:11:55.228 --> 00:11:58.698
+The dot marks motion toward us.
+
+00:11:58.698 --> 00:12:01.528
+The rigid disk geometry behind
+our circular formula breaks down.
+
+00:12:02.092 --> 00:12:05.222
+Instead, select the relation
+for a solid rectangle.
+
+00:12:05.222 --> 00:12:09.442
+In this reference b is the longer
+side and c is the shorter side.
+
+00:12:09.442 --> 00:12:12.612
+Twenty divided by ten gives
+an aspect ratio of two.
+
+00:12:13.223 --> 00:12:15.663
+Find the small table under
+the rectangular torsion
+
+00:12:15.663 --> 00:12:18.413
+equations in Shigley,
+page one twenty four.
+
+00:12:18.413 --> 00:12:20.473
+Follow the column for a ratio of two.
+
+00:12:21.068 --> 00:12:22.598
+Read two different factors.
+
+00:12:22.598 --> 00:12:26.508
+The stress factor, alpha,
+is zero point two four six.
+
+00:12:26.508 --> 00:12:29.878
+The twist factor, beta,
+is zero point two two eight.
+
+00:12:30.637 --> 00:12:33.357
+For maximum stress use
+equation three forty.
+
+00:12:33.357 --> 00:12:38.017
+The denominator is alpha times the long
+side times the short side squared.
+
+00:12:38.700 --> 00:12:41.190
+For the angle use
+equation three forty one.
+
+00:12:41.190 --> 00:12:43.840
+This time the short side is cubed.
+
+00:12:43.840 --> 00:12:47.390
+The denominator contains
+beta and the shear modulus.
+
+00:12:47.390 --> 00:12:50.390
+These powers make swapping
+the sides a serious error.
+
+00:12:50.977 --> 00:12:54.767
+Try the same bench torque on
+this twenty by ten millimeter rectangle.
+
+00:12:54.767 --> 00:12:58.147
+Keep the length and shear modulus
+from the round shaft test.
+
+00:12:58.857 --> 00:13:01.167
+For stress put forty thousand on top.
+
+00:13:01.167 --> 00:13:05.517
+Multiply zero point two four six
+by twenty and then by ten squared.
+
+00:13:06.430 --> 00:13:09.380
+That gives about eighty one point three
+
+00:13:09.380 --> 00:13:11.150
+megapascals at the midpoint
+of a long side.
+
+00:13:11.797 --> 00:13:14.397
+For twist put torque times length on top.
+
+00:13:14.397 --> 00:13:17.217
+Use zero point two two eight, the width,
+
+00:13:17.217 --> 00:13:19.897
+the thickness cubed,
+and the shear modulus below.
+
+00:13:20.615 --> 00:13:24.845
+The end rotation is about zero
+point zero five four eight radians.
+
+00:13:24.845 --> 00:13:27.945
+Converting gives three
+point one four degrees.
+
+00:13:27.945 --> 00:13:31.175
+That’s well above the limit
+of zero point nine five degrees.
+
+00:13:31.838 --> 00:13:34.468
+Compare the original solid round shaft.
+
+00:13:34.468 --> 00:13:36.438
+It had the same maximum width,
+
+00:13:36.438 --> 00:13:39.688
+but a larger cross sectional area
+as well as a different shape.
+
+00:13:39.688 --> 00:13:43.308
+This test compares the actual two choices.
+
+00:13:43.308 --> 00:13:45.061
+It doesn’t isolate shape alone.
+
+00:13:45.782 --> 00:13:47.852
+Return to our round shaft.
+
+00:13:47.852 --> 00:13:51.032
+Imagine a small square
+drawn on the outside.
+
+00:13:51.032 --> 00:13:54.342
+Flatten just that tiny square
+into the plane of the screen.
+
+00:13:55.233 --> 00:13:59.333
+The shear we calculated acts up one
+face and down the opposite face.
+
+00:13:59.333 --> 00:14:01.583
+That pair alone would spin the square.
+
+00:14:02.313 --> 00:14:04.983
+The two other faces
+supply a balancing pair.
+
+00:14:04.983 --> 00:14:07.953
+None of these arrows points
+straight out from its face.
+
+00:14:08.658 --> 00:14:13.268
+Now change the cut. Slice this same
+square along the blue diagonal.
+
+00:14:13.268 --> 00:14:16.678
+Could there be a pull
+perpendicular to that new face?
+
+00:14:16.678 --> 00:14:19.608
+Next we’ll follow the forces
+as the cut rotates.
+

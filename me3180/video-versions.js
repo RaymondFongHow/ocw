@@ -147,6 +147,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "3fef4b914814c19e46c97efcd1dca0f9a08dfa89fd720f9b16668132232e122c"
   },
+  "Studio/15 Torsion and polar moment of area.mp4": {
+    "version": 1,
+    "sha256": "05661ca51c1c910a0aea1ff4a6a3184d4b90b3f8ef742503150510b69b0e20c5"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
