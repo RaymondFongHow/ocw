@@ -194,5 +194,9 @@ window.ocwVideoVersions = {
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
+  },
+  "Studio/27 Buckling planes, restraints and design margins.mp4": {
+    "version": 1,
+    "sha256": "8ff7f88c9e84fd40a1d68c2ab28a902de0e8b61f9c8a021a2870fa618679afc1"
   }
 };

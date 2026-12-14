@@ -3038,5 +3038,131 @@ Object.assign(window.me3180PracticeQuestions, {
         "Ideal fixed ends are a modeling assumption. For an actual support use the specified restraint or recommended coefficient, then repeat the comparison."
       ]
     }
+  ],
+  "studio-27": [
+    {
+      "prompt": "For an 800 mm pinned rod with E = 200 GPa, a 12 kN working load and a required buckling safety factor of 2, estimate the minimum solid round diameter. Use the Euler branch and verify the choice with a transition ratio of 125.7.",
+      "unit": "mm",
+      "answer": 19.95367498681653,
+      "tolerance": 0.015,
+      "hints": [
+        [
+          "Concept",
+          "Set the critical load to the required safety factor times the working load."
+        ],
+        [
+          "Setup",
+          "Use \\(I=\\pi d^4/64\\) and \\(P_{\\rm cr}=\\pi^2 EI/L^2\\)."
+        ]
+      ],
+      "solution": [
+        "Take the fourth root of \\(64(24\\,000)(800)^2/[\\pi^3(200\\,000)]\\) to get 19.954 mm.",
+        "The slenderness \\(4L/d\\) is about 160.4, above 125.7. The assumed elastic branch is valid."
+      ],
+      "feedback": "Correct. Specify a lower diameter limit if stock tolerances can cross this bound.",
+      "mistakes": [
+        {
+          "value": 16.779,
+          "feedback": "You sized for the working load alone. Include the required margin."
+        }
+      ],
+      "tryAgain": "Set the critical load to the required safety factor times the working load. Use \\(I=\\pi d^4/64\\) and \\(P_{\\rm cr}=\\pi^2 EI/L^2\\)."
+    },
+    {
+      "prompt": "A vertical brace runs along z. Its cross section measures 10 mm along x and 24 mm along y. The center moves in the x direction. Which second moment applies?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "\\(I_x=11\\,520\\ \\mathrm{mm}^4\\)",
+          "feedback": "This uses the axis parallel to the movement. Look at the perpendicular bending axis."
+        },
+        {
+          "label": "\\(I_y=2\\,000\\ \\mathrm{mm}^4\\)",
+          "feedback": "The bow is along x, so distances from the bending axis run along x."
+        },
+        {
+          "label": "\\(I_y=11\\,520\\ \\mathrm{mm}^4\\)",
+          "feedback": "The axis is correct, but you cubed the height instead of the width."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Which coordinate measures distance from a vertical line in the end view?"
+        ],
+        [
+          "Setup",
+          "The bending axis is perpendicular to the plane of the bow. Use \\(I_y=\\int x^2\\,dA\\)."
+        ]
+      ],
+      "solution": [
+        "The motion is in the xz plane. The y axis is normal to it.",
+        "Cube the horizontal dimension to obtain \\(I_y=24(10)^3/12=2\\,000\\ \\mathrm{mm}^4\\)."
+      ]
+    },
+    {
+      "prompt": "Two mode calculations for the same brace give critical loads of 28.2 kN and 17.6 kN. The working load is 11 kN and the required safety factor is 2. Find the predicted buckling safety factor.",
+      "unit": "",
+      "answer": 1.6,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Imagine increasing the force continuously from zero. Which threshold comes first?"
+        ],
+        [
+          "Setup",
+          "Use the smaller predicted critical load divided by the single working load."
+        ]
+      ],
+      "solution": [
+        "The limiting mode reaches its threshold at 17.6 kN.",
+        "The predicted factor is \\(17.6/11=1.60\\), below the required 2. The factor required is a design criterion, not another multiplier on the computed result."
+      ],
+      "feedback": "Correct. This brace clears the working load but misses its required margin.",
+      "mistakes": [
+        {
+          "value": 2.5636363636363635,
+          "feedback": "That is the higher threshold. The other mode buckles earlier."
+        },
+        {
+          "value": 0.8,
+          "feedback": "The requirement must be compared with the safety factor after calculating it."
+        }
+      ],
+      "tryAgain": "Imagine increasing the force continuously from zero. Which threshold comes first? Use the smaller predicted critical load divided by the single working load."
+    },
+    {
+      "prompt": "A brace has slenderness 200. The transition ratio for pinned ends is 125.7. In the plane being checked, the end factor is revised from 4 to 1.2. Which calculation must change?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Multiply the previous Johnson load by 1.2/4.",
+          "feedback": "The Johnson correction depends on C inside a subtraction. First check which branch applies."
+        },
+        {
+          "label": "Keep the same transition because the steel is unchanged.",
+          "feedback": "The end factor also enters the transition."
+        },
+        {
+          "label": "Recompute the transition and switch from Johnson to Euler.",
+          "feedback": "For C = 4 the transition is 251.4. For C = 1.2 the transition is about 137.7. The actual ratio now exceeds the transition."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "The geometry stays the same, but the transition depends on the end restraint."
+        ],
+        [
+          "Setup",
+          "Multiply 125.7 by \\(\\sqrt C\\) in each model."
+        ]
+      ],
+      "solution": [
+        "The first transition is about 251.4. At 200 the original idealization uses Johnson.",
+        "The revised transition is about 137.7, so the new model uses Euler. Recalculate this mode and compare it with the other mode."
+      ]
+    }
   ]
 });
