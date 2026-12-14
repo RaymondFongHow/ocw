@@ -1,0 +1,754 @@
+WEBVTT
+
+00:00:00.370 --> 00:00:03.470
+Here’s our steel rail with
+the T shaped cross section.
+
+00:00:03.470 --> 00:00:06.680
+The machine is stopped,
+and the fabric hangs slack.
+
+00:00:06.680 --> 00:00:10.620
+The rail rests on two simple supports,
+four hundred millimeters apart.
+
+00:00:11.418 --> 00:00:14.338
+Bond two strain gauges along
+the length of the rail.
+
+00:00:14.338 --> 00:00:17.608
+One on top. One directly underneath.
+
+00:00:17.608 --> 00:00:20.428
+Set both to zero before we add the roll.
+
+00:00:20.428 --> 00:00:23.188
+That takes the rail’s own
+weight out of the reading.
+
+00:00:24.132 --> 00:00:26.692
+The roll adds twelve hundred
+newtons at the middle.
+
+00:00:26.692 --> 00:00:29.792
+We already expect the bottom
+gauge to stretch more
+
+00:00:29.792 --> 00:00:32.642
+than the top one shortens.
+Can we predict both numbers?
+
+00:00:33.510 --> 00:00:36.040
+The load also presses into the top face.
+
+00:00:36.040 --> 00:00:39.010
+Keep the gauges clear
+of that little contact zone.
+
+00:00:39.010 --> 00:00:42.700
+With no axial force or twist,
+we’ll use the midspan
+
+00:00:42.700 --> 00:00:44.650
+moment to estimate
+the bending strain nearby.
+
+00:00:45.430 --> 00:00:48.020
+First find the moment that
+our section has to carry.
+
+00:00:48.020 --> 00:00:49.950
+With the load exactly in the middle,
+
+00:00:49.950 --> 00:00:52.600
+symmetry gives each
+support half the weight.
+
+00:00:52.600 --> 00:00:54.220
+Six hundred newtons upward.
+
+00:00:54.903 --> 00:00:58.393
+Cut just to the left of the load.
+Keep the left piece.
+
+00:00:58.393 --> 00:01:01.863
+The internal shear points
+down to balance the reaction.
+
+00:01:01.863 --> 00:01:04.603
+Its line of action goes
+through the pivot at the cut,
+
+00:01:04.603 --> 00:01:06.173
+so its moment arm is zero.
+
+00:01:06.940 --> 00:01:08.460
+Think of the cut as a pivot.
+
+00:01:08.460 --> 00:01:11.860
+Lifting the left end would
+turn this piece clockwise.
+
+00:01:11.860 --> 00:01:15.580
+Balance that with a counterclockwise
+bending moment, M.
+
+00:01:15.580 --> 00:01:17.560
+That’s positive in our convention.
+
+00:01:18.297 --> 00:01:20.807
+Six hundred newtons times
+two hundred millimeters gives
+
+00:01:20.807 --> 00:01:24.187
+positive one hundred twenty
+thousand newton millimeters.
+
+00:01:24.187 --> 00:01:26.817
+We get the same moment
+coming from the right.
+
+00:01:26.817 --> 00:01:29.457
+How does that turning
+effect stretch a gauge?
+
+00:01:30.413 --> 00:01:33.333
+Zoom in on a very short
+stretch of the sagging rail.
+
+00:01:33.333 --> 00:01:35.933
+The bend is greatly exaggerated here.
+
+00:01:35.933 --> 00:01:39.513
+Over this short distance we can
+fit a circular arc to the rail.
+
+00:01:40.345 --> 00:01:43.855
+See the two straight ends?
+In our bending model the cross
+
+00:01:43.855 --> 00:01:46.755
+sections stay flat and
+square to the dashed line.
+
+00:01:46.755 --> 00:01:50.645
+Extend the ends upward. They
+meet at the center of the circle.
+
+00:01:51.470 --> 00:01:53.930
+The dashed line runs
+along the neutral layer.
+
+00:01:53.930 --> 00:01:55.990
+It keeps its original length.
+
+00:01:55.990 --> 00:01:59.300
+Call the distance from the center
+to this layer the radius, R.
+
+00:02:00.265 --> 00:02:02.785
+The angle between the two ends is theta.
+
+00:02:02.785 --> 00:02:06.945
+Measure it in radians.
+That lets us find the length
+
+00:02:06.945 --> 00:02:09.185
+of an arc by multiplying
+its radius by the angle.
+
+00:02:10.132 --> 00:02:12.742
+The neutral arc has length R times theta.
+
+00:02:12.742 --> 00:02:15.702
+Call that s zero. Before
+bending, every lengthwise
+
+00:02:15.702 --> 00:02:19.302
+fiber between these same cuts
+had that original length.
+
+00:02:20.107 --> 00:02:22.627
+Move from the neutral
+line to the top fiber.
+
+00:02:22.627 --> 00:02:26.477
+Call the signed distance y.
+Up counts as positive.
+
+00:02:26.477 --> 00:02:28.937
+Is the new radius larger or smaller?
+
+00:02:31.745 --> 00:02:34.825
+Smaller. We moved toward the center by y.
+
+00:02:34.825 --> 00:02:37.535
+So the new radius is R minus y.
+
+00:02:37.535 --> 00:02:41.365
+Multiply that entire radius by
+the same angle to get the new length.
+
+00:02:42.248 --> 00:02:44.968
+We want strain along
+the rail, epsilon sub x.
+
+00:02:44.968 --> 00:02:48.328
+Take the new length minus
+the original length.
+
+00:02:48.328 --> 00:02:50.488
+Divide the difference
+by the original length.
+
+00:02:51.215 --> 00:02:54.685
+Substitute the two arcs.
+Expand the first term on top.
+
+00:02:54.685 --> 00:02:57.875
+The two copies of R times theta cancel.
+
+00:02:57.875 --> 00:03:00.855
+That leaves negative y times
+theta in the numerator.
+
+00:03:01.788 --> 00:03:05.828
+The angle cancels too.
+Strain is negative y over R.
+
+00:03:05.828 --> 00:03:07.328
+At the top, y is positive.
+
+00:03:07.328 --> 00:03:11.628
+The negative strain tells us
+that the top fiber shortens.
+
+00:03:12.328 --> 00:03:14.958
+Below the neutral line, y is negative.
+
+00:03:14.958 --> 00:03:17.898
+Now the two minus signs
+give positive strain.
+
+00:03:17.898 --> 00:03:19.848
+The bottom fiber stretches.
+
+00:03:19.848 --> 00:03:22.608
+At the neutral line itself,
+the strain is zero.
+
+00:03:23.368 --> 00:03:27.238
+How tightly does the rail bend?
+We measure that with curvature.
+
+00:03:27.238 --> 00:03:30.008
+The Greek letter kappa
+stands for curvature.
+
+00:03:30.008 --> 00:03:33.478
+For this upward opening arc,
+kappa is one over the radius.
+
+00:03:34.373 --> 00:03:36.703
+Compare these two arcs of equal length.
+
+00:03:36.703 --> 00:03:38.823
+The lower one turns more sharply.
+
+00:03:38.823 --> 00:03:41.843
+Its radius is smaller,
+so its curvature is larger.
+
+00:03:42.577 --> 00:03:45.457
+Replace one over R in our
+strain formula with kappa.
+
+00:03:45.457 --> 00:03:49.897
+The strain at any height
+is negative kappa times y.
+
+00:03:49.897 --> 00:03:53.797
+Double the distance to the neutral line
+and you double the strain magnitude.
+
+00:03:54.637 --> 00:03:56.867
+Use the elastic law along a fiber.
+
+00:03:56.867 --> 00:04:02.157
+Its normal stress, sigma sub x,
+is Young’s modulus E times its strain.
+
+00:04:02.157 --> 00:04:05.387
+We’re treating the steel as
+uniform and linearly elastic.
+
+00:04:06.040 --> 00:04:07.740
+Put the strain into that law.
+
+00:04:07.740 --> 00:04:11.030
+Stress is negative E times kappa times y.
+
+00:04:11.030 --> 00:04:13.420
+We know the steel and the geometry.
+
+00:04:13.420 --> 00:04:16.530
+Now we need a way to find
+kappa from the applied load.
+
+00:04:17.317 --> 00:04:19.247
+Go back to the cut on the left piece.
+
+00:04:19.247 --> 00:04:24.287
+In this side view, the cut face
+looks like a vertical line.
+
+00:04:24.287 --> 00:04:27.277
+Pick a tiny area on it, called
+d A, above the neutral axis.
+
+00:04:28.105 --> 00:04:31.845
+Stress times that tiny area
+gives its force along the rail.
+
+00:04:31.845 --> 00:04:36.765
+Call the force d F sub x.
+The upper fiber is in compression.
+
+00:04:36.765 --> 00:04:40.105
+It pushes left on our piece,
+so this force is negative.
+
+00:04:40.748 --> 00:04:42.078
+Its arm is y.
+
+00:04:42.078 --> 00:04:45.408
+A leftward force above the axis
+turns the piece counterclockwise.
+
+00:04:45.408 --> 00:04:49.038
+To get that positive moment
+from a negative force
+
+00:04:49.038 --> 00:04:51.868
+and a positive height, write
+negative y times the force.
+
+00:04:52.778 --> 00:04:54.908
+Now choose a spot below the axis.
+
+00:04:54.908 --> 00:04:58.468
+Its height is negative.
+Tension pulls it to the right.
+
+00:04:58.468 --> 00:05:01.168
+Which way does this second
+force turn the piece?
+
+00:05:04.247 --> 00:05:05.687
+Counterclockwise again.
+
+00:05:05.687 --> 00:05:10.937
+The pushes and pulls balance in the
+horizontal direction. Their moments add.
+
+00:05:10.937 --> 00:05:15.017
+That’s how a section can carry
+a moment with zero net axial force.
+
+00:05:15.865 --> 00:05:17.665
+Look at the whole cut end on.
+
+00:05:17.665 --> 00:05:22.325
+Take each tiny force, multiply by
+its signed moment arm, and add.
+
+00:05:22.325 --> 00:05:25.265
+The integral sign means we’re adding these
+
+00:05:25.265 --> 00:05:27.075
+contributions across the entire area.
+
+00:05:27.907 --> 00:05:30.167
+We just found the stress at every height.
+
+00:05:30.167 --> 00:05:33.957
+In place of sigma, write
+negative E times kappa times y.
+
+00:05:34.702 --> 00:05:36.222
+The two negatives cancel.
+
+00:05:36.222 --> 00:05:39.632
+The two factors of y
+multiply to give y squared.
+
+00:05:39.632 --> 00:05:43.092
+The steel and the curvature
+are the same across this cut.
+
+00:05:43.092 --> 00:05:45.692
+Pull E and kappa outside the integral.
+
+00:05:46.492 --> 00:05:49.352
+Recognize the integral
+of y squared over the area?
+
+00:05:49.352 --> 00:05:52.342
+The letter I stands for
+this second moment of area.
+
+00:05:52.342 --> 00:05:54.882
+Use the horizontal axis
+through the centroid.
+
+00:05:55.580 --> 00:05:58.550
+So the internal moment
+is E times I times kappa.
+
+00:05:58.550 --> 00:06:02.730
+We call the product E times
+I the bending stiffness.
+
+00:06:02.730 --> 00:06:05.180
+It combines the material with
+the shape of the section.
+
+00:06:05.992 --> 00:06:08.882
+Divide through by the bending
+stiffness to get curvature.
+
+00:06:08.882 --> 00:06:12.242
+At the same moment, doubling
+either the elastic modulus
+
+00:06:12.242 --> 00:06:14.652
+or the second moment of area
+halves the curvature.
+
+00:06:15.600 --> 00:06:18.080
+For the upright T, our second
+moment of area is just over
+
+00:06:18.080 --> 00:06:21.440
+two hundred eight thousand
+millimeters to the fourth.
+
+00:06:21.440 --> 00:06:24.010
+The dashed line is our reference axis.
+
+00:06:24.803 --> 00:06:27.203
+Use the specified modulus for this steel.
+
+00:06:27.203 --> 00:06:30.323
+Two hundred gigapascals
+becomes two hundred
+
+00:06:30.323 --> 00:06:31.773
+thousand newtons per square millimeter.
+
+00:06:31.773 --> 00:06:34.143
+Now all our lengths use millimeters.
+
+00:06:34.790 --> 00:06:36.640
+Put the midspan moment on top.
+
+00:06:36.640 --> 00:06:40.810
+Underneath, multiply the modulus
+by the second moment of area.
+
+00:06:40.810 --> 00:06:44.390
+The denominator has units of newtons
+times millimeters squared.
+
+00:06:45.350 --> 00:06:47.460
+Cancel the newtons and one length.
+
+00:06:47.460 --> 00:06:49.780
+The curvature comes
+to two point eight eight
+
+00:06:49.780 --> 00:06:52.620
+times ten to the negative
+six, per millimeter.
+
+00:06:53.480 --> 00:06:54.780
+Invert that number.
+
+00:06:54.780 --> 00:06:58.310
+The local radius is about three
+hundred forty seven meters.
+
+00:06:58.310 --> 00:07:01.280
+Our whole span is only
+four tenths of a meter.
+
+00:07:01.280 --> 00:07:03.610
+You can see why we exaggerated the bend.
+
+00:07:04.338 --> 00:07:08.098
+Now let’s predict the readings.
+Use negative kappa times y.
+
+00:07:08.098 --> 00:07:10.798
+A microstrain is one part in a million.
+
+00:07:10.798 --> 00:07:14.468
+That factor of ten to the negative
+six is already in our curvature.
+
+00:07:15.252 --> 00:07:16.542
+Start with the bottom.
+
+00:07:16.542 --> 00:07:19.962
+The neutral axis is thirty
+five millimeters above it.
+
+00:07:19.962 --> 00:07:24.082
+That makes the bottom
+coordinate negative thirty five.
+
+00:07:24.082 --> 00:07:25.272
+Keep both minus signs.
+
+00:07:26.115 --> 00:07:29.995
+Two point eight eight times thirty
+five gives one hundred point eight.
+
+00:07:29.995 --> 00:07:33.995
+The bottom gauge reads positive one
+hundred point eight microstrain.
+
+00:07:33.995 --> 00:07:35.095
+It stretches.
+
+00:07:35.858 --> 00:07:40.268
+Your turn. The top is fifteen
+millimeters above the neutral axis.
+
+00:07:40.268 --> 00:07:42.398
+What sign and what number should you get?
+
+00:07:46.302 --> 00:07:50.032
+The top gauge reads negative
+forty three point two microstrain.
+
+00:07:50.032 --> 00:07:54.702
+It shortens. These are our ideal
+midspan values for bending alone.
+
+00:07:55.552 --> 00:07:58.042
+We can get the stresses
+directly from the moment.
+
+00:07:58.042 --> 00:08:00.482
+Put our elastic stress law alongside
+
+00:08:00.482 --> 00:08:02.612
+the curvature we found
+by balancing moments.
+
+00:08:03.348 --> 00:08:06.648
+Replace kappa with M divided
+by the product of E and I.
+
+00:08:06.648 --> 00:08:10.208
+Look for the same material property
+above and below the fraction bar.
+
+00:08:10.912 --> 00:08:14.702
+The two factors of E cancel.
+Here’s the flexure formula.
+
+00:08:14.702 --> 00:08:18.552
+Stress equals negative
+M times y, divided by I.
+
+00:08:18.552 --> 00:08:20.392
+For a given moment and section,
+
+00:08:20.392 --> 00:08:22.842
+we can find stress without
+knowing the modulus.
+
+00:08:23.728 --> 00:08:25.478
+Compute M over I once.
+
+00:08:25.478 --> 00:08:29.668
+It gives zero point five seven
+six megapascals per millimeter.
+
+00:08:29.668 --> 00:08:33.218
+Each millimeter we move up
+reduces the stress by that amount.
+
+00:08:34.003 --> 00:08:36.213
+At the bottom, multiply
+negative zero point
+
+00:08:36.213 --> 00:08:39.593
+five seven six by negative thirty five.
+
+00:08:39.593 --> 00:08:43.553
+That gives positive twenty
+point one six megapascals.
+
+00:08:43.553 --> 00:08:45.083
+The bottom is in tension.
+
+00:08:45.868 --> 00:08:48.088
+At the top, use positive fifteen.
+
+00:08:48.088 --> 00:08:51.768
+We get negative eight
+point six four megapascals.
+
+00:08:51.768 --> 00:08:53.438
+The top is in compression.
+
+00:08:54.132 --> 00:08:58.812
+Connect the tips. A straight line
+runs through zero at the neutral axis.
+
+00:08:58.812 --> 00:09:02.812
+The largest magnitude occurs
+at the surface farthest from the axis.
+
+00:09:02.812 --> 00:09:05.102
+Engineers call that an extreme fiber.
+
+00:09:05.898 --> 00:09:07.838
+Turn the same rail upside down.
+
+00:09:07.838 --> 00:09:10.568
+Keep the same supports, load and span.
+
+00:09:10.568 --> 00:09:13.578
+Predict which gauge now
+gives the larger signal.
+
+00:09:13.578 --> 00:09:15.748
+Will the magnitude of that signal change?
+
+00:09:19.517 --> 00:09:23.137
+The material above the axis
+moves below it, and vice versa.
+
+00:09:23.137 --> 00:09:26.107
+Squaring each distance
+gives the same number.
+
+00:09:26.107 --> 00:09:28.977
+So the second moment
+of area stays the same.
+
+00:09:28.977 --> 00:09:30.927
+The curvature stays the same too.
+
+00:09:31.762 --> 00:09:36.882
+The tip of the web is still thirty
+five millimeters away. Now it’s on top.
+
+00:09:36.882 --> 00:09:40.272
+That gauge reads negative one
+hundred point eight microstrain.
+
+00:09:40.272 --> 00:09:42.342
+Same magnitude, opposite sign.
+
+00:09:43.228 --> 00:09:45.618
+The flange is now at the bottom.
+
+00:09:45.618 --> 00:09:49.368
+Its gauge reads positive forty
+three point two microstrain.
+
+00:09:49.368 --> 00:09:53.158
+Turning the T over changes which
+surface takes the larger stress.
+
+00:09:54.192 --> 00:09:58.322
+Here’s a different change. Take
+a rectangle of width b and depth h.
+
+00:09:58.322 --> 00:10:00.962
+Cut the width in half
+and double the depth.
+
+00:10:00.962 --> 00:10:05.042
+Keep the bending moment fixed.
+What happens to the peak stress?
+
+00:10:08.775 --> 00:10:10.885
+Start with the second moment of area.
+
+00:10:10.885 --> 00:10:14.685
+Depth is cubed. Doubling
+it gives a factor of eight.
+
+00:10:14.685 --> 00:10:16.835
+The new width is half the original,
+
+00:10:16.835 --> 00:10:20.175
+so the second moment of area
+increases by a factor of four.
+
+00:10:20.175 --> 00:10:23.335
+With the same material, that’s
+four times the bending stiffness.
+
+00:10:24.007 --> 00:10:26.547
+But the outer surface moves farther away.
+
+00:10:26.547 --> 00:10:29.467
+Call its distance from the neutral axis c.
+
+00:10:29.467 --> 00:10:32.407
+The old distance was
+half the original depth.
+
+00:10:32.407 --> 00:10:34.697
+The new distance is twice as large.
+
+00:10:35.472 --> 00:10:38.852
+The numerator doubles.
+The denominator quadruples.
+
+00:10:38.852 --> 00:10:41.372
+So the peak stress falls by half.
+
+00:10:41.372 --> 00:10:43.592
+The curvature falls to a quarter.
+
+00:10:43.592 --> 00:10:46.832
+Those two changes are different
+because the surface moved.
+
+00:10:47.748 --> 00:10:49.278
+Return to our rail.
+
+00:10:49.278 --> 00:10:53.378
+Imagine we make the flange and web
+separately and glue them together.
+
+00:10:53.378 --> 00:10:55.918
+Look along the joint on
+the left half of the span.
+
+00:10:56.912 --> 00:10:58.742
+The moment grows toward the center.
+
+00:10:58.742 --> 00:11:03.042
+So the flange carries more compression
+at its right end than at its left.
+
+00:11:03.042 --> 00:11:05.552
+What balances that extra push to the left?
+
+00:11:06.465 --> 00:11:09.925
+The web must exert a shear force
+to the right along the joint.
+
+00:11:09.925 --> 00:11:13.765
+Next we’ll find how much force each
+millimeter of glue has to carry.
+

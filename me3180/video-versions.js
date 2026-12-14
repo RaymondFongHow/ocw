@@ -139,6 +139,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "aab93b9aed9f4b451f4acf8d83d034878362e339a513125f67f9e78691ef67ad"
   },
+  "Studio/13 Elastic bending, curvature and normal stress.mp4": {
+    "version": 1,
+    "sha256": "8eee1117c609da8749ddfd7afec4abeab650e3d77d3c88e79de1c098a50fae24"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
