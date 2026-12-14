@@ -6,14 +6,9 @@
   const list = el("list"), practice = el("practice"), select = el("lesson-picker");
   const links = new Map(), main=document.querySelector("main.viewer");
   let index=-1, group="", ol, opt, chapterLinks=[];
-  const typeset = target => window.renderMathInElement?.(target,{
-    delimiters:[{left:"\\(",right:"\\)",display:false},{left:"\\[",right:"\\]",display:true}],
-    throwOnError:false,trust:false,strict:"ignore"
-  });
   const reader = OCWReader.mount("#step-host", {
     onChange({key,step,section,ok}){
       if(key!==lessons[index]?.key)return;
-      typeset(el("step-note"));
       chapterLinks.forEach((a,i)=>i===section ? a.setAttribute("aria-current","step") : a.removeAttribute("aria-current"));
       el("storyboard").href=lessons[index].pdf+"#page="+step;
       if(ok)main.dataset.step=key+"/"+step;
