@@ -2123,6 +2123,140 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "The contact surface and a tilted interior cut are different planes. Keep all three interior stresses. Order the signed principal stresses and take \\((\\sigma_1-\\sigma_3)/2\\)."
     }
   ],
+  "studio-20": [
+    {
+      "prompt": "A round shaft steps from 36 mm to 24 mm through a 3 mm radius. The section carries pure torque. Which lookup is consistent with a chart whose reference diameter is the smaller one?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Bending, D/d = 1.50 and r/d = 0.125",
+          "feedback": "The ratios fit. Which load produces the shear stress you are correcting?"
+        },
+        {
+          "label": "Torsion, D/d = 1.50 and r/d = 0.083",
+          "feedback": "The second ratio used the large diameter. Use the reference diameter in both ratios."
+        },
+        {
+          "label": "Torsion, D/d = 1.50 and r/d = 0.125",
+          "feedback": "The mode, geometry and reference section all match."
+        },
+        {
+          "label": "Tension, D/d = 1.50 and r/d = 0.125",
+          "feedback": "The shaft carries a couple around its axis. There is no axial pull here."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Make a cut and name the internal load before looking for a chart."
+        ],
+        [
+          "Setup",
+          "Use the small diameter of 24 mm for each denominator."
+        ]
+      ],
+      "solution": [
+        "The internal torque produces shear. Select the round shoulder in torsion and read \\(K_{ts}\\).",
+        "\\(D/d=36/24=1.50\\) and \\(r/d=3/24=0.125\\). The nominal stress is \\(16T/(\\pi d^3)\\)."
+      ]
+    },
+    {
+      "prompt": "A different round shoulder carries a bending moment of 42 N·m. Its small diameter is 24 mm and its large diameter is 36 mm. The bending chart gives a factor of 1.80 based on the small diameter. Estimate the tensile peak at the fillet.",
+      "unit": "MPa",
+      "answer": 55.70423008216338,
+      "tolerance": 0.15,
+      "hints": [
+        [
+          "Concept",
+          "The stress concentration factor multiplies the nominal bending stress at the shoulder."
+        ],
+        [
+          "Setup",
+          "Use \\(M=42\\,000\\ \\mathrm{N\\,mm}\\) and \\(\\sigma_0=32M/(\\pi d^3)\\)."
+        ]
+      ],
+      "solution": [
+        "Using the small diameter gives \\(\\sigma_0=32(42\\,000)/[\\pi(24)^3]\\approx30.95\\ \\mathrm{MPa}\\).",
+        "The peak is \\(1.80(30.95)\\approx55.7\\ \\mathrm{MPa}\\)."
+      ],
+      "feedback": "Correct. Both the moment and the diameter belong to this shoulder.",
+      "mistakes": [
+        {
+          "value": 30.946794490090763,
+          "feedback": "That gives the nominal stress. Apply the chart factor once."
+        },
+        {
+          "value": 16.504957061381738,
+          "feedback": "Revisit which section the chart uses."
+        },
+        {
+          "value": 0.05570423008216338,
+          "feedback": "Convert the bending moment to newton millimeters before using a diameter in millimeters."
+        }
+      ],
+      "tryAgain": "The stress concentration factor multiplies the nominal bending stress at the shoulder. Use \\(M=42\\,000\\ \\mathrm{N\\,mm}\\) and \\(\\sigma_0=32M/(\\pi d^3)\\)."
+    },
+    {
+      "prompt": "At a smooth location the tensile stress is 75 MPa. A shoulder on the same shaft has a nominal tensile stress of 45 MPa. At what theoretical concentration factor do the two locations tie?",
+      "unit": "",
+      "answer": 1.6666666666666667,
+      "tolerance": 0.012,
+      "hints": [
+        [
+          "Concept",
+          "The two local peaks must be equal at the crossover."
+        ],
+        [
+          "Setup",
+          "Write \\(45 K_t=75\\), with both stresses in MPa."
+        ]
+      ],
+      "solution": [
+        "Dividing by 45 gives \\(K_t=75/45\\approx1.67\\).",
+        "Any larger factor makes the shoulder govern this comparison. The factor is dimensionless."
+      ],
+      "feedback": "Correct. This threshold lets you predict which location matters before completing the chart lookup.",
+      "mistakes": [
+        {
+          "value": 0.6,
+          "feedback": "The shoulder nominal value is the smaller stress. Its multiplier must exceed one."
+        }
+      ],
+      "tryAgain": "The two local peaks must be equal at the crossover. Write \\(45 K_t=75\\), with both stresses in MPa."
+    },
+    {
+      "prompt": "A detailed local elastic model resolves a tensile stress of 82 MPa at the fillet. The handbook concentration factor is 1.7. Which value should you compare with another local elastic stress?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "48.2 MPa",
+          "feedback": "Dividing by the factor estimates a nominal value, losing the local effect."
+        },
+        {
+          "label": "82 MPa",
+          "feedback": "The model already resolved the fillet. Both values now represent local stresses."
+        },
+        {
+          "label": "139.4 MPa",
+          "feedback": "Applying the factor to an existing local result counts the geometric effect twice."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Check whether the number describes an ordinary smooth section or a resolved fillet."
+        ],
+        [
+          "Setup",
+          "The model includes the actual corner and reports the value there."
+        ]
+      ],
+      "solution": [
+        "The geometric stress rise is already present in the 82 MPa result.",
+        "A chart multiplier would be appropriate if the starting stress came from the specified nominal section."
+      ]
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
