@@ -166,5 +166,9 @@ window.ocwVideoVersions = {
   "Studio/42 Gear mesh forces and shaft reactions.mp4": {
     "version": 1,
     "sha256": "99ff0f7945e70f61d5342fc42bc8997e0635970e0038d4c06a40403171d46c8a"
+  },
+  "Studio/43 Lewis bending stress and velocity effects.mp4": {
+    "version": 1,
+    "sha256": "2179dd1c5f2df5b3df8aa548a497db0a8dfcb50335316d75c1cc1ad3beb2fafc"
   }
 };

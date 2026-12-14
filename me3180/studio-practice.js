@@ -5265,5 +5265,135 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "Transfer the net load from gear to shaft. Then isolate the shaft. Take moments about the right bearing to eliminate its reaction."
     }
+  ],
+  "studio-43": [
+    {
+      "prompt": "A straight spur tooth has a 16 mm face width, module 2.5 mm and Lewis form factor 0.350. The tangential load is 560 N. Find the nominal static bending stress.",
+      "unit": "MPa",
+      "answer": 40,
+      "tolerance": 0.08,
+      "hints": [
+        [
+          "Concept",
+          "The form factor represents tooth geometry. The force acts tangentially."
+        ],
+        [
+          "Setup",
+          "Use \\(W_t/(FmY)\\) in millimeters and newtons."
+        ]
+      ],
+      "solution": [
+        "\\(FmY=16(2.5)(0.350)=14\\) mm².",
+        "\\(560/14=40\\) MPa. Both lengths have to appear in the denominator."
+      ],
+      "feedback": "This is the simplified single-tooth estimate before motion effects.",
+      "mistakes": [
+        {
+          "value": 14,
+          "feedback": "This is the effective area in the denominator."
+        },
+        {
+          "value": 100,
+          "feedback": "Include the module."
+        }
+      ],
+      "tryAgain": "The form factor represents tooth geometry. The force acts tangentially. Use \\(W_t/(FmY)\\) in millimeters and newtons."
+    },
+    {
+      "prompt": "A hobbed pair runs at a pitch-line speed of 2.25 m/s. Use the simplified metric expression Kᵥ = 1 + √V / 3.56. Find the velocity factor.",
+      "unit": "",
+      "answer": 1.42135,
+      "tolerance": 0.002,
+      "hints": [
+        [
+          "Concept",
+          "Check that the speed uses meters per second."
+        ],
+        [
+          "Setup",
+          "Take the square root of speed only. Divide by 3.56 and then add one."
+        ]
+      ],
+      "solution": [
+        "\\(\\sqrt{2.25}=1.50\\).",
+        "\\(K_v=1+1.50/3.56=1.4213\\)."
+      ],
+      "feedback": "This multiplier acts on the load.",
+      "mistakes": [
+        {
+          "value": 0.4213,
+          "feedback": "Include the original static load."
+        },
+        {
+          "value": 1.632,
+          "feedback": "The hobbed model uses a square root of speed."
+        }
+      ],
+      "tryAgain": "Check that the speed uses meters per second. Take the square root of speed only. Divide by 3.56 and then add one."
+    },
+    {
+      "prompt": "A contact formula uses the curvature of the tooth flank at the pitch point. The pitch diameter is 80 mm and the pressure angle is 20°. Which length belongs in the curvature term?",
+      "answer": 0,
+      "options": [
+        {
+          "label": "13.68 mm",
+          "feedback": "The local radius equals pitch radius times the sine of the pressure angle."
+        },
+        {
+          "label": "40 mm",
+          "feedback": "This is the torque arm on the pitch circle."
+        },
+        {
+          "label": "37.59 mm",
+          "feedback": "Multiplication by cosine gives the base-circle radius."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Reconstruct the right triangle from the involute."
+        ],
+        [
+          "Setup",
+          "Use the side opposite the pressure angle."
+        ]
+      ],
+      "solution": [
+        "The pitch radius is \\(80/2=40\\) mm.",
+        "The curvature radius is \\(40\\sin20^\\circ=13.68\\) mm."
+      ]
+    },
+    {
+      "prompt": "All other model inputs fixed, a 12 mm face carries a contact stress magnitude of 600 MPa. How wide must the working face be to bring it down to 480 MPa?",
+      "unit": "mm",
+      "answer": 18.75,
+      "tolerance": 0.025,
+      "hints": [
+        [
+          "Concept",
+          "Width enters under a square root in the contact equation."
+        ],
+        [
+          "Setup",
+          "Square the stress ratio before multiplying by the initial width."
+        ]
+      ],
+      "solution": [
+        "\\(480/600=\\sqrt{12/F_2}\\).",
+        "\\(F_2=12(600/480)^2=18.75\\) mm. Verify load distribution and clearance after changing width."
+      ],
+      "feedback": "The width ratio equals the square of the inverse stress ratio.",
+      "mistakes": [
+        {
+          "value": 15,
+          "feedback": "That would be the result for bending."
+        },
+        {
+          "value": 7.68,
+          "feedback": "A smaller face would increase pressure."
+        }
+      ],
+      "tryAgain": "Width enters under a square root in the contact equation. Square the stress ratio before multiplying by the initial width."
+    }
   ]
 });
