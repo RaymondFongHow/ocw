@@ -187,6 +187,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "16b06285be0061657cb707fda306801b02aeaf42a488bd67443dd32083c493ab"
   },
+  "Studio/25 Compression members and elastic stability.mp4": {
+    "version": 1,
+    "sha256": "53555db4feaba1887ef0bd2dbefa91cb2944caa78ff1c13a303704438ad3dbdb"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"

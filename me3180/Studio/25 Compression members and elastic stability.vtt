@@ -1,0 +1,670 @@
+WEBVTT
+
+00:00:00.170 --> 00:00:01.760
+Let’s change the winder frame.
+
+00:00:01.760 --> 00:00:05.820
+Replace the cantilever by two
+light bars joined with pins.
+
+00:00:05.820 --> 00:00:09.720
+The roller assembly pulls down on
+joint B with six hundred newtons.
+
+00:00:10.512 --> 00:00:13.962
+Each bar has just two end
+forces and negligible weight.
+
+00:00:13.962 --> 00:00:17.442
+Equilibrium puts those
+forces along the bar.
+
+00:00:17.442 --> 00:00:20.572
+The horizontal member cannot
+supply a vertical force.
+
+00:00:21.405 --> 00:00:24.155
+Look at the diagonal.
+To hold up the roller,
+
+00:00:24.155 --> 00:00:27.155
+must the brace pull the joint
+toward the wall or push it away?
+
+00:00:30.092 --> 00:00:33.062
+It must push up and to the right.
+
+00:00:33.062 --> 00:00:36.962
+Both ends push into the diagonal member,
+so the diagonal is in compression.
+
+00:00:36.962 --> 00:00:38.992
+Now let’s find the size of that push.
+
+00:00:39.762 --> 00:00:44.262
+Here is the pin by itself. Let P
+be the size of the diagonal push.
+
+00:00:44.262 --> 00:00:47.302
+The brace rises three
+units for a run of four.
+
+00:00:47.302 --> 00:00:49.652
+Its length in that triangle is five.
+
+00:00:50.470 --> 00:00:52.780
+The vertical part is three fifths of P.
+
+00:00:52.780 --> 00:00:55.160
+It must balance six
+hundred newtons downward.
+
+00:00:55.960 --> 00:00:57.730
+Multiply by five thirds.
+
+00:00:57.730 --> 00:01:00.480
+The brace carries one thousand
+newtons of compression.
+
+00:01:01.372 --> 00:01:05.012
+The horizontal component is four
+fifths of that push, directed right.
+
+00:01:05.012 --> 00:01:08.812
+The upper bar must pull left.
+Call its tension T.
+
+00:01:09.685 --> 00:01:13.005
+The horizontal tie carries eight
+hundred newtons in tension.
+
+00:01:13.005 --> 00:01:16.415
+That distinction between a pull
+and a push is about to matter.
+
+00:01:17.318 --> 00:01:20.728
+Imagine rotating both bars on
+the page so we can compare them.
+
+00:01:20.728 --> 00:01:24.468
+On the left the forces pull out.
+On the right they push in.
+
+00:01:25.302 --> 00:01:27.972
+Give both centers a small sideways nudge.
+
+00:01:27.972 --> 00:01:32.272
+Then take the sideways force away,
+leaving only the end loads.
+
+00:01:32.272 --> 00:01:34.682
+The blue shapes show
+the instant of release.
+
+00:01:35.460 --> 00:01:37.680
+The pull tends
+to straighten the first bar.
+
+00:01:37.680 --> 00:01:40.630
+You can feel this effect when
+you pull a slack cord tight.
+
+00:01:41.438 --> 00:01:43.538
+Compression can make a bend grow.
+
+00:01:43.538 --> 00:01:47.228
+The material’s bending stiffness
+still resists that motion.
+
+00:01:47.228 --> 00:01:49.398
+Which effect wins depends on the load.
+
+00:01:50.168 --> 00:01:53.138
+Both bars could be perfectly
+balanced while straight.
+
+00:01:53.138 --> 00:01:57.398
+Stability asks an extra question.
+After a small disturbance,
+
+00:01:57.398 --> 00:02:00.168
+does the system tend to return,
+or move farther away?
+
+00:02:00.940 --> 00:02:02.180
+To separate these effects,
+
+00:02:02.180 --> 00:02:05.680
+replace the flexible bar
+by a rigid arm of length L.
+
+00:02:05.680 --> 00:02:09.160
+It can turn about
+the bottom pin, labeled O.
+
+00:02:09.820 --> 00:02:12.050
+Attach a rotational spring at the pin.
+
+00:02:12.050 --> 00:02:14.070
+It is relaxed when the arm stands upright.
+
+00:02:14.070 --> 00:02:17.520
+If we tilt the arm,
+the spring tries to turn it back.
+
+00:02:18.253 --> 00:02:21.563
+Push straight down at the top
+with a force of magnitude P.
+
+00:02:21.563 --> 00:02:24.373
+The force stays vertical as the tip moves.
+
+00:02:24.373 --> 00:02:26.513
+Its line of action follows the tip.
+
+00:02:27.183 --> 00:02:30.753
+With the arm perfectly upright,
+the load passes through the pin.
+
+00:02:30.753 --> 00:02:35.303
+The arm of the force is zero.
+The spring has no twist either.
+
+00:02:35.303 --> 00:02:37.743
+The moment equation balances for any load.
+
+00:02:38.352 --> 00:02:41.192
+Tilt the arm a little to the right.
+
+00:02:41.192 --> 00:02:43.262
+Call the clockwise
+rotation positive theta.
+
+00:02:43.262 --> 00:02:46.452
+We have drawn a large angle so
+that you can see the geometry.
+
+00:02:47.402 --> 00:02:49.992
+The vertical force now acts
+to the right of the pin.
+
+00:02:49.992 --> 00:02:54.452
+Its horizontal offset, e,
+is the length of the arm times sine theta.
+
+00:02:55.220 --> 00:02:58.090
+The load moment is force times
+that perpendicular offset.
+
+00:02:58.090 --> 00:03:01.070
+About the bottom pin, it acts clockwise.
+
+00:03:01.070 --> 00:03:02.710
+It tends to increase the tilt.
+
+00:03:03.582 --> 00:03:08.012
+For a very small angle in radians,
+sine theta is approximately theta.
+
+00:03:08.012 --> 00:03:10.742
+The moment that pushes
+the arm farther over
+
+00:03:10.742 --> 00:03:13.122
+is approximately P times L times theta.
+
+00:03:13.937 --> 00:03:16.497
+The clockwise moment from
+the push is positive.
+
+00:03:16.497 --> 00:03:21.117
+Use a small positive tilt and hold that
+same angle in mind for both moments.
+
+00:03:22.078 --> 00:03:26.618
+From our stiffness lesson, rotational
+stiffness is torque divided by angle.
+
+00:03:26.618 --> 00:03:31.508
+The spring produces a restoring moment,
+negative k sub theta times theta.
+
+00:03:31.508 --> 00:03:33.108
+It acts counterclockwise.
+
+00:03:33.877 --> 00:03:37.067
+Add the two moments.
+Factor out the common angle.
+
+00:03:37.067 --> 00:03:42.017
+What is left inside the parentheses
+is P times L minus the spring stiffness.
+
+00:03:42.733 --> 00:03:45.993
+If the product P times L is smaller
+than the spring stiffness,
+
+00:03:45.993 --> 00:03:47.993
+what sign does the net moment have?
+
+00:03:50.758 --> 00:03:55.288
+Negative. A counterclockwise moment
+drives the arm back toward upright.
+
+00:03:55.288 --> 00:03:59.348
+That restoring tendency is what
+we mean by stable equilibrium.
+
+00:03:59.915 --> 00:04:03.855
+Try the model with numbers.
+The arm is point four meters long.
+
+00:04:03.855 --> 00:04:07.715
+The spring stiffness is a hundred
+twenty newton meters per radian.
+
+00:04:07.715 --> 00:04:10.715
+Give it a clockwise tilt
+of point zero one radians.
+
+00:04:11.542 --> 00:04:15.132
+The spring provides negative one
+hundred twenty times point zero one.
+
+00:04:15.132 --> 00:04:17.852
+That is negative one
+point two newton meters.
+
+00:04:18.507 --> 00:04:21.487
+Apply two hundred newtons.
+Multiply that force by point
+
+00:04:21.487 --> 00:04:24.677
+four meters and the trial
+angle of point zero one.
+
+00:04:25.378 --> 00:04:28.828
+The applied load produces about
+positive point eight newton meters.
+
+00:04:29.487 --> 00:04:30.837
+Add the signed moments.
+
+00:04:30.837 --> 00:04:34.897
+The result is negative
+point four newton meters.
+
+00:04:34.897 --> 00:04:37.967
+The first motion after release
+tends to reduce the tilt.
+
+00:04:38.652 --> 00:04:40.252
+Keep the same trial angle.
+
+00:04:40.252 --> 00:04:44.092
+The spring still gives negative
+one point two newton meters.
+
+00:04:44.092 --> 00:04:46.122
+The upper bar shows the previous net
+
+00:04:46.122 --> 00:04:48.172
+moment pointing toward the restoring side.
+
+00:04:48.890 --> 00:04:51.540
+Double the downward force
+to four hundred newtons.
+
+00:04:51.540 --> 00:04:53.850
+Predict what will happen to the applied
+
+00:04:53.850 --> 00:04:55.724
+moment before you add
+the spring contribution.
+
+00:04:58.355 --> 00:05:00.915
+It doubles to positive one point six.
+
+00:05:00.915 --> 00:05:05.955
+Take away one point two, and we have
+positive point four newton meters.
+
+00:05:05.955 --> 00:05:08.595
+The new bar ends on
+the opposite side of zero.
+
+00:05:09.567 --> 00:05:12.137
+The arm leaned clockwise,
+and the net moment now
+
+00:05:12.137 --> 00:05:15.777
+pushes it farther clockwise.
+A tiny tilt tends to grow.
+
+00:05:16.503 --> 00:05:19.953
+The perfectly upright arm still
+satisfies the moment equation.
+
+00:05:19.953 --> 00:05:24.533
+But if disturbed even slightly,
+it tends to move away from that position.
+
+00:05:24.533 --> 00:05:26.253
+The upright equilibrium is unstable.
+
+00:05:27.063 --> 00:05:31.403
+Plot net moment for this fixed,
+very small tilt as we increase the load.
+
+00:05:31.403 --> 00:05:34.123
+The two black dots mark our tests.
+
+00:05:34.123 --> 00:05:37.123
+In the linear model the line
+between them crosses zero.
+
+00:05:38.018 --> 00:05:41.788
+Call the load at the crossing
+the critical load, P sub c r.
+
+00:05:41.788 --> 00:05:45.368
+At that load, the coefficient
+of our small angle vanishes.
+
+00:05:46.187 --> 00:05:50.457
+Set P times L equal to the spring
+stiffness, then divide by length.
+
+00:05:50.457 --> 00:05:54.767
+For this model, the critical load
+is rotational stiffness over arm length.
+
+00:05:55.503 --> 00:05:59.063
+One hundred twenty divided by point
+four gives three hundred newtons.
+
+00:05:59.063 --> 00:06:02.773
+Below that, a small tilt
+encounters a restoring moment.
+
+00:06:02.773 --> 00:06:05.103
+Above it, the disturbance tends to grow.
+
+00:06:05.907 --> 00:06:08.817
+This threshold belongs to a rigid
+arm on a rotational spring.
+
+00:06:08.817 --> 00:06:12.657
+A real brace bends
+along its entire length.
+
+00:06:12.657 --> 00:06:16.437
+We need its own restoring law before
+we can predict its critical load.
+
+00:06:17.412 --> 00:06:20.162
+In our first model,
+only the spring deforms.
+
+00:06:20.162 --> 00:06:24.112
+The arm stays straight.
+Now replace it with an elastic brace.
+
+00:06:24.727 --> 00:06:29.357
+Look at the second picture.
+The two pins guide the ends.
+
+00:06:29.357 --> 00:06:32.317
+A small sideways disturbance
+bows the material.
+
+00:06:32.317 --> 00:06:34.337
+The pins supply no end moments.
+
+00:06:34.967 --> 00:06:38.397
+Instead, the material develops
+internal bending moments.
+
+00:06:38.397 --> 00:06:41.977
+From the beam lesson, the restoring
+moment magnitude at a section
+
+00:06:41.977 --> 00:06:45.637
+equals flexural rigidity times
+the local curvature magnitude.
+
+00:06:46.590 --> 00:06:51.280
+Young’s modulus E and second moment
+of area I set the bending stiffness.
+
+00:06:51.280 --> 00:06:54.430
+Kappa measures the curvature at the cut.
+
+00:06:54.430 --> 00:06:57.790
+We need all three to find
+the restoring moment.
+
+00:06:58.523 --> 00:07:00.753
+At the same curvature,
+a stiffer material or a more
+
+00:07:00.753 --> 00:07:04.263
+favorable section gives
+a larger restoring moment.
+
+00:07:04.263 --> 00:07:06.923
+Next we need the moment
+from the compressive load.
+
+00:07:07.620 --> 00:07:10.890
+Draw the original brace
+and draw a cut halfway up.
+
+00:07:10.890 --> 00:07:15.050
+The bowed center lies to the right
+of the line through the end pins.
+
+00:07:15.783 --> 00:07:19.253
+Keep the upper half.
+The applied force points down.
+
+00:07:19.253 --> 00:07:22.893
+The lower piece pushes up on
+the cut with equal magnitude.
+
+00:07:22.893 --> 00:07:24.691
+The vertical forces balance.
+
+00:07:25.410 --> 00:07:29.210
+They act on different lines.
+The perpendicular distance
+
+00:07:29.210 --> 00:07:32.630
+between them is the sideways
+offset at the cut. Call it delta.
+
+00:07:33.318 --> 00:07:36.028
+About the cut, the downward
+force to the left produces
+
+00:07:36.028 --> 00:07:39.508
+a counterclockwise moment
+of magnitude P times delta.
+
+00:07:39.508 --> 00:07:41.308
+This tends to increase the bow.
+
+00:07:42.125 --> 00:07:43.865
+For this half to stay in equilibrium,
+
+00:07:43.865 --> 00:07:47.345
+the material at the cut must
+supply a clockwise couple.
+
+00:07:47.345 --> 00:07:50.625
+That is the elastic restoring
+moment we just identified.
+
+00:07:51.358 --> 00:07:53.798
+Compare two braces from the same stock.
+
+00:07:53.798 --> 00:07:57.748
+For a trial comparison,
+bend both into shallow
+
+00:07:57.748 --> 00:08:00.248
+half waves with the same
+tiny center offset.
+
+00:08:00.248 --> 00:08:02.298
+One spans twice the distance.
+
+00:08:02.995 --> 00:08:07.605
+For the same load, the moment from
+the force is the same in both cases.
+
+00:08:07.605 --> 00:08:09.655
+Each has the same lever arm delta.
+
+00:08:10.528 --> 00:08:12.588
+Which one has the sharper
+curve at midheight?
+
+00:08:12.588 --> 00:08:15.238
+Trace the shorter brace with your eye.
+
+00:08:15.238 --> 00:08:17.698
+It has to turn through
+the bend in less space.
+
+00:08:19.963 --> 00:08:23.163
+Stretch the curve along
+the rod to twice its length.
+
+00:08:23.163 --> 00:08:24.703
+Keep the sideways offset fixed.
+
+00:08:24.703 --> 00:08:29.673
+Each derivative with respect to length
+picks up a factor of one half.
+
+00:08:29.673 --> 00:08:31.473
+The curvature drops to a quarter.
+
+00:08:32.423 --> 00:08:34.323
+The longer brace produces only a quarter
+
+00:08:34.323 --> 00:08:36.493
+of the restoring moment at that offset.
+
+00:08:36.493 --> 00:08:39.333
+The push has an easier
+time overwhelming it.
+
+00:08:39.333 --> 00:08:42.043
+This is why length matters
+so much in compression.
+
+00:08:42.765 --> 00:08:46.035
+Length matters, and so does
+the way we hold the ends.
+
+00:08:46.035 --> 00:08:48.795
+A pin prevents sideways
+motion at the support
+
+00:08:48.795 --> 00:08:50.205
+while letting the member turn there.
+
+00:08:50.832 --> 00:08:52.892
+Replace both pins with clamps.
+
+00:08:52.892 --> 00:08:55.312
+The ends still cannot move sideways,
+
+00:08:55.312 --> 00:08:57.732
+and now their angles
+must remain fixed too.
+
+00:08:58.492 --> 00:09:00.632
+Look at the tangents near the two ends.
+
+00:09:00.632 --> 00:09:04.282
+The clamped member cannot use
+the same shape as the pinned one.
+
+00:09:04.282 --> 00:09:08.212
+It needs extra curvature near the clamps
+to satisfy the angle condition.
+
+00:09:09.122 --> 00:09:12.132
+Our loading fixture still
+permits axial shortening.
+
+00:09:12.132 --> 00:09:14.972
+A real connection may also
+rotate a little under load.
+
+00:09:14.972 --> 00:09:19.452
+We’ll need evidence about that restraint
+before choosing a design factor.
+
+00:09:20.270 --> 00:09:22.340
+We’re ready for a test.
+
+00:09:22.340 --> 00:09:25.720
+Cut two lengths from the same
+sixteen millimeter steel rod.
+
+00:09:25.720 --> 00:09:28.420
+One is eight hundred millimeters long.
+
+00:09:28.420 --> 00:09:30.590
+The other is three hundred twenty.
+
+00:09:30.590 --> 00:09:32.880
+Apply the same twelve kilonewtons.
+
+00:09:33.588 --> 00:09:34.808
+If both rods stay straight,
+
+00:09:34.808 --> 00:09:38.408
+the average compressive stress
+has magnitude P over area.
+
+00:09:38.408 --> 00:09:41.958
+Their areas match, so their
+nominal stresses match.
+
+00:09:42.892 --> 00:09:46.382
+The force needed to reach
+uniform compressive yield is area
+
+00:09:46.382 --> 00:09:50.122
+times compressive yield strength.
+Call this load P sub y.
+
+00:09:51.018 --> 00:09:54.538
+That calculation contains no
+length and no end restraint.
+
+00:09:54.538 --> 00:09:57.648
+It describes a material
+limit for a straight rod.
+
+00:09:57.648 --> 00:10:00.648
+A sideways instability
+can intervene earlier.
+
+00:10:01.498 --> 00:10:04.908
+Which rod can carry twelve
+kilonewtons between pins?
+
+00:10:04.908 --> 00:10:07.588
+In the next lesson we’ll
+find the critical load,
+
+00:10:07.588 --> 00:10:10.748
+then check whether the elastic
+prediction itself makes sense.
+
