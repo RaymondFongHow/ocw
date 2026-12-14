@@ -78,7 +78,7 @@
   }
   function route(focus){
     const {key,step}=OCWReader.anchor();
-    if(/^(0\d|1[0-4])$/.test(key)){location.replace("videos.html#"+key);return;}
+    if(/^(0\d|1[0-4])$/.test(key)){location.replace("videos.html"+location.hash);return;}
     const i=lessons.findIndex(l=>l.key===key);
     open(i<0?0:i,step,focus);
   }

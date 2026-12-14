@@ -9,31 +9,41 @@ runtime_seconds: 2827
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Hao Fang">
 <title>ME 3345 Heat Transfer · Open Courseware</title>
 <link rel="stylesheet" href="../assets/ocw-player.css?v=2">
 <link rel="stylesheet" href="../assets/ocw-navigation.css">
 <link rel="stylesheet" href="../assets/ocw-footer.css">
 <link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
 <link rel="stylesheet" href="practice.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+<link rel="stylesheet" href="reader.css?v=5f9b499c0d70">
+<link rel="stylesheet" href="video-reader.css?v=cd509dc00bcb">
 </head>
 <body>
 <div class="wrap">
 <header>
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a>
-<h1>ME 3345 Heat Transfer</h1><p><a href="./">Step-by-step course</a> · Earlier video edition</p>
-<p>Video lectures by Hao Fang <span id="course-runtime"></span></p>
+<h1>ME 3345 Heat Transfer</h1>
+<p id="video-edition">Earlier edition · Hao Fang <a href="./">Full course · 24 lessons →</a></p>
+<p>Video lectures <span id="course-runtime"></span></p>
+<div id="edition-jump"><label for="episode-picker">Lesson</label><select id="episode-picker"></select></div>
 </header>
 <div class="layout">
 <main class="viewer">
+<div id="format-bar">
+<div id="formats" role="group" aria-label="Lesson format">
+<button type="button" id="show-video" aria-controls="video" aria-pressed="true">Video</button><button type="button" id="show-board" aria-controls="step-host" aria-pressed="false">Storyboard</button>
+</div><small id="sync"></small></div>
+<div id="step-host" hidden></div>
 <video id="video" controls playsinline preload="metadata" hidden></video>
-<div class="pending" id="unavailable" hidden>This video is in production. Its storyboard is available below.</div>
+
 <div class="meta">
 <p class="tag" id="tag"></p>
 <h2 id="title" aria-live="polite"></h2>
 <div class="links">
 <a id="storyboard" href="#" hidden>Storyboard PDF</a>
 <a id="download" href="#" hidden download>Download MP4</a>
-<label><input id="advance" type="checkbox" checked> Play next</label>
+<label id="auto-advance"><input id="advance" type="checkbox" checked> Play next</label>
 </div>
 <details class="chapter-panel" id="chapters" hidden>
 <summary>Jump to a section</summary>
@@ -56,140 +66,8 @@ runtime_seconds: 2827
 <script src="../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
 <script src="practice-bank.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
 <script src="practice.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
-<script>
-const lessons = JSON.parse(document.getElementById("lessons").textContent);
-const get = id => document.getElementById(id);
-const player = get("video");
-let selected = -1;
-let captionURL = null;
-let captionsShowing = false;
-
-const groups = [
-  [0,5,"Notation and conduction"], [6,7,"Transient conduction"],
-  [8,9,"Radiation"], [10,12,"Convection"], [13,14,"Heat exchangers and coupled models"]
-];
-const buttons = new Map();
-function timestamp(seconds) {
-  const whole = Math.round(seconds);
-  const hours = Math.floor(whole / 3600);
-  const minutes = Math.floor((whole % 3600) / 60);
-  const tail = String(whole % 60).padStart(2, "0");
-  return hours ? hours + ":" + String(minutes).padStart(2, "0") + ":" + tail : minutes + ":" + tail;
-}
-const finished = lessons.filter(lesson => lesson.video);
-const totalDuration = finished.reduce((sum,lesson) => sum + lesson.duration,0);
-get("course-runtime").textContent = " · " + finished.length + " lessons · " +
-  timestamp(totalDuration) + (finished.length === lessons.length ? " total runtime" : " available runtime");
-for (const [start,end,label] of groups) {
-  const heading = document.createElement("h3");
-  heading.textContent = label;
-  const groupSeconds = lessons.slice(start,end+1).reduce((sum,lesson) => sum+lesson.duration,0);
-  if (groupSeconds > 0) {
-    const groupRuntime = document.createElement("span");
-    groupRuntime.className = "time";
-    groupRuntime.textContent = timestamp(groupSeconds);
-    groupRuntime.setAttribute("aria-label","Group runtime "+timestamp(groupSeconds));
-    heading.append(groupRuntime);
-  }
-  const menu = document.createElement("ol");
-  for (const [index,lesson] of lessons.entries()) {
-    if (index < start || index > end) continue;
-    const li = document.createElement("li");
-    const button = document.createElement("button");
-    button.className = "episode";
-    button.type = "button";
-    for (const [value,style] of [[lesson.number,"time"],[lesson.title,""],[lesson.video ? timestamp(lesson.duration) : "","time"]]) {
-      const span = document.createElement("span");
-      span.textContent = value;
-      span.className = style;
-      button.append(span);
-    }
-    button.addEventListener("click", () => choose(index));
-    li.append(button);
-    menu.append(li);
-    buttons.set(index,button);
-  }
-  get("list").append(heading,menu);
-}
-function setLink(id,url) {
-  const link = get(id);
-  link.hidden = !url;
-  if (url) link.href = url;
-}
-function choose(index,autoplay=false) {
-  const lesson = lessons[index];
-  if (!lesson || index === selected) return;
-  if (player.textTracks.length) {
-    captionsShowing = Array.from(player.textTracks).some(track => track.mode === "showing");
-  }
-  player.pause();
-  player.replaceChildren();
-  if (captionURL) URL.revokeObjectURL(captionURL);
-  captionURL = null;
-  if (buttons.has(selected)) buttons.get(selected).removeAttribute("aria-current");
-  selected = index;
-  buttons.get(index).setAttribute("aria-current","true");
-  get("tag").textContent = "Lesson " + lesson.number + (lesson.video ? " · " + timestamp(lesson.duration) : "");
-  get("title").textContent = lesson.title;
-  window.me3345Practice?.show(lesson.number);
-  setLink("storyboard",lesson.pdf);
-  const videoPath = window.ocwVersionedVideo?.(lesson.video) ?? lesson.video;
-  setLink("download",videoPath);
-  player.hidden = !lesson.video;
-  get("unavailable").hidden = !!lesson.video;
-  get("chapters").hidden = !lesson.chapters.length;
-  get("chapter-list").replaceChildren();
-  for (const [chapterIndex,cue] of lesson.chapters.entries()) {
-    const entry = document.createElement("li");
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "chapter";
-    const time = document.createElement("span");
-    time.className = "time";
-    time.textContent = timestamp(cue.time);
-    const label = document.createElement("span");
-    label.textContent = cue.label;
-    const length = document.createElement("span");
-    length.className = "time section-length";
-    const boundary = lesson.chapters[chapterIndex+1]?.time ?? lesson.duration;
-    length.textContent = timestamp(Math.round(boundary)-Math.round(cue.time));
-    length.setAttribute("aria-label","Section runtime "+length.textContent);
-    button.append(time,label,length);
-    button.addEventListener("click",() => {
-      player.currentTime = cue.time;
-      player.play().catch(() => {});
-      player.scrollIntoView({block:"nearest"});
-    });
-    entry.append(button);
-    get("chapter-list").append(entry);
-  }
-  if (lesson.video) {
-    player.src = videoPath;
-    if (lesson.captions) {
-      const track = document.createElement("track");
-      track.kind = "captions";
-      track.label = "English";
-      track.srclang = "en";
-      track.default = captionsShowing;
-      captionURL = URL.createObjectURL(new Blob([lesson.captions],{type:"text/vtt"}));
-      track.src = captionURL;
-      player.append(track);
-    }
-    player.load();
-    if (autoplay) player.play().catch(() => {});
-  } else {
-    player.removeAttribute("src");
-    player.load();
-  }
-  try { history.replaceState(null,"","#"+lesson.number); } catch {}
-}
-player.addEventListener("ended",() => {
-  if (!get("advance").checked) return;
-  const next = lessons.findIndex((lesson,i) => i > selected && lesson.video);
-  if (next !== -1) choose(next,true);
-});
-const requested = lessons.findIndex(lesson => "#"+lesson.number === location.hash);
-choose(requested === -1 ? 0 : requested);
-</script>
+<script src="reader.js?v=5879f78eba6a"></script>
+<script src="video-lessons.js?v=478862f940c6"></script>
+<script src="video-reader.js?v=edc89230bc09"></script>
 </body>
 </html>
