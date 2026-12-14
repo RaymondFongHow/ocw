@@ -1,168 +1,379 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:04.795
-Put the two in-plane principal stresses on
-the axes and normalize each by the
+00:00:00.250 --> 00:00:03.003
+A tensile test gives a
+yield strength, S sub y.
 
 2
-00:00:04.795 --> 00:00:09.753
-material’s uniaxial yield strength. The
-third principal stress is zero in this plane
+00:00:03.003 --> 00:00:07.572
+What if several stresses act at once?
+Put the two in-plane principal stresses,
 
 3
-00:00:09.753 --> 00:00:10.638
-stress picture.
+00:00:07.572 --> 00:00:11.672
+sigma A and sigma B, on these axes.
+Divide both by the yield strength.
 
 4
-00:00:11.042 --> 00:00:15.793
-Tresca compares the largest principal stress
-with the smallest, including that third
+00:00:11.672 --> 00:00:15.011
+For plane stress, the remaining
+principal stress is zero.
 
 5
-00:00:15.793 --> 00:00:20.317
-value. The dashed hexagon marks the stress
-combinations for which the difference
+00:00:15.417 --> 00:00:20.092
+The dashed hexagon represents Tresca,
+also called maximum shear stress theory.
 
 6
-00:00:20.317 --> 00:00:22.240
-exactly equals the yield strength.
+00:00:20.092 --> 00:00:23.448
+Subtract the smallest principal
+stress from the largest,
 
 7
-00:00:22.625 --> 00:00:27.200
-The solid von Mises ellipse marks the
-distortion energy criterion. A common
+00:00:23.448 --> 00:00:27.044
+including zero among the choices.
+Once the difference equals
 
 8
-00:00:27.200 --> 00:00:32.569
-hydrostatic addition to all three principal
-stresses leaves their differences unchanged,
+00:00:27.044 --> 00:00:30.221
+the tensile yield strength,
+the model predicts yield.
 
 9
-00:00:32.569 --> 00:00:35.680
-so the resulting distortion measure stays
-the same.
+00:00:30.625 --> 00:00:34.774
+The solid ellipse represents von
+Mises, or distortion energy theory.
 
 10
-00:00:36.083 --> 00:00:40.979
-Follow the red load ray from the origin.
-Where it meets the chosen boundary is the
+00:00:34.774 --> 00:00:38.922
+The square root on the right turns
+this combination of stresses into
 
 11
-00:00:40.979 --> 00:00:45.995
-load predicted to cause yield. Divide that
-load by the current load. A point outside
+00:00:38.922 --> 00:00:43.498
+one equivalent tensile stress. Both
+models match the ordinary tensile test.
 
 12
-00:00:45.995 --> 00:00:48.263
-the boundary gives a factor below one.
+00:00:43.498 --> 00:00:45.877
+Watch where their predictions separate.
 
 13
-00:00:49.333 --> 00:00:54.962
-The exam substitute stress state has normal
-tension of four hundred megapascals along x
+00:00:46.292 --> 00:00:51.455
+The red dot marks the requested loading.
+Increase all the loads together from zero.
 
 14
-00:00:54.962 --> 00:01:00.396
-and in-plane shear of two hundred fifty. The
-original y normal stress is zero. Yield
+00:00:51.455 --> 00:00:55.933
+The dashed hexagon comes first, so
+Tresca predicts the lower yield load.
 
 15
-00:01:00.396 --> 00:01:03.177
-strength is five hundred fifty megapascals.
+00:00:55.933 --> 00:00:58.857
+Divide the boundary load
+by the requested load.
 
 16
-00:01:03.583 --> 00:01:08.688
-For this combination, the largest principal
-difference is the diameter of the in-plane
+00:00:58.857 --> 00:01:02.589
+A point beyond the boundary
+gives a safety factor below one.
 
 17
-00:01:08.688 --> 00:01:13.437
-Mohr circle. Take the square root of normal
-stress squared plus four times shear
+00:01:03.667 --> 00:01:08.484
+Take a point on a twisting shaft. It
+feels pure shear of forty megapascals.
 
 18
-00:01:13.437 --> 00:01:17.235
-squared. Tresca gives six hundred forty
-point three megapascals.
+00:01:08.484 --> 00:01:10.732
+All the arrows run along the faces.
 
 19
-00:01:17.625 --> 00:01:22.510
-For von Mises, the coefficient on shear
-squared is three. The resulting equivalent
+00:01:10.732 --> 00:01:15.356
+Would the absence of normal arrows
+mean the principal stresses are zero?
 
 20
-00:01:22.510 --> 00:01:25.965
-stress is five hundred eighty-nine point
-five megapascals.
+00:01:18.750 --> 00:01:21.275
+Rotate the element forty five degrees.
 
 21
-00:01:26.375 --> 00:01:31.558
-Divide yield strength by each equivalent
-stress. The factors are zero point eight
+00:01:21.275 --> 00:01:25.792
+One principal stress is positive
+forty and the other negative forty.
 
 22
-00:01:31.558 --> 00:01:37.126
-five nine and zero point nine three three.
-Both are below one, so both criteria predict
+00:01:25.792 --> 00:01:29.845
+Include a third value of zero.
+The largest minus the smallest
 
 23
-00:01:37.126 --> 00:01:39.430
-initial yielding at the stated load.
+00:01:29.845 --> 00:01:33.831
+is eighty megapascals. That is
+the Tresca equivalent stress.
 
 24
-00:01:40.500 --> 00:01:45.190
-A brittle material can have different
-strengths in tension and compression. Write
+00:01:34.208 --> 00:01:38.119
+Use the same principal values in
+the distortion energy formula.
 
 25
-00:01:45.190 --> 00:01:50.343
-both strength limits as positive magnitudes,
-but keep each principal stress’s actual sign
+00:01:38.119 --> 00:01:43.333
+Multiply forty by the square root of three.
+That gives about sixty nine megapascals.
 
 26
-00:01:50.343 --> 00:01:51.037
-on the plot.
+00:01:43.333 --> 00:01:47.306
+Which criterion predicts yield
+sooner as we increase the torque?
 
 27
-00:01:51.417 --> 00:01:56.213
-The solid Coulomb–Mohr branch joins the
-tensile and compressive intercepts. With one
+00:01:50.708 --> 00:01:53.132
+Tresca. Its equivalent stress is larger,
 
 28
-00:01:56.213 --> 00:02:01.181
-principal tensile and the other compressive,
-the inverse safety factor adds the tensile
+00:01:53.132 --> 00:01:55.980
+so it reaches the tensile
+yield strength first.
 
 29
-00:02:01.181 --> 00:02:04.322
-fraction and the magnitude of the
-compressive fraction.
+00:01:55.980 --> 00:02:00.524
+The corresponding shear yield strength
+is half the tensile value. Von Mises
 
 30
-00:02:04.708 --> 00:02:09.077
-The dashed modified-Mohr boundary changes
-the mixed-sign behaviour. Where the
+00:02:00.524 --> 00:02:05.128
+gives one divided by the square root
+of three, or about fifty eight percent.
 
 31
-00:02:09.077 --> 00:02:13.900
-compression magnitude is at most the tensile
-principal, the vertical branch makes the
+00:02:06.208 --> 00:02:10.587
+The arrows pointing outward give
+four hundred megapascals of tension.
 
 32
-00:02:13.900 --> 00:02:16.056
-tensile stress the governing quantity.
+00:02:10.587 --> 00:02:14.776
+Those along the faces give two
+hundred fifty megapascals of shear.
 
 33
-00:02:16.458 --> 00:02:20.341
-Keep the ratio of the principal stresses
-fixed and extend the load ray. Its
+00:02:14.776 --> 00:02:19.535
+The y normal stress is zero. The steel
+begins yielding in a tensile test at
 
 34
-00:02:20.341 --> 00:02:24.223
-intersection with the appropriate boundary
-gives the failure multiplier for
+00:02:19.535 --> 00:02:23.978
+five hundred fifty. Would checking
+the four hundred alone settle this?
 
 35
-00:02:24.223 --> 00:02:25.310
-proportional loading.
+00:02:27.375 --> 00:02:30.124
+No. The shear changes
+the principal values.
+
+36
+00:02:30.124 --> 00:02:34.534
+For this stress state, the Mohr
+circle extends to both sides of zero.
+
+37
+00:02:34.534 --> 00:02:37.666
+Its diameter gives the
+full principal difference.
+
+38
+00:02:37.666 --> 00:02:41.245
+Squaring twice the radius
+puts a four on the shear term.
+
+39
+00:02:41.245 --> 00:02:45.336
+The square root gives six hundred
+forty point three megapascals.
+
+40
+00:02:45.750 --> 00:02:48.411
+For von Mises, change that four to three.
+
+41
+00:02:48.411 --> 00:02:51.657
+This shortcut assumes the
+y normal stress is zero.
+
+42
+00:02:51.657 --> 00:02:57.045
+The resulting equivalent stress is five
+hundred eighty nine point five megapascals.
+
+43
+00:02:57.045 --> 00:03:00.810
+Both results exceed the
+material’s tensile yield strength.
+
+44
+00:03:01.208 --> 00:03:03.678
+Divide strength by each equivalent stress.
+
+45
+00:03:03.678 --> 00:03:08.558
+The factors come out to zero point eight
+five nine and zero point nine three three.
+
+46
+00:03:08.558 --> 00:03:12.791
+To understand what those numbers mean,
+let’s walk up the load from zero.
+
+47
+00:03:13.833 --> 00:03:18.254
+Read this scale as the fraction of the
+requested load that we have applied.
+
+48
+00:03:18.254 --> 00:03:21.791
+One means the full load. Zero
+means the machine is unloaded.
+
+49
+00:03:21.791 --> 00:03:26.035
+Where on that scale do you expect
+yielding to begin according to Tresca?
+
+50
+00:03:29.417 --> 00:03:32.966
+Trace the lower line. Tresca
+predicts first yield when we reach
+
+51
+00:03:32.966 --> 00:03:36.685
+about eighty six percent of the
+requested load. Beyond that point,
+
+52
+00:03:36.685 --> 00:03:40.573
+a purely elastic stress calculation
+needs to be treated with caution.
+
+53
+00:03:40.958 --> 00:03:46.346
+The upper line reaches about ninety three
+percent before von Mises predicts yield.
+
+54
+00:03:46.346 --> 00:03:49.302
+This explains why a
+factor below one matters.
+
+55
+00:03:49.302 --> 00:03:53.179
+We run out of elastic capacity
+before we reach the request.
+
+56
+00:03:53.179 --> 00:03:57.384
+Suppose we halve the requested
+load. What happens to the factor?
+
+57
+00:04:00.792 --> 00:04:03.202
+It doubles to about one point eight seven.
+
+58
+00:04:03.202 --> 00:04:06.646
+The equivalent stress halves
+while the strength stays fixed.
+
+59
+00:04:06.646 --> 00:04:09.918
+These criteria predict when
+permanent deformation starts.
+
+60
+00:04:09.918 --> 00:04:12.673
+They cannot tell us when
+the part will fracture.
+
+61
+00:04:13.750 --> 00:04:17.197
+Switch to a brittle material.
+Now we ask about fracture.
+
+62
+00:04:17.197 --> 00:04:20.521
+The horizontal axis measures
+tensile principal stress.
+
+63
+00:04:20.521 --> 00:04:24.276
+Compression plots downward. We
+record both ultimate strengths
+
+64
+00:04:24.276 --> 00:04:28.831
+as positive magnitudes, even though
+compressive stress itself is negative.
+
+65
+00:04:29.208 --> 00:04:33.748
+The solid line joins the two failure
+limits. For brittle Coulomb–Mohr,
+
+66
+00:04:33.748 --> 00:04:37.963
+read one over the factor as the
+tensile fraction minus the signed
+
+67
+00:04:37.963 --> 00:04:42.114
+compressive fraction. Subtracting
+a negative adds to the demand.
+
+68
+00:04:42.500 --> 00:04:46.991
+Look at the vertical dashed segment.
+Modified Mohr uses the tensile limit alone
+
+69
+00:04:46.991 --> 00:04:51.653
+here, whenever the compressive magnitude
+is no greater than the tensile principal.
+
+70
+00:04:51.653 --> 00:04:55.405
+A stronger compressive component
+would require the sloping branch.
+
+71
+00:04:55.792 --> 00:04:59.223
+Take stresses of plus forty
+and minus twenty megapascals.
+
+72
+00:04:59.223 --> 00:05:03.737
+The strengths in tension and compression
+are one hundred and three hundred.
+
+73
+00:05:03.737 --> 00:05:07.950
+Follow the red ray from the dot.
+Which model reaches a boundary first?
+
+74
+00:05:12.333 --> 00:05:16.631
+The solid boundary comes first.
+Take forty divided by one hundred.
+
+75
+00:05:16.631 --> 00:05:21.645
+Add twenty divided by three hundred.
+The reciprocal gives two point one four.
+
+76
+00:05:21.645 --> 00:05:25.877
+Modified Mohr uses one hundred
+over forty, giving two point five.
+
+77
+00:05:25.877 --> 00:05:29.719
+The choice of model matters
+even when the load stays fixed.

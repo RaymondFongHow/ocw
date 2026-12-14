@@ -1,15 +1,15 @@
 window.ocwVideoVersions = {
   "01 Loads, units and material response.mp4": {
-    "version": 2,
-    "sha256": "2f0247f0f654383b2da503eef4461106a7f0c5f683eb0b0224eda0b96d8edb37"
+    "version": 3,
+    "sha256": "b243b12b7aefdb29be5a8602f93c5830ef2f6ec9a707c37c91f1bc6d20ba254c"
   },
   "02 Free-body diagrams and support reactions.mp4": {
-    "version": 2,
-    "sha256": "3cc9aa211057247eb04b06af234d68b9ab172440688c30e1c1646e3a6e6867ae"
+    "version": 3,
+    "sha256": "633b8707b8d2bf6b9a66ee4832c6360cde1cf81b94031be2a1eb97439245297e"
   },
   "03 Section properties, axial stress and torsion.mp4": {
-    "version": 2,
-    "sha256": "426d99babe0527ceaed2590ad33bbe134a58740032d73c6c1e5feff28aea77b0"
+    "version": 3,
+    "sha256": "75d26554806dde57982d1f8cbdbc14bc49820f7a2ccb2013f9d2dcea8ca136c0"
   },
   "04 Beam shear, bending and stress concentrations.mp4": {
     "version": 2,
@@ -20,8 +20,8 @@ window.ocwVideoVersions = {
     "sha256": "e862601c6e45d981eb5bcee83039473f61ac8d2e92ff6fe60dca4d03aa6dfa86"
   },
   "06 Static failure and safety factors.mp4": {
-    "version": 1,
-    "sha256": "2abfb9a3c27ad5120728b4b84c1ba9dc0c6f54e94e89c33ae100af11f073c6b4"
+    "version": 2,
+    "sha256": "a311b2761046a125b61c352ed59d25ce0ca4c3e403896927f41eff090ff3789a"
   },
   "07 Axial deformation, twist and beam deflection.mp4": {
     "version": 1,
