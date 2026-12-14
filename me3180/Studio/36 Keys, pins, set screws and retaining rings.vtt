@@ -1,0 +1,798 @@
+WEBVTT
+
+00:00:00.210 --> 00:00:01.900
+Return to the output spool.
+
+00:00:01.900 --> 00:00:06.350
+Its central boss, called the hub,
+surrounds a thirty millimeter shaft.
+
+00:00:06.350 --> 00:00:10.000
+The connection must transmit forty
+five newton meters of torque.
+
+00:00:10.752 --> 00:00:13.122
+Look from the right end toward the shaft.
+
+00:00:13.122 --> 00:00:16.432
+The shaft tries to turn
+counterclockwise inside the hub.
+
+00:00:17.340 --> 00:00:20.230
+The tape pulls on the spool
+and resists that motion.
+
+00:00:20.230 --> 00:00:23.860
+A torque has to cross the circular
+interface between the two parts.
+
+00:00:24.637 --> 00:00:27.707
+Imagine smooth cylinders
+with a small clearance.
+
+00:00:27.707 --> 00:00:30.017
+With no clamping pressure we cannot count
+
+00:00:30.017 --> 00:00:32.567
+on friction to transmit
+a specified torque.
+
+00:00:33.295 --> 00:00:36.685
+Try turning the inner circle
+while holding the outer one still.
+
+00:00:36.685 --> 00:00:40.285
+What could we put across this interface
+to carry a sideways force?
+
+00:00:43.022 --> 00:00:46.752
+Turn to the side view.
+The centerline runs along the shaft.
+
+00:00:46.752 --> 00:00:50.122
+Rotation about that line is one
+possible relative motion.
+
+00:00:50.967 --> 00:00:53.657
+Now try pulling the hub
+to the right without turning it.
+
+00:00:53.657 --> 00:00:55.747
+It can also slide along the shaft.
+
+00:00:56.512 --> 00:00:59.402
+The dashed outline shows
+another possible position.
+
+00:00:59.402 --> 00:01:03.632
+Something must locate the spool along
+the shaft so the tape stays aligned.
+
+00:01:04.287 --> 00:01:07.307
+Our nominal spool load
+has no axial thrust.
+
+00:01:07.307 --> 00:01:11.447
+Even so, assembly and alignment
+require a defined position.
+
+00:01:11.447 --> 00:01:15.457
+We will treat torque transmission
+and axial location as separate jobs.
+
+00:01:16.190 --> 00:01:19.270
+Cut a slot along the shaft
+and another inside the hub.
+
+00:01:19.270 --> 00:01:22.540
+Seat a rectangular metal
+block across the interface.
+
+00:01:22.540 --> 00:01:27.100
+Its long direction runs parallel
+to the shaft. This is a parallel key.
+
+00:01:27.887 --> 00:01:31.717
+At the top of the shaft, counterclockwise
+motion is toward the left.
+
+00:01:31.717 --> 00:01:34.607
+The shaft presses left on
+the lower part of the key.
+
+00:01:35.187 --> 00:01:38.967
+The hub resists. It pushes right
+on the upper part of the key.
+
+00:01:38.967 --> 00:01:41.767
+Notice that the loaded sides
+are opposite each other.
+
+00:01:42.462 --> 00:01:45.942
+Reverse that second force to get
+the force of the key on the hub.
+
+00:01:45.942 --> 00:01:49.382
+It pushes left at the top,
+driving the hub counterclockwise.
+
+00:01:50.108 --> 00:01:52.248
+The key stops relative rotation.
+
+00:01:52.248 --> 00:01:57.258
+A sliding hub with an open longitudinal
+keyway can still move along the key.
+
+00:01:57.258 --> 00:01:59.578
+We will return to that second motion.
+
+00:02:00.447 --> 00:02:04.177
+Use the shaft radius as the nominal
+moment arm in the key model.
+
+00:02:04.177 --> 00:02:07.207
+Half of thirty millimeters
+gives fifteen millimeters.
+
+00:02:08.132 --> 00:02:11.072
+The tangential force
+is perpendicular to the radius.
+
+00:02:11.072 --> 00:02:13.922
+Torque magnitude equals
+force times radius.
+
+00:02:14.810 --> 00:02:16.610
+Convert forty five newton
+meters to forty five
+
+00:02:16.610 --> 00:02:20.290
+thousand newton millimeters
+so the length units match.
+
+00:02:20.903 --> 00:02:22.883
+Divide by fifteen millimeters.
+
+00:02:22.883 --> 00:02:26.413
+The key transfers a tangential
+force of three thousand newtons.
+
+00:02:27.238 --> 00:02:30.548
+Why is this larger than our
+nine hundred newton tape pull?
+
+00:02:30.548 --> 00:02:33.858
+The tape acted fifty
+millimeters from the axis.
+
+00:02:33.858 --> 00:02:37.308
+The same torque must cross
+the key at a smaller radius.
+
+00:02:38.135 --> 00:02:41.765
+Zoom in and straighten the curved
+interface for a first estimate.
+
+00:02:41.765 --> 00:02:43.875
+The dark block is the key.
+
+00:02:43.875 --> 00:02:47.515
+A top gap lets us focus on
+contact along the side faces.
+
+00:02:48.443 --> 00:02:50.453
+The shaft pushes the bottom half left,
+
+00:02:50.453 --> 00:02:52.963
+while the hub pushes the upper half right.
+
+00:02:52.963 --> 00:02:56.133
+These are simplified average
+force resultants on the key.
+
+00:02:56.757 --> 00:02:59.037
+Imagine a horizontal cut through the key.
+
+00:02:59.037 --> 00:03:02.947
+The two halves try to slide
+past one another along that cut.
+
+00:03:02.947 --> 00:03:05.257
+We need its area for direct shear.
+
+00:03:05.993 --> 00:03:09.333
+Now look at the short vertical blue faces.
+
+00:03:09.333 --> 00:03:13.963
+Contact pressure can indent
+a flank or the adjoining material.
+
+00:03:13.963 --> 00:03:16.763
+We call that local
+compression bearing stress.
+
+00:03:17.463 --> 00:03:21.263
+Each contact transmits the full
+three thousand newtons in sequence.
+
+00:03:21.263 --> 00:03:23.893
+Splitting the load equally between the two
+
+00:03:23.893 --> 00:03:25.503
+faces would underpredict bearing pressure.
+
+00:03:26.203 --> 00:03:28.273
+Look down on that horizontal cut.
+
+00:03:28.273 --> 00:03:31.313
+Use an illustrative key
+width of eight millimeters
+
+00:03:31.313 --> 00:03:33.723
+and an effective length
+of thirty millimeters.
+
+00:03:33.723 --> 00:03:35.653
+The length runs along the shaft.
+
+00:03:36.528 --> 00:03:41.688
+The shear plane is a rectangle.
+Its area is width times length.
+
+00:03:41.688 --> 00:03:45.978
+Eight times thirty gives two
+hundred forty square millimeters.
+
+00:03:46.812 --> 00:03:48.932
+Average shear stress is tangential force
+
+00:03:48.932 --> 00:03:51.252
+divided by the area that resists sliding.
+
+00:03:51.942 --> 00:03:55.682
+Divide three thousand newtons by two
+hundred forty square millimeters.
+
+00:03:55.682 --> 00:03:58.812
+The result is twelve
+point five megapascals.
+
+00:03:59.597 --> 00:04:01.497
+Use the effective loaded length.
+
+00:04:01.497 --> 00:04:05.657
+A rounded end or a portion
+sticking out beyond the hub may
+
+00:04:05.657 --> 00:04:09.477
+reduce how much of the stated
+key length actually works.
+
+00:04:10.282 --> 00:04:12.182
+Turn the same key on its side.
+
+00:04:12.182 --> 00:04:14.882
+Use a square key eight millimeters high.
+
+00:04:14.882 --> 00:04:19.712
+In our equal depth model the hub
+contacts only the upper four millimeters.
+
+00:04:19.712 --> 00:04:21.542
+Call this contact depth t.
+
+00:04:22.285 --> 00:04:26.225
+Now the projected contact rectangle
+has depth four and length thirty.
+
+00:04:26.225 --> 00:04:29.175
+Its area is one hundred
+twenty square millimeters.
+
+00:04:29.958 --> 00:04:33.568
+Divide the full tangential
+force by this one contact area.
+
+00:04:33.568 --> 00:04:36.908
+The lower half bears against
+the shaft on the opposite side.
+
+00:04:37.658 --> 00:04:41.158
+We get twenty five megapascals
+of average bearing pressure.
+
+00:04:41.158 --> 00:04:44.948
+The area is half the shear area,
+so the stress number doubled.
+
+00:04:45.740 --> 00:04:50.040
+With a real keyseat, look up the actual
+engaged depths on both sides.
+
+00:04:50.040 --> 00:04:52.000
+Compare each pressure with the strengths
+
+00:04:52.000 --> 00:04:53.980
+of the two materials at that contact.
+
+00:04:54.772 --> 00:04:58.482
+The larger stress number alone
+cannot tell us which check controls.
+
+00:04:58.482 --> 00:05:01.352
+Set a required static factor
+of three for this example.
+
+00:05:02.087 --> 00:05:04.987
+Take the ductile key
+material to have a tensile
+
+00:05:04.987 --> 00:05:07.017
+yield strength of two
+hundred forty megapascals.
+
+00:05:07.753 --> 00:05:10.023
+Using distortion energy for pure shear,
+
+00:05:10.023 --> 00:05:13.763
+multiply yield strength by
+zero point five seven seven.
+
+00:05:13.763 --> 00:05:15.883
+Divide by the required factor.
+
+00:05:15.883 --> 00:05:19.913
+Our allowable average shear
+is about forty six megapascals.
+
+00:05:20.528 --> 00:05:23.738
+Suppose the weakest contact
+pair has a bearing limit of one
+
+00:05:23.738 --> 00:05:26.748
+hundred eighty megapascals before
+applying the design factor.
+
+00:05:26.748 --> 00:05:30.118
+Dividing by three leaves
+sixty megapascals allowable.
+
+00:05:31.017 --> 00:05:34.207
+That contact limit
+is an assumption for this exercise.
+
+00:05:34.207 --> 00:05:38.357
+A real design requires
+appropriate limits for the key,
+
+00:05:38.357 --> 00:05:40.217
+shaft and hub as well
+as the intended service.
+
+00:05:40.922 --> 00:05:45.512
+Instead of trial and error,
+ask how long the key has to be.
+
+00:05:45.512 --> 00:05:48.152
+Start with the shear inequality.
+
+00:05:48.152 --> 00:05:52.782
+Force divided by width times length
+cannot exceed the allowable shear.
+
+00:05:53.615 --> 00:05:58.835
+Multiply through by length, then
+divide by width and allowable stress.
+
+00:05:58.835 --> 00:06:02.295
+Three thousand divided by
+the product of eight and forty six
+
+00:06:02.295 --> 00:06:06.945
+point one six gives about eight
+point one two four millimeters.
+
+00:06:07.680 --> 00:06:10.800
+Repeat for bearing. This time
+use the engaged depth in place
+
+00:06:10.800 --> 00:06:15.120
+of the full width and the allowable
+pressure in place of shear strength.
+
+00:06:15.808 --> 00:06:18.618
+Three thousand divided by four times
+
+00:06:18.618 --> 00:06:20.928
+sixty gives twelve point five millimeters.
+
+00:06:20.928 --> 00:06:23.408
+Which length satisfies both lower bounds?
+
+00:06:26.218 --> 00:06:29.738
+Choose the larger minimum.
+Twelve point five millimeters
+
+00:06:29.738 --> 00:06:32.438
+of effective length meets
+both idealized stress checks.
+
+00:06:33.160 --> 00:06:35.120
+Bearing controls in this example.
+
+00:06:35.120 --> 00:06:38.760
+We can check that
+conclusion by comparing each
+
+00:06:38.760 --> 00:06:40.390
+working stress with
+its corresponding allowable.
+
+00:06:41.278 --> 00:06:43.798
+The spool hub is sixty millimeters long.
+
+00:06:43.798 --> 00:06:46.898
+The strength calculation
+asks for at least twelve
+
+00:06:46.898 --> 00:06:49.238
+point five millimeters
+of effective key length.
+
+00:06:49.982 --> 00:06:52.772
+Our thirty millimeter trial
+length fits inside that envelope.
+
+00:06:52.772 --> 00:06:56.522
+Here we have assumed the rectangular
+part is fully engaged.
+
+00:06:57.455 --> 00:07:00.355
+The textbook also suggests
+keeping a single key
+
+00:07:00.355 --> 00:07:03.345
+to roughly one and a half
+shaft diameters or less.
+
+00:07:03.345 --> 00:07:07.255
+Long keys can share load
+poorly as the shaft twists.
+
+00:07:07.255 --> 00:07:09.825
+Our guideline is forty five millimeters.
+
+00:07:10.685 --> 00:07:13.465
+Compare utilization at thirty millimeters.
+
+00:07:13.465 --> 00:07:16.705
+Shear uses twenty seven
+percent of its allowable.
+
+00:07:16.705 --> 00:07:19.105
+Bearing uses forty two percent.
+
+00:07:19.105 --> 00:07:23.125
+Bearing is closer to its limit, just
+as our length calculation predicted.
+
+00:07:23.938 --> 00:07:27.138
+Before ordering a key,
+verify the available stock size,
+
+00:07:27.138 --> 00:07:30.658
+seat depth, tool radius and
+effective contact length.
+
+00:07:30.658 --> 00:07:33.398
+The example dimensions
+are working assumptions.
+
+00:07:34.038 --> 00:07:35.748
+Try a cross pin instead.
+
+00:07:35.748 --> 00:07:39.458
+In this end view the long vertical
+strip passes through the hub,
+
+00:07:39.458 --> 00:07:42.138
+through the shaft and back into the hub.
+
+00:07:43.088 --> 00:07:46.958
+The hub pushes one end of the pin
+to the right and the other to the left.
+
+00:07:46.958 --> 00:07:49.158
+These two forces create a couple.
+
+00:07:49.158 --> 00:07:51.568
+Let V be the magnitude of each force.
+
+00:07:52.355 --> 00:07:55.905
+Look at the blue cuts.
+In this simplified symmetric model,
+
+00:07:55.905 --> 00:07:59.345
+each circular cross section
+of the pin carries one shear force.
+
+00:08:00.065 --> 00:08:04.625
+Take the distance between the two
+transfer planes as the shaft diameter.
+
+00:08:04.625 --> 00:08:08.465
+The torque magnitude is approximately
+one force times that full separation.
+
+00:08:09.262 --> 00:08:13.082
+Divide forty five thousand newton
+millimeters by thirty millimeters.
+
+00:08:13.082 --> 00:08:15.782
+Each plane carries
+fifteen hundred newtons.
+
+00:08:15.782 --> 00:08:19.562
+The load sharing depends on
+the actual fit and support.
+
+00:08:20.255 --> 00:08:22.295
+Cut the pin across its diameter.
+
+00:08:22.295 --> 00:08:27.435
+A solid six millimeter pin has an area
+of pi times six squared over four.
+
+00:08:27.435 --> 00:08:30.585
+That gives twenty eight point
+three square millimeters.
+
+00:08:31.465 --> 00:08:34.455
+Use the force on this one plane,
+fifteen hundred newtons.
+
+00:08:35.230 --> 00:08:39.000
+The average direct shear
+is about fifty three megapascals.
+
+00:08:39.000 --> 00:08:42.460
+Dividing by two planes again
+would count the sharing twice.
+
+00:08:43.172 --> 00:08:45.552
+That number covers one failure mode.
+
+00:08:45.552 --> 00:08:49.302
+Check contact pressure
+in each hole and possible
+
+00:08:49.302 --> 00:08:51.502
+pin bending due to gaps
+or distributed contact.
+
+00:08:52.312 --> 00:08:55.702
+Drilling the shaft also
+changes the shaft stress field.
+
+00:08:55.702 --> 00:08:58.132
+A pin that survives can still leave
+
+00:08:58.132 --> 00:09:00.642
+an unacceptable fatigue
+concentration in the shaft.
+
+00:09:01.548 --> 00:09:05.118
+A set screw threads through the collar
+and bears against the shaft.
+
+00:09:05.118 --> 00:09:07.698
+Tightening creates
+a normal force at the tip.
+
+00:09:08.370 --> 00:09:09.520
+Depending on the point shape,
+
+00:09:09.520 --> 00:09:11.460
+friction and local indentation
+resist relative motion.
+
+00:09:11.460 --> 00:09:15.070
+The torque used to tighten the screw
+
+00:09:15.070 --> 00:09:17.030
+is different from
+the torque it can transmit.
+
+00:09:17.767 --> 00:09:20.657
+Suppose a supplier has verified
+a tangential holding force
+
+00:09:20.657 --> 00:09:23.817
+of seven hundred newtons at our
+specified tightening torque,
+
+00:09:23.817 --> 00:09:28.007
+tip shape and shaft hardness.
+This number is illustrative.
+
+00:09:28.813 --> 00:09:30.833
+Use the shaft radius in meters.
+
+00:09:30.833 --> 00:09:33.663
+Seven hundred times zero
+point zero one five gives
+
+00:09:33.663 --> 00:09:36.623
+a holding torque of ten
+point five newton meters.
+
+00:09:37.457 --> 00:09:39.667
+That falls well short of forty five.
+
+00:09:39.667 --> 00:09:43.077
+We would reject this screw
+alone as the drive connection.
+
+00:09:43.077 --> 00:09:47.106
+A screw could still have a separate
+locating job with its own requirement.
+
+00:09:47.795 --> 00:09:49.325
+Go back to the keyed spool.
+
+00:09:49.325 --> 00:09:52.535
+The shaft shoulder
+is at station two hundred ten.
+
+00:09:52.535 --> 00:09:55.885
+The near edge of the ring groove
+is at three hundred ninety.
+
+00:09:55.885 --> 00:09:58.805
+The nominal space is one
+hundred eighty millimeters.
+
+00:09:59.495 --> 00:10:03.485
+Put a sixty millimeter spacer on either
+side of the sixty millimeter hub.
+
+00:10:03.485 --> 00:10:06.715
+Relieve the first spacer so
+it clears the shoulder radius.
+
+00:10:07.432 --> 00:10:09.432
+Fit a retaining ring in the groove.
+
+00:10:09.432 --> 00:10:12.002
+A proper ring projects above the shaft so
+
+00:10:12.002 --> 00:10:14.032
+the adjacent spacer cannot pass over it.
+
+00:10:14.707 --> 00:10:16.447
+Imagine a leftward thrust.
+
+00:10:16.447 --> 00:10:20.847
+The left spacer transfers it
+to the shoulder. Reverse the direction.
+
+00:10:20.847 --> 00:10:24.717
+The right spacer presses on the ring
+and the ring loads the groove wall.
+
+00:10:25.380 --> 00:10:27.150
+The nominal lengths add up exactly.
+
+00:10:27.150 --> 00:10:31.880
+Does that guarantee we can install
+the ring after the spacers and hub go on?
+
+00:10:34.722 --> 00:10:38.682
+No. Real lengths vary,
+and a ring has to seat fully.
+
+00:10:38.682 --> 00:10:41.182
+Use the actual distance between
+the shoulder and the installed
+
+00:10:41.182 --> 00:10:45.112
+contact face of the ring.
+Call that spacing s.
+
+00:10:45.797 --> 00:10:49.627
+Suppose the installed stop spacing,
+including ring position uncertainty,
+
+00:10:49.627 --> 00:10:53.007
+is one hundred eighty millimeters
+plus or minus five hundredths.
+
+00:10:53.752 --> 00:10:57.162
+Shorten one spacer. Specify
+an assembled stack length
+
+00:10:57.162 --> 00:11:00.222
+of one hundred seventy nine
+point seven five millimeters,
+
+00:11:00.222 --> 00:11:03.152
+with a total tolerance
+of plus or minus one tenth.
+
+00:11:04.078 --> 00:11:09.668
+The smallest endplay occurs with
+the shortest spacing and longest stack.
+
+00:11:09.668 --> 00:11:13.488
+Subtract one hundred seventy
+nine point eight five
+
+00:11:13.488 --> 00:11:17.338
+from one hundred seventy
+nine point nine five.
+
+00:11:17.338 --> 00:11:20.338
+The gap is one tenth of a millimeter.
+
+00:11:21.177 --> 00:11:24.077
+The largest endplay comes
+from the opposite limits.
+
+00:11:24.077 --> 00:11:27.607
+It is four tenths of a millimeter.
+
+00:11:27.607 --> 00:11:31.587
+Check both limits against spool
+alignment and the chosen hardware.
+
+00:11:32.497 --> 00:11:36.907
+The key carries torque, but cutting
+its seat changes the local shaft stress.
+
+00:11:36.907 --> 00:11:39.757
+Revisit the hub section that
+we first treated as smooth.
+
+00:11:40.592 --> 00:11:43.192
+At the ring, check
+the diameter at the groove
+
+00:11:43.192 --> 00:11:45.542
+bottom and the local
+concentration at its root.
+
+00:11:45.542 --> 00:11:49.752
+A ring groove can be critical even
+where the bending moment is modest.
+
+00:11:50.522 --> 00:11:54.922
+For a one millimeter radial depth,
+remove one millimeter on each side.
+
+00:11:54.922 --> 00:11:58.602
+A thirty millimeter shaft has
+a twenty eight millimeter groove root.
+
+00:11:59.297 --> 00:12:02.397
+Check the chosen ring, shaft
+material and groove against
+
+00:12:02.397 --> 00:12:05.067
+the actual supplier dimensions
+and axial load limits.
+
+00:12:05.067 --> 00:12:08.437
+Our sketch alone supplies
+none of those ratings.
+
+00:12:09.198 --> 00:12:12.808
+We now know which features transmit
+torque and which set position.
+
+00:12:12.808 --> 00:12:14.658
+Next we will check the fits,
+
+00:12:14.658 --> 00:12:18.008
+clearances and assembly order
+that make those features usable.
+
