@@ -1,0 +1,24 @@
+header nav,.resources{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.94rem;margin-top:.65rem}
+#jump{display:flex;align-items:baseline;gap:9px;margin-top:.7rem;font-size:1rem}
+#lesson-picker{font:inherit;border:1px solid var(--border);border-radius:5px;background:white;color:var(--wine);min-height:40px;padding:5px 7px;max-width:100%;min-width:0;text-overflow:ellipsis}
+#step-note .katex,.practice .katex{font-size:1.04em}
+#step-note .katex{white-space:normal;max-width:100%}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding-block:4px}
+#list h3{color:var(--wine)}
+#list .time:last-child{min-width:2ch;text-align:right}
+#list .episode span:nth-child(2),.chapter span:nth-child(2){overflow-wrap:anywhere}
+aside .list-key{display:flex;justify-content:space-between;padding:7px var(--runtime-inset) 0 17px;font-weight:500}
+#chapter-list a{text-decoration:none}
+.chapter[aria-current=step]{border-left:3px solid var(--wine);padding-left:6px}
+.meta .links{font-size:.97rem}
+#practice{scroll-margin-top:.7rem}
+#exam-prep{border-block-start:1px solid var(--border);margin-top:16px;padding:0 16px 18px}
+#exam-prep h2{padding:16px 0 10px}
+#exam-prep h3{padding:16px 0 4px}
+#exam-prep a{display:block;padding:5px 0}
+#expo{margin:.3rem 0 .6rem;color:var(--muted);font-size:.93rem}
+#exam-prep h3,.resources a,header nav a{line-height:1.4}
+#practice .practice-question .katex-display>.katex{text-align:left}
+@media (max-width:550px){.wrap{padding-inline:10px}#jump{align-items:center}#jump label{font-size:.88rem}#lesson-picker{flex:1;width:0}header{margin-bottom:12px;padding-bottom:12px}header nav{font-size:.89rem;gap:.45rem .9rem}.practice-figure-row{overflow-wrap:anywhere}.practice-figure-row .katex{font-size:.93em}}
+
+@media(max-width:550px){#ocw-reader #step-range:focus-visible{outline-offset:-1px}#ocw-reader #step-count{display:block;margin-bottom:4px}}
