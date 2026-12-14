@@ -238,5 +238,9 @@ window.ocwVideoVersions = {
   "Studio/37 Shaft fits, grooves and assembly drawings.mp4": {
     "version": 1,
     "sha256": "98ca005728e11bef54712763546935cf1a7a2ed86d627374d19f0ec3831c0b44"
+  },
+  "Studio/38 Bearing types, radial loads and thrust.mp4": {
+    "version": 1,
+    "sha256": "8605587cd7e2187681905482c1574a125199e242d198cf62162cee2799ca88d3"
   }
 };
