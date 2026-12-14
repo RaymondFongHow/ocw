@@ -151,6 +151,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "05661ca51c1c910a0aea1ff4a6a3184d4b90b3f8ef742503150510b69b0e20c5"
   },
+  "Studio/16 Stress elements and stress transformation.mp4": {
+    "version": 1,
+    "sha256": "4a8a96ace705412d9f80ed7678037c8aaa68d63c351d34a6fe4a2770ec336e82"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"

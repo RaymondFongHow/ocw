@@ -1,0 +1,966 @@
+WEBVTT
+
+00:00:00.270 --> 00:00:03.280
+We left a question on
+the surface of a twisted shaft.
+
+00:00:03.280 --> 00:00:06.700
+Can the diagonal face on
+the right feel a straight pull?
+
+00:00:06.700 --> 00:00:09.060
+To see what changes when we turn a cut,
+
+00:00:09.060 --> 00:00:11.440
+start with a simpler
+experiment on the left.
+
+00:00:12.252 --> 00:00:14.792
+Pull a bar at both ends with a force F.
+
+00:00:14.792 --> 00:00:17.832
+Make a square cut and keep
+the left piece. For balance,
+
+00:00:17.832 --> 00:00:21.672
+the other piece has to pull to the right,
+perpendicular to the cut.
+
+00:00:22.607 --> 00:00:24.667
+Use a force of two thousand newtons.
+
+00:00:24.667 --> 00:00:28.957
+The area exposed by the square cut
+is a hundred square millimeters.
+
+00:00:28.957 --> 00:00:30.917
+Call that area A zero.
+
+00:00:31.682 --> 00:00:33.532
+Divide the pull by the area.
+
+00:00:33.532 --> 00:00:38.792
+The normal stress along the bar,
+sigma sub x, is twenty megapascals.
+
+00:00:38.792 --> 00:00:41.262
+Normal means perpendicular to the face.
+
+00:00:41.935 --> 00:00:45.465
+Now cut the bar on a slant.
+Keep the left piece again.
+
+00:00:45.465 --> 00:00:47.865
+We’ve changed the exposed surface.
+
+00:00:47.865 --> 00:00:50.675
+The pull at the left
+end is exactly the same.
+
+00:00:51.482 --> 00:00:52.972
+Start on the blue face.
+
+00:00:52.972 --> 00:01:00.412
+Draw an arrow perpendicular to it and
+pointing out of the piece we kept.
+
+00:01:00.412 --> 00:01:02.562
+That direction is the outward normal, n.
+
+00:01:03.367 --> 00:01:06.977
+Measure the angle phi from
+the positive x axis to that normal.
+
+00:01:06.977 --> 00:01:10.577
+Counterclockwise is positive.
+Our cut slopes down,
+
+00:01:10.577 --> 00:01:13.527
+but its normal points up
+at positive forty five degrees.
+
+00:01:14.425 --> 00:01:17.605
+Turn another ninety degrees
+counterclockwise from the normal.
+
+00:01:17.605 --> 00:01:20.855
+Now you’re pointing along
+the cut, up and left.
+
+00:01:20.855 --> 00:01:23.205
+Call this the positive tangent, t.
+
+00:01:23.933 --> 00:01:26.633
+So where does the balancing
+force on the cut point?
+
+00:01:26.633 --> 00:01:30.213
+Does it follow the blue normal,
+or does it still point horizontally?
+
+00:01:33.023 --> 00:01:35.293
+The total force must still point right.
+
+00:01:35.293 --> 00:01:38.463
+Otherwise we’d have
+an unbalanced vertical force.
+
+00:01:38.463 --> 00:01:42.213
+Now draw that same horizontal
+arrow as the sum of two arrows.
+
+00:01:43.002 --> 00:01:44.732
+First walk along the normal.
+
+00:01:44.732 --> 00:01:49.172
+The component F sub n
+is the side adjacent to phi.
+
+00:01:49.172 --> 00:01:53.499
+It’s F times the cosine of phi.
+The positive sign means tension.
+
+00:01:54.423 --> 00:01:59.093
+To get back down to the tip
+of the red arrow, move down and right.
+
+00:01:59.093 --> 00:02:01.993
+That’s opposite our positive tangent.
+
+00:02:01.993 --> 00:02:05.333
+The shear component, F sub t,
+is negative F times the sine of phi.
+
+00:02:06.278 --> 00:02:09.548
+At forty five degrees the two
+components have the same size.
+
+00:02:09.548 --> 00:02:11.738
+About fourteen hundred
+fourteen newtons each.
+
+00:02:11.738 --> 00:02:14.768
+Positive across the cut,
+negative along it.
+
+00:02:15.557 --> 00:02:18.807
+We want stresses. Can we
+divide by the original hundred
+
+00:02:18.807 --> 00:02:21.507
+square millimeters, or did
+something happen to the area?
+
+00:02:24.342 --> 00:02:28.992
+The cut is longer and the thickness
+into the screen stays the same.
+
+00:02:28.992 --> 00:02:32.792
+The sloping face has a larger
+area. Call this area A.
+
+00:02:33.747 --> 00:02:37.187
+Compare the blue sloping edge
+with the dashed vertical edge.
+
+00:02:37.187 --> 00:02:39.747
+The angle between them is also phi.
+
+00:02:39.747 --> 00:02:43.927
+The vertical length equals
+the sloping length times cosine phi.
+
+00:02:43.927 --> 00:02:46.547
+Multiply both lengths
+by the same thickness.
+
+00:02:47.215 --> 00:02:51.045
+So the original area equals
+the new area times cosine phi.
+
+00:02:51.045 --> 00:02:54.145
+Divide a hundred by
+cosine forty five degrees.
+
+00:02:54.145 --> 00:02:56.775
+The actual area carrying
+the force is about
+
+00:02:56.775 --> 00:02:59.415
+a hundred forty one point
+four square millimeters.
+
+00:03:00.212 --> 00:03:02.812
+Divide the normal force
+by this larger area.
+
+00:03:02.812 --> 00:03:06.572
+We get positive ten
+megapascals of normal stress.
+
+00:03:06.572 --> 00:03:09.522
+We’ll use sigma without
+a subscript for the new face.
+
+00:03:10.455 --> 00:03:14.375
+The tangential force acts
+on that same larger area.
+
+00:03:14.375 --> 00:03:17.475
+That gives negative ten
+megapascals of shear stress, tau.
+
+00:03:17.475 --> 00:03:21.875
+A straight pull really can
+produce shear on a slanted face.
+
+00:03:22.688 --> 00:03:24.238
+Keep the angle variable.
+
+00:03:24.238 --> 00:03:28.188
+There’s a cosine from projecting
+the force and another from the area.
+
+00:03:28.188 --> 00:03:32.378
+Together they give the original
+tensile stress times cosine squared.
+
+00:03:32.378 --> 00:03:33.838
+Follow the blue curve.
+
+00:03:34.808 --> 00:03:37.538
+For the shear stress,
+the force gives a negative
+
+00:03:37.538 --> 00:03:39.858
+sine and the area contributes a cosine.
+
+00:03:39.858 --> 00:03:44.118
+Multiply them by the original tensile
+stress. That’s the brown curve.
+
+00:03:45.010 --> 00:03:47.730
+A useful identity turns
+sine times cosine into half
+
+00:03:47.730 --> 00:03:51.680
+the sine of twice the angle.
+Watch for that double angle.
+
+00:03:51.680 --> 00:03:53.920
+It comes from combining two projections.
+
+00:03:54.660 --> 00:03:56.260
+Start at zero degrees.
+
+00:03:56.260 --> 00:03:59.830
+We have twenty megapascals
+of tension and no shear.
+
+00:03:59.830 --> 00:04:03.020
+At ninety degrees the face
+runs along the bar.
+
+00:04:03.020 --> 00:04:05.000
+Both stresses there are zero.
+
+00:04:05.803 --> 00:04:08.783
+Halfway between those directions,
+at forty five degrees,
+
+00:04:08.783 --> 00:04:12.053
+we see the biggest shear
+magnitude. Ten megapascals.
+
+00:04:12.053 --> 00:04:15.973
+Turn the normal the other
+way by forty five
+
+00:04:15.973 --> 00:04:17.823
+degrees and only the shear sign changes.
+
+00:04:18.677 --> 00:04:21.517
+Now zoom in on one point in a loaded part.
+
+00:04:21.517 --> 00:04:25.347
+Draw a tiny square with x
+to the right and y upward.
+
+00:04:25.347 --> 00:04:28.847
+In plane stress,
+the normal and shear stresses
+
+00:04:28.847 --> 00:04:31.447
+involving the out of screen
+direction, z, are zero.
+
+00:04:32.122 --> 00:04:34.392
+Name each face by its outward normal.
+
+00:04:34.392 --> 00:04:37.672
+The right face points toward positive x.
+
+00:04:37.672 --> 00:04:40.072
+The top face points toward positive y.
+
+00:04:40.072 --> 00:04:42.602
+The opposite faces get negative names.
+
+00:04:43.368 --> 00:04:48.028
+Draw a tensile normal stress on
+the x faces. Its name is sigma sub x.
+
+00:04:48.028 --> 00:04:51.668
+It pulls right on the right
+face and left on the left face.
+
+00:04:52.570 --> 00:04:55.910
+The normal stress on the y
+faces is sigma sub y.
+
+00:04:55.910 --> 00:04:59.900
+Positive values give an upward pull
+on top and a downward pull below.
+
+00:05:00.640 --> 00:05:03.140
+Look at each arrow
+relative to its own face.
+
+00:05:03.140 --> 00:05:05.750
+For tension, both arrows point outward.
+
+00:05:05.750 --> 00:05:09.120
+If we had compression instead,
+both arrows would point inward.
+
+00:05:09.970 --> 00:05:14.030
+Add shear. Read tau sub
+x y from left to right.
+
+00:05:14.030 --> 00:05:16.890
+The first letter
+identifies the face normal.
+
+00:05:16.890 --> 00:05:19.680
+The second gives
+the direction of the force.
+
+00:05:19.680 --> 00:05:22.570
+Positive shear points up
+on the positive x face.
+
+00:05:23.347 --> 00:05:27.097
+For force balance, draw a downward
+arrow on the opposite face.
+
+00:05:27.097 --> 00:05:30.667
+Those two arrows would turn
+the square counterclockwise.
+
+00:05:30.667 --> 00:05:32.367
+What other arrows do we need?
+
+00:05:35.087 --> 00:05:38.137
+On the positive y face,
+draw an arrow to the right.
+
+00:05:38.137 --> 00:05:41.057
+On the bottom face, draw one to the left.
+
+00:05:41.057 --> 00:05:43.847
+This second pair turns
+the square clockwise.
+
+00:05:44.677 --> 00:05:48.117
+The two pairs have equal areas
+and lever arms on a square.
+
+00:05:48.117 --> 00:05:53.087
+For moment balance, tau sub
+y x must equal tau sub x y.
+
+00:05:53.087 --> 00:05:56.537
+This is the same complementary
+shear we saw at the glue line.
+
+00:05:57.577 --> 00:06:00.567
+That leaves three independent
+numbers in plane stress.
+
+00:06:00.567 --> 00:06:02.777
+Two normal stresses and one shear stress.
+
+00:06:02.777 --> 00:06:05.377
+With those three numbers we can work out
+
+00:06:05.377 --> 00:06:08.177
+what acts across any
+cut through this square.
+
+00:06:09.062 --> 00:06:11.942
+Return to the square on our round shaft.
+
+00:06:11.942 --> 00:06:14.242
+Its original faces see only shear,
+
+00:06:14.242 --> 00:06:17.722
+positive twenty five point
+four six megapascals.
+
+00:06:17.722 --> 00:06:22.342
+That’s pure shear. Let each
+original face have area A zero.
+
+00:06:23.148 --> 00:06:26.258
+Cut along the diagonal and
+keep the lower left triangle.
+
+00:06:26.258 --> 00:06:30.828
+Convert each stress to a force by
+multiplying by the area of its face.
+
+00:06:30.828 --> 00:06:32.828
+Call each force magnitude P.
+
+00:06:33.647 --> 00:06:36.977
+The two old faces push left
+and down with equal forces.
+
+00:06:36.977 --> 00:06:41.167
+In which direction must the new face
+pull to keep this triangle in balance?
+
+00:06:43.862 --> 00:06:45.872
+Up and right in equal amounts.
+
+00:06:45.872 --> 00:06:48.912
+The resultant follows
+the normal to the diagonal.
+
+00:06:48.912 --> 00:06:53.212
+Pythagoras gives its size.
+The square root of two, times P.
+
+00:06:54.062 --> 00:06:56.262
+There’s no force left along the diagonal.
+
+00:06:56.262 --> 00:07:00.122
+So this face has zero shear.
+It feels only a normal pull.
+
+00:07:00.930 --> 00:07:02.270
+Now account for area.
+
+00:07:02.270 --> 00:07:06.350
+The diagonal of a square is the square
+root of two times its side.
+
+00:07:06.350 --> 00:07:08.500
+With the same thickness into the screen,
+
+00:07:08.500 --> 00:07:11.130
+the new face area grows
+by that same factor.
+
+00:07:11.900 --> 00:07:16.180
+Divide the force by the new area.
+The square root of two cancels.
+
+00:07:16.180 --> 00:07:19.060
+What remains is P divided
+by the original area.
+
+00:07:20.067 --> 00:07:24.507
+That gives positive twenty five point
+four six megapascals in tension.
+
+00:07:24.507 --> 00:07:26.897
+This answers the shaft question.
+
+00:07:26.897 --> 00:07:29.987
+A point in pure shear on one set of faces
+
+00:07:29.987 --> 00:07:32.217
+can have a direct tensile
+stress on another.
+
+00:07:32.962 --> 00:07:35.562
+Draw the whole square
+in its new orientation.
+
+00:07:35.562 --> 00:07:40.002
+The face with its normal at positive
+forty five degrees pulls outward.
+
+00:07:40.002 --> 00:07:42.082
+The opposite face pulls outward too.
+
+00:07:42.867 --> 00:07:45.857
+Repeat the force balance on
+the perpendicular diagonal.
+
+00:07:45.857 --> 00:07:47.807
+Its arrows point inward.
+
+00:07:47.807 --> 00:07:50.937
+The stress is compressive,
+with the same magnitude.
+
+00:07:50.937 --> 00:07:54.397
+These shear free orientations
+are called principal planes.
+
+00:07:55.150 --> 00:07:59.650
+Let’s combine normal stress and
+shear at a more general angle.
+
+00:07:59.650 --> 00:08:03.990
+Cut out a tiny wedge.
+The sloping face has area A.
+
+00:08:03.990 --> 00:08:07.270
+Its outward normal makes
+angle phi with positive x.
+
+00:08:08.085 --> 00:08:11.535
+We already projected the sloping
+area onto a vertical face.
+
+00:08:11.535 --> 00:08:16.925
+The vertical face area, A sub x,
+is the sloping area times cosine phi.
+
+00:08:17.682 --> 00:08:19.912
+Now find the area of the bottom face.
+
+00:08:19.912 --> 00:08:23.752
+The horizontal edge is the opposite
+side of the same triangle.
+
+00:08:23.752 --> 00:08:26.462
+Multiply the sloping area by sine phi.
+
+00:08:27.232 --> 00:08:32.652
+Use the letter c for cosine phi.
+Use the letter s for sine phi.
+
+00:08:32.652 --> 00:08:35.262
+The vertical face area becomes A times c.
+
+00:08:35.262 --> 00:08:38.632
+The bottom face area becomes A times s.
+
+00:08:39.650 --> 00:08:44.150
+The arrows on the two old faces show
+positive normal and shear stresses.
+
+00:08:44.150 --> 00:08:47.100
+First consider only the horizontal forces.
+
+00:08:47.100 --> 00:08:48.860
+Find both leftward arrows.
+
+00:08:49.698 --> 00:08:55.008
+The first leftward push comes from
+the normal stress on the left face.
+
+00:08:55.008 --> 00:08:58.348
+Its force is sigma sub x times
+that face’s area, A times c.
+
+00:08:59.338 --> 00:09:03.558
+The other push comes from
+the shear on the bottom face.
+
+00:09:03.558 --> 00:09:07.058
+Multiply tau sub x y by
+the bottom area, A times s.
+
+00:09:08.035 --> 00:09:10.785
+The sloping face must supply
+a rightward component,
+
+00:09:10.785 --> 00:09:13.905
+F sub x, equal to the sum
+of those two pushes.
+
+00:09:14.610 --> 00:09:16.400
+Divide by the sloping area.
+
+00:09:16.400 --> 00:09:20.740
+Call the horizontal force per
+unit sloping area p sub x.
+
+00:09:20.740 --> 00:09:23.370
+Each term loses the common area factor.
+
+00:09:23.370 --> 00:09:27.970
+We have sigma sub x times c,
+plus tau sub x y times s.
+
+00:09:28.662 --> 00:09:30.672
+Now look for the two downward arrows.
+
+00:09:30.672 --> 00:09:33.512
+Which downward push belongs
+with the bottom area?
+
+00:09:33.512 --> 00:09:35.432
+Which belongs with the vertical area?
+
+00:09:38.672 --> 00:09:40.952
+Shear acts down on the vertical face.
+
+00:09:40.952 --> 00:09:44.032
+Normal stress acts down
+on the bottom face.
+
+00:09:44.032 --> 00:09:46.742
+Their forces add to give
+the upward component
+
+00:09:46.742 --> 00:09:49.382
+F sub y required on the sloping face.
+
+00:09:50.210 --> 00:09:52.300
+Again divide by the sloping area.
+
+00:09:52.300 --> 00:09:56.370
+We get p sub y, the vertical
+force per unit area on the slope.
+
+00:09:57.190 --> 00:09:59.240
+Bring back the horizontal component.
+
+00:09:59.240 --> 00:10:02.700
+Both numbers belong to one
+and the same sloping face.
+
+00:10:02.700 --> 00:10:05.190
+To find its normal and shear stresses,
+
+00:10:05.190 --> 00:10:07.590
+we still have to turn
+our measuring directions.
+
+00:10:08.397 --> 00:10:10.687
+Think of a unit arrow along the normal.
+
+00:10:10.687 --> 00:10:14.037
+Its horizontal part is cosine phi, or c.
+
+00:10:14.037 --> 00:10:16.297
+Its vertical part is sine phi, or s.
+
+00:10:16.297 --> 00:10:20.597
+These tell us how much each component
+contributes along the normal.
+
+00:10:21.377 --> 00:10:25.937
+Rotate that unit arrow ninety degrees
+counterclockwise to get the tangent.
+
+00:10:25.937 --> 00:10:28.107
+The components swap places.
+
+00:10:28.107 --> 00:10:32.397
+The horizontal part points left,
+so we get negative s and positive c.
+
+00:10:33.370 --> 00:10:36.210
+For normal stress, multiply
+each component of force per area
+
+00:10:36.210 --> 00:10:41.480
+by the matching part of the normal
+arrow. Add the two products.
+
+00:10:41.480 --> 00:10:45.130
+That gives p sub x times c,
+plus p sub y times s.
+
+00:10:45.928 --> 00:10:49.538
+For shear stress,
+do the same with the tangent.
+
+00:10:49.538 --> 00:10:53.468
+We get negative p sub x times s,
+plus p sub y times c.
+
+00:10:53.468 --> 00:10:56.598
+The minus sign comes from
+the leftward part of the tangent.
+
+00:10:57.318 --> 00:11:01.598
+Check zero degrees.
+Cosine is one, sine is zero.
+
+00:11:01.598 --> 00:11:04.858
+The normal points right
+and the tangent points up.
+
+00:11:04.858 --> 00:11:08.888
+The two formulas return the original
+horizontal and vertical components.
+
+00:11:09.568 --> 00:11:11.668
+Let’s put the pieces together.
+
+00:11:11.668 --> 00:11:15.528
+The top row gives the two components
+on our cut in the original coordinates.
+
+00:11:15.528 --> 00:11:18.338
+Keep an eye on the two
+copies of tau sub x y.
+
+00:11:19.128 --> 00:11:23.128
+On the left, substitute both components
+into the normal stress equation.
+
+00:11:23.128 --> 00:11:26.938
+Multiply the first bracket
+by c and the second by s.
+
+00:11:27.882 --> 00:11:31.812
+The two normal stresses pick up
+a squared cosine and a squared sine.
+
+00:11:31.812 --> 00:11:34.952
+Both shear terms contain s times c.
+
+00:11:34.952 --> 00:11:39.022
+They add to give twice tau
+sub x y times s times c.
+
+00:11:39.745 --> 00:11:42.255
+Now look on the right. For shear stress,
+
+00:11:42.255 --> 00:11:46.545
+multiply the first bracket by
+negative s and the second by c.
+
+00:11:46.545 --> 00:11:50.155
+Take care to distribute the minus
+sign across the whole first bracket.
+
+00:11:51.123 --> 00:11:53.913
+The two normal stresses
+now enter as a difference.
+
+00:11:53.913 --> 00:11:57.313
+The shear term carries cosine
+squared minus sine squared.
+
+00:11:57.313 --> 00:12:00.803
+These products lead to the
+double angles in the book.
+
+00:12:01.848 --> 00:12:03.538
+Here are the identities we need.
+
+00:12:03.538 --> 00:12:07.368
+Cosine squared minus sine
+squared is cosine of twice phi.
+
+00:12:07.368 --> 00:12:10.268
+Twice sine times cosine
+is sine of twice phi.
+
+00:12:10.985 --> 00:12:12.665
+Since the two squares add to one,
+
+00:12:12.665 --> 00:12:15.205
+we can also rewrite
+each square separately.
+
+00:12:15.205 --> 00:12:17.735
+Cosine squared gets the plus sign.
+
+00:12:17.735 --> 00:12:19.975
+Sine squared gets the minus sign.
+
+00:12:20.853 --> 00:12:23.283
+Use those identities in the normal stress.
+
+00:12:23.283 --> 00:12:27.363
+The constant terms make the average
+of the original normal stresses.
+
+00:12:27.363 --> 00:12:30.843
+Half their difference
+multiplies cosine of twice phi.
+
+00:12:30.843 --> 00:12:33.893
+The shear term multiplies
+sine of twice phi.
+
+00:12:34.720 --> 00:12:38.800
+For shear, negative half the difference
+multiplies sine of twice phi.
+
+00:12:38.800 --> 00:12:42.460
+The original shear multiplies
+cosine of twice phi.
+
+00:12:42.460 --> 00:12:45.510
+These are the two plane stress
+transformation equations.
+
+00:12:46.225 --> 00:12:49.345
+Keep the physical angle and
+the calculation angle separate.
+
+00:12:49.345 --> 00:12:52.105
+If we turn the face normal
+by forty five degrees,
+
+00:12:52.105 --> 00:12:55.315
+the angle inside the sine
+and cosine is ninety degrees.
+
+00:12:56.027 --> 00:12:58.367
+Try a point carrying all three stresses.
+
+00:12:58.367 --> 00:13:00.767
+Both normal stresses are tensile.
+
+00:13:00.767 --> 00:13:04.197
+Eighty megapascals in x and twenty in y.
+
+00:13:04.197 --> 00:13:07.107
+The shear points up on
+the positive x face.
+
+00:13:07.107 --> 00:13:09.537
+It’s positive forty megapascals.
+
+00:13:10.417 --> 00:13:12.867
+We want the stresses
+on this blue diagonal.
+
+00:13:12.867 --> 00:13:15.157
+Its normal points up and right.
+
+00:13:15.157 --> 00:13:17.777
+So phi is positive forty five degrees.
+
+00:13:17.777 --> 00:13:19.597
+Double it to get ninety degrees.
+
+00:13:20.398 --> 00:13:23.478
+Before we put in the stresses,
+evaluate the trigonometry.
+
+00:13:23.478 --> 00:13:25.768
+Sine of ninety degrees is one.
+
+00:13:25.768 --> 00:13:29.618
+Cosine of ninety degrees is zero.
+Which terms will disappear?
+
+00:13:32.128 --> 00:13:34.748
+Compute the average
+of the two normal stresses.
+
+00:13:34.748 --> 00:13:38.618
+Eighty plus twenty, divided by
+two, gives fifty megapascals.
+
+00:13:39.448 --> 00:13:42.838
+Now take half their
+difference. Keep x first.
+
+00:13:42.838 --> 00:13:46.848
+Eighty minus twenty, divided by
+two, gives thirty megapascals.
+
+00:13:47.658 --> 00:13:51.478
+Start with the normal stress.
+The average is always present.
+
+00:13:51.478 --> 00:13:54.178
+The half difference
+sits next to the cosine.
+
+00:13:54.178 --> 00:13:56.748
+The original shear sits next to the sine.
+
+00:13:57.505 --> 00:14:00.595
+Substitute fifty for the average,
+thirty for the half difference,
+
+00:14:00.595 --> 00:14:03.845
+and forty for the shear.
+The cosine term drops out.
+
+00:14:04.752 --> 00:14:07.192
+Fifty plus forty gives
+positive ninety megapascals.
+
+00:14:07.192 --> 00:14:10.782
+That’s a pull perpendicular
+to the diagonal.
+
+00:14:11.605 --> 00:14:12.925
+Now find the shear.
+
+00:14:12.925 --> 00:14:16.435
+This time the negative half
+difference is beside the sine.
+
+00:14:16.435 --> 00:14:19.085
+The original shear multiplies the cosine.
+
+00:14:19.868 --> 00:14:23.318
+Write negative thirty times
+one, plus forty times zero.
+
+00:14:23.318 --> 00:14:26.818
+What sign do you get, and which
+way does that put the shear arrow?
+
+00:14:29.475 --> 00:14:30.595
+Negative thirty megapascals.
+
+00:14:30.595 --> 00:14:35.955
+The negative sign tells us to draw
+the shear opposite the positive tangent.
+
+00:14:36.653 --> 00:14:41.123
+Draw the new face in place.
+Its outward normal points up and right.
+
+00:14:41.123 --> 00:14:43.523
+Positive tangent points up and left.
+
+00:14:43.523 --> 00:14:47.073
+We’ve changed the faces we
+inspect at the same point.
+
+00:14:47.917 --> 00:14:50.077
+The normal stress is positive ninety.
+
+00:14:50.077 --> 00:14:51.857
+Draw it outward along the normal.
+
+00:14:52.728 --> 00:14:54.838
+The shear stress is negative thirty.
+
+00:14:54.838 --> 00:14:57.418
+On this face it acts down and right.
+
+00:14:57.418 --> 00:14:59.488
+It runs parallel to the blue edge.
+
+00:15:00.233 --> 00:15:03.913
+For the shaft, we found a special
+cut with only normal stress.
+
+00:15:03.913 --> 00:15:07.343
+Can we find a direction that
+makes the shear vanish here too?
+
+00:15:07.343 --> 00:15:09.233
+That’s the problem we’ll solve next.
+
