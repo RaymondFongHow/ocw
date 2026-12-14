@@ -1,0 +1,1448 @@
+WEBVTT
+
+00:00:00.370 --> 00:00:03.350
+Here’s our steel rail
+with the same uniform
+
+00:00:03.350 --> 00:00:05.050
+downward load of two
+newtons per millimeter.
+
+00:00:05.050 --> 00:00:07.940
+The rail is six hundred millimeters long.
+
+00:00:07.940 --> 00:00:09.840
+With only the left end fixed,
+
+00:00:09.840 --> 00:00:12.440
+the tip would move down
+one and a half millimeters.
+
+00:00:13.402 --> 00:00:17.492
+This time place a rigid roller under
+the right end before applying the load.
+
+00:00:17.492 --> 00:00:21.862
+The roller starts flush, touching
+the rail with no gap. We call it a prop.
+
+00:00:21.862 --> 00:00:25.462
+It can push up on the rail
+and it allows the end to turn.
+
+00:00:26.243 --> 00:00:27.743
+The downward load is evenly spread.
+
+00:00:27.743 --> 00:00:31.183
+Does that mean the prop
+carries half of it?
+
+00:00:31.183 --> 00:00:34.583
+Picture what the two supports can
+do before committing to an answer.
+
+00:00:37.587 --> 00:00:42.767
+Start with the supports. The load
+is vertical. The roller is smooth.
+
+00:00:42.767 --> 00:00:46.047
+That leaves no horizontal
+force for the clamp to balance.
+
+00:00:46.995 --> 00:00:50.115
+The clamp can push vertically
+and resist rotation.
+
+00:00:50.115 --> 00:00:53.345
+Use R sub A for its vertical force.
+
+00:00:53.345 --> 00:00:57.655
+Use M sub A for the external couple
+the clamp applies to the rail.
+
+00:00:58.512 --> 00:01:01.042
+The roller supplies only a vertical force.
+
+00:01:01.042 --> 00:01:03.792
+Call its upward reaction R sub B.
+
+00:01:03.792 --> 00:01:07.082
+This is the prop force we
+introduced in the last lesson.
+
+00:01:07.082 --> 00:01:09.352
+Now we have three unknown quantities.
+
+00:01:10.208 --> 00:01:13.598
+In the vertical plane we have
+two useful balance equations.
+
+00:01:13.598 --> 00:01:15.938
+The vertical forces sum to zero.
+
+00:01:15.938 --> 00:01:19.018
+The moments about the left
+clamp sum to zero.
+
+00:01:19.018 --> 00:01:22.778
+Taking moments about a different point
+would reuse the same information.
+
+00:01:23.495 --> 00:01:26.625
+Three unknowns and only
+two independent equations.
+
+00:01:26.625 --> 00:01:28.905
+We say the beam is statically
+indeterminate by one.
+
+00:01:28.905 --> 00:01:33.245
+We need one more piece of information
+about how the rail bends.
+
+00:01:34.043 --> 00:01:37.383
+Separate the rail from the supports
+and draw what they do to it.
+
+00:01:37.383 --> 00:01:39.393
+For force and moment balance,
+
+00:01:39.393 --> 00:01:42.593
+multiply the load intensity
+by the full loaded length.
+
+00:01:43.508 --> 00:01:46.428
+That gives twelve hundred
+newtons downward at the midpoint.
+
+00:01:46.428 --> 00:01:49.838
+This replacement preserves
+the total force and moment.
+
+00:01:49.838 --> 00:01:52.678
+For deflection we’ll need
+the original spread of the load.
+
+00:01:53.432 --> 00:01:56.202
+Both reactions point up in the drawing.
+
+00:01:56.202 --> 00:01:58.552
+Take counterclockwise moments as positive.
+
+00:01:58.552 --> 00:02:02.022
+The prop turns the beam
+counterclockwise about the clamp.
+
+00:02:02.022 --> 00:02:04.182
+The applied load turns it clockwise.
+
+00:02:04.933 --> 00:02:06.213
+Try an equal split.
+
+00:02:06.213 --> 00:02:10.053
+Six hundred newtons upward at each
+support balances the forces.
+
+00:02:10.053 --> 00:02:13.813
+The prop now balances the entire
+moment of the applied load.
+
+00:02:13.813 --> 00:02:15.733
+The clamp couple would be zero.
+
+00:02:16.393 --> 00:02:20.703
+Try the other extreme. Let the clamp
+carry all twelve hundred newtons.
+
+00:02:20.703 --> 00:02:24.703
+Give it a counterclockwise couple
+of three hundred and sixty newton meters.
+
+00:02:24.703 --> 00:02:27.653
+The force and moment
+equations are satisfied again.
+
+00:02:28.350 --> 00:02:29.820
+Both trials balance.
+
+00:02:29.820 --> 00:02:33.870
+Which trial actually puts the tip
+at exactly the height of the roller?
+
+00:02:33.870 --> 00:02:35.810
+We’ll find that neither one does.
+
+00:02:37.665 --> 00:02:40.265
+Look at the bent shape
+we’re trying to produce.
+
+00:02:40.265 --> 00:02:43.145
+At the left clamp the centerline cannot
+
+00:02:43.145 --> 00:02:45.785
+move up or down and
+the tangent cannot turn.
+
+00:02:45.785 --> 00:02:49.245
+The vertical displacement and
+slope are both zero there.
+
+00:02:50.225 --> 00:02:54.085
+At the right end the beam and roller
+have to fit together after bending.
+
+00:02:54.085 --> 00:02:56.865
+The prop is rigid and starts in contact.
+
+00:02:56.865 --> 00:02:59.375
+Its top stays at the original height.
+
+00:02:59.375 --> 00:03:02.785
+So the vertical displacement
+at the tip must also be zero.
+
+00:03:03.465 --> 00:03:06.675
+Watch the blue tangent.
+A roller lets that end rotate.
+
+00:03:06.675 --> 00:03:10.525
+A tip at the right height can
+still have a nonzero slope.
+
+00:03:11.375 --> 00:03:14.325
+Matching the allowed motion
+is called compatibility.
+
+00:03:14.325 --> 00:03:18.385
+Our missing equation is the vertical
+displacement condition at the roller.
+
+00:03:18.385 --> 00:03:22.525
+Now we need to express that displacement
+in terms of the unknown force.
+
+00:03:23.295 --> 00:03:25.925
+Pick the prop force as
+the redundant reaction.
+
+00:03:25.925 --> 00:03:29.585
+That word means we can release
+its restraint and still have
+
+00:03:29.585 --> 00:03:31.905
+a stable beam whose reactions
+we can solve with statics.
+
+00:03:32.790 --> 00:03:36.870
+Erase the prop on the drawing.
+What remains is a cantilever.
+
+00:03:36.870 --> 00:03:40.110
+The original distributed load
+deflects the tip downward.
+
+00:03:40.838 --> 00:03:43.508
+On a second drawing keep
+that same cantilever
+
+00:03:43.508 --> 00:03:46.298
+and apply only an upward force at the tip.
+
+00:03:46.298 --> 00:03:49.238
+That gives a second deflection,
+this time upward.
+
+00:03:49.983 --> 00:03:52.243
+We haven’t guessed the size of that force.
+
+00:03:52.243 --> 00:03:55.303
+We’ll choose it to make
+the two tip movements cancel.
+
+00:03:55.303 --> 00:03:58.573
+Both diagrams use the same
+clamp and the same beam.
+
+00:03:59.427 --> 00:04:02.197
+Superposition means adding
+the signed effects of separate loads.
+
+00:04:02.197 --> 00:04:05.477
+Match the point and the direction.
+
+00:04:05.477 --> 00:04:08.837
+Here both readings are
+vertical, at the right tip.
+
+00:04:08.837 --> 00:04:11.707
+Adding the largest deflection
+from each case would
+
+00:04:11.707 --> 00:04:14.226
+fail if those occurred
+at different positions.
+
+00:04:15.092 --> 00:04:17.872
+The red mark is the tip
+under the spread load.
+
+00:04:17.872 --> 00:04:21.612
+The brown mark is the tip under
+the upward reaction alone.
+
+00:04:21.612 --> 00:04:24.962
+Use a subscript for the load
+that caused each movement.
+
+00:04:24.962 --> 00:04:26.482
+Add the signed values.
+
+00:04:27.443 --> 00:04:30.383
+For the flush roller we
+need that sum to equal zero.
+
+00:04:30.383 --> 00:04:32.583
+We’re matching a displacement.
+
+00:04:32.583 --> 00:04:35.173
+The two forces can have
+different magnitudes.
+
+00:04:36.002 --> 00:04:40.062
+This works because the response
+is linear. Deflections stay small.
+
+00:04:40.062 --> 00:04:43.562
+The material stays in
+its linear elastic range.
+
+00:04:43.562 --> 00:04:47.072
+The support conditions for our
+two released cases stay the same.
+
+00:04:47.917 --> 00:04:52.417
+Contact requires some care.
+A loose roller cannot pull a beam down.
+
+00:04:52.417 --> 00:04:54.547
+If our calculation calls for that,
+
+00:04:54.547 --> 00:04:57.037
+we have to reconsider whether
+the parts still touch.
+
+00:04:57.775 --> 00:05:01.015
+Take the cantilever under
+the full uniform load first.
+
+00:05:01.015 --> 00:05:04.365
+In Shigley’s beam table,
+case three, the tip deflection
+
+00:05:04.365 --> 00:05:08.065
+is negative load intensity times
+length to the fourth power,
+
+00:05:08.065 --> 00:05:10.375
+divided by eight times
+the bending rigidity.
+
+00:05:11.370 --> 00:05:13.310
+Use newtons and millimeters.
+
+00:05:13.310 --> 00:05:16.700
+Put two times six hundred
+to the fourth on top.
+
+00:05:16.700 --> 00:05:21.120
+Put eight times two point one six
+times ten to the tenth underneath.
+
+00:05:21.120 --> 00:05:22.520
+Keep the minus sign.
+
+00:05:23.315 --> 00:05:25.025
+The spread load produces
+a tip displacement
+
+00:05:25.025 --> 00:05:27.975
+of negative one point five millimeters.
+
+00:05:27.975 --> 00:05:31.695
+That recovers the unrestrained tip
+value from the previous lesson.
+
+00:05:32.443 --> 00:05:35.803
+Check the length units.
+Newtons per millimeter times
+
+00:05:35.803 --> 00:05:38.893
+millimeters to the fourth
+gives newton millimeters cubed.
+
+00:05:38.893 --> 00:05:43.373
+Divide by newton millimeters squared.
+One millimeter unit remains.
+
+00:05:44.088 --> 00:05:47.308
+The twelve hundred newton resultant
+helped us with equilibrium.
+
+00:05:47.308 --> 00:05:50.818
+In this formula the input
+is two newtons per millimeter,
+
+00:05:50.818 --> 00:05:52.918
+because the load
+is spread across the span.
+
+00:05:53.700 --> 00:05:56.550
+Use the end load case for
+the second cantilever.
+
+00:05:56.550 --> 00:05:59.050
+The table shows a downward force.
+
+00:05:59.050 --> 00:06:02.140
+Our prop pushes up, so reverse the sign.
+
+00:06:02.140 --> 00:06:05.750
+The upward displacement is the
+reaction times the length cubed,
+
+00:06:05.750 --> 00:06:08.030
+divided by three times
+the bending rigidity.
+
+00:06:08.867 --> 00:06:10.887
+Factor out the unknown force.
+
+00:06:10.887 --> 00:06:14.067
+What remains is the displacement
+per newton at this tip,
+
+00:06:14.067 --> 00:06:17.707
+called the flexibility.
+Use a lowercase f for that quantity.
+
+00:06:18.422 --> 00:06:20.382
+Cube six hundred for the numerator.
+
+00:06:20.382 --> 00:06:24.622
+The denominator is three times two
+point one six times ten to the tenth.
+
+00:06:24.622 --> 00:06:28.102
+The units come out in
+millimeters per newton.
+
+00:06:29.138 --> 00:06:31.978
+That leaves one over three
+hundred millimeters per newton.
+
+00:06:31.978 --> 00:06:35.688
+So one newton would raise the tip by
+one three hundredth of a millimeter.
+
+00:06:36.492 --> 00:06:38.932
+Three hundred newtons
+lifts it one millimeter.
+
+00:06:38.932 --> 00:06:42.071
+What force will undo a one
+and a half millimeter drop?
+
+00:06:45.152 --> 00:06:49.382
+Start at zero and follow the red
+arrow down to negative one point five.
+
+00:06:49.382 --> 00:06:52.552
+We want the final position to be
+back at the original level.
+
+00:06:53.527 --> 00:06:57.697
+The brown arrow must climb one and
+a half millimeters. In the equation,
+
+00:06:57.697 --> 00:07:01.817
+multiply the tip flexibility
+by the unknown upward reaction.
+
+00:07:01.817 --> 00:07:04.107
+This contributes a positive displacement.
+
+00:07:04.918 --> 00:07:07.218
+Move the negative drop to the other side.
+
+00:07:07.218 --> 00:07:10.498
+Divide the required lift by
+the displacement per newton.
+
+00:07:10.498 --> 00:07:13.368
+Millimeters cancel and
+the answer is in newtons.
+
+00:07:14.090 --> 00:07:16.590
+We need four hundred and
+fifty newtons upward.
+
+00:07:16.590 --> 00:07:20.750
+Check it by multiplying four hundred
+and fifty by one over three hundred.
+
+00:07:20.750 --> 00:07:23.740
+That restores exactly one
+and a half millimeters.
+
+00:07:24.523 --> 00:07:28.033
+Divide the reaction by
+the twelve hundred newton total.
+
+00:07:28.033 --> 00:07:30.323
+The prop carries three
+eighths, less than half.
+
+00:07:30.323 --> 00:07:33.543
+Six hundred newtons would
+lift the tip two millimeters,
+
+00:07:33.543 --> 00:07:34.943
+half a millimeter too far.
+
+00:07:35.822 --> 00:07:38.512
+We can see the fraction
+without putting in any values.
+
+00:07:38.512 --> 00:07:41.112
+Write the downward
+deflection with a minus sign
+
+00:07:41.112 --> 00:07:44.762
+and the upward one with a plus
+sign. Set their sum to zero.
+
+00:07:45.565 --> 00:07:47.945
+Move the spread load term to the right.
+
+00:07:47.945 --> 00:07:51.805
+Divide both sides by length
+cubed over bending rigidity.
+
+00:07:51.805 --> 00:07:54.815
+That leaves the reaction
+over three on the left
+
+00:07:54.815 --> 00:07:57.365
+and the total load over
+eight on the right.
+
+00:07:58.238 --> 00:08:03.118
+Multiply by three. The prop supplies
+three eighths of the total load.
+
+00:08:03.118 --> 00:08:06.138
+Check the propped uniform
+load case in Shigley’s table.
+
+00:08:06.138 --> 00:08:08.308
+Case thirteen gives the same result.
+
+00:08:09.157 --> 00:08:13.337
+Doubling the bending rigidity
+everywhere would halve both deflections.
+
+00:08:13.337 --> 00:08:16.117
+The reaction that cancels
+them stays the same,
+
+00:08:16.117 --> 00:08:18.997
+even though the beam bends
+less between supports.
+
+00:08:18.997 --> 00:08:22.787
+This cancellation depends on our
+flush support and uniform beam.
+
+00:08:23.597 --> 00:08:27.357
+Put the four hundred and fifty newton
+reaction back on the free body.
+
+00:08:27.357 --> 00:08:31.197
+The total upward force must balance
+twelve hundred newtons downward.
+
+00:08:31.922 --> 00:08:33.962
+Subtract four hundred and fifty.
+
+00:08:33.962 --> 00:08:37.182
+That leaves seven hundred and
+fifty newtons upward at the clamp.
+
+00:08:37.902 --> 00:08:39.492
+Take moments about the clamp.
+
+00:08:39.492 --> 00:08:42.632
+The upward prop has
+the full span as its arm.
+
+00:08:42.632 --> 00:08:45.582
+The resultant of the downward
+load acts halfway along.
+
+00:08:46.397 --> 00:08:48.777
+Move the two force
+terms to the other side.
+
+00:08:48.777 --> 00:08:51.947
+The clamp must supply twelve
+hundred times three hundred,
+
+00:08:51.947 --> 00:08:54.647
+minus four hundred and
+fifty times six hundred.
+
+00:08:54.647 --> 00:08:56.927
+These products are in newton millimeters.
+
+00:08:57.792 --> 00:09:00.832
+The difference is positive ninety
+thousand newton millimeters.
+
+00:09:00.832 --> 00:09:04.822
+Divide by a thousand to get ninety
+newton meters counterclockwise.
+
+00:09:04.822 --> 00:09:07.062
+This is the external moment on the beam.
+
+00:09:07.777 --> 00:09:10.137
+Check about the roller. In newton meters,
+
+00:09:10.137 --> 00:09:14.587
+the positive ninety from the clamp
+and the positive three sixty
+
+00:09:14.587 --> 00:09:18.777
+from the load balance the negative
+four fifty from the clamp force.
+
+00:09:18.777 --> 00:09:20.477
+The moment balance closes.
+
+00:09:21.183 --> 00:09:22.573
+Try a different station.
+
+00:09:22.573 --> 00:09:25.913
+Move to the midpoint, three
+hundred millimeters from the clamp.
+
+00:09:25.913 --> 00:09:28.773
+Use the full uniform load expression from
+
+00:09:28.773 --> 00:09:31.473
+the table and put three hundred in for x.
+
+00:09:31.473 --> 00:09:32.953
+The spread load alone
+moves that point down
+
+00:09:32.953 --> 00:09:35.883
+zero point five three
+one two five millimeters.
+
+00:09:36.860 --> 00:09:41.190
+Now use the cantilever end force
+expression at exactly the same station.
+
+00:09:41.190 --> 00:09:43.870
+The upward reaction gives a lift of zero
+
+00:09:43.870 --> 00:09:46.180
+point four six eight
+seven five millimeters.
+
+00:09:46.840 --> 00:09:49.350
+The two tip movements
+were equal and opposite.
+
+00:09:49.350 --> 00:09:52.070
+Do these two midpoint
+movements cancel as well?
+
+00:09:54.637 --> 00:09:58.657
+Follow the two colored marks
+to their sum, shown in blue.
+
+00:09:58.657 --> 00:10:02.427
+The midpoint drops by zero point
+zero six two five millimeters.
+
+00:10:02.427 --> 00:10:04.717
+The rest of the blue
+curve comes from adding
+
+00:10:04.717 --> 00:10:06.667
+the two values at every other station.
+
+00:10:07.462 --> 00:10:10.462
+The prop requires the right
+end to return to zero.
+
+00:10:10.462 --> 00:10:12.822
+It doesn’t hold the entire rail straight.
+
+00:10:12.822 --> 00:10:15.982
+This is why we add the deflections
+at matching positions.
+
+00:10:16.813 --> 00:10:20.263
+Before loading the rail, lower
+the roller by half a millimeter.
+
+00:10:20.263 --> 00:10:24.183
+Call this initial gap g.
+Hold the load fixed.
+
+00:10:24.183 --> 00:10:26.693
+Will the beam reach the roller,
+and if it does,
+
+00:10:26.693 --> 00:10:29.033
+will the upward force
+increase or decrease?
+
+00:10:32.465 --> 00:10:34.675
+First imagine the roller is absent.
+
+00:10:34.675 --> 00:10:37.975
+The tip wants to drop one
+and a half millimeters.
+
+00:10:37.975 --> 00:10:40.015
+That takes it below the roller level,
+
+00:10:40.015 --> 00:10:42.525
+so the tip must make
+contact as we load the rail.
+
+00:10:43.355 --> 00:10:44.935
+Once the beam rests on the roller,
+
+00:10:44.935 --> 00:10:48.305
+its final displacement equals
+negative half a millimeter.
+
+00:10:48.305 --> 00:10:50.315
+The support condition has changed.
+
+00:10:51.107 --> 00:10:55.307
+Our compatibility equation has exactly
+the same two terms on the left.
+
+00:10:55.307 --> 00:10:57.797
+Only the right hand side changes.
+
+00:10:57.797 --> 00:11:00.867
+We now need to lift the free
+tip by one millimeter.
+
+00:11:01.680 --> 00:11:04.520
+One millimeter divided
+by one over three hundred
+
+00:11:04.520 --> 00:11:06.940
+millimeters per newton
+gives three hundred newtons.
+
+00:11:06.940 --> 00:11:09.810
+Lowering the support reduces
+its share of the load.
+
+00:11:10.547 --> 00:11:11.907
+Plot the two results.
+
+00:11:11.907 --> 00:11:16.277
+Put gap along the bottom and upward
+prop force on the vertical axis.
+
+00:11:16.277 --> 00:11:18.707
+While the roller touches,
+subtract the gap from
+
+00:11:18.707 --> 00:11:21.527
+the unsupported drop and
+divide by flexibility.
+
+00:11:22.505 --> 00:11:24.725
+For each half millimeter
+we lower the support,
+
+00:11:24.725 --> 00:11:28.035
+the reaction falls by another
+hundred and fifty newtons.
+
+00:11:28.035 --> 00:11:30.775
+At a gap of one and a half
+millimeters the beam
+
+00:11:30.775 --> 00:11:32.995
+just reaches the roller with zero force.
+
+00:11:33.755 --> 00:11:35.115
+Keep lowering the roller.
+
+00:11:35.115 --> 00:11:38.125
+Extending the slope would
+predict a downward pull.
+
+00:11:38.125 --> 00:11:42.315
+That’s impossible for a loose prop,
+so the physical graph stays at zero.
+
+00:11:43.317 --> 00:11:45.507
+For a two millimeter gap the tip drops
+
+00:11:45.507 --> 00:11:48.487
+its full one and a half
+millimeters and stops.
+
+00:11:48.487 --> 00:11:51.627
+The remaining half
+millimeter is empty space.
+
+00:11:51.627 --> 00:11:54.217
+Check whether contact
+exists before setting
+
+00:11:54.217 --> 00:11:55.957
+a displacement equal to the support level.
+
+00:11:56.622 --> 00:11:58.872
+Put the roller back
+at its original height.
+
+00:11:58.872 --> 00:12:01.952
+Replace the uniform load
+with a single downward
+
+00:12:01.952 --> 00:12:03.932
+force of eight hundred and ten newtons.
+
+00:12:03.932 --> 00:12:07.082
+It acts four hundred
+millimeters from the right end.
+
+00:12:07.082 --> 00:12:09.482
+We’ll keep the letter B
+for that right support,
+
+00:12:09.482 --> 00:12:11.642
+even if a table labels
+the points differently.
+
+00:12:12.500 --> 00:12:16.140
+Mark the distance from each
+support. Use lowercase a for
+
+00:12:16.140 --> 00:12:19.700
+the left distance and lowercase
+b for the right distance.
+
+00:12:19.700 --> 00:12:22.880
+Use the left distance for
+the prop reaction formula.
+
+00:12:22.880 --> 00:12:26.270
+Subtract four hundred from
+the six hundred millimeter span.
+
+00:12:26.270 --> 00:12:28.330
+That gives two hundred millimeters.
+
+00:12:29.078 --> 00:12:32.688
+The left end is fixed.
+The right end is simple.
+
+00:12:32.688 --> 00:12:37.348
+The force falls between the supports,
+away from the midpoint.
+
+00:12:37.348 --> 00:12:38.868
+Case twelve fits.
+
+00:12:38.868 --> 00:12:43.028
+Read the prop reaction as the force
+times the square of the left distance,
+
+00:12:43.028 --> 00:12:48.248
+times three spans minus that left
+distance, over twice the span cubed.
+
+00:12:49.155 --> 00:12:51.745
+That combination of lengths
+looks mysterious.
+
+00:12:51.745 --> 00:12:54.235
+Let’s check it by taking
+the prop away once more.
+
+00:12:54.973 --> 00:12:56.193
+Take off the roller.
+
+00:12:56.193 --> 00:12:59.613
+The force bends the rail
+between the clamp and the load.
+
+00:12:59.613 --> 00:13:02.743
+The remaining segment
+is straight but tilted.
+
+00:13:02.743 --> 00:13:05.723
+Use the cantilever
+expression beyond the force.
+
+00:13:05.723 --> 00:13:09.203
+Evaluate it at the right tip,
+where the prop belongs.
+
+00:13:10.073 --> 00:13:12.193
+Insert the force, eight hundred and ten,
+
+00:13:12.193 --> 00:13:14.653
+and the distance from
+the clamp, two hundred.
+
+00:13:14.653 --> 00:13:18.073
+The bracket is three times
+six hundred minus two hundred.
+
+00:13:18.073 --> 00:13:21.073
+Divide the product by six
+times the bending rigidity.
+
+00:13:21.847 --> 00:13:25.107
+The released tip drops four
+tenths of a millimeter.
+
+00:13:25.107 --> 00:13:27.787
+Using the deflection directly
+under the force would
+
+00:13:27.787 --> 00:13:30.677
+miss the effect of that
+straight, tilted segment.
+
+00:13:31.352 --> 00:13:33.442
+Put the upward force back at the tip.
+
+00:13:33.442 --> 00:13:36.152
+The flexibility there is unchanged.
+
+00:13:36.152 --> 00:13:40.652
+We need its upward displacement to cancel
+the four tenths of a millimeter.
+
+00:13:41.590 --> 00:13:43.870
+That takes a hundred and twenty newtons.
+
+00:13:43.870 --> 00:13:47.280
+The same result follows
+from the table by dividing
+
+00:13:47.280 --> 00:13:49.440
+the released tip drop
+by the tip flexibility.
+
+00:13:50.232 --> 00:13:51.832
+Check case twelve directly.
+
+00:13:51.832 --> 00:13:56.262
+Three spans minus the left distance
+gave sixteen hundred millimeters.
+
+00:13:56.262 --> 00:13:58.732
+With two times the span cubed underneath,
+
+00:13:58.732 --> 00:14:01.902
+the formula gives the same hundred
+and twenty newton reaction.
+
+00:14:02.750 --> 00:14:04.900
+Subtract it from eight hundred and ten.
+
+00:14:04.900 --> 00:14:08.280
+The left clamp supports six
+hundred and ninety newtons upward.
+
+00:14:09.047 --> 00:14:11.697
+Take moments about the clamp
+in newton millimeters.
+
+00:14:11.697 --> 00:14:13.747
+Eight hundred and ten times two hundred,
+
+00:14:13.747 --> 00:14:16.207
+minus a hundred and
+twenty times six hundred,
+
+00:14:16.207 --> 00:14:19.447
+leaves ninety thousand newton
+millimeters counterclockwise.
+
+00:14:20.262 --> 00:14:23.762
+The right support can rotate,
+so it contributes no couple.
+
+00:14:23.762 --> 00:14:26.092
+What would change if we
+locked that rotation?
+
+00:14:26.858 --> 00:14:29.378
+Keep the off-center load
+exactly where it was.
+
+00:14:29.378 --> 00:14:33.658
+Replace the roller by a second
+rigid clamp. Look at the right end.
+
+00:14:34.682 --> 00:14:37.362
+The heights at both ends are still fixed.
+
+00:14:37.362 --> 00:14:40.172
+The vertical displacement
+must vanish at each one.
+
+00:14:40.992 --> 00:14:43.822
+Now the right tangent has
+to stay horizontal as well.
+
+00:14:43.822 --> 00:14:46.342
+Both end slopes must be zero.
+
+00:14:46.342 --> 00:14:50.242
+The second clamp can supply a couple
+to enforce that new condition.
+
+00:14:51.143 --> 00:14:54.373
+In transverse bending there
+are now four unknowns.
+
+00:14:54.373 --> 00:14:57.513
+Two vertical forces and
+two external couples.
+
+00:14:57.513 --> 00:15:01.693
+Force and moment balance still give
+just two independent equations.
+
+00:15:02.462 --> 00:15:04.392
+Release the right clamp in your mind.
+
+00:15:04.392 --> 00:15:07.002
+To restore it you would
+have to match two movements,
+
+00:15:07.002 --> 00:15:09.502
+the vertical displacement
+and the rotation.
+
+00:15:09.502 --> 00:15:12.202
+The fixed-end table has
+already done that work.
+
+00:15:13.102 --> 00:15:16.172
+These four sketches differ
+in small but important ways.
+
+00:15:16.172 --> 00:15:19.842
+Start with the restraints.
+We need a clamp at each end.
+
+00:15:20.648 --> 00:15:23.898
+That removes case twelve.
+Now match the load.
+
+00:15:23.898 --> 00:15:26.188
+We have a single concentrated force.
+
+00:15:27.142 --> 00:15:29.932
+That removes the distributed
+load in case sixteen.
+
+00:15:29.932 --> 00:15:34.252
+Only the two point load cases
+remain. Check the position.
+
+00:15:35.223 --> 00:15:37.173
+Our force sits away from the middle.
+
+00:15:37.173 --> 00:15:41.003
+Choose case fifteen. Case
+fourteen, the centered force,
+
+00:15:41.003 --> 00:15:43.123
+will give us a useful
+symmetry check later.
+
+00:15:44.020 --> 00:15:46.240
+In the table the left support
+is number one and the right
+
+00:15:46.240 --> 00:15:50.290
+support is number two.
+Start with the left reaction.
+
+00:15:50.290 --> 00:15:54.020
+Notice that the squared distance
+is the distance from the opposite end.
+
+00:15:54.765 --> 00:15:58.675
+Use four hundred squared.
+Multiply by eight hundred and ten,
+
+00:15:58.675 --> 00:16:02.325
+then by three times two
+hundred plus four hundred.
+
+00:16:02.325 --> 00:16:04.085
+Divide by six hundred cubed.
+
+00:16:04.987 --> 00:16:07.877
+The left clamp pushes up
+with six hundred newtons.
+
+00:16:07.877 --> 00:16:10.117
+The force acts closer to this clamp,
+
+00:16:10.117 --> 00:16:12.207
+so we expect the left
+support to carry more.
+
+00:16:12.983 --> 00:16:15.533
+Swap the two distances
+for the right reaction.
+
+00:16:15.533 --> 00:16:18.543
+Now the distance from the left
+clamp is the one we square.
+
+00:16:19.427 --> 00:16:22.577
+Three times four hundred plus two
+hundred gives fourteen hundred.
+
+00:16:22.577 --> 00:16:26.267
+The result is two hundred and ten
+newtons upward at the right clamp.
+
+00:16:26.267 --> 00:16:29.597
+The roller in the previous setup
+carried only a hundred and twenty.
+
+00:16:30.298 --> 00:16:33.228
+Check the total.
+Six hundred plus two hundred
+
+00:16:33.228 --> 00:16:36.178
+and ten balances all eight
+hundred and ten newtons.
+
+00:16:36.178 --> 00:16:38.068
+We still have two moments to find.
+
+00:16:38.837 --> 00:16:42.107
+Before entering the moment
+formulas, inspect the arrows.
+
+00:16:42.107 --> 00:16:45.397
+The left clamp turns
+the beam counterclockwise.
+
+00:16:45.397 --> 00:16:47.927
+The right clamp turns it clockwise.
+
+00:16:47.927 --> 00:16:51.667
+Positive values in the table
+follow those individual arrows.
+
+00:16:52.620 --> 00:16:55.070
+For the left moment
+multiply force by the left
+
+00:16:55.070 --> 00:16:57.480
+distance and the square
+of the right distance.
+
+00:16:57.480 --> 00:16:59.560
+Divide by the span squared.
+
+00:16:59.560 --> 00:17:02.590
+In millimeters that’s eight
+hundred and ten times two
+
+00:17:02.590 --> 00:17:05.410
+hundred times four hundred squared,
+over six hundred squared.
+
+00:17:06.220 --> 00:17:08.890
+The left moment is seventy two
+thousand newton millimeters,
+
+00:17:08.890 --> 00:17:11.520
+or seventy two newton
+meters counterclockwise.
+
+00:17:12.315 --> 00:17:14.265
+Swap the lengths for the right moment.
+
+00:17:14.265 --> 00:17:18.355
+This time two hundred gets squared.
+Compare the two formulas.
+
+00:17:18.355 --> 00:17:20.555
+We should get half the left magnitude.
+
+00:17:21.227 --> 00:17:25.557
+We do. The right moment is thirty
+six newton meters clockwise.
+
+00:17:25.557 --> 00:17:28.567
+Report thirty six if
+the question wants its magnitude.
+
+00:17:29.408 --> 00:17:32.558
+Now use one common sign
+convention for the whole beam.
+
+00:17:32.558 --> 00:17:34.568
+With counterclockwise positive the left
+
+00:17:34.568 --> 00:17:37.888
+external reaction moment
+is plus seventy two.
+
+00:17:37.888 --> 00:17:40.068
+The right one is negative thirty six.
+
+00:17:40.757 --> 00:17:42.577
+Check moments about the left clamp.
+
+00:17:42.577 --> 00:17:45.087
+Use meters for both lever arms.
+
+00:17:45.087 --> 00:17:48.657
+Start with plus seventy
+two and minus thirty six.
+
+00:17:48.657 --> 00:17:51.747
+The right reaction
+contributes a positive moment.
+
+00:17:51.747 --> 00:17:54.097
+The applied force
+contributes a negative one.
+
+00:17:54.888 --> 00:17:58.868
+Two hundred and ten times zero point
+six gives a hundred and twenty six.
+
+00:17:58.868 --> 00:18:03.058
+Eight hundred and ten times zero point
+two gives a hundred and sixty two.
+
+00:18:03.058 --> 00:18:04.638
+The total is zero.
+
+00:18:05.508 --> 00:18:09.368
+Now switch from external couples
+to the internal bending diagram.
+
+00:18:09.368 --> 00:18:13.818
+Just inside the left clamp, a cut
+must balance positive seventy two.
+
+00:18:13.818 --> 00:18:17.118
+It starts at negative seventy two.
+
+00:18:17.118 --> 00:18:20.118
+The left shear adds six
+hundred times zero point two.
+
+00:18:20.118 --> 00:18:23.638
+That reaches positive forty
+eight under the force.
+
+00:18:24.388 --> 00:18:26.598
+Across the last four tenths of a meter
+
+00:18:26.598 --> 00:18:29.828
+the shear is negative two hundred and ten.
+
+00:18:29.828 --> 00:18:34.018
+Subtract eighty four and the internal
+moment ends at negative thirty six.
+
+00:18:34.018 --> 00:18:37.978
+Both ends have negative internal
+moment, also called hogging.
+
+00:18:37.978 --> 00:18:40.528
+The external couples turn opposite ways.
+
+00:18:41.525 --> 00:18:44.925
+Slide the force to the exact
+middle of the doubly clamped beam.
+
+00:18:44.925 --> 00:18:47.205
+Which reactions must match now?
+
+00:18:47.205 --> 00:18:50.445
+Does symmetry mean the clamps
+can let go of their moments?
+
+00:18:54.393 --> 00:18:56.973
+Symmetry gives equal vertical reactions.
+
+00:18:56.973 --> 00:18:59.663
+Each carries half of eight
+hundred and ten newtons,
+
+00:18:59.663 --> 00:19:01.023
+or four hundred and five.
+
+00:19:01.765 --> 00:19:04.125
+Both distances become half the span.
+
+00:19:04.125 --> 00:19:06.895
+In either moment formula we
+multiply the force by the cube
+
+00:19:06.895 --> 00:19:10.665
+of half the span, then
+divide by the span squared.
+
+00:19:10.665 --> 00:19:13.445
+Simplify to force times span over eight.
+
+00:19:14.322 --> 00:19:16.812
+Use zero point six meters for the span.
+
+00:19:16.812 --> 00:19:20.892
+Each clamp applies a couple of sixty
+point seven five newton meters.
+
+00:19:20.892 --> 00:19:23.182
+The two external turns are opposite.
+
+00:19:24.122 --> 00:19:26.402
+The ends still have to stay horizontal.
+
+00:19:26.402 --> 00:19:29.532
+Symmetry makes the two
+moment magnitudes equal.
+
+00:19:29.532 --> 00:19:31.102
+It doesn’t remove the restraint.
+
+00:19:31.900 --> 00:19:33.330
+Keep the centered force.
+
+00:19:33.330 --> 00:19:37.950
+Restore the original uniform load
+as well. Both ends are clamped.
+
+00:19:37.950 --> 00:19:41.720
+Can we reuse the one and a half
+millimeter cantilever drop?
+
+00:19:44.377 --> 00:19:48.097
+The uniform load is the same,
+but the supports have changed.
+
+00:19:48.097 --> 00:19:50.627
+Case sixteen has the right restraints.
+
+00:19:50.627 --> 00:19:54.107
+At the center, the spread
+load gives a downward movement
+
+00:19:54.107 --> 00:19:56.607
+of zero point zero three
+one two five millimeters.
+
+00:19:57.288 --> 00:19:59.588
+For the point load use case fourteen.
+
+00:19:59.588 --> 00:20:03.728
+Force times length cubed
+over a hundred and ninety
+
+00:20:03.728 --> 00:20:06.398
+two times bending rigidity gives the drop.
+
+00:20:06.398 --> 00:20:10.138
+It comes to about zero point
+zero four two two millimeters.
+
+00:20:11.010 --> 00:20:13.430
+Both effects act vertically
+at the same station,
+
+00:20:13.430 --> 00:20:16.830
+with the same restraints.
+Add the two negatives.
+
+00:20:16.830 --> 00:20:21.159
+The center moves down about zero point
+zero seven three four millimeters.
+
+00:20:21.860 --> 00:20:24.460
+If the point load acted sideways instead,
+
+00:20:24.460 --> 00:20:27.860
+on a section aligned with
+its principal bending axes,
+
+00:20:27.860 --> 00:20:31.290
+its deflection would belong
+in the sideways calculation.
+
+00:20:31.290 --> 00:20:33.510
+Always match directions before adding.
+
+00:20:34.255 --> 00:20:37.575
+Support conditions tell us which
+motions a structure can make.
+
+00:20:37.575 --> 00:20:42.435
+Think about this steel rod between
+two pins. The pins can turn.
+
+00:20:42.435 --> 00:20:45.625
+The top one can slide
+vertically as the rod shortens.
+
+00:20:46.448 --> 00:20:48.568
+The rod is eight hundred millimeters long
+
+00:20:48.568 --> 00:20:50.868
+and sixteen millimeters in diameter.
+
+00:20:50.868 --> 00:20:53.448
+Now apply twelve
+kilonewtons in compression.
+
+00:20:54.412 --> 00:20:57.262
+What happens if the middle
+bows sideways just a little?
+
+00:20:57.262 --> 00:20:59.982
+The compressive load gains a lever arm.
+
+00:20:59.982 --> 00:21:04.072
+A small change in shape can now
+alter the bending moment itself.
+
+00:21:04.072 --> 00:21:06.952
+We need to ask whether
+this rod will stay straight.
+

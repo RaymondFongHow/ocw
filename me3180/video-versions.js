@@ -183,6 +183,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "bbcd0024f73bb9927f470ba8e8590dc1fbcf5621eddd39aa75a4994048244c45"
   },
+  "Studio/24 Superposition and displacement compatibility.mp4": {
+    "version": 1,
+    "sha256": "16b06285be0061657cb707fda306801b02aeaf42a488bd67443dd32083c493ab"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
