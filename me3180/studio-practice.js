@@ -572,6 +572,88 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "If the force moved down to the center, which part of the equivalent loading would still cause twist? Look along the rail. Use the perpendicular height from its axis to the force line. The housing is to the right of the cut."
     }
   ],
+  "studio-08": [
+    {
+      "prompt": "A 300 mm steel link stretches 0.12 mm under a centered steady pull. The alignment limit is 0.08 mm. A replacement has the same dimensions and elastic modulus, but twice the yield strength. Both links remain linearly elastic. What changes under the same pull?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Extension falls to 0.06 mm.",
+          "feedback": "Doubling the elastic modulus would halve the extension. Which material property changed here?"
+        },
+        {
+          "label": "Stress falls by half and the link just meets the limit.",
+          "feedback": "The pull and area stayed fixed. Check the stress before changing the strain."
+        },
+        {
+          "label": "The replacement still stretches 0.12 mm and misses the limit.",
+          "feedback": "Higher yield strength delays permanent damage. The same elastic slope gives the same strain at the same stress."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Draw both stress–strain curves near the origin. How do their slopes compare?"
+        ],
+        [
+          "Setup",
+          "Use \\(\\sigma=F/A_0\\), then \\(\\varepsilon=\\sigma/E\\) and \\(\\Delta L=\\varepsilon L_0\\)."
+        ]
+      ],
+      "solution": [
+        "The load and cross section fix the stress. Both steels have the same modulus, so both reach the same strain, \\(0.12/300=0.0004\\).",
+        "The replacement stretches \\(0.0004(300)=0.12\\,\\mathrm{mm}\\). An area increase to 1.5 times the original would reduce the extension to the limit at this load."
+      ]
+    },
+    {
+      "prompt": "The designer now uses a hollow rectangular link under a centered 6 kN tensile load. The outside measures 20 mm by 12 mm. A rectangular opening measures 16 mm by 8 mm. Find the extension of a uniform 300 mm length. Use E = 200 GPa and assume linear elasticity. Enter at least four decimal places.",
+      "unit": "mm",
+      "answer": 0.080357142857,
+      "tolerance": 5e-05,
+      "hints": [
+        [
+          "Concept",
+          "Only the solid material crosses the cut. First subtract the area of the opening from the outside area."
+        ],
+        [
+          "Setup",
+          "Use \\(F=6{,}000\\,\\mathrm{N}\\), \\(E=200{,}000\\,\\mathrm{MPa}\\) and \\(\\Delta L=(F/A_0)(L_0/E)\\)."
+        ]
+      ],
+      "solution": [
+        "The area is \\(20(12)-16(8)=112\\,\\mathrm{mm^2}\\). The stress is \\(6{,}000/112=53.57\\,\\mathrm{MPa}\\).",
+        "Divide by the modulus to get \\(0.00026786\\) axial strain. The extension is \\(0.00026786(300)=0.08036\\,\\mathrm{mm}\\). Compare before rounding to two decimals. The 0.080 mm alignment limit would be exceeded."
+      ],
+      "feedback": "Keep the unrounded result for a close decision. The ideal extension is just above 0.080 mm.",
+      "mistakes": [
+        {
+          "value": 0.08,
+          "feedback": "The limit is close. Keep at least four decimal places when you calculate the extension."
+        },
+        {
+          "value": 0.0375,
+          "feedback": "That uses the full outside rectangle. Remove the opening from the area."
+        },
+        {
+          "value": 0.0703125,
+          "feedback": "That treats the opening as the load-bearing area. Find the area of steel."
+        },
+        {
+          "value": 80.357,
+          "feedback": "The modulus is 200,000 MPa when the dimensions are in millimeters and forces in newtons."
+        },
+        {
+          "value": 53.57,
+          "feedback": "That is the stress in megapascals. Divide by the modulus and multiply by the original length."
+        },
+        {
+          "value": 0.000268,
+          "feedback": "This is close to strain. Multiply by the 300 mm length to get the extension."
+        }
+      ],
+      "tryAgain": "Only the solid material crosses the cut. First subtract the area of the opening from the outside area. Use \\(F=6{,}000\\,\\mathrm{N}\\), \\(E=200{,}000\\,\\mathrm{MPa}\\) and \\(\\Delta L=(F/A_0)(L_0/E)\\)."
+    }
+  ],
   "studio-11": [
     {
       "prompt": "A U-shaped section has a 90 mm wide, 10 mm thick base. Two 10 mm by 30 mm upright sides sit on top. For elastic bending of this uniform material without axial load, how high is the neutral axis above the bottom?",
