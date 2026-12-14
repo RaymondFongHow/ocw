@@ -171,6 +171,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "0bec1163e5f9ea2adbf5d7a7b3b37ef1885bf0cf4ec326dfde9c0577786747ea"
   },
+  "Studio/21 Static failure theories and safety factors.mp4": {
+    "version": 1,
+    "sha256": "1d1390d8f104ab8ebe7a87e3dbe78fc6c3b5787cc5aa0504285ae732699097c3"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
