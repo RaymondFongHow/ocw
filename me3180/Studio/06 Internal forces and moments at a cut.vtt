@@ -1,0 +1,675 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.480
+Here’s the rail under the right
+bearing of our fabric winder.
+
+00:00:03.480 --> 00:00:07.240
+The bearing pushes the rail
+sideways with fifteen newtons.
+
+00:00:07.240 --> 00:00:10.650
+It also twists the rail clockwise
+as we look in from the end.
+
+00:00:11.585 --> 00:00:12.795
+Look down on the rail.
+
+00:00:12.795 --> 00:00:16.305
+Mark a section a hundred millimeters
+to the left of bearing B.
+
+00:00:16.305 --> 00:00:20.175
+Suppose we wanted to make the rail in
+two pieces and join them right here.
+
+00:00:21.168 --> 00:00:25.138
+Hide the right piece. If the joint
+could only pass a sideways push,
+
+00:00:25.138 --> 00:00:27.718
+would the left piece feel
+everything it used to feel?
+
+00:00:30.495 --> 00:00:34.585
+Think of all the small pushes
+and pulls between the two faces.
+
+00:00:34.585 --> 00:00:35.825
+Add up their forces.
+
+00:00:35.825 --> 00:00:39.115
+Then add up their moments
+about the center of the cut.
+
+00:00:39.115 --> 00:00:42.125
+Those totals are called
+the internal resultants.
+
+00:00:43.075 --> 00:00:46.775
+The cut is imaginary. Each piece
+of the intact rail must balance.
+
+00:00:46.775 --> 00:00:49.545
+Keep the right piece first.
+
+00:00:49.545 --> 00:00:52.145
+Assume all the feet are
+to the left of the cut.
+
+00:00:52.145 --> 00:00:56.395
+Then only the bearing loads act on
+this short piece, besides the cut itself.
+
+00:00:57.752 --> 00:01:00.952
+Start with a view from above.
+This drawing shows only
+
+00:01:00.952 --> 00:01:03.562
+the sideways force and
+the turning effects in this plane.
+
+00:01:03.562 --> 00:01:06.652
+We’ll take care of the
+twist in the end view.
+
+00:01:07.707 --> 00:01:10.327
+The fifteen newton arrow
+points up the page.
+
+00:01:10.327 --> 00:01:12.197
+Which way must the material at the cut
+
+00:01:12.197 --> 00:01:14.297
+push on this right piece to balance it?
+
+00:01:17.345 --> 00:01:19.455
+Down the page with fifteen newtons.
+
+00:01:19.455 --> 00:01:23.465
+A force perpendicular to the length
+of the rail is a shear force.
+
+00:01:23.465 --> 00:01:25.745
+We use the letter V for shear.
+
+00:01:25.745 --> 00:01:28.445
+Both of these arrows are
+horizontal in the room.
+
+00:01:29.278 --> 00:01:33.168
+The two forces balance.
+Now imagine the piece free to turn.
+
+00:01:33.168 --> 00:01:36.988
+The right end would move up
+the page, and the left end down.
+
+00:01:36.988 --> 00:01:38.518
+Which way would the piece turn?
+
+00:01:41.902 --> 00:01:45.842
+Counterclockwise. Our shear arrow
+passes through the center of the cut,
+
+00:01:45.842 --> 00:01:48.372
+so it has zero arm about that point.
+
+00:01:48.372 --> 00:01:51.372
+The force at B has an arm
+of a hundred millimeters.
+
+00:01:52.355 --> 00:01:55.275
+Use F for force and
+the letter d for its arm.
+
+00:01:55.275 --> 00:01:58.945
+The moment magnitude equals F times d.
+
+00:01:58.945 --> 00:02:01.365
+Fifteen newtons times zero point one
+
+00:02:01.365 --> 00:02:03.465
+meters gives one point five newton meters.
+
+00:02:04.672 --> 00:02:06.822
+So the cut must also supply a clockwise
+
+00:02:06.822 --> 00:02:09.252
+moment of one point five newton meters.
+
+00:02:09.252 --> 00:02:12.242
+This moment tends to bend
+the rail sideways.
+
+00:02:12.242 --> 00:02:14.232
+We call it the bending moment, M.
+
+00:02:15.472 --> 00:02:18.132
+Now keep the left piece instead.
+
+00:02:18.132 --> 00:02:21.152
+The right piece pushes up on it
+and bends it counterclockwise.
+
+00:02:21.152 --> 00:02:24.932
+These are the same two interactions,
+viewed on the opposite face.
+
+00:02:24.932 --> 00:02:26.652
+Every arrow reverses.
+
+00:02:28.282 --> 00:02:30.262
+We still owe the rail one more load.
+
+00:02:30.262 --> 00:02:33.162
+Look along its length,
+from bearing B toward the cut.
+
+00:02:33.162 --> 00:02:36.512
+You’re looking along the axis
+that runs through the rail.
+
+00:02:37.500 --> 00:02:41.270
+The force on the rail acts
+through the center in this view.
+
+00:02:41.270 --> 00:02:44.430
+The sideways shear at the cut
+also acts through that center.
+
+00:02:44.430 --> 00:02:47.560
+Neither force has a lever
+arm around the long axis.
+
+00:02:48.623 --> 00:02:50.813
+But the bearing also delivers a clockwise
+
+00:02:50.813 --> 00:02:53.403
+couple of one point two newton meters.
+
+00:02:53.403 --> 00:02:57.553
+That came from moving the original
+force down by eighty millimeters.
+
+00:02:57.553 --> 00:03:00.663
+Does the bending moment we
+just found balance this couple?
+
+00:03:04.013 --> 00:03:05.973
+Look at the dot inside each circle.
+
+00:03:05.973 --> 00:03:08.383
+It marks an axis pointing toward you.
+
+00:03:08.383 --> 00:03:13.133
+In the top view the axis runs
+across the rail. The rail bends.
+
+00:03:13.133 --> 00:03:17.903
+In the end view the axis runs
+along the rail. The rail twists.
+
+00:03:17.903 --> 00:03:21.033
+We call that twisting moment
+torque, and label it T.
+
+00:03:22.523 --> 00:03:24.983
+Keep looking in from the bearing.
+
+00:03:24.983 --> 00:03:28.713
+On the right piece the bearing
+supplies a clockwise torque.
+
+00:03:28.713 --> 00:03:30.363
+For balance, the cut must supply one
+
+00:03:30.363 --> 00:03:32.383
+point two newton meters counterclockwise.
+
+00:03:33.265 --> 00:03:35.075
+Keep looking from the same end.
+
+00:03:35.075 --> 00:03:38.325
+On the left piece the torque
+at the cut reverses.
+
+00:03:38.325 --> 00:03:39.855
+It now acts clockwise.
+
+00:03:41.005 --> 00:03:44.435
+Let the positive x axis run
+along the rail toward B.
+
+00:03:44.435 --> 00:03:46.705
+For positive torque on the left piece,
+
+00:03:46.705 --> 00:03:49.645
+point your right thumb
+along that axis, toward you.
+
+00:03:49.645 --> 00:03:51.825
+Your fingers curl counterclockwise.
+
+00:03:52.822 --> 00:03:55.752
+Our actual torque is clockwise
+on the left piece.
+
+00:03:55.752 --> 00:04:00.232
+With that sign convention, T equals
+negative one point two newton meters.
+
+00:04:01.868 --> 00:04:04.448
+What if a cable also pulled
+straight along the rail?
+
+00:04:04.448 --> 00:04:08.688
+In this separate test the cable
+pulls the right end with ten newtons.
+
+00:04:08.688 --> 00:04:11.058
+Draw the force at the cut
+on the right piece.
+
+00:04:13.958 --> 00:04:16.148
+The cut pulls left with ten newtons.
+
+00:04:16.148 --> 00:04:19.408
+A force along the rail
+is called an axial force.
+
+00:04:19.408 --> 00:04:22.038
+Use a capital N for axial force.
+
+00:04:22.038 --> 00:04:24.148
+On the left piece the cut pulls right.
+
+00:04:24.148 --> 00:04:26.598
+The two pieces pull on one another.
+
+00:04:27.625 --> 00:04:30.735
+When the forces stretch each
+piece, we call that tension.
+
+00:04:30.735 --> 00:04:33.505
+We take axial force as
+positive in tension,
+
+00:04:33.505 --> 00:04:36.115
+so the cable gives positive ten newtons.
+
+00:04:36.115 --> 00:04:39.945
+A push that shortens the piece
+gives a negative axial force.
+
+00:04:39.945 --> 00:04:41.355
+We call that compression.
+
+00:04:42.617 --> 00:04:44.097
+Now take the cable away.
+
+00:04:44.097 --> 00:04:47.827
+The original sideways load has
+no component along the rail.
+
+00:04:47.827 --> 00:04:52.927
+The axial force is zero. Compare
+that with the shear across the rail.
+
+00:04:52.927 --> 00:04:55.437
+Both are forces, measured in newtons.
+
+00:04:56.538 --> 00:04:58.518
+Moments also come in two kinds.
+
+00:04:58.518 --> 00:05:01.098
+An axis across the rail gives bending.
+
+00:05:01.098 --> 00:05:05.718
+An axis along the rail gives
+torque. Both use newton meters.
+
+00:05:05.718 --> 00:05:07.868
+The axis tells you which one you have.
+
+00:05:09.410 --> 00:05:11.020
+Let’s try a different experiment.
+
+00:05:11.020 --> 00:05:15.100
+Clamp a spare rail at its left
+end and leave the right end free.
+
+00:05:15.100 --> 00:05:17.550
+This arrangement is called a cantilever.
+
+00:05:17.550 --> 00:05:21.340
+Ignore the rail’s own weight.
+We’ll work in a side view.
+
+00:05:22.365 --> 00:05:25.005
+The length L is four hundred millimeters.
+
+00:05:25.005 --> 00:05:27.675
+At the tip, B, hang
+a thirty newton weight.
+
+00:05:27.675 --> 00:05:30.945
+Use P for the size of that downward force.
+
+00:05:31.968 --> 00:05:35.638
+A fixture also applies a clockwise
+couple of two newton meters.
+
+00:05:35.638 --> 00:05:40.058
+Call its magnitude M sub tip.
+Look at the dot in the circle.
+
+00:05:40.058 --> 00:05:43.018
+The axis runs across the rail, toward you.
+
+00:05:43.018 --> 00:05:46.558
+This couple bends the rail.
+The earlier bearing couple
+
+00:05:46.558 --> 00:05:49.208
+acted about the length
+of the rail and produced a twist.
+
+00:05:50.518 --> 00:05:52.168
+Cut the rail at the midpoint.
+
+00:05:52.168 --> 00:05:56.068
+Measure from the clamp to the cut.
+Call that distance x.
+
+00:05:56.068 --> 00:06:01.318
+Label the distance from the cut
+to the load with the letter d.
+
+00:06:01.318 --> 00:06:02.508
+That leaves d equal to L minus x.
+
+00:06:03.430 --> 00:06:08.430
+Before we calculate, let’s agree
+on signs. Draw the left piece.
+
+00:06:08.430 --> 00:06:10.830
+At its exposed face,
+positive shear points down,
+
+00:06:10.830 --> 00:06:14.010
+and positive bending moment
+turns counterclockwise.
+
+00:06:14.010 --> 00:06:16.550
+These arrows define positive values.
+
+00:06:17.592 --> 00:06:20.022
+On the right piece, reverse both arrows.
+
+00:06:20.022 --> 00:06:24.682
+Positive V now points up.
+Positive M now turns clockwise.
+
+00:06:24.682 --> 00:06:27.452
+Both drawings describe
+the same positive pair.
+
+00:06:28.965 --> 00:06:32.335
+Here’s the trick. Choose
+signs for the section once.
+
+00:06:32.335 --> 00:06:35.155
+Then write equilibrium
+for the piece you keep.
+
+00:06:35.155 --> 00:06:37.055
+If a result comes out negative,
+
+00:06:37.055 --> 00:06:39.325
+reverse that particular
+arrow on your drawing.
+
+00:06:40.697 --> 00:06:44.957
+Keep the right piece. At the cut,
+start with our positive arrows.
+
+00:06:44.957 --> 00:06:47.757
+The two forces point
+in opposite directions.
+
+00:06:47.757 --> 00:06:50.787
+The two curved arrows
+both point clockwise.
+
+00:06:50.787 --> 00:06:53.197
+Which unknown do you expect
+to come out negative?
+
+00:06:56.985 --> 00:06:59.765
+The bending moment. Let’s check.
+
+00:06:59.765 --> 00:07:03.215
+Take upward as positive for force balance.
+
+00:07:03.215 --> 00:07:07.125
+V acts up and P acts down.
+V minus P must equal zero.
+
+00:07:08.057 --> 00:07:13.547
+Add P to both sides. V equals P,
+so the shear is positive thirty newtons.
+
+00:07:13.547 --> 00:07:16.007
+The upward arrow on
+this piece was correct.
+
+00:07:17.120 --> 00:07:20.080
+Take moments about the center of the cut.
+
+00:07:20.080 --> 00:07:23.820
+The shear goes through that point.
+The force at B has arm d.
+
+00:07:23.820 --> 00:07:26.600
+At the midpoint that’s
+four hundred minus two
+
+00:07:26.600 --> 00:07:28.700
+hundred millimeters,
+or zero point two meters.
+
+00:07:29.707 --> 00:07:32.907
+Count counterclockwise as
+positive when adding moments.
+
+00:07:32.907 --> 00:07:36.117
+Our assumed cut moment on
+this piece points clockwise,
+
+00:07:36.117 --> 00:07:38.177
+so it enters the sum as minus M.
+
+00:07:39.177 --> 00:07:40.877
+The weight pulls down on the right.
+
+00:07:40.877 --> 00:07:44.507
+It also turns clockwise.
+Subtract P times d.
+
+00:07:45.540 --> 00:07:48.620
+The fixture supplies a clockwise
+couple all by itself.
+
+00:07:48.620 --> 00:07:52.980
+Subtract M sub tip directly.
+A couple already has moment units.
+
+00:07:52.980 --> 00:07:55.910
+The three terms must add up to zero.
+
+00:07:57.160 --> 00:07:59.260
+Move minus M to the other side.
+
+00:07:59.260 --> 00:08:02.550
+That leaves M equal to the negative
+moment from the force,
+
+00:08:02.550 --> 00:08:04.530
+minus the magnitude of the tip couple.
+
+00:08:05.773 --> 00:08:10.253
+Substitute thirty newtons times zero
+point two meters, with a minus sign.
+
+00:08:10.253 --> 00:08:12.773
+Subtract another two newton meters.
+
+00:08:12.773 --> 00:08:16.303
+Negative six minus two gives
+negative eight newton meters.
+
+00:08:17.743 --> 00:08:20.013
+Reverse the curved arrow at the cut.
+
+00:08:20.013 --> 00:08:25.323
+The cut acts counterclockwise on
+the right piece with eight newton meters.
+
+00:08:25.323 --> 00:08:27.923
+That cancels the six and
+the two acting clockwise.
+
+00:08:29.420 --> 00:08:32.830
+Now hide the right side.
+At the cut on the left piece we should
+
+00:08:32.830 --> 00:08:36.890
+find thirty newtons down and
+eight newton meters clockwise.
+
+00:08:36.890 --> 00:08:39.380
+We can check that
+independently using the clamp.
+
+00:08:40.627 --> 00:08:42.277
+Start with the entire rail.
+
+00:08:42.277 --> 00:08:45.057
+The clamp must push up
+with thirty newtons.
+
+00:08:45.057 --> 00:08:49.307
+About the clamp, the weight now
+has the full length as its arm.
+
+00:08:49.307 --> 00:08:51.807
+What counterclockwise moment
+must the clamp supply?
+
+00:08:55.428 --> 00:08:57.778
+The weight gives thirty
+times zero point four,
+
+00:08:57.778 --> 00:09:02.028
+or twelve newton meters clockwise.
+The fixture adds two more.
+
+00:09:02.028 --> 00:09:05.698
+The clamp has to supply fourteen
+newton meters counterclockwise.
+
+00:09:06.962 --> 00:09:10.102
+Keep the left piece.
+Take moments about the cut.
+
+00:09:10.102 --> 00:09:13.312
+That upward force at the clamp
+is to the left of the cut,
+
+00:09:13.312 --> 00:09:15.532
+so it turns this piece clockwise.
+
+00:09:15.532 --> 00:09:17.392
+Its arm is two tenths of a meter.
+
+00:09:18.317 --> 00:09:21.047
+The clamp supplies
+fourteen counterclockwise.
+
+00:09:21.047 --> 00:09:24.197
+The upward force
+contributes six clockwise.
+
+00:09:24.197 --> 00:09:25.327
+That leaves eight counterclockwise.
+
+00:09:25.327 --> 00:09:30.267
+The cut must provide eight clockwise
+to bring the total to zero.
+
+00:09:31.332 --> 00:09:33.102
+Put the two pieces back together.
+
+00:09:33.102 --> 00:09:36.492
+At their common face
+the two shear forces cancel,
+
+00:09:36.492 --> 00:09:38.532
+and the two bending moments cancel.
+
+00:09:38.532 --> 00:09:42.102
+That’s why the whole rail diagram
+never showed those internal loads.
+
+00:09:43.660 --> 00:09:45.400
+Keep the same tip loads.
+
+00:09:45.400 --> 00:09:49.000
+Slide the cut one hundred
+millimeters toward the free end.
+
+00:09:49.000 --> 00:09:51.800
+Before you calculate,
+predict which will change,
+
+00:09:51.800 --> 00:09:53.810
+the shear force or the bending moment.
+
+00:09:57.812 --> 00:10:01.922
+The same thirty newtons still
+act to the right of the cut.
+
+00:10:01.922 --> 00:10:03.682
+The shear stays positive thirty newtons.
+
+00:10:03.682 --> 00:10:06.702
+The arm of the weight is now
+just a hundred millimeters.
+
+00:10:07.737 --> 00:10:10.937
+The weight now contributes
+three newton meters clockwise.
+
+00:10:10.937 --> 00:10:13.387
+The tip couple still contributes two.
+
+00:10:13.387 --> 00:10:16.317
+At this section M is negative
+five newton meters.
+
+00:10:17.688 --> 00:10:21.208
+Compare the two cuts. The same
+shear passes through both,
+
+00:10:21.208 --> 00:10:24.968
+but the bending moment has a larger
+magnitude closer to the clamp.
+
+00:10:24.968 --> 00:10:27.638
+How could we see what happens at every
+
+00:10:27.638 --> 00:10:29.678
+section without drawing
+a new rail each time?
+
