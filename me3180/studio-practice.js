@@ -1522,6 +1522,184 @@ Object.assign(window.me3180PracticeQuestions, {
       ]
     }
   ],
+  "studio-16": [
+    {
+      "prompt": "An inclined cut runs up and to the right at 30° above +x. You keep the piece below that line. Which angle describes the outward normal, measured counterclockwise from +x?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "+30°",
+          "feedback": "That direction runs along the cut. The normal must be perpendicular to it."
+        },
+        {
+          "label": "−60°",
+          "feedback": "That is the normal pointing into the piece below the line. It belongs to the opposite face."
+        },
+        {
+          "label": "+120°",
+          "feedback": "The outward normal of the piece below the line must point above it. Adding 90° to 30° gives 120°."
+        },
+        {
+          "label": "+60°",
+          "feedback": "The angle between this direction and the cut would be only 30°. Check for a right angle."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Draw a short arrow that points out of the material you kept."
+        ],
+        [
+          "Setup",
+          "Two possible normal directions are separated by 180°. Take the one that points up and left."
+        ]
+      ],
+      "solution": [
+        "Rotate the drawn line by \\(90^\\circ\\). The upper-left candidate has angle \\(30^\\circ+90^\\circ=120^\\circ\\).",
+        "The opposite normal belongs to the other piece. Both are normals to the same physical cut but only one points out of the retained piece."
+      ]
+    },
+    {
+      "prompt": "A bar carries a uniform tensile stress of 48 MPa along +x. A face normal points 60° counterclockwise from +x. Find the normal stress on that face. Use tension positive.",
+      "unit": "MPa",
+      "answer": 12,
+      "tolerance": 0.03,
+      "hints": [
+        [
+          "Concept",
+          "Both the projection of the force and the area of the inclined face depend on the angle."
+        ],
+        [
+          "Setup",
+          "Use \\(\\sigma=\\sigma_x\\cos^2\\phi\\) for a bar loaded in tension alone."
+        ]
+      ],
+      "solution": [
+        "The perpendicular component of the force is \\(F\\cos 60^\\circ=F/2\\). The face has area \\(A_0/\\cos60^\\circ=2A_0\\).",
+        "Thus \\(\\sigma=(F/2)/(2A_0)=48/4=12\\,\\mathrm{MPa}\\)."
+      ],
+      "feedback": "One factor of one half comes from the force, and another comes from the area.",
+      "mistakes": [
+        {
+          "value": 24,
+          "feedback": "You projected the force once. The exposed area is also larger."
+        },
+        {
+          "value": 36,
+          "feedback": "Check whether the 60° describes the face or its normal."
+        },
+        {
+          "value": -12,
+          "feedback": "A tensile bar pulls outward across this face."
+        }
+      ],
+      "tryAgain": "Both the projection of the force and the area of the inclined face depend on the angle. Use \\(\\sigma=\\sigma_x\\cos^2\\phi\\) for a bar loaded in tension alone."
+    },
+    {
+      "prompt": "The same 48 MPa tensile bar has a face normal at −30° from +x. Define positive tangent as 90° counterclockwise from the normal. Find the signed shear stress on this face.",
+      "unit": "MPa",
+      "answer": 20.78460969,
+      "tolerance": 0.04,
+      "hints": [
+        [
+          "Concept",
+          "Draw the tangent. It points up and right. The rightward force has a positive component along it."
+        ],
+        [
+          "Setup",
+          "Use \\(\\tau=-(\\sigma_x/2)\\sin(2\\phi)\\) for simple tension."
+        ]
+      ],
+      "solution": [
+        "Twice the normal angle is \\(-60^\\circ\\). Its sine is \\(-\\sqrt{3}/2\\).",
+        "\\(\\tau=-24(-\\sqrt3/2)=+20.78\\,\\mathrm{MPa}\\)."
+      ],
+      "feedback": "The positive tangent points partly in the direction of the tensile force.",
+      "mistakes": [
+        {
+          "value": -20.78460969,
+          "feedback": "The minus sign in the formula multiplies a negative sine."
+        },
+        {
+          "value": 12,
+          "feedback": "Use the doubled angle inside the sine."
+        },
+        {
+          "value": 24,
+          "feedback": "That is the largest possible magnitude. This normal is 15° away from the maximum-shear orientation."
+        }
+      ],
+      "tryAgain": "Draw the tangent. It points up and right. The rightward force has a positive component along it. Use \\(\\tau=-(\\sigma_x/2)\\sin(2\\phi)\\) for simple tension."
+    },
+    {
+      "prompt": "At a new point the only stress on the original faces is negative shear, −18 MPa. Which pair acts on a face with its normal at +45° from +x?",
+      "answer": 0,
+      "options": [
+        {
+          "label": "18 MPa compression, zero shear",
+          "feedback": "Reversing both original shear pairs reverses the diagonal pull into compression."
+        },
+        {
+          "label": "18 MPa tension, zero shear",
+          "feedback": "That result would require a positive shear on the original faces."
+        },
+        {
+          "label": "Zero normal stress, 18 MPa shear",
+          "feedback": "These components occur on the original faces. Rotate the normal first."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Reverse every pure-shear arrow in the shaft example."
+        ],
+        [
+          "Setup",
+          "With \\(\\sigma_x=\\sigma_y=0\\), use \\(\\sigma=\\tau_{xy}\\sin2\\phi\\) and \\(\\tau=\\tau_{xy}\\cos2\\phi\\)."
+        ]
+      ],
+      "solution": [
+        "The doubled angle is \\(90^\\circ\\). Its sine is one and its cosine is zero.",
+        "The original shear therefore gives \\(\\sigma=-18\\,\\mathrm{MPa}\\) and \\(\\tau=0\\). The face is in compression."
+      ]
+    },
+    {
+      "prompt": "A new plane stress state has σx = 65 MPa, σy = −15 MPa and τxy = +10 MPa. On a face with its outward normal 30° counterclockwise from +x, find the signed shear stress. Use the tangent 90° counterclockwise from the normal.",
+      "unit": "MPa",
+      "answer": -29.64101615,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Keep the order x minus y throughout. The second normal stress is compressive."
+        ],
+        [
+          "Setup",
+          "Use \\(\\tau=-[(\\sigma_x-\\sigma_y)/2]\\sin 2\\phi+\\tau_{xy}\\cos 2\\phi\\)."
+        ]
+      ],
+      "solution": [
+        "Half the difference is \\([65-(-15)]/2=40\\,\\mathrm{MPa}\\). The doubled angle is \\(60^\\circ\\).",
+        "\\(\\tau=-40\\sin60^\\circ+10\\cos60^\\circ=-34.64+5=-29.64\\,\\mathrm{MPa}\\). This shear points opposite the chosen tangent."
+      ],
+      "feedback": "The shear points opposite the positive tangent.",
+      "mistakes": [
+        {
+          "value": 39.641,
+          "feedback": "Check the negative sign on the sine term."
+        },
+        {
+          "value": -11.34,
+          "feedback": "Use the angle 60°, twice the physical rotation."
+        },
+        {
+          "value": -16.65,
+          "feedback": "Check the subtraction of the negative normal stress. The half difference is 40 MPa."
+        }
+      ],
+      "tryAgain": "Keep the order x minus y throughout. The second normal stress is compressive. Use \\(\\tau=-[(\\sigma_x-\\sigma_y)/2]\\sin 2\\phi+\\tau_{xy}\\cos 2\\phi\\)."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
