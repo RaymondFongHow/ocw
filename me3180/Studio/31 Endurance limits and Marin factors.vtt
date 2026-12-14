@@ -1,0 +1,727 @@
+WEBVTT
+
+00:00:00.230 --> 00:00:02.610
+The polished rotating bar
+from our last lesson had
+
+00:00:02.610 --> 00:00:05.790
+an endurance limit of three
+hundred megapascals.
+
+00:00:05.790 --> 00:00:09.010
+The prime on this symbol
+identifies a specimen result.
+
+00:00:09.702 --> 00:00:11.832
+Now make a shaft from the same steel.
+
+00:00:11.832 --> 00:00:14.022
+Drop the prime for the endurance limit
+
+00:00:14.022 --> 00:00:16.242
+at the location we care
+about on the shaft.
+
+00:00:16.962 --> 00:00:18.602
+Compare the two surfaces.
+
+00:00:18.602 --> 00:00:22.952
+A small polished waist has given
+way to a larger machined cylinder.
+
+00:00:22.952 --> 00:00:27.042
+The new surface can have tiny grooves
+where fatigue cracks initiate.
+
+00:00:27.663 --> 00:00:30.293
+Suppose we grind that
+shaft to a smoother finish,
+
+00:00:30.293 --> 00:00:33.513
+keeping its final diameter
+and load unchanged.
+
+00:00:33.513 --> 00:00:36.423
+Could that alone change our
+decision about the shaft?
+
+00:00:39.253 --> 00:00:42.753
+Take a solid round shaft,
+thirty millimeters in diameter.
+
+00:00:42.753 --> 00:00:45.093
+At a uniform section, the bending moment
+
+00:00:45.093 --> 00:00:47.583
+is four hundred seventy
+seven newton meters.
+
+00:00:47.583 --> 00:00:49.723
+Its direction stays fixed in the room.
+
+00:00:50.450 --> 00:00:52.820
+Follow the mark through a turn.
+
+00:00:52.820 --> 00:00:55.270
+The peak bending stress
+is also the amplitude.
+
+00:00:55.270 --> 00:00:58.980
+For a solid circle use
+thirty two times the moment,
+
+00:00:58.980 --> 00:01:00.610
+divided by pi times diameter cubed.
+
+00:01:01.407 --> 00:01:03.587
+The diameter is in millimeters.
+
+00:01:03.587 --> 00:01:06.017
+Multiply the moment by one thousand to get
+
+00:01:06.017 --> 00:01:08.277
+newton millimeters,
+then insert the numbers.
+
+00:01:09.165 --> 00:01:12.125
+The material point swings from
+about negative one hundred eighty
+
+00:01:12.125 --> 00:01:16.235
+to positive one hundred eighty
+megapascals. The mean is zero.
+
+00:01:16.892 --> 00:01:20.782
+Look for surface finish in the bending
+equation. You cannot find it.
+
+00:01:20.782 --> 00:01:24.202
+We will keep this stress demand of one
+hundred eighty for both finishes.
+
+00:01:24.900 --> 00:01:27.850
+If test data are missing,
+start with a steel estimate.
+
+00:01:27.850 --> 00:01:33.200
+Read minimum ultimate tensile strength,
+S sub u t, on the horizontal axis.
+
+00:01:33.200 --> 00:01:35.700
+Read the specimen
+endurance limit vertically.
+
+00:01:36.500 --> 00:01:40.550
+On the rising branch, estimate
+one half of the tensile strength.
+
+00:01:40.550 --> 00:01:43.300
+This branch applies through
+fourteen hundred megapascals.
+
+00:01:44.125 --> 00:01:48.495
+Above that point the estimate levels
+off at seven hundred megapascals.
+
+00:01:48.495 --> 00:01:51.195
+A straight continuation would overstate
+
+00:01:51.195 --> 00:01:52.735
+the expected benefit of a stronger steel.
+
+00:01:53.572 --> 00:01:56.362
+Use six hundred megapascals for our steel.
+
+00:01:56.362 --> 00:02:00.002
+Follow the blue guides.
+One half gives the same three
+
+00:02:00.002 --> 00:02:03.232
+hundred megapascals that we
+specified in the test example.
+
+00:02:04.062 --> 00:02:06.962
+This relation summarizes
+a trend in steel data.
+
+00:02:06.962 --> 00:02:11.142
+Prefer fatigue measurements that match
+the material and test conditions.
+
+00:02:11.142 --> 00:02:13.832
+Other materials can have
+very different curves.
+
+00:02:14.515 --> 00:02:17.705
+Start a checklist.
+How smooth is the shaft?
+
+00:02:17.705 --> 00:02:19.985
+The surface factor, k sub a,
+
+00:02:19.985 --> 00:02:22.785
+compares the production finish
+with the polished specimen.
+
+00:02:23.473 --> 00:02:26.903
+Next ask how much material
+experiences high stress.
+
+00:02:26.903 --> 00:02:31.833
+The size factor, k sub b, allows
+for a change of size and geometry.
+
+00:02:32.607 --> 00:02:35.137
+Compare the loading mode
+with the bending test.
+
+00:02:35.137 --> 00:02:37.777
+We will use k sub c for that adjustment.
+
+00:02:38.423 --> 00:02:41.013
+Check the service temperature
+against the test temperature.
+
+00:02:41.013 --> 00:02:43.553
+The temperature factor is k sub d.
+
+00:02:44.315 --> 00:02:47.295
+Decide how much of the specimen population
+
+00:02:47.295 --> 00:02:49.215
+should survive at the selected
+endurance level.
+
+00:02:49.215 --> 00:02:52.015
+The reliability factor is k sub e.
+
+00:02:52.832 --> 00:02:56.352
+Multiply the five dimensionless
+factors by the specimen limit.
+
+00:02:56.352 --> 00:02:59.522
+This is the Marin equation
+in our course edition.
+
+00:02:59.522 --> 00:03:01.752
+The result still has units of stress.
+
+00:03:02.523 --> 00:03:04.803
+Here is the surface table for steel.
+
+00:03:04.803 --> 00:03:09.183
+This little a and little b describe
+a new fit for surface finish.
+
+00:03:09.183 --> 00:03:12.693
+The coefficients from our stress
+life curve do a different job.
+
+00:03:13.440 --> 00:03:15.130
+First choose the finish row.
+
+00:03:15.130 --> 00:03:17.900
+Follow the machined row to the right edge.
+
+00:03:17.900 --> 00:03:21.190
+It gives the exponent,
+negative zero point two one seven.
+
+00:03:21.850 --> 00:03:23.900
+Now look up at the column headings.
+
+00:03:23.900 --> 00:03:26.850
+Our tensile strength is in megapascals.
+
+00:03:26.850 --> 00:03:29.550
+Choose the coefficient at the intersection
+
+00:03:29.550 --> 00:03:32.180
+of the marked column and row,
+three point zero four.
+
+00:03:32.890 --> 00:03:35.660
+Raise six hundred to the
+negative exponent first.
+
+00:03:35.660 --> 00:03:38.150
+Multiply by three point zero four.
+
+00:03:38.150 --> 00:03:42.160
+The resulting surface factor
+is about zero point seven five nine.
+
+00:03:42.908 --> 00:03:46.128
+The same row also contains
+two point zero zero.
+
+00:03:46.128 --> 00:03:47.918
+When could we use that number?
+
+00:03:50.708 --> 00:03:53.088
+Use the other column if you enter strength
+
+00:03:53.088 --> 00:03:54.578
+in thousands of pounds per square inch.
+
+00:03:54.578 --> 00:03:58.138
+Six hundred megapascals is about
+eighty seven in those units.
+
+00:03:58.918 --> 00:04:02.048
+Use two point zero zero with eighty seven.
+
+00:04:02.048 --> 00:04:05.258
+That gives a surface factor
+close to zero point seven six.
+
+00:04:06.133 --> 00:04:08.893
+Now compare the calculation
+in megapascals.
+
+00:04:08.893 --> 00:04:11.593
+The results agree
+to the precision of the table.
+
+00:04:11.593 --> 00:04:13.913
+The material has stayed exactly the same.
+
+00:04:14.598 --> 00:04:17.618
+Mix the first coefficient
+with the number six
+
+00:04:17.618 --> 00:04:20.118
+hundred and the factor
+falls to about one half.
+
+00:04:20.118 --> 00:04:23.378
+That severe penalty comes
+entirely from a unit error.
+
+00:04:24.148 --> 00:04:27.878
+Compare two round bars at the same
+maximum surface stress.
+
+00:04:27.878 --> 00:04:32.028
+Points near the outside see more than
+ninety five percent of that amplitude.
+
+00:04:32.028 --> 00:04:34.938
+Those points form a ring
+in rotating bending.
+
+00:04:35.750 --> 00:04:40.470
+The larger ring contains more highly
+stressed material in the same length.
+
+00:04:40.470 --> 00:04:43.530
+That gives more opportunities
+to encounter a weak location.
+
+00:04:43.530 --> 00:04:46.450
+The size factor describes
+this trend empirically.
+
+00:04:47.210 --> 00:04:49.030
+Our thirty millimeter shaft lies between
+
+00:04:49.030 --> 00:04:52.660
+seven point six two and
+fifty one millimeters.
+
+00:04:52.660 --> 00:04:55.370
+Choose the rotating bending
+fit for this interval.
+
+00:04:56.297 --> 00:04:59.497
+Divide the diameter in millimeters
+by seven point six two,
+
+00:04:59.497 --> 00:05:02.957
+then raise the ratio to negative
+zero point one zero seven.
+
+00:05:03.780 --> 00:05:08.380
+For thirty millimeters the size factor
+is about zero point eight six four.
+
+00:05:08.380 --> 00:05:12.080
+The negative power agrees with our
+expectation for this larger bar.
+
+00:05:12.865 --> 00:05:15.665
+Read the diameter limits
+before choosing an equation.
+
+00:05:15.665 --> 00:05:18.915
+Below seven point six
+two millimeters the book
+
+00:05:18.915 --> 00:05:22.095
+recommends a size factor of one
+unless better data exist.
+
+00:05:22.877 --> 00:05:24.637
+The middle row is ours.
+
+00:05:24.637 --> 00:05:27.557
+This is the expression we
+used at thirty millimeters.
+
+00:05:28.333 --> 00:05:31.263
+For a shaft of eighty millimeters,
+go to the next row.
+
+00:05:31.263 --> 00:05:34.503
+The coefficient and exponent both change.
+
+00:05:34.503 --> 00:05:37.153
+Stop at the upper limit
+of the available fit.
+
+00:05:38.078 --> 00:05:42.628
+Pure axial fatigue has its own rule.
+Set the size factor to one.
+
+00:05:42.628 --> 00:05:44.868
+A separate load factor still applies.
+
+00:05:45.587 --> 00:05:48.447
+For other shapes or
+a stationary bending plane,
+
+00:05:48.447 --> 00:05:50.617
+locate the area under high stress.
+
+00:05:50.617 --> 00:05:53.647
+Use the equivalent
+diameter method for that
+
+00:05:53.647 --> 00:05:55.307
+geometry before entering the size table.
+
+00:05:56.075 --> 00:05:58.455
+Now ask how the material is stressed.
+
+00:05:58.455 --> 00:06:01.765
+Rotating bending matches
+the laboratory reference.
+
+00:06:01.765 --> 00:06:04.193
+The load factor is one in our example.
+
+00:06:04.898 --> 00:06:07.948
+For axial fatigue use
+zero point eight five.
+
+00:06:07.948 --> 00:06:09.938
+With uniform axial stress,
+
+00:06:09.938 --> 00:06:13.108
+a much larger fraction of the
+section sees the peak stress.
+
+00:06:13.777 --> 00:06:16.707
+For pure torsion use zero point five nine.
+
+00:06:16.707 --> 00:06:18.857
+This converts the bending endurance
+
+00:06:18.857 --> 00:06:21.017
+estimate into a shear endurance estimate.
+
+00:06:22.008 --> 00:06:23.738
+When combining bending with torsion using
+
+00:06:23.738 --> 00:06:26.878
+an equivalent normal stress, use one here.
+
+00:06:26.878 --> 00:06:30.658
+The equivalent stress calculation
+already accounts for shear.
+
+00:06:30.658 --> 00:06:34.038
+We will see that calculation
+in the combined fatigue lesson.
+
+00:06:34.863 --> 00:06:37.033
+Use room temperature,
+the same as the test,
+
+00:06:37.033 --> 00:06:40.493
+so the temperature factor is one.
+If the part runs hot,
+
+00:06:40.493 --> 00:06:43.583
+check temperature dependent data
+before using the specimen value.
+
+00:06:44.305 --> 00:06:47.465
+Look at the table on the left.
+A factor of one corresponds
+
+00:06:47.465 --> 00:06:50.715
+to a median endurance estimate
+under this scatter model.
+
+00:06:50.715 --> 00:06:52.965
+Half the population is on either side.
+
+00:06:53.700 --> 00:06:57.470
+For a ninety nine percent survival
+target, move down to the blue row.
+
+00:06:57.470 --> 00:07:01.300
+Read the factor across.
+It is zero point eight one four.
+
+00:07:02.115 --> 00:07:06.245
+To include more of the weaker specimens,
+move the design strength down.
+
+00:07:06.245 --> 00:07:10.615
+That explains why a higher reliability
+target gives a smaller multiplier.
+
+00:07:11.467 --> 00:07:13.547
+The table assumes
+a standard deviation equal
+
+00:07:13.547 --> 00:07:16.397
+to eight percent
+of the mean endurance limit.
+
+00:07:16.397 --> 00:07:18.777
+It describes scatter in endurance data.
+
+00:07:18.777 --> 00:07:22.547
+Other uncertainties in loading and
+manufacture still need attention.
+
+00:07:23.463 --> 00:07:25.853
+Build up the answer one step at a time.
+
+00:07:25.853 --> 00:07:27.803
+Keep an eye on the bar lengths.
+
+00:07:27.803 --> 00:07:31.393
+We begin with the specimen value,
+three hundred megapascals.
+
+00:07:32.067 --> 00:07:34.207
+Apply the machined surface factor.
+
+00:07:34.207 --> 00:07:37.807
+This takes us to about two
+hundred twenty eight megapascals.
+
+00:07:38.585 --> 00:07:41.285
+Apply the size factor
+to the reduced value.
+
+00:07:41.285 --> 00:07:45.435
+We are down to about one hundred
+ninety seven megapascals.
+
+00:07:45.435 --> 00:07:47.505
+Keep the full numbers in your calculator.
+
+00:07:48.263 --> 00:07:51.223
+The load factor and temperature
+factor are both one.
+
+00:07:51.223 --> 00:07:53.483
+They leave the bar exactly where it was.
+
+00:07:54.202 --> 00:07:58.542
+Finally multiply by zero point
+eight one four for reliability.
+
+00:07:58.542 --> 00:08:02.822
+The part endurance limit comes
+to about one hundred sixty megapascals.
+
+00:08:03.685 --> 00:08:06.525
+The vertical dashed line
+represents the unchanged
+
+00:08:06.525 --> 00:08:09.045
+stress demand of one
+hundred eighty megapascals.
+
+00:08:09.045 --> 00:08:10.575
+Look for the bars that reach it.
+
+00:08:11.375 --> 00:08:15.825
+Dividing the laboratory value by that
+stress gives one point six seven.
+
+00:08:15.825 --> 00:08:19.245
+That calculation silently
+assumes the production
+
+00:08:19.245 --> 00:08:21.065
+shaft behaves like the polished specimen.
+
+00:08:21.685 --> 00:08:23.115
+For fully reversed loading,
+
+00:08:23.115 --> 00:08:25.985
+divide the part endurance
+limit by the amplitude.
+
+00:08:25.985 --> 00:08:29.455
+This gives a fatigue safety factor of zero
+
+00:08:29.455 --> 00:08:31.135
+point eight nine for our machined shaft.
+
+00:08:31.958 --> 00:08:34.828
+The demand exceeds our
+adjusted endurance limit.
+
+00:08:34.828 --> 00:08:39.528
+The simple infinite life check falls
+short even at a target factor of one.
+
+00:08:40.253 --> 00:08:42.053
+We still have no failure date.
+
+00:08:42.053 --> 00:08:46.363
+To estimate cycles, we would need
+the finite life curve for the actual part.
+
+00:08:47.017 --> 00:08:50.197
+Try grinding the shaft
+to the same final dimensions.
+
+00:08:50.197 --> 00:08:54.117
+Move up one row. Keep
+the megapascals column.
+
+00:08:54.117 --> 00:08:57.487
+Use one point three eight and the exponent
+
+00:08:57.487 --> 00:08:58.857
+negative zero point zero six seven.
+
+00:08:59.515 --> 00:09:03.255
+The ground surface factor is about
+zero point eight nine nine.
+
+00:09:03.255 --> 00:09:07.145
+Our old machined factor was
+about zero point seven five nine.
+
+00:09:07.758 --> 00:09:10.998
+Which other factors changed?
+Take the ratio of the two
+
+00:09:10.998 --> 00:09:13.598
+endurance limits and cancel
+everything that stayed the same.
+
+00:09:16.413 --> 00:09:18.323
+Only the surface factors remain.
+
+00:09:18.323 --> 00:09:22.253
+Divide out the old surface factor,
+then multiply by the new one.
+
+00:09:22.253 --> 00:09:25.433
+That replaces one adjustment
+without counting it twice.
+
+00:09:26.260 --> 00:09:30.150
+The new endurance estimate is about
+one hundred ninety megapascals.
+
+00:09:30.150 --> 00:09:33.140
+This comparison assumes a sound grinding
+
+00:09:33.140 --> 00:09:34.760
+process with no damage to the surface.
+
+00:09:35.673 --> 00:09:38.253
+The ground shaft just
+clears the demand line.
+
+00:09:38.253 --> 00:09:41.773
+Its fatigue factor rises
+to about one point zero five.
+
+00:09:42.643 --> 00:09:46.343
+Grinding alone moved us above
+unity, with very little margin.
+
+00:09:46.343 --> 00:09:48.823
+Whether that is enough
+depends on the requirement.
+
+00:09:49.445 --> 00:09:52.705
+Suppose the design needs a safety
+factor of one point five.
+
+00:09:52.705 --> 00:09:56.995
+At this same amplitude, how high
+would the endurance limit have to be?
+
+00:09:59.977 --> 00:10:02.547
+Multiply one point five
+by one hundred eighty.
+
+00:10:02.547 --> 00:10:06.657
+The required endurance limit
+is two hundred seventy megapascals.
+
+00:10:06.657 --> 00:10:08.337
+Neither finish gets us there.
+
+00:10:09.145 --> 00:10:12.675
+Consider reducing the moment
+or selecting another material.
+
+00:10:12.675 --> 00:10:15.615
+If you enlarge the diameter,
+
+00:10:15.615 --> 00:10:18.395
+recalculate both the bending
+stress and the size factor.
+
+00:10:19.148 --> 00:10:21.588
+The five factors leave
+some questions open.
+
+00:10:21.588 --> 00:10:24.738
+Corrosion, surface treatments
+and residual stresses can matter.
+
+00:10:24.738 --> 00:10:28.928
+Use evidence specific to those
+effects if they are present.
+
+00:10:29.618 --> 00:10:31.668
+Now look at the change in diameter.
+
+00:10:31.668 --> 00:10:34.258
+The transition radius is called a fillet.
+
+00:10:34.258 --> 00:10:37.948
+This feature concentrates stress
+even if the finish is excellent.
+
+00:10:38.702 --> 00:10:41.332
+Keep the small diameter
+for the nominal section.
+
+00:10:41.332 --> 00:10:44.302
+We will need that reference
+to interpret the local stress.
+
+00:10:45.053 --> 00:10:49.513
+Does fatigue feel the entire elastic
+stress concentration at that shoulder?
+
+00:10:49.513 --> 00:10:51.123
+That is the next question.
+

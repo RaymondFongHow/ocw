@@ -210,5 +210,9 @@ window.ocwVideoVersions = {
   "Studio/30 Stress–life curves and cumulative damage.mp4": {
     "version": 1,
     "sha256": "dfa37db74bccbe70d9ff014443e15588e1c7a8865a37ec384b935f34deaea1d1"
+  },
+  "Studio/31 Endurance limits and Marin factors.mp4": {
+    "version": 1,
+    "sha256": "b09e64c62d91b0bc27748e28ba4d156952a5ca2388eea9fa1f60f5abfdbed7b6"
   }
 };

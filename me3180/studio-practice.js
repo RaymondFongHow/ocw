@@ -3585,5 +3585,127 @@ Object.assign(window.me3180PracticeQuestions, {
         "Keep the other three test results. Scatter at a single stress level is normal."
       ]
     }
+  ],
+  "studio-31": [
+    {
+      "prompt": "A steel has minimum tensile strength 1,600 MPa. Without test data, use the rotating-beam estimate from the lesson. What is the specimen endurance limit?",
+      "unit": "MPa",
+      "answer": 700,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "Check the strength range before using half the tensile strength."
+        ],
+        [
+          "Setup",
+          "The steel estimate reaches its cap at 1,400 MPa."
+        ]
+      ],
+      "solution": [
+        "Half the tensile strength would be \\(800\\) MPa.",
+        "The specimen estimate is capped at \\(700\\) MPa. The part factors are a separate step."
+      ],
+      "feedback": "The capped branch controls.",
+      "mistakes": [
+        {
+          "value": 800,
+          "feedback": "That extends the lower branch past its stated range."
+        },
+        {
+          "value": 1400,
+          "feedback": "This is the value on the horizontal axis at the knee."
+        }
+      ],
+      "tryAgain": "Check the strength range before using half the tensile strength. The steel estimate reaches its cap at 1,400 MPa."
+    },
+    {
+      "prompt": "For a machined steel shaft, \\(S_{ut}=800\\) MPa. Use \\(k_a=aS_{ut}^{b}\\) with \\(b=-0.217\\). The coefficient is 2.00 for ksi or 3.04 for MPa. Find the surface factor.",
+      "unit": "",
+      "answer": 0.7126939242502034,
+      "tolerance": 0.002,
+      "hints": [
+        [
+          "Concept",
+          "Pick the column matching the numerical value of strength."
+        ],
+        [
+          "Setup",
+          "Use the negative exponent on the strength alone."
+        ]
+      ],
+      "solution": [
+        "The strength is already in MPa. Use \\(a=3.04\\).",
+        "\\(k_a=3.04(800)^{-0.217}=0.713\\) to three decimals."
+      ],
+      "feedback": "The coefficient and strength units match.",
+      "mistakes": [
+        {
+          "value": 0.46887758174355487,
+          "feedback": "The coefficient 2.00 applies to the strength expressed in ksi."
+        }
+      ],
+      "tryAgain": "Pick the column matching the numerical value of strength. Use the negative exponent on the strength alone."
+    },
+    {
+      "prompt": "A rotating shaft has diameter 80 mm. Use (d/7.62)⁻⁰·¹⁰⁷ from 7.62 to 51 mm and 1.51 d⁻⁰·¹⁵⁷ above 51 through 254 mm. What size factor applies?",
+      "unit": "",
+      "answer": 0.7589126978353281,
+      "tolerance": 0.002,
+      "hints": [
+        [
+          "Concept",
+          "Locate the diameter in its interval first."
+        ],
+        [
+          "Setup",
+          "Eighty lies above 51 and below 254."
+        ]
+      ],
+      "solution": [
+        "Choose \\(k_b=1.51d^{-0.157}\\), with the diameter entered in mm.",
+        "\\(1.51(80)^{-0.157}=0.759\\)."
+      ],
+      "feedback": "You used the large-diameter branch.",
+      "mistakes": [
+        {
+          "value": 0.7775683114889044,
+          "feedback": "That extrapolates the smaller-diameter branch."
+        }
+      ],
+      "tryAgain": "Locate the diameter in its interval first. Eighty lies above 51 and below 254."
+    },
+    {
+      "prompt": "A shaft already has a corrected endurance limit of 168 MPa with a surface factor of 0.72. A new finish raises that factor to 0.90. Everything else stays fixed. What is the new limit?",
+      "unit": "MPa",
+      "answer": 210,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "The old number already includes the old surface factor."
+        ],
+        [
+          "Setup",
+          "Divide out the old multiplier before applying the new one."
+        ]
+      ],
+      "solution": [
+        "The common part of the product is \\(168/0.72=233.33\\) MPa.",
+        "The new endurance limit is \\(168(0.90/0.72)=210\\) MPa. The applied bending stress is unchanged."
+      ],
+      "feedback": "The new finish raises the limit by 25 percent.",
+      "mistakes": [
+        {
+          "value": 151.2,
+          "feedback": "That applies a second surface penalty on top of the first."
+        },
+        {
+          "value": 134.4,
+          "feedback": "Use the new factor over the old factor. The finish improved."
+        }
+      ],
+      "tryAgain": "The old number already includes the old surface factor. Divide out the old multiplier before applying the new one."
+    }
   ]
 });
