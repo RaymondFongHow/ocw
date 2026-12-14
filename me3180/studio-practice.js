@@ -2549,6 +2549,144 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "Both segments transmit the same force. The extensions add. Apply a 1 kN test load. Find \\(1/k_1+1/k_2\\) millimeters of movement, then divide force by total movement."
     }
   ],
+  "studio-23": [
+    {
+      "prompt": "A cantilever carries a point force at its midpoint and no other applied loads. A gauge reads the vertical motion of its free end. Which expression applies? Use F for the downward force magnitude, L for the full span and a = L/2 for the load location.",
+      "answer": 1,
+      "options": [
+        {
+          "label": "\\(-Fa^3/(3EI)\\)",
+          "feedback": "This gives the motion under the force, at the midpoint. The straight overhang also moves."
+        },
+        {
+          "label": "\\(Fa^2(a-3L)/(6EI)\\)",
+          "feedback": "Correct. The overhang continues along the tangent at the force location."
+        },
+        {
+          "label": "\\(-FL^3/(3EI)\\)",
+          "feedback": "That formula places the force at the free end."
+        },
+        {
+          "label": "\\(0\\)",
+          "feedback": "Zero bending moment in the overhang makes it straight. It can still move and rotate."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Draw the force and the gauge as two different marks."
+        ],
+        [
+          "Setup",
+          "Read the branch beyond the force and substitute x = L."
+        ]
+      ],
+      "solution": [
+        "At the force, \\(y(a)=-Fa^3/(3EI)\\) and \\(\\theta(a)=-Fa^2/(2EI)\\).",
+        "Add the extra movement along the tangent, \\(y(L)=y(a)+(L-a)\\theta(a)=Fa^2(a-3L)/(6EI)\\)."
+      ]
+    },
+    {
+      "prompt": "A 400 mm cantilever carries a 150 N downward force at its free end. Its flexural rigidity is 8.0 × 10⁹ N·mm². Find the signed free-end displacement. Up is positive.",
+      "unit": "mm",
+      "answer": -0.4,
+      "tolerance": 0.002,
+      "hints": [
+        [
+          "Concept",
+          "The clamp fixes both movement and rotation at the left. The free end can move down."
+        ],
+        [
+          "Setup",
+          "Use \\(y(L)=-FL^3/(3EI)\\). The supplied stiffness is the full product \\(EI\\)."
+        ]
+      ],
+      "solution": [
+        "Substitute \\(y(L)=-150(400)^3/[3(8.0\\times10^9)]\\).",
+        "One length remains after cancellation. \\(y(L)=-0.400\\) mm."
+      ],
+      "feedback": "Correct. The tip is below its original height.",
+      "mistakes": [
+        {
+          "value": 0.4,
+          "feedback": "The magnitude is right. Decide whether the tip is above or below the unloaded level."
+        },
+        {
+          "value": -0.0015,
+          "feedback": "This is the tip slope in radians. The deflection uses the cube of length."
+        }
+      ],
+      "tryAgain": "The clamp fixes both movement and rotation at the left. The free end can move down. Use \\(y(L)=-FL^3/(3EI)\\). The supplied stiffness is the full product \\(EI\\)."
+    },
+    {
+      "prompt": "A 500 mm cantilever has flexural rigidity 10¹⁰ N·mm². It carries a uniform load of 1.6 N/mm over the whole span. Find the magnitude of the free-end drop.",
+      "unit": "mm",
+      "answer": 1.25,
+      "tolerance": 0.003,
+      "hints": [
+        [
+          "Concept",
+          "Keep the load distributed when finding curvature. A point resultant only preserves overall force and moment."
+        ],
+        [
+          "Setup",
+          "Use the uniform-load row with \\(|y(L)|=wL^4/(8EI)\\)."
+        ]
+      ],
+      "solution": [
+        "The intensity is \\(1.6\\) N/mm. With \\(L=500\\) mm, the numerator has units of N·mm³.",
+        "Divide by \\(8(10^{10})\\) N·mm² to obtain \\(1.25\\) mm."
+      ],
+      "feedback": "Correct. Doubling the span at this same intensity would multiply the drop by sixteen.",
+      "mistakes": [
+        {
+          "value": 1.0416666667,
+          "feedback": "A concentrated resultant at midspan does not reproduce the distributed curvature."
+        },
+        {
+          "value": -1.25,
+          "feedback": "The signed displacement is negative. This question asks for its magnitude."
+        }
+      ],
+      "tryAgain": "Keep the load distributed when finding curvature. A point resultant only preserves overall force and moment. Use the uniform-load row with \\(|y(L)|=wL^4/(8EI)\\)."
+    },
+    {
+      "prompt": "A rail is clamped on the left and carries a downward tip load. Rotate its rectangular cross section so the vertical dimension doubles and the horizontal dimension halves. Keep span, material and load fixed. What happens to the free-end drop?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Unchanged",
+          "feedback": "The area stays constant. The second moment changes with orientation."
+        },
+        {
+          "label": "It falls to one eighth.",
+          "feedback": "That counts the cube of the depth but misses the reduction in width."
+        },
+        {
+          "label": "It falls to one quarter.",
+          "feedback": "The second moment grows by four and the load and span stay fixed."
+        },
+        {
+          "label": "It doubles.",
+          "feedback": "The section is deeper, increasing its bending rigidity."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Pick the bending axis first. The dimension perpendicular to it is cubed."
+        ],
+        [
+          "Setup",
+          "Use \\(I=bh^3/12\\). Replace \\(b\\) by \\(b/2\\) and \\(h\\) by \\(2h\\)."
+        ]
+      ],
+      "solution": [
+        "The ratio of second moments is \\((1/2)2^3=4\\).",
+        "Deflection at fixed load is proportional to \\(1/I\\), so the new drop is one quarter of the original."
+      ]
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",

@@ -179,6 +179,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "99c49ee88c39fdbfd6a47aa2954fd39a17a625dca2e0b5a2150dcc814fa3becb"
   },
+  "Studio/23 Beam slope and deflection.mp4": {
+    "version": 1,
+    "sha256": "bbcd0024f73bb9927f470ba8e8590dc1fbcf5621eddd39aa75a4994048244c45"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
