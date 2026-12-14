@@ -115,6 +115,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "42e369c21b687febeb3aed1f2bed1616baa3167b6ccb7d6941752161657dbbe6"
   },
+  "Studio/07 Shear, bending moment and torque diagrams.mp4": {
+    "version": 1,
+    "sha256": "019ea39b7a11a3d1c45cfcb40ba07200be3254f34a497ba446f45299719f7328"
+  },
   "Studio/11 Centroids and neutral axes.mp4": {
     "version": 1,
     "sha256": "3dcf48b930a223a470a133ab2591d369aa93197e48927088ac5db7472fe5d14a"
