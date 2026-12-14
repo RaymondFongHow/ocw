@@ -2687,6 +2687,158 @@ Object.assign(window.me3180PracticeQuestions, {
       ]
     }
   ],
+  "studio-24": [
+    {
+      "prompt": "A rail is clamped on the left. A smooth roller sits 2.8 mm below the unloaded tip on the right. The given downward loading would drop that tip 2.4 mm without the roller. Which final position and force are possible? Take upward as positive.",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Tip −2.8 mm, downward roller force",
+          "feedback": "That would require the roller to pull the beam down through the last 0.4 mm. It can only push."
+        },
+        {
+          "label": "Tip 0 mm, upward roller force",
+          "feedback": "The roller top is below the original height. A condition of zero tip movement only applies to a flush, rigid prop in contact."
+        },
+        {
+          "label": "Tip −2.4 mm, zero roller force",
+          "feedback": "The tip stops 0.4 mm above the support, so no reaction can develop."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Compare the unsupported tip height with the actual height of the roller."
+        ],
+        [
+          "Setup",
+          "The freely loaded tip would have \\(y=-2.4\\) mm. The roller surface is at \\(y=-2.8\\) mm."
+        ]
+      ],
+      "solution": [
+        "The freely loaded tip is higher than the prop. The contact remains open.",
+        "The reaction vanishes and the clearance is \\((-2.4)-(-2.8)=0.4\\,\\mathrm{mm}\\)."
+      ]
+    },
+    {
+      "prompt": "A cantilever of length 800 mm carries 1.5 N/mm downward across its whole span. Its constant bending rigidity is \\(3.2\\times10^{10}\\,\\mathrm{N\\,mm^2}\\). A rigid roller starts 0.80 mm below the unloaded tip. Find the upward roller reaction.",
+      "unit": "N",
+      "answer": 300,
+      "tolerance": 1,
+      "hints": [
+        [
+          "Concept",
+          "Find the tip drop without the roller. The roller only needs to undo the part of that movement beyond the gap."
+        ],
+        [
+          "Setup",
+          "Use \\(y_w=-wL^4/(8EI)\\), \\(f=L^3/(3EI)\\) and \\(y_w+fR=-0.80\\,\\mathrm{mm}\\) if contact occurs."
+        ]
+      ],
+      "solution": [
+        "Without the prop the tip drops \\(1.5(800)^4/[8(3.2\\times10^{10})]=2.40\\,\\mathrm{mm}\\). The 0.80 mm gap closes, leaving 1.60 mm to undo.",
+        "The tip stiffness is \\(1/f=3EI/L^3=187.5\\,\\mathrm{N/mm}\\). The reaction is \\(187.5(1.60)=300\\,\\mathrm N\\).",
+        "Check the actual displacement, \\(-2.40+300/187.5=-0.80\\,\\mathrm{mm}\\)."
+      ],
+      "feedback": "The clamp carries the remaining 900 N, and the prop carries 300 N.",
+      "mistakes": [
+        {
+          "value": 450,
+          "feedback": "That would restore the tip all the way to its unloaded height. Account for the 0.80 mm gap."
+        },
+        {
+          "value": 600,
+          "feedback": "An equal split does not enforce the tip displacement at a clamped beam with a lower prop."
+        },
+        {
+          "value": 150,
+          "feedback": "Use the movement left to undo after contact. The tip can drop the first 0.80 mm freely."
+        },
+        {
+          "value": 0,
+          "feedback": "The unsupported drop exceeds the gap, so contact occurs."
+        }
+      ],
+      "tryAgain": "Find the tip drop without the roller. The roller only needs to undo the part of that movement beyond the gap. Use \\(y_w=-wL^4/(8EI)\\), \\(f=L^3/(3EI)\\) and \\(y_w+fR=-0.80\\,\\mathrm{mm}\\) if contact occurs."
+    },
+    {
+      "prompt": "A beam is fixed at the left end and supported on a flush roller at the right. A 1,000 N force acts downward 200 mm from the right end of the 500 mm span. Find the upward roller force for a uniform prismatic beam.",
+      "unit": "N",
+      "answer": 432,
+      "tolerance": 1,
+      "hints": [
+        [
+          "Concept",
+          "Check whether the distance in the problem is measured from the same support as the distance in the formula."
+        ],
+        [
+          "Setup",
+          "For this propped beam, \\(R_B=Fa^2(3L-a)/(2L^3)\\), where \\(a\\) is measured from the clamp."
+        ]
+      ],
+      "solution": [
+        "The force is \\(a=500-200=300\\,\\mathrm{mm}\\) from the left clamp.",
+        "The upward reaction is \\(1000(300)^2[3(500)-300]/[2(500)^3]=432\\,\\mathrm N\\). Its direction is compatible with a roller beneath the beam."
+      ],
+      "feedback": "The left clamp carries the remaining 568 N and supplies a moment.",
+      "mistakes": [
+        {
+          "value": 208,
+          "feedback": "You used the distance from the right. Measure from the clamp before substituting."
+        },
+        {
+          "value": 648,
+          "feedback": "That value belongs to the fixed–fixed configuration. The roller allows rotation."
+        },
+        {
+          "value": 600,
+          "feedback": "A simply supported beam could split the load by arms alone. Here the clamp also carries a couple."
+        }
+      ],
+      "tryAgain": "Check whether the distance in the problem is measured from the same support as the distance in the formula. For this propped beam, \\(R_B=Fa^2(3L-a)/(2L^3)\\), where \\(a\\) is measured from the clamp."
+    },
+    {
+      "prompt": "A different beam has both ends clamped. It spans 500 mm and carries 1,000 N downward at a point 200 mm from the right end. What signed external moment does the right clamp apply to the beam? Use counterclockwise positive.",
+      "unit": "N·m",
+      "answer": -72,
+      "tolerance": 0.15,
+      "hints": [
+        [
+          "Concept",
+          "Find the moment magnitude from the table, then inspect the direction of the external couple at the right support."
+        ],
+        [
+          "Setup",
+          "The left and right distances are \\(a\\) and \\(b\\). The right moment magnitude is \\(Fa^2b/L^2\\) for this load."
+        ]
+      ],
+      "solution": [
+        "The distances are \\(a=0.300\\) m and \\(b=0.200\\) m. The right magnitude is \\(1000(0.300)^2(0.200)/(0.500)^2=72\\,\\mathrm{N\\,m}\\).",
+        "The right clamp applies a clockwise couple. Enter \\(-72\\,\\mathrm{N\\,m}\\). The left couple is \\(+48\\,\\mathrm{N\\,m}\\).",
+        "The right vertical force is 648 N. About the left end, \\(48-72+648(0.500)-1000(0.300)=0\\) in N·m."
+      ],
+      "feedback": "Right clockwise, left counterclockwise. Both adjacent internal end moments are negative under the sagging-positive convention.",
+      "mistakes": [
+        {
+          "value": 72,
+          "feedback": "That is the magnitude. The right clamp turns the beam clockwise."
+        },
+        {
+          "value": -48,
+          "feedback": "The 48 N·m magnitude belongs to the left clamp. Square the distance from the left for the right moment."
+        },
+        {
+          "value": 0,
+          "feedback": "A clamp can supply a reaction couple. The end slope is zero."
+        },
+        {
+          "value": -72000,
+          "feedback": "This is in N·mm. Convert the lengths to meters before using the formula."
+        }
+      ],
+      "tryAgain": "Find the moment magnitude from the table, then inspect the direction of the external couple at the right support. The left and right distances are \\(a\\) and \\(b\\). The right moment magnitude is \\(Fa^2b/L^2\\) for this load."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
