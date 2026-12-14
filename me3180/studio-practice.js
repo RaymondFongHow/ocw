@@ -1967,6 +1967,162 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "Use a circle for this one point. Find \\(C=\\sigma_x/2\\), then \\(R=\\sqrt{C^2+\\tau^2}\\)."
     }
   ],
+  "studio-19": [
+    {
+      "prompt": "One straight cylindrical pin lies across two separate flat pads. The pin bears on its curved side. The left pad carries 80 N along 8 mm of pin length. The right carries 120 N along 10 mm. Which model gives the local pressure at the left pad, away from its ends?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Sphere on a plane, 80 N",
+          "feedback": "An end view hides the pin length. Follow the straight generator of the pin along the pad."
+        },
+        {
+          "label": "Cylinder on a plane, 80 N over 8 mm",
+          "feedback": "The local strip has its own normal load and its own loaded length."
+        },
+        {
+          "label": "Cylinder on a plane, 200 N over 18 mm",
+          "feedback": "Those totals mix two regions that carry different forces per unit length."
+        },
+        {
+          "label": "Cylinder inside a hole, 80 N over 8 mm",
+          "feedback": "The supporting surface stays flat. Only a concave seat contributes a negative reciprocal diameter."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Imagine a thin coat of ink on the pin. Which part of the ink would reach the left pad?"
+        ],
+        [
+          "Setup",
+          "Draw a view along the pin and one across it. Trace only the contact on the left."
+        ]
+      ],
+      "solution": [
+        "The curved side first meets the plane along a line. Pressing creates a strip of length \\(L=8\\,\\mathrm{mm}\\). A ball would start at one point.",
+        "Use \\(F/L=80/8=10\\,\\mathrm{N/mm}\\) for the left strip. The right pad carries \\(120/10=12\\,\\mathrm{N/mm}\\), which belongs in a separate calculation."
+      ]
+    },
+    {
+      "prompt": "A straight steel pin 25 mm in diameter presses its curved side against a steel flat. At this contact 80 N acts over 8 mm of length. Both materials have E = 200,000 MPa and Poisson’s ratio 0.30. Assuming smooth elastic contact, what is the full width of the loaded strip in micrometers?",
+      "unit": "µm",
+      "answer": 76.11,
+      "tolerance": 0.3,
+      "hints": [
+        [
+          "Concept",
+          "The footprint is a long strip. Measure across it from one edge to the other."
+        ],
+        [
+          "Setup",
+          "For a flat, \\(D=1/25\\) in inverse millimeters. Both parts deform. Evaluate \\(\\mathcal C=2(1-0.30^2)/200{,}000\\), then \\(b^2=2F\\mathcal C/(\\pi L D)\\)."
+        ]
+      ],
+      "solution": [
+        "Compliance is \\(9.10\\times 10^{-6}\\,\\mathrm{MPa^{-1}}\\). The flat contributes zero curvature and retains its material term.",
+        "Insert the normal load and length. \\(b=\\sqrt{2(80)(9.10\\times10^{-6})/[\\pi(8)(0.040)]}=0.03806\\,\\mathrm{mm}\\).",
+        "The full width is \\(2b=0.07611\\,\\mathrm{mm}=76.11\\,\\mathrm{\\mu m}\\). This is small compared with the 8 mm length and 12.5 mm pin radius."
+      ],
+      "feedback": "The strip spans just over 76 micrometers. Its half width is the value to use in the peak pressure formula.",
+      "mistakes": [
+        {
+          "value": 38.06,
+          "feedback": "You found the distance from the centerline to one edge. The strip has another half."
+        },
+        {
+          "value": 0.07611,
+          "feedback": "This value is in millimeters. There are 1,000 micrometers in each millimeter."
+        },
+        {
+          "value": 53.82,
+          "feedback": "Check two details. The geometry term uses the 25 mm diameter and the material sum includes both pieces."
+        },
+        {
+          "value": 152.23,
+          "feedback": "The root gives the half width. Double it just once."
+        }
+      ],
+      "tryAgain": "The footprint is a long strip. Measure across it from one edge to the other. For a flat, \\(D=1/25\\) in inverse millimeters. Both parts deform. Evaluate \\(\\mathcal C=2(1-0.30^2)/200{,}000\\), then \\(b^2=2F\\mathcal C/(\\pi L D)\\)."
+    },
+    {
+      "prompt": "A 25 mm steel ball under 80 N gives a peak pressure of 1,062 MPa on a steel flat. The flat is replaced by a matching-material concave spherical seat with inside diameter 50 mm. The load stays the same. Assuming small elastic contact, what is the new peak pressure?",
+      "unit": "MPa",
+      "answer": 669,
+      "tolerance": 1.0,
+      "hints": [
+        [
+          "Concept",
+          "The new surface cups around the ball. Predict how the footprint area and pressure change before calculating."
+        ],
+        [
+          "Setup",
+          "Use the internal sign, \\(D=1/25-1/50\\). Keep the material sum and load fixed. For a ball, \\(a^3\\) varies as \\(1/D\\), and \\(p_{\\max}\\) varies as \\(1/a^2\\)."
+        ]
+      ],
+      "solution": [
+        "The reciprocal diameter sum falls from \\(0.040\\) to \\(0.020\\,\\mathrm{mm^{-1}}\\). Halving this sum doubles the cube of the contact radius.",
+        "The new patch radius grows by \\(2^{1/3}\\), so its area grows by \\(2^{2/3}\\).",
+        "With the same force, the new peak is \\(1062/2^{2/3}\\approx669\\,\\mathrm{MPa}\\). The center pressure decreases as expected."
+      ],
+      "feedback": "The seat spreads the force over a larger disk. Its peak is about 63% of the original value.",
+      "mistakes": [
+        {
+          "value": 751,
+          "feedback": "A square root describes a roller. This contact begins at a point and grows into a disk."
+        },
+        {
+          "value": 843,
+          "feedback": "You scaled by the radius. For a disk, pressure scales inversely with the square of the radius."
+        },
+        {
+          "value": 531,
+          "feedback": "The reciprocal diameter sum halves. Follow its effect through the cube root and the area."
+        },
+        {
+          "value": 1392,
+          "feedback": "An inside surface needs a negative reciprocal diameter. The seat makes the gap open more slowly."
+        }
+      ],
+      "tryAgain": "The new surface cups around the ball. Predict how the footprint area and pressure change before calculating. Use the internal sign, \\(D=1/25-1/50\\). Keep the material sum and load fixed. For a ball, \\(a^3\\) varies as \\(1/D\\), and \\(p_{\\max}\\) varies as \\(1/a^2\\)."
+    },
+    {
+      "prompt": "Under a ball, one point on the centerline has principal stresses −160 MPa, −160 MPa and −680 MPa. The contact is frictionless. What is the maximum shear stress on any plane through this point?",
+      "unit": "MPa",
+      "answer": 260,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "The contact surface and a tilted interior cut are different planes. Keep all three interior stresses."
+        ],
+        [
+          "Setup",
+          "Order the signed principal stresses and take \\((\\sigma_1-\\sigma_3)/2\\)."
+        ]
+      ],
+      "solution": [
+        "The least compressive stress is \\(-160\\,\\mathrm{MPa}\\). The most compressive is \\(-680\\,\\mathrm{MPa}\\).",
+        "The extreme values span \\(520\\,\\mathrm{MPa}\\). Half the span gives \\(260\\,\\mathrm{MPa}\\). The two equal pressures do not remove the third direction."
+      ],
+      "feedback": "Shear can act on a tilted interior plane even with purely normal loading at the surface.",
+      "mistakes": [
+        {
+          "value": 340,
+          "feedback": "Using zero as the largest stress would introduce an assumed plane-stress direction. All three values are given."
+        },
+        {
+          "value": 520,
+          "feedback": "That is the full span of the extreme stresses. The maximum shear equals the radius on Mohr’s circle."
+        },
+        {
+          "value": 0,
+          "feedback": "A frictionless surface has zero tangential traction. Inside the solid the three compressions differ."
+        }
+      ],
+      "tryAgain": "The contact surface and a tilted interior cut are different planes. Keep all three interior stresses. Order the signed principal stresses and take \\((\\sigma_1-\\sigma_3)/2\\)."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
