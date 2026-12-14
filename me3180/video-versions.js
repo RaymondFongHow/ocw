@@ -246,5 +246,9 @@ window.ocwVideoVersions = {
   "Studio/39 Bearing ratings, reliability and service life.mp4": {
     "version": 1,
     "sha256": "345010f0be50e7df46a6fda1f984931c67bda40659d3e131edae9eabe15cdf78"
+  },
+  "Studio/40 Gear geometry, pitch and power transmission.mp4": {
+    "version": 1,
+    "sha256": "feb584c0fc4d2d69ab735888381857ad9d215db0d1ec5b09eca3f9f0216e45a6"
   }
 };
