@@ -1,0 +1,42 @@
+#problem,.filter,#solution,#resources{padding:clamp(14px,2vw,21px)}
+#problem{border-bottom:1px solid var(--border)}
+#title{font-size:1.33rem}
+.line{display:flex;gap:.35rem .75rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.89rem}
+#ask{margin:.55rem 0 .7rem;line-height:1.48}
+.actions{justify-content:start;gap:.55rem 1.25rem}
+#try,#clear{background:white;color:var(--wine);border:1px solid var(--border);padding:.36em .75em;cursor:pointer;border-radius:4px;font-weight:600;min-height:36px}
+#try:hover,#clear:hover{background:var(--warm)}
+#try[aria-expanded=false]{background:var(--wine);color:white}
+.filter{display:grid;gap:.3rem;padding-block:.6rem}
+.filter label{font-weight:640;font-size:.88rem}
+.filter input,.filter select{font:inherit;color:inherit;border:1px solid #c7b7aa;border-radius:5px;width:100%;min-width:0;background:white;padding:.4rem;min-height:42px}
+#found,.filter label{color:var(--muted)}
+#list{max-height:66vh;overflow:auto;overscroll-behavior:contain;border-top:1px solid var(--border)}
+#list h3{font-size:.93rem;color:var(--wine);padding:.75rem 1rem .25rem}
+#list .episode{grid-template-columns:2.8rem minmax(0,1fr);font-size:.94rem}
+#list small{display:block;font-weight:400;font-size:.83rem;color:var(--muted);margin-top:2px}
+#solution{padding-block:.85rem;margin:0;border-block:1px solid var(--border)}
+#solution summary{font-weight:650}
+#worked li{border-top:1px solid var(--border);margin-top:1rem;padding-top:.6rem}
+#worked p{margin-top:.35rem}
+.formula{color:var(--ink);overflow:auto;max-width:100%;padding:.5rem 1px}
+.formula .katex-display{margin:.2em 0}
+.formula .katex-display>.katex{text-align:left;font-size:1.09em;min-width:max-content}
+#step-note,#worked p,.formula,#ask{overflow-wrap:anywhere}
+#step-detail[open]{min-width:0;max-width:100%}
+#resources{margin-top:1.5rem;background:white;border:1px solid var(--border)}
+.resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;margin:1rem 0}
+.resources h3{font-size:1.03rem}
+#resources p{font-size:.94rem;margin-top:.4rem;max-width:78ch}
+#catalog,#resources,#solution,.viewer{scroll-margin-top:8px}
+@media(max-width:800px){
+ .resources{grid-template-columns:1fr;gap:1rem}
+ #list{max-height:59svh}
+ .line{font-size:.87rem}
+ #problem{padding:12px}
+ #title{font-size:1.2rem}
+ #try,#clear{min-height:42px}
+ #ask{font-size:.96rem}
+}
+.trace{margin:1rem 0 .5rem}.trace img{display:block;width:100%;max-width:680px;height:auto}
+.trace figcaption{font-size:.94rem;color:var(--muted);margin:.6rem 0}
