@@ -1218,6 +1218,176 @@ Object.assign(window.me3180PracticeQuestions, {
       ]
     }
   ],
+  "studio-14": [
+    {
+      "prompt": "A beam carries a constant, nonzero bending moment over a region with no applied couples or discontinuities. What longitudinal shear flow is needed there between bonded layers solely because of bending? Assume a uniform section.",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Larger moments always require more flow.",
+          "feedback": "Compare the axial force in the upper layer at two nearby cuts. Does the force change along the beam?"
+        },
+        {
+          "label": "Zero, because the two end forces in each layer balance.",
+          "feedback": "The transverse shear equals the slope of the moment diagram. A flat diagram requires zero shear flow even while bending stress is present."
+        },
+        {
+          "label": "It depends only on the adhesive width.",
+          "feedback": "Width converts shear flow to a mean stress. Find the flow first."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Sketch the moment diagram for this region."
+        ],
+        [
+          "Setup",
+          "With a constant section, compare \\(M_1Q/I\\) and \\(M_2Q/I\\)."
+        ]
+      ],
+      "solution": [
+        "The flange force has the same magnitude at both ends. The difference is zero, so the glue transfers no net longitudinal force in this region.",
+        "Equivalently, \\(V=dM/dx=0\\). Thus \\(q=VQ/I=0\\), even though \\(\\sigma_x=-My/I\\) can be nonzero."
+      ]
+    },
+    {
+      "prompt": "A built-up beam has an upper plate 50 mm wide and 8 mm thick. Its center lies 15 mm above the neutral axis of the whole beam. Given a 900 N shear and a whole-section second moment of 300,000 mm⁴, find the magnitude of the shear flow along the joint below this plate.",
+      "unit": "N/mm",
+      "answer": 18,
+      "tolerance": 0.03,
+      "hints": [
+        [
+          "Concept",
+          "Keep everything above the joint. The kept area is the entire upper plate."
+        ],
+        [
+          "Setup",
+          "Find \\(Q=A^\\prime\\bar y^\\prime\\), then use \\(q=|V|Q/I\\)."
+        ]
+      ],
+      "solution": [
+        "The plate has area \\(50(8)=400\\,\\mathrm{mm^2}\\). Its first moment is \\(Q=400(15)=6{,}000\\,\\mathrm{mm^3}\\).",
+        "Then \\(q=900(6{,}000)/300{,}000=18\\,\\mathrm{N/mm}\\). The width in contact only enters when computing stress."
+      ],
+      "feedback": "Each millimeter of joint transfers 18 N under this uniform flow.",
+      "mistakes": [
+        {
+          "value": 6000,
+          "feedback": "That is the first moment in cubic millimeters. Use it with the given shear and second moment."
+        },
+        {
+          "value": 0.36,
+          "feedback": "Dividing by the 50 mm plate width changes the units to stress. Stop at force per length."
+        },
+        {
+          "value": 1.2,
+          "feedback": "Area alone misses the centroid distance from the neutral axis."
+        }
+      ],
+      "tryAgain": "Keep everything above the joint. The kept area is the entire upper plate. Find \\(Q=A^\\prime\\bar y^\\prime\\), then use \\(q=|V|Q/I\\)."
+    },
+    {
+      "prompt": "A bonded strip must transfer a uniform flow of 18 N/mm. Only a 6 mm wide band of the strip is bonded. What is the mean shear stress over this band?",
+      "unit": "MPa",
+      "answer": 3,
+      "tolerance": 0.015,
+      "hints": [
+        [
+          "Concept",
+          "Picture a 1 mm length of bond. How many square millimeters of glue are carrying 18 N?"
+        ],
+        [
+          "Setup",
+          "Use \\(\\overline\\tau=q/b\\) and \\(1\\,\\mathrm{N/mm^2}=1\\,\\mathrm{MPa}\\)."
+        ]
+      ],
+      "solution": [
+        "The bonded area in 1 mm of joint is \\(6(1)=6\\,\\mathrm{mm^2}\\).",
+        "The mean shear stress is \\(18/6=3\\,\\mathrm{MPa}\\). Actual stress may vary across this width."
+      ],
+      "feedback": "A narrower contact raises the mean stress at a given flow.",
+      "mistakes": [
+        {
+          "value": 108,
+          "feedback": "Multiplying by a length gives a force. Divide by the contact width to obtain a stress."
+        },
+        {
+          "value": 18,
+          "feedback": "That is the flow in N/mm. The bond is 6 mm wide."
+        }
+      ],
+      "tryAgain": "Picture a 1 mm length of bond. How many square millimeters of glue are carrying 18 N? Use \\(\\overline\\tau=q/b\\) and \\(1\\,\\mathrm{N/mm^2}=1\\,\\mathrm{MPa}\\)."
+    },
+    {
+      "prompt": "A single row of identical fasteners transfers a uniform shear flow of 18 N/mm. Each fastener has an allowable transverse load of 540 N. Find the largest spacing permitted by this load limit alone.",
+      "unit": "mm",
+      "answer": 30,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Assign each interior fastener the length halfway to its neighbors."
+        ],
+        [
+          "Setup",
+          "At the largest permitted spacing, \\(q s=F_{\\rm allow}\\)."
+        ]
+      ],
+      "solution": [
+        "Each interior fastener carries \\(18s\\) newtons for a spacing \\(s\\) in millimeters.",
+        "At the limiting load, \\(s=540/18=30\\,\\mathrm{mm}\\). Spacing at 35 mm would require \\(630\\,\\mathrm N\\), above the allowable load."
+      ],
+      "feedback": "Spacing above 30 mm would overload an interior fastener under these assumptions.",
+      "mistakes": [
+        {
+          "value": 60,
+          "feedback": "One row carries all the flow. At 60 mm the force is 1,080 N."
+        },
+        {
+          "value": 15,
+          "feedback": "A 15 mm spacing is within the limit, but there is room to increase it. Each fastener serves one full spacing."
+        }
+      ],
+      "tryAgain": "Assign each interior fastener the length halfway to its neighbors. At the largest permitted spacing, \\(q s=F_{\\rm allow}\\)."
+    },
+    {
+      "prompt": "A symmetric I-beam carries 1,440 N of transverse shear. The web is 3 mm thick, each flange is 5 mm thick, and the overall depth is 90 mm. Estimate the peak stress using the thin-web approximation.",
+      "unit": "MPa",
+      "answer": 6,
+      "tolerance": 0.015,
+      "hints": [
+        [
+          "Concept",
+          "Trace the clear web height between the two flanges."
+        ],
+        [
+          "Setup",
+          "Use \\(A_{\\rm web}=t_{\\rm web}(H-2t_{\\rm flange})\\), then \\(\\tau_{\\max}\\approx |V|/A_{\\rm web}\\)."
+        ]
+      ],
+      "solution": [
+        "The clear height is \\(90-2(5)=80\\,\\mathrm{mm}\\). The web area is \\(3(80)=240\\,\\mathrm{mm^2}\\).",
+        "The estimate gives \\(1{,}440/240=6\\,\\mathrm{MPa}\\). It assigns essentially all vertical shear to the web."
+      ],
+      "feedback": "This web-area approximation is specific to thin-web sections.",
+      "mistakes": [
+        {
+          "value": 5.333,
+          "feedback": "The 90 mm dimension includes both flanges."
+        },
+        {
+          "value": 5.647,
+          "feedback": "Subtract both flange thicknesses before finding web area."
+        },
+        {
+          "value": 9,
+          "feedback": "The factor of three halves belongs to the solid rectangle formula."
+        }
+      ],
+      "tryAgain": "Trace the clear web height between the two flanges. Use \\(A_{\\rm web}=t_{\\rm web}(H-2t_{\\rm flange})\\), then \\(\\tau_{\\max}\\approx |V|/A_{\\rm web}\\)."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",

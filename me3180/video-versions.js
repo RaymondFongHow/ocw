@@ -143,6 +143,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "8eee1117c609da8749ddfd7afec4abeab650e3d77d3c88e79de1c098a50fae24"
   },
+  "Studio/14 Transverse shear and shear flow.mp4": {
+    "version": 1,
+    "sha256": "3fef4b914814c19e46c97efcd1dca0f9a08dfa89fd720f9b16668132232e122c"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"

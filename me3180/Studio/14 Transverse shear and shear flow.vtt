@@ -1,0 +1,813 @@
+WEBVTT
+
+00:00:00.290 --> 00:00:04.360
+Start with two loose strips
+the same length. Line up the ends.
+
+00:00:04.360 --> 00:00:06.840
+Hold them together at the left,
+and bend the stack.
+
+00:00:06.840 --> 00:00:08.700
+Watch the ends on the right.
+
+00:00:09.775 --> 00:00:12.825
+The outside strip needs
+a longer path around the bend.
+
+00:00:12.825 --> 00:00:16.285
+It runs out sooner.
+The two ends no longer line up.
+
+00:00:16.285 --> 00:00:20.365
+That’s sliding along the length,
+even though we bent the stack downward.
+
+00:00:21.178 --> 00:00:24.808
+Glue the strips together.
+Now their ends stay aligned.
+
+00:00:24.808 --> 00:00:27.198
+The bond has to prevent the sliding.
+
+00:00:27.198 --> 00:00:29.608
+How much force does
+the glue need to carry?
+
+00:00:30.358 --> 00:00:31.968
+Bring back the steel rail.
+
+00:00:31.968 --> 00:00:35.298
+Imagine we bond the top
+flange to the vertical web.
+
+00:00:35.298 --> 00:00:37.448
+With the extra roll weight in place,
+
+00:00:37.448 --> 00:00:39.488
+each support reaction
+is six hundred newtons.
+
+00:00:40.295 --> 00:00:42.365
+Follow the left half.
+Mark two cuts at a hundred
+
+00:00:42.365 --> 00:00:45.645
+and a hundred twenty five
+millimeters from the left support.
+
+00:00:45.645 --> 00:00:48.065
+We’ll look at the glue between them.
+
+00:00:48.777 --> 00:00:50.407
+Take moments about each cut.
+
+00:00:50.407 --> 00:00:54.537
+Multiply the left reaction
+by the distance to the cut.
+
+00:00:54.537 --> 00:00:56.557
+The bending moment grows
+from sixty thousand
+
+00:00:56.557 --> 00:00:58.447
+to seventy five thousand
+newton millimeters.
+
+00:00:59.252 --> 00:01:03.392
+The change in moment, delta M,
+is fifteen thousand newton millimeters.
+
+00:01:03.392 --> 00:01:06.322
+It happens over a length
+of twenty five millimeters.
+
+00:01:06.322 --> 00:01:08.392
+Call that distance delta x.
+
+00:01:09.220 --> 00:01:11.420
+Remember the slope of the moment diagram?
+
+00:01:11.420 --> 00:01:14.040
+The change in moment
+divided by the distance
+
+00:01:14.040 --> 00:01:16.180
+gives the transverse shear force, V.
+
+00:01:16.180 --> 00:01:19.650
+Throughout this interval
+it’s six hundred newtons.
+
+00:01:20.450 --> 00:01:24.270
+Look at the end of the rail.
+The narrow blue line is the glue.
+
+00:01:24.270 --> 00:01:26.950
+If we slice along it and
+keep the upper piece,
+
+00:01:26.950 --> 00:01:28.510
+how much of the section comes away?
+
+00:01:31.480 --> 00:01:33.150
+The whole flange comes away.
+
+00:01:33.150 --> 00:01:36.440
+Shade the entire width,
+including the overhangs.
+
+00:01:36.440 --> 00:01:38.950
+Call this area A prime.
+
+00:01:38.950 --> 00:01:41.950
+Sixty by ten gives six
+hundred square millimeters.
+
+00:01:42.712 --> 00:01:44.632
+Find the center of the shaded area.
+
+00:01:44.632 --> 00:01:47.412
+It’s forty five
+millimeters above the base.
+
+00:01:47.412 --> 00:01:51.532
+The neutral axis of the whole rail
+is thirty five millimeters up.
+
+00:01:51.532 --> 00:01:55.502
+The signed distance between them,
+y bar prime, is positive ten.
+
+00:01:56.445 --> 00:01:59.065
+Multiply the shaded area by that distance.
+
+00:01:59.065 --> 00:02:04.205
+That’s the first moment of area about
+the neutral axis. We’ll label it Q.
+
+00:02:04.942 --> 00:02:07.762
+Six hundred square millimeters times ten
+
+00:02:07.762 --> 00:02:10.172
+millimeters gives six
+thousand cubic millimeters.
+
+00:02:10.172 --> 00:02:12.592
+This tells us how much material we kept
+
+00:02:12.592 --> 00:02:15.282
+and how far it lies from the neutral axis.
+
+00:02:16.155 --> 00:02:17.985
+Why did we need that first moment?
+
+00:02:17.985 --> 00:02:20.415
+The bending stress changes with height.
+
+00:02:20.415 --> 00:02:22.935
+It’s negative M times y over I.
+
+00:02:22.935 --> 00:02:25.805
+The second moment, I, still
+belongs to the whole rail.
+
+00:02:26.507 --> 00:02:30.897
+Take a thin strip inside the flange.
+Call its tiny area d A.
+
+00:02:30.897 --> 00:02:34.917
+In this flange, every
+strip is in compression.
+
+00:02:34.917 --> 00:02:39.147
+For the size of its force, multiply
+the stress magnitude by the strip area.
+
+00:02:40.080 --> 00:02:41.810
+Add all those little pushes.
+
+00:02:41.810 --> 00:02:46.220
+The bending moment and the second
+moment of area are fixed at this cut.
+
+00:02:46.220 --> 00:02:50.140
+That leaves the integral of height
+times area, over just the flange.
+
+00:02:51.130 --> 00:02:54.930
+Adding height times area
+is exactly how we found a centroid.
+
+00:02:54.930 --> 00:02:59.470
+That sum equals the total shaded
+area times its centroid height.
+
+00:02:59.470 --> 00:03:01.000
+That’s our Q.
+
+00:03:01.775 --> 00:03:06.335
+So the size of the compressive force,
+F, is the moment times Q divided by I.
+
+00:03:06.335 --> 00:03:10.305
+Now we can put numbers on
+the pushes at the two cuts.
+
+00:03:11.095 --> 00:03:13.415
+Look at the flange from the side.
+
+00:03:13.415 --> 00:03:16.045
+At cut one the bending
+moment is sixty thousand.
+
+00:03:16.045 --> 00:03:20.575
+Multiply by Q and divide by I.
+The left end gets pushed
+
+00:03:20.575 --> 00:03:23.535
+right with one thousand seven
+hundred twenty eight newtons.
+
+00:03:24.387 --> 00:03:27.577
+At cut two the bending moment
+is seventy five thousand.
+
+00:03:27.577 --> 00:03:30.087
+The force on the right end is two thousand
+
+00:03:30.087 --> 00:03:32.147
+one hundred sixty newtons, acting left.
+
+00:03:32.880 --> 00:03:34.860
+The push from the right is larger.
+
+00:03:34.860 --> 00:03:37.140
+To hold this little piece in equilibrium,
+
+00:03:37.140 --> 00:03:40.180
+which way must the glue pull?
+With how much force?
+
+00:03:43.745 --> 00:03:47.765
+The glue pulls right. Subtract
+the smaller push from the larger one.
+
+00:03:47.765 --> 00:03:49.945
+We need four hundred thirty two newtons,
+
+00:03:49.945 --> 00:03:52.595
+spread over the twenty five
+millimeters between the cuts.
+
+00:03:53.448 --> 00:03:55.338
+The web feels the opposite pull.
+
+00:03:55.338 --> 00:03:57.938
+Four hundred thirty two
+newtons to the left.
+
+00:03:57.938 --> 00:04:01.218
+This is the pair of forces that
+keeps our two pieces from slipping.
+
+00:04:02.133 --> 00:04:04.893
+How much force does each
+millimeter of joint carry?
+
+00:04:04.893 --> 00:04:07.853
+Divide four hundred
+thirty two by twenty five.
+
+00:04:07.853 --> 00:04:12.143
+We get seventeen point two
+eight newtons per millimeter.
+
+00:04:12.143 --> 00:04:15.763
+That force per length is shear
+flow. Its symbol is q.
+
+00:04:16.667 --> 00:04:20.397
+Let’s save ourselves the trouble
+of finding both end forces next time.
+
+00:04:20.397 --> 00:04:24.807
+The force difference equals
+the moment difference times Q over I.
+
+00:04:24.807 --> 00:04:27.017
+Both sections have the same geometry.
+
+00:04:27.875 --> 00:04:30.545
+Divide both sides by
+the length between the cuts.
+
+00:04:30.545 --> 00:04:33.305
+The left side becomes force per length.
+
+00:04:33.305 --> 00:04:36.805
+On the right we have the change in
+moment divided by the same length.
+
+00:04:37.638 --> 00:04:40.098
+That ratio is the slope we started with.
+
+00:04:40.098 --> 00:04:44.588
+It equals the transverse shear
+force V. Where the slope varies,
+
+00:04:44.588 --> 00:04:47.838
+take two cuts very close
+together to find its local value.
+
+00:04:48.508 --> 00:04:51.098
+So shear flow equals V times Q over I.
+
+00:04:51.098 --> 00:04:54.548
+Pay attention to the two
+different letters.
+
+00:04:54.548 --> 00:04:57.158
+On the left, q is force per length.
+
+00:04:57.158 --> 00:05:01.108
+On the right,
+Q is the first moment of area.
+
+00:05:01.810 --> 00:05:06.220
+Try the shortcut. Six hundred newtons
+times six thousand cubic millimeters,
+
+00:05:06.220 --> 00:05:09.410
+divided by the second moment
+in millimeters to the fourth.
+
+00:05:09.410 --> 00:05:11.890
+One millimeter stays downstairs.
+
+00:05:11.890 --> 00:05:15.150
+We recover seventeen point two
+eight newtons per millimeter.
+
+00:05:16.050 --> 00:05:18.900
+Shear flow tells us
+the demand along the joint.
+
+00:05:18.900 --> 00:05:21.700
+To choose an adhesive, we need the stress.
+
+00:05:21.700 --> 00:05:24.240
+Should we spread that force over the sixty
+
+00:05:24.240 --> 00:05:26.510
+millimeter flange or
+the ten millimeter web?
+
+00:05:29.975 --> 00:05:31.625
+Use the actual contact width, b.
+
+00:05:31.625 --> 00:05:35.435
+Only the ten millimeter
+web touches the flange.
+
+00:05:35.435 --> 00:05:37.475
+Look down on a patch of glue.
+
+00:05:37.475 --> 00:05:40.655
+Its area is the width times
+the length between cuts.
+
+00:05:41.390 --> 00:05:43.130
+Divide the force by that area.
+
+00:05:43.130 --> 00:05:46.390
+Force divided by length
+is already our shear flow.
+
+00:05:46.390 --> 00:05:50.070
+So the mean shear stress,
+tau with a bar over it,
+
+00:05:50.070 --> 00:05:52.500
+equals shear flow divided by width.
+
+00:05:53.295 --> 00:05:57.685
+Seventeen point two eight newtons
+per millimeter divided by ten
+
+00:05:57.685 --> 00:06:01.595
+millimeters gives one point seven two
+eight newtons per square millimeter.
+
+00:06:01.595 --> 00:06:04.645
+That’s one point seven
+two eight megapascals.
+
+00:06:05.490 --> 00:06:09.490
+How does a pull along the glue tell
+us anything about vertical shear?
+
+00:06:09.490 --> 00:06:13.030
+Zoom in on a tiny square
+just above the bond.
+
+00:06:13.030 --> 00:06:15.290
+The rightward pull below and the leftward
+
+00:06:15.290 --> 00:06:17.540
+pull above would turn it counterclockwise.
+
+00:06:18.427 --> 00:06:20.807
+To balance that turn we need another pair.
+
+00:06:20.807 --> 00:06:25.667
+On the right face draw a force down.
+On the left face draw one up.
+
+00:06:25.667 --> 00:06:28.037
+That pair turns the square clockwise.
+
+00:06:28.957 --> 00:06:33.697
+On this tiny square the four faces
+have equal areas and equal lever arms.
+
+00:06:33.697 --> 00:06:37.267
+Balancing the turns gives equal shear
+
+00:06:37.267 --> 00:06:39.127
+stress magnitudes on perpendicular faces.
+
+00:06:39.127 --> 00:06:41.497
+These are complementary shear stresses.
+
+00:06:42.463 --> 00:06:45.443
+That lets us use the same
+result on a transverse cut.
+
+00:06:45.443 --> 00:06:48.303
+Divide shear flow by the local width.
+
+00:06:48.303 --> 00:06:51.863
+The average across that
+width is V times Q,
+
+00:06:51.863 --> 00:06:53.893
+divided by the product of I and b.
+
+00:06:54.700 --> 00:06:58.450
+Move a horizontal cut toward
+the joint from above, then from below.
+
+00:06:58.450 --> 00:07:01.520
+The shaded area approaches
+the same flange.
+
+00:07:01.520 --> 00:07:06.820
+The first moment and the shear flow
+approach the same values. What changes?
+
+00:07:07.507 --> 00:07:10.987
+Just above the junction,
+the section is sixty millimeters wide.
+
+00:07:10.987 --> 00:07:14.957
+Spread the flow across that
+full width and the average
+
+00:07:14.957 --> 00:07:16.957
+is zero point two eight eight megapascals.
+
+00:07:17.713 --> 00:07:21.243
+Just below the junction, the web
+is only ten millimeters wide.
+
+00:07:21.243 --> 00:07:25.163
+Its average is one point
+seven two eight megapascals.
+
+00:07:25.163 --> 00:07:27.073
+That’s six times as large.
+
+00:07:28.037 --> 00:07:31.157
+The actual stress varies
+across the wide flange.
+
+00:07:31.157 --> 00:07:34.097
+Force has to enter the web
+through a narrow contact.
+
+00:07:34.097 --> 00:07:38.387
+The jump in our two averages comes from
+changing the width we average over.
+
+00:07:39.220 --> 00:07:41.100
+This matters in a design check.
+
+00:07:41.100 --> 00:07:43.450
+If you only evaluate
+the wide flange you can
+
+00:07:43.450 --> 00:07:45.540
+miss a much higher
+shear stress in the web.
+
+00:07:46.507 --> 00:07:49.437
+The neutral axis is five
+millimeters below the glue.
+
+00:07:49.437 --> 00:07:51.807
+Suppose we want the shear stress there.
+
+00:07:51.807 --> 00:07:54.657
+What extra area now lies above our cut?
+
+00:07:57.773 --> 00:08:01.293
+Add the short strip of web between
+the glue and the neutral axis.
+
+00:08:01.293 --> 00:08:03.813
+Ten millimeters wide and five high.
+
+00:08:03.813 --> 00:08:05.973
+That adds fifty square millimeters.
+
+00:08:06.953 --> 00:08:09.183
+The centroid of that
+strip lies halfway up,
+
+00:08:09.183 --> 00:08:11.973
+two and a half millimeters above the axis.
+
+00:08:11.973 --> 00:08:14.993
+Fifty times two and a half
+adds a hundred twenty
+
+00:08:14.993 --> 00:08:16.803
+five cubic millimeters
+to the first moment.
+
+00:08:17.707 --> 00:08:19.237
+Add both contributions.
+
+00:08:19.237 --> 00:08:23.957
+Now Q is six thousand one hundred
+twenty five cubic millimeters.
+
+00:08:23.957 --> 00:08:26.067
+The width is still ten millimeters.
+
+00:08:26.767 --> 00:08:29.187
+Put those values into the shear formula.
+
+00:08:29.187 --> 00:08:32.537
+We get one point seven
+six four megapascals,
+
+00:08:32.537 --> 00:08:33.677
+slightly higher than at the glue.
+
+00:08:33.677 --> 00:08:37.667
+Even where the bending stress
+is zero, the web carries shear.
+
+00:08:38.402 --> 00:08:41.062
+Replace the glue with
+a single row of fasteners.
+
+00:08:41.062 --> 00:08:43.962
+Assume the pieces still
+work together as one rail.
+
+00:08:43.962 --> 00:08:46.082
+Look down at the middle fastener.
+
+00:08:46.082 --> 00:08:48.182
+How much length is it responsible for?
+
+00:08:48.942 --> 00:08:50.932
+Mark halfway to each neighbor.
+
+00:08:50.932 --> 00:08:54.312
+That gives a length
+equal to the spacing, s.
+
+00:08:54.312 --> 00:08:56.552
+With uniform flow and one row,
+
+00:08:56.552 --> 00:08:59.819
+each interior fastener carries
+the flow times the spacing.
+
+00:09:00.757 --> 00:09:03.687
+At twenty five millimeter spacing,
+multiply seventeen point
+
+00:09:03.687 --> 00:09:07.677
+two eight newtons per millimeter
+by twenty five millimeters.
+
+00:09:07.677 --> 00:09:09.487
+The millimeters cancel.
+
+00:09:09.487 --> 00:09:12.067
+That’s four hundred thirty
+two newtons per fastener.
+
+00:09:12.867 --> 00:09:14.677
+Remove every other fastener.
+
+00:09:14.677 --> 00:09:18.437
+The spacing doubles.
+What happens to the flow?
+
+00:09:18.437 --> 00:09:21.087
+What happens to the force
+on the middle fastener?
+
+00:09:24.463 --> 00:09:28.173
+The load and section stayed the same,
+so the flow is unchanged.
+
+00:09:28.173 --> 00:09:31.803
+But each remaining fastener
+now serves fifty millimeters.
+
+00:09:31.803 --> 00:09:34.933
+Its force doubles to eight
+hundred sixty four newtons.
+
+00:09:35.842 --> 00:09:39.102
+For standard shapes, we can use
+the section formulas directly.
+
+00:09:39.102 --> 00:09:43.132
+Give a square and a solid
+circle the same area,
+
+00:09:43.132 --> 00:09:45.092
+called A, and the same shear force.
+
+00:09:45.092 --> 00:09:48.562
+Both have an overall average
+of one and a half megapascals.
+
+00:09:49.377 --> 00:09:52.387
+Start with the square. It’s a rectangle,
+
+00:09:52.387 --> 00:09:56.927
+so the peak at the neutral axis
+is three halves of the overall average.
+
+00:09:56.927 --> 00:09:59.487
+That gives two point two five megapascals.
+
+00:10:00.253 --> 00:10:04.653
+For the solid circle,
+the corresponding factor is four thirds.
+
+00:10:04.653 --> 00:10:06.413
+That gives two megapascals.
+
+00:10:06.413 --> 00:10:10.223
+Equal areas and equal forces
+can still give different peaks.
+
+00:10:11.023 --> 00:10:15.193
+In both cases the transverse
+shear peaks at the neutral axis.
+
+00:10:15.193 --> 00:10:18.833
+The largest bending stresses
+occur at the top and bottom.
+
+00:10:18.833 --> 00:10:22.673
+They occur at different points.
+Keep those locations separate.
+
+00:10:23.493 --> 00:10:24.793
+Now try an I beam.
+
+00:10:24.793 --> 00:10:29.083
+The web is the thin upright piece
+connecting the two wide flanges.
+
+00:10:29.083 --> 00:10:32.193
+Most of the vertical shear
+travels through that piece.
+
+00:10:32.193 --> 00:10:36.733
+For the thin web case in homework four,
+part D, use the following estimate.
+
+00:10:37.707 --> 00:10:39.957
+Shade only the web between the flanges.
+
+00:10:39.957 --> 00:10:42.217
+Its thickness is four millimeters.
+
+00:10:42.217 --> 00:10:44.707
+Its clear height is forty millimeters.
+
+00:10:44.707 --> 00:10:47.757
+So its area is a hundred
+sixty square millimeters.
+
+00:10:48.585 --> 00:10:51.305
+Divide six hundred
+newtons by that web area.
+
+00:10:51.305 --> 00:10:56.595
+The approximate peak shear stress
+is three point seven five megapascals.
+
+00:10:56.595 --> 00:10:58.725
+This shortcut needs no integration.
+
+00:10:59.513 --> 00:11:02.183
+Dividing by the whole section would give
+
+00:11:02.183 --> 00:11:03.343
+only one point two five megapascals.
+
+00:11:03.343 --> 00:11:06.993
+The two wide flanges add a lot of area.
+
+00:11:06.993 --> 00:11:09.913
+They don’t share the vertical
+shear in proportion to that area.
+
+00:11:10.770 --> 00:11:13.030
+Where is shear especially important?
+
+00:11:13.030 --> 00:11:16.810
+Keep the tip force, P,
+and the rectangular section fixed.
+
+00:11:16.810 --> 00:11:18.440
+Shorten a cantilever.
+
+00:11:18.440 --> 00:11:21.860
+Which changes more, the bending
+stress or the transverse shear?
+
+00:11:25.058 --> 00:11:28.808
+The bending moment at the support
+is the force times the length, L.
+
+00:11:28.808 --> 00:11:31.878
+Shortening the arm reduces
+the peak bending stress.
+
+00:11:32.790 --> 00:11:36.060
+The transverse shear force
+is still the same tip force.
+
+00:11:36.060 --> 00:11:37.950
+The section hasn’t changed.
+
+00:11:37.950 --> 00:11:41.520
+So its peak transverse
+shear stress stays the same.
+
+00:11:42.473 --> 00:11:46.103
+That makes shear relatively more
+important in a short, deep beam.
+
+00:11:46.103 --> 00:11:49.913
+Watch thin webs too.
+These beam estimates describe
+
+00:11:49.913 --> 00:11:52.493
+the section away from
+concentrated contact effects.
+
+00:11:53.265 --> 00:11:55.315
+Keep one last picture in mind.
+
+00:11:55.315 --> 00:11:59.165
+A sideways force on a solid
+round beam gives its largest
+
+00:11:59.165 --> 00:12:02.425
+transverse shear along
+the neutral diameter in our model.
+
+00:12:03.200 --> 00:12:07.420
+Use the same round section as a shaft.
+Twist it with a torque, T.
+
+00:12:07.420 --> 00:12:10.700
+Imagine painting a stripe
+along a radius on the end face.
+
+00:12:11.692 --> 00:12:14.602
+As the section rotates,
+would the largest shear
+
+00:12:14.602 --> 00:12:17.472
+stress still be at the center,
+or out at the rim?
+
+00:12:17.472 --> 00:12:19.172
+We’ll test that in torsion.
+
