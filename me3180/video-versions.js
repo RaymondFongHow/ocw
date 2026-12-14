@@ -230,5 +230,9 @@ window.ocwVideoVersions = {
   "Studio/35 Shaft loading and diameter selection.mp4": {
     "version": 1,
     "sha256": "f16cfa3a5a9d08f82d22df523cc51b7bd897574ea0c5f1f84e50f6866651a574"
+  },
+  "Studio/36 Keys, pins, set screws and retaining rings.mp4": {
+    "version": 1,
+    "sha256": "b98f71ad76fdca2b622c885d708ff4cb5f1c7e34e51b5fbf3ff865ab74c37ed8"
   }
 };

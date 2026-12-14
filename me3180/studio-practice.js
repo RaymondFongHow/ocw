@@ -4270,5 +4270,139 @@ Object.assign(window.me3180PracticeQuestions, {
         "The unchanged applied torques balance over a longer segment. Recheck the new bending at each feature and the resulting angle of twist."
       ]
     }
+  ],
+  "studio-36": [
+    {
+      "prompt": "A spool driven through a parallel key needs 72 N·m. The shaft is 36 mm in diameter, and the tape winds at a radius of 60 mm. Find the tangential force on the key.",
+      "unit": "N",
+      "answer": 4000,
+      "tolerance": 0.5,
+      "hints": [
+        [
+          "Concept",
+          "Use the radius at the key."
+        ],
+        [
+          "Setup",
+          "Convert torque to N·mm and divide by half the shaft diameter."
+        ]
+      ],
+      "solution": [
+        "\\(r=36/2=18\\) mm and \\(T=72{,}000\\) N·mm.",
+        "\\(F=72{,}000/18=4000\\) N. The tape force is smaller because the winding radius is larger."
+      ],
+      "feedback": "The key transmits the shaft torque at the shaft radius.",
+      "mistakes": [
+        {
+          "value": 2000,
+          "feedback": "You used the diameter as a radius."
+        },
+        {
+          "value": 1200,
+          "feedback": "That force acts on the tape."
+        },
+        {
+          "value": 4,
+          "feedback": "Keep torque and radius in the same length units."
+        }
+      ],
+      "tryAgain": "Use the radius at the key. Convert torque to N·mm and divide by half the shaft diameter."
+    },
+    {
+      "prompt": "The key transmits 4,000 N through an effective length of 25 mm. It is 10 mm wide. The actual hub contact depth is 3.2 mm. Find the average pressure on the hub flank.",
+      "unit": "MPa",
+      "answer": 50,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Sketch the one rectangular side in contact with the hub."
+        ],
+        [
+          "Setup",
+          "Use its engaged depth and length."
+        ]
+      ],
+      "solution": [
+        "\\(A_b=3.2(25)=80\\) mm².",
+        "\\(p=4000/80=50\\) MPa. The width belongs in the shear area."
+      ],
+      "feedback": "You used the actual engagement of one flank.",
+      "mistakes": [
+        {
+          "value": 16,
+          "feedback": "That is the average shear stress."
+        },
+        {
+          "value": 25,
+          "feedback": "The two contacts transmit the same force in sequence."
+        }
+      ],
+      "tryAgain": "Sketch the one rectangular side in contact with the hub. Use its engaged depth and length."
+    },
+    {
+      "prompt": "A rectangular key must transmit 4,000 N. Its width is 10 mm and its engaged depth is 4 mm. The allowable shear and bearing stresses are 40 and 50 MPa. Find the minimum effective length satisfying both.",
+      "unit": "mm",
+      "answer": 20,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Treat each requirement as a lower bound on length."
+        ],
+        [
+          "Setup",
+          "Calculate one bound with the width and the other with the engaged depth."
+        ]
+      ],
+      "solution": [
+        "Shear gives \\(4000/[10(40)]=10\\) mm.",
+        "Bearing gives \\(4000/[4(50)]=20\\) mm. Choose the larger minimum, then verify fit."
+      ],
+      "feedback": "Bearing controls this example.",
+      "mistakes": [
+        {
+          "value": 10,
+          "feedback": "That length satisfies shear. Check bearing as well."
+        },
+        {
+          "value": 30,
+          "feedback": "A single length resists both modes. Take the larger bound."
+        }
+      ],
+      "tryAgain": "Treat each requirement as a lower bound on length. Calculate one bound with the width and the other with the engaged depth."
+    },
+    {
+      "prompt": "A retaining ring fits in a groove near a shaft shoulder. A wider ring has a higher catalog thrust capacity. What still needs checking before substituting it?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Only the nominal shaft diameter",
+          "feedback": "The new width can change groove geometry and the available assembly space."
+        },
+        {
+          "label": "Only the torque on the key",
+          "feedback": "A key in the hub does not restore lost shaft section at the groove."
+        },
+        {
+          "label": "Groove strength, ring seating, root stress, endplay and assembly access",
+          "feedback": "The ring rating covers only one part of the load path."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Follow the thrust through the ring into the groove."
+        ],
+        [
+          "Setup",
+          "Draw the new ring alongside the shoulder and compare both limiting stack lengths."
+        ]
+      ],
+      "solution": [
+        "Verify the supplier’s groove dimensions and the shaft material capacity. Re-evaluate the local concentration and available section.",
+        "Check ring access and endplay in the complete assembly. Revise the drawing and parts list together."
+      ]
+    }
   ]
 });
