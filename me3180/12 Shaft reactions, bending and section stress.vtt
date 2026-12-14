@@ -56,583 +56,574 @@ moment as r cross F. The vector r runs
 from the center to the contact point.
 
 12
-00:00:43.208 --> 00:00:46.848
-The shaft runs along x. The
-moment about x is torque.
+00:00:43.208 --> 00:00:48.815
+The shaft runs along x. A moment about
+x twists the shaft. We call that torque.
 
 13
-00:00:46.848 --> 00:00:50.144
-Moments about the other
-two axes bend the shaft.
+00:00:48.815 --> 00:00:54.492
+Moments about y and z bend the shaft.
+Let’s work out the two effects separately.
 
 14
-00:00:50.144 --> 00:00:53.852
-We’ll work out the twist and
-bending loads separately.
-
-15
-00:00:54.917 --> 00:00:59.935
+00:00:55.542 --> 00:01:00.560
 Trace the path from gear to pulley. In
 steady operation, with negligible losses,
 
-16
-00:00:59.935 --> 00:01:04.451
+15
+00:01:00.560 --> 00:01:05.076
 their torques balance. Which part of
 the shaft actually transmits power?
 
-17
-00:01:04.833 --> 00:01:07.598
+16
+00:01:05.458 --> 00:01:08.223
 Cut between the two
 parts. On the left piece,
 
-18
-00:01:07.598 --> 00:01:12.145
+17
+00:01:08.223 --> 00:01:12.770
 we need a torque at the cut to balance
 the gear. Outside that interval the
 
-19
-00:01:12.145 --> 00:01:16.139
+18
+00:01:12.770 --> 00:01:16.764
 transmitted torque is zero. Here
 we’re ignoring bearing friction.
 
-20
-00:01:16.542 --> 00:01:20.750
+19
+00:01:17.167 --> 00:01:21.375
 Read the equation on the right. Power
 equals torque times angular speed.
 
-21
-00:01:20.750 --> 00:01:24.550
+20
+00:01:21.375 --> 00:01:25.175
 We know five kilowatts and twelve
 hundred revolutions per minute.
 
-22
-00:01:24.550 --> 00:01:27.122
+21
+00:01:25.175 --> 00:01:27.747
 First put the speed into radians per second.
 
-23
-00:01:27.500 --> 00:01:30.798
+22
+00:01:28.125 --> 00:01:31.423
 Twelve hundred turns a minute
 is twenty turns a second.
 
-24
-00:01:30.798 --> 00:01:32.716
+23
+00:01:31.423 --> 00:01:33.341
 Each turn covers two pi radians.
 
-25
-00:01:32.716 --> 00:01:36.373
+24
+00:01:33.341 --> 00:01:36.998
 That gives about a hundred and
 twenty-six radians per second.
 
-26
-00:01:36.750 --> 00:01:39.741
+25
+00:01:37.375 --> 00:01:40.559
 Divide five thousand watts
 by that angular speed.
 
-27
-00:01:39.741 --> 00:01:42.426
+26
+00:01:40.559 --> 00:01:43.419
 The shaft carries about forty newton meters.
 
-28
-00:01:42.426 --> 00:01:47.309
-Suppose we halve the speed and hold the
+27
+00:01:43.419 --> 00:01:48.552
+Now cut the speed in half and hold the
 power fixed. What happens to the torque?
 
-29
-00:01:50.708 --> 00:01:54.254
+28
+00:01:51.958 --> 00:01:55.504
 Torque doubles. Each turn has
 to deliver twice the energy.
 
-30
-00:01:54.254 --> 00:01:58.899
+29
+00:01:55.504 --> 00:02:00.149
 Keep that in mind when you compare
 shafts on either side of a speed reducer.
 
-31
-00:01:59.958 --> 00:02:03.055
+30
+00:02:01.208 --> 00:02:04.305
 Here’s our bending problem.
 Two simple supports,
 
-32
-00:02:03.055 --> 00:02:07.184
+31
+00:02:04.305 --> 00:02:08.434
 five hundred millimeters apart.
 Measure x from the left bearing.
 
-33
-00:02:07.184 --> 00:02:10.538
+32
+00:02:08.434 --> 00:02:11.788
 We’ll use two perpendicular
 views of the same shaft.
 
-34
-00:02:10.917 --> 00:02:14.471
+33
+00:02:12.167 --> 00:02:15.721
 In the first view, the load pulls
 down with a thousand newtons at two
 
-35
-00:02:14.471 --> 00:02:17.870
+34
+00:02:15.721 --> 00:02:19.120
 hundred millimeters. Which bearing
 should carry more of that load?
 
-36
-00:02:21.250 --> 00:02:25.013
+35
+00:02:22.500 --> 00:02:25.839
 The left bearing is closer.
 Let’s test that prediction.
 
-37
-00:02:25.013 --> 00:02:29.323
-Take moments about A. Both
-reactions there have zero lever arm.
+36
+00:02:25.839 --> 00:02:30.148
+Take moments about the left support.
+Its reactions have zero lever arm.
 
-38
-00:02:29.323 --> 00:02:32.470
-The force at B has the
+37
+00:02:30.148 --> 00:02:33.123
+The right bearing has the
 full span to work with.
 
-39
-00:02:32.875 --> 00:02:37.627
+38
+00:02:33.500 --> 00:02:38.252
 Read the balance from left to right. Five
 hundred times the vertical reaction at B
 
-40
-00:02:37.627 --> 00:02:41.684
+39
+00:02:38.252 --> 00:02:42.309
 equals two hundred times a thousand.
 We get four hundred newtons at B.
 
-41
-00:02:42.083 --> 00:02:47.586
+40
+00:02:42.708 --> 00:02:48.211
 Force balance leaves six hundred newtons
 at A. That agrees with our prediction.
 
-42
-00:02:47.586 --> 00:02:52.322
+41
+00:02:48.211 --> 00:02:52.947
 Notice that these forces point along
 y. They bend the shaft about z.
 
-43
-00:02:52.708 --> 00:02:55.623
+42
+00:02:53.333 --> 00:02:56.248
 Now turn your view a quarter
 turn around the shaft.
 
-44
-00:02:55.623 --> 00:02:59.052
+43
+00:02:56.248 --> 00:02:59.677
 The second load points along
 the other transverse direction.
 
-45
-00:02:59.052 --> 00:03:03.395
+44
+00:02:59.677 --> 00:03:04.020
 It acts at three hundred and fifty
 millimeters. Which bearing is closer now?
 
-46
-00:03:06.792 --> 00:03:11.469
+45
+00:03:07.417 --> 00:03:12.094
 This time B is closer. Using the same
 moment balance gives four hundred and
 
-47
-00:03:11.469 --> 00:03:15.772
+46
+00:03:12.094 --> 00:03:16.397
 twenty newtons there. The remaining
 one hundred and eighty acts at A.
 
-48
-00:03:16.833 --> 00:03:21.784
+47
+00:03:17.458 --> 00:03:22.409
 Stand at bearing A and look down the
 shaft. You can now see both reaction
 
-49
-00:03:21.784 --> 00:03:25.920
+48
+00:03:22.409 --> 00:03:26.545
 components at once. One points
 up. The other points sideways.
 
-50
-00:03:26.333 --> 00:03:29.427
+49
+00:03:26.958 --> 00:03:30.052
 A tempting answer is seven
 hundred and eighty newtons.
 
-51
-00:03:29.427 --> 00:03:32.750
+50
+00:03:30.052 --> 00:03:33.375
 That comes from adding six
 hundred and one hundred eighty.
 
-52
-00:03:32.750 --> 00:03:35.271
+51
+00:03:33.375 --> 00:03:35.896
 What assumption would make that sum correct?
 
-53
-00:03:38.667 --> 00:03:43.268
+52
+00:03:39.292 --> 00:03:43.893
 The forces would have to point the same
 way. Here they meet at a right angle.
 
-54
-00:03:43.268 --> 00:03:47.988
+53
+00:03:43.893 --> 00:03:48.613
 Draw the diagonal. Its length is the
 square root of the sum of the two squares.
 
-55
-00:03:48.375 --> 00:03:51.088
+54
+00:03:49.000 --> 00:03:51.713
 That gives about six
 hundred twenty-six newtons.
 
-56
-00:03:51.088 --> 00:03:53.519
+55
+00:03:51.713 --> 00:03:54.144
 It’s a little larger than the longest side.
 
-57
-00:03:53.519 --> 00:03:57.419
+56
+00:03:54.144 --> 00:03:58.044
 As a quick check, it has to be
 smaller than the sum of the two sides.
 
-58
-00:03:57.833 --> 00:04:02.464
+57
+00:03:58.458 --> 00:04:03.089
 At B the two components are four
 hundred and four hundred twenty newtons.
 
-59
-00:04:02.464 --> 00:04:05.445
+58
+00:04:03.089 --> 00:04:06.070
 Their resultant is five
 hundred eighty newtons.
 
-60
-00:04:05.445 --> 00:04:09.949
+59
+00:04:06.070 --> 00:04:10.574
 The shaft pushes back on each bearing
 with an equal and opposite force.
 
-61
-00:04:11.000 --> 00:04:14.418
+60
+00:04:11.625 --> 00:04:15.043
 Now move from the supports
 to the inside of the shaft.
 
-62
-00:04:14.418 --> 00:04:19.164
+61
+00:04:15.043 --> 00:04:19.789
 These two plots show bending moment
 magnitudes. Read position horizontally,
 
-63
-00:04:19.164 --> 00:04:22.519
+62
+00:04:19.789 --> 00:04:23.144
 in millimeters. Both plots
 start at the left bearing.
 
-64
-00:04:22.917 --> 00:04:27.602
+63
+00:04:23.542 --> 00:04:28.227
 Start on the upper plot. The six hundred
 newton reaction times a fifth of a meter
 
-65
-00:04:27.602 --> 00:04:32.345
+64
+00:04:28.227 --> 00:04:32.970
 gives a peak of one hundred twenty newton
 meters. The load changes the slope here.
 
-66
-00:04:32.750 --> 00:04:36.115
+65
+00:04:33.375 --> 00:04:36.740
 On the lower plot, the other
 load acts farther to the right.
 
-67
-00:04:36.115 --> 00:04:39.032
+66
+00:04:36.740 --> 00:04:39.657
 The reaction of a hundred
 eighty newtons times point
 
-68
-00:04:39.032 --> 00:04:41.837
+67
+00:04:39.657 --> 00:04:42.462
 three five meters gives
 sixty-three newton meters.
 
-69
-00:04:42.250 --> 00:04:45.435
+68
+00:04:42.875 --> 00:04:46.060
 A classmate combines those
 peaks and gets a hundred
 
-70
-00:04:45.435 --> 00:04:49.119
+69
+00:04:46.060 --> 00:04:49.744
 thirty-five point five newton
 meters. The arithmetic works.
 
-71
-00:04:49.119 --> 00:04:53.427
+70
+00:04:49.744 --> 00:04:54.052
 Can you find a single slice of steel
 that actually feels that moment?
 
-72
-00:04:57.833 --> 00:05:01.439
-Try putting a straightedge
+71
+00:04:58.458 --> 00:05:02.345
+Try drawing one vertical line
 through both peaks. You can’t.
 
+72
+00:05:02.345 --> 00:05:07.268
+Each slice of steel has just one position.
+Read both plots at that position.
+
 73
-00:05:01.439 --> 00:05:04.350
-Each slice of the shaft
-has just one position.
-
-74
-00:05:04.350 --> 00:05:07.133
-We have to read both plots at that position.
-
-75
-00:05:08.208 --> 00:05:11.488
+00:05:08.333 --> 00:05:11.613
 Follow the blue line to the
 two hundred millimeter cut.
 
-76
-00:05:11.488 --> 00:05:13.993
+74
+00:05:11.613 --> 00:05:14.118
 The upper plot reads a hundred and twenty.
 
-77
-00:05:13.993 --> 00:05:16.676
+75
+00:05:14.118 --> 00:05:16.801
 Now look straight down.
 What belongs with it?
 
-78
-00:05:17.083 --> 00:05:20.913
+76
+00:05:17.208 --> 00:05:21.038
 Use the left piece of the shaft.
 Its sideways reaction is one
 
-79
-00:05:20.913 --> 00:05:24.995
+77
+00:05:21.038 --> 00:05:25.120
 hundred eighty newtons. Multiply
 by the same point two meter arm.
 
-80
-00:05:24.995 --> 00:05:28.197
+78
+00:05:25.120 --> 00:05:28.322
 The second moment here is
 thirty-six newton meters.
 
-81
-00:05:28.583 --> 00:05:33.049
+79
+00:05:28.708 --> 00:05:33.174
 Square both components, add them, then
 take the square root of the whole sum.
 
-82
-00:05:33.049 --> 00:05:37.457
+80
+00:05:33.174 --> 00:05:37.582
 The bending moment at this cut is about
 a hundred twenty-five newton meters.
 
-83
-00:05:37.833 --> 00:05:42.835
+81
+00:05:37.958 --> 00:05:42.960
 Now slide the cut along the shaft. Stop
 at three hundred and fifty millimeters.
 
-84
-00:05:42.835 --> 00:05:45.367
+82
+00:05:42.960 --> 00:05:45.492
 The lower curve has reached sixty-three.
 
-85
-00:05:45.367 --> 00:05:49.736
+83
+00:05:45.492 --> 00:05:49.861
 What goes with sixty-three? Try
 using the shorter piece on the right.
 
-86
-00:05:54.125 --> 00:05:57.486
+84
+00:05:54.250 --> 00:05:57.611
 The right bearing is a hundred
 and fifty millimeters away.
 
-87
-00:05:57.486 --> 00:06:01.832
+85
+00:05:57.611 --> 00:06:01.957
 Four hundred newtons times point one
 five meters gives sixty newton meters.
 
-88
-00:06:01.832 --> 00:06:05.772
+86
+00:06:01.957 --> 00:06:05.897
 The other component is four hundred
 twenty times that same distance.
 
-89
-00:06:06.167 --> 00:06:10.544
+87
+00:06:06.292 --> 00:06:10.669
 Combine sixty and sixty-three. That
 gives eighty-seven newton meters.
 
-90
-00:06:10.544 --> 00:06:13.590
+88
+00:06:10.669 --> 00:06:13.715
 The first cut carries the
 larger bending moment.
 
-91
-00:06:13.590 --> 00:06:16.064
+89
+00:06:13.715 --> 00:06:16.189
 Would you stop checking the second cut?
 
-92
-00:06:17.125 --> 00:06:20.587
+90
+00:06:17.250 --> 00:06:20.712
 Take two solid, circular
 sections. For a first comparison,
 
-93
-00:06:20.587 --> 00:06:25.421
+91
+00:06:20.712 --> 00:06:25.546
 give both a diameter of thirty millimeters.
 We’ll compare nominal bending stress,
 
-94
-00:06:25.421 --> 00:06:28.644
+92
+00:06:25.546 --> 00:06:28.769
 ignoring local notches and
 other loads for the moment.
 
-95
-00:06:29.042 --> 00:06:32.497
+93
+00:06:29.167 --> 00:06:32.622
 The largest bending stress
 is moment times outer radius,
 
-96
-00:06:32.497 --> 00:06:36.693
+94
+00:06:32.622 --> 00:06:36.818
 divided by the second moment of
 area. For a circle, the radius gives
 
-97
-00:06:36.693 --> 00:06:41.136
+95
+00:06:36.818 --> 00:06:41.261
 one power of diameter upstairs. The
 second moment gives four downstairs.
 
-98
-00:06:41.542 --> 00:06:44.652
+96
+00:06:41.667 --> 00:06:44.777
 That leaves diameter
 cubed in the denominator.
 
-99
-00:06:44.652 --> 00:06:48.641
+97
+00:06:44.777 --> 00:06:48.766
 Use newton millimeters with
 millimeters. The first cut sees
 
-100
-00:06:48.641 --> 00:06:53.103
+98
+00:06:48.766 --> 00:06:53.228
 about forty-seven megapascals. The
 second sees about thirty-three.
 
-101
-00:06:53.500 --> 00:06:57.067
+99
+00:06:53.625 --> 00:06:57.192
 Now machine the second section
 down to twenty-five millimeters.
 
-102
-00:06:57.067 --> 00:07:01.200
+100
+00:06:57.192 --> 00:07:01.325
 Keep the loads exactly the same. Which
 section would you check first now?
 
-103
-00:07:05.583 --> 00:07:08.927
+101
+00:07:05.708 --> 00:07:09.052
 Watch the second bar grow.
 At twenty-five millimeters,
 
-104
-00:07:08.927 --> 00:07:12.704
+102
+00:07:09.052 --> 00:07:12.829
 it reaches almost fifty-seven
 megapascals. The smaller moment
 
-105
-00:07:12.704 --> 00:07:17.038
+103
+00:07:12.829 --> 00:07:17.163
 produces the higher stress because
 diameter enters to the third power.
 
-106
-00:07:17.417 --> 00:07:22.231
+104
+00:07:17.542 --> 00:07:22.356
 Try one last change. Make the second
 diameter twenty-seven millimeters instead.
 
-107
-00:07:22.231 --> 00:07:24.669
+105
+00:07:22.356 --> 00:07:24.794
 Watch the reference line at forty-seven.
 
-108
-00:07:24.669 --> 00:07:27.655
+106
+00:07:24.794 --> 00:07:27.780
 Which side of that line
 do you expect to land on?
 
-109
-00:07:31.042 --> 00:07:36.122
+107
+00:07:31.167 --> 00:07:36.247
 Just below it. The second section now
 carries about forty-five megapascals.
 
-110
-00:07:36.122 --> 00:07:39.983
+108
+00:07:36.247 --> 00:07:40.108
 That small change in diameter
 switched the ranking again.
 
-111
-00:07:39.983 --> 00:07:42.624
+109
+00:07:40.108 --> 00:07:42.749
 This is why we compare actual sections.
 
-112
-00:07:43.667 --> 00:07:48.055
+110
+00:07:43.792 --> 00:07:48.180
 Return to the inspection question. Look
 for changes of diameter, shoulders,
 
-113
-00:07:48.055 --> 00:07:52.208
+111
+00:07:48.180 --> 00:07:52.333
 grooves, and keyways. At each candidate
 cut, record the bending moment,
 
-114
-00:07:52.208 --> 00:07:55.719
+112
+00:07:52.333 --> 00:07:55.844
 the local diameter, and the
 torque that actually crosses it.
 
-115
-00:07:56.125 --> 00:07:59.589
+113
+00:07:56.250 --> 00:07:59.714
 Choose a point on the tensile
 side of this example section.
 
-116
-00:07:59.589 --> 00:08:03.582
+114
+00:07:59.714 --> 00:08:03.707
 The dot inside the circle means the
 normal stress points toward you.
 
-117
-00:08:03.582 --> 00:08:07.281
+115
+00:08:03.707 --> 00:08:07.406
 The dashed line is the neutral
 axis for this bending direction.
 
-118
-00:08:07.667 --> 00:08:10.874
+116
+00:08:07.792 --> 00:08:10.999
 The torque also produces
 shear at the same point.
 
-119
-00:08:10.874 --> 00:08:15.587
+117
+00:08:10.999 --> 00:08:15.712
 Follow the curved arrow clockwise.
 At the top, the tangent points right.
 
-120
-00:08:15.587 --> 00:08:21.020
+118
+00:08:15.712 --> 00:08:21.145
 Read the shear magnitude as sixteen times
 torque, all over pi times diameter cubed.
 
-121
-00:08:21.417 --> 00:08:24.020
+119
+00:08:21.542 --> 00:08:24.145
 If the shaft also carries an axial force,
 
-122
-00:08:24.020 --> 00:08:28.209
+120
+00:08:24.145 --> 00:08:28.334
 add its normal stress with the
 correct sign. On the opposite side,
 
-123
-00:08:28.209 --> 00:08:32.082
+121
+00:08:28.334 --> 00:08:32.207
 bending changes sign. The direct
 axial stress stays the same.
 
-124
-00:08:32.458 --> 00:08:36.386
+122
+00:08:32.583 --> 00:08:36.511
 Now combine stresses at that one
 point. For this stress state,
 
-125
-00:08:36.386 --> 00:08:40.630
+123
+00:08:36.511 --> 00:08:40.755
 von Mises takes the square root of
 normal stress squared plus three
 
-126
-00:08:40.630 --> 00:08:45.001
+124
+00:08:40.755 --> 00:08:45.126
 times shear stress squared. Use
 local stresses when checking a notch.
 
-127
-00:08:45.417 --> 00:08:50.039
+125
+00:08:45.542 --> 00:08:50.164
 We started with two peaks, then found
 a smaller section that could govern.
 
-128
-00:08:50.039 --> 00:08:51.976
+126
+00:08:50.164 --> 00:08:52.101
 Remember the order. Pick a cut.
 
-129
-00:08:51.976 --> 00:08:55.412
+127
+00:08:52.101 --> 00:08:55.537
 Pick a point on that cut.
 Then combine what acts there.
 
-130
-00:08:55.412 --> 00:08:59.410
+128
+00:08:55.537 --> 00:08:59.535
 In the next lesson we’ll choose
 a diameter for repeated loading.

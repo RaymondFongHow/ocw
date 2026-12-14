@@ -44,8 +44,8 @@ window.ocwVideoVersions = {
     "sha256": "3c7c8cc1feef59b76008958599dfbbcaff49d15aad4f489f8efc6034e51b9a07"
   },
   "12 Shaft reactions, bending and section stress.mp4": {
-    "version": 2,
-    "sha256": "c59c2d5eee4170bcef406bafcd3f40409491eeb32ca370bb0e9826217449e4cd"
+    "version": 3,
+    "sha256": "81a1baa7b110de9bc45ac2e51a155931dd9ed563f4f81b0ee24e66899114fc95"
   },
   "13 Shaft sizing, keys and fits.mp4": {
     "version": 1,
