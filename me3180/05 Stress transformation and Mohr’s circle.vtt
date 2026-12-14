@@ -1,183 +1,338 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:05.851
-The bar carries uniaxial tension in the x
-direction. A plane perpendicular to x has
+00:00:00.250 --> 00:00:04.919
+Pull a bar along x. A square cut
+straight across it feels pure tension.
 
 2
-00:00:05.851 --> 00:00:11.790
-normal stress sigma x and zero shear. Rotate
-the cut to see how those components change.
+00:00:04.919 --> 00:00:08.010
+Now imagine a slanted
+glue seam inside the bar.
 
 3
-00:00:12.167 --> 00:00:17.404
-Define theta from the x axis to the normal
-of the new face. The dashed cut itself is
+00:00:08.010 --> 00:00:11.363
+Could this same straight
+pull slide the glue apart?
 
 4
-00:00:17.404 --> 00:00:22.704
-perpendicular to that normal. Using the face
-normal makes the angle convention clear.
+00:00:14.750 --> 00:00:19.803
+Yes. Trace the dashed seam. The arrow
+marked n sticks straight out of it.
 
 5
-00:00:23.083 --> 00:00:27.728
-The traction on the tilted face has a
-component normal to the cut and another
+00:00:19.803 --> 00:00:22.225
+Measure theta from x to that arrow.
 
 6
-00:00:27.728 --> 00:00:33.037
-along it. Projecting the original stress in
-the new normal direction gives sigma x times
+00:00:22.225 --> 00:00:26.447
+A straight cut has a horizontal
+normal, so its theta is zero.
 
 7
-00:00:33.037 --> 00:00:34.303
-cosine squared theta.
+00:00:26.447 --> 00:00:30.877
+Measuring to the seam itself would
+give the complementary angle.
 
 8
-00:00:34.708 --> 00:00:40.489
-The shear magnitude is the original stress
-times the absolute value of sine theta times
+00:00:31.292 --> 00:00:36.049
+The horizontal arrow is traction, the
+force per area on the slanted cut.
 
 9
-00:00:40.489 --> 00:00:45.805
-cosine theta. The product reaches one half
-at forty-five degrees. This is why an
+00:00:36.049 --> 00:00:39.749
+Its two red components open
+the seam and slide the seam.
 
 10
-00:00:45.805 --> 00:00:49.726
-axially loaded material can have shear on an
-inclined face.
+00:00:39.749 --> 00:00:44.176
+The normal stress has two cosine
+factors. One comes from the larger
 
 11
-00:00:50.792 --> 00:00:56.060
-Separate the starting plane stress into two
-quantities. S is the average of the original
+00:00:44.176 --> 00:00:48.933
+area of the tilted cut. The other
+comes from projecting onto the normal.
 
 12
-00:00:56.060 --> 00:01:01.030
-normal stresses. Little a is half their
-difference. Pair little a with the original
+00:00:49.333 --> 00:00:54.669
+The sliding component uses sine times
+cosine. At zero degrees the sine vanishes.
 
 13
-00:01:01.030 --> 00:01:03.185
-shear to make the radius components.
+00:00:54.669 --> 00:00:59.405
+At forty five degrees the product
+reaches one half. So a pull of eighty
 
 14
-00:01:03.583 --> 00:01:08.815
-Rotate the physical element through theta.
-The transformed normal stress is the mean
+00:00:59.405 --> 00:01:04.073
+megapascals creates forty megapascals
+of shear on that inclined plane.
 
 15
-00:01:08.815 --> 00:01:14.110
-plus the horizontal projection of the radius
-on the stress plot. That projection uses
+00:01:05.125 --> 00:01:09.629
+Allow different normal stresses and
+a shear stress on the starting faces.
 
 16
-00:01:14.110 --> 00:01:16.041
-cosine and sine of twice theta.
+00:01:09.629 --> 00:01:13.085
+Call the average normal stress
+s. For the next quantity,
 
 17
-00:01:16.417 --> 00:01:21.141
-The vertical projection gives the
-transformed shear, with the sign convention
+00:01:13.085 --> 00:01:16.170
+little a, subtract the y
+stress from the x stress,
 
 18
-00:01:21.141 --> 00:01:26.233
-of the displayed formula. On the sketch we
-plot minus shear upward. So the original
+00:01:16.170 --> 00:01:20.057
+then halve the difference. Keep
+that subtraction in this order.
 
 19
-00:01:26.233 --> 00:01:30.282
-x-face point with positive shear starts
-below the horizontal axis.
+00:01:20.458 --> 00:01:25.757
+The new horizontal direction is called x
+prime. It turns counterclockwise by theta.
 
 20
-00:01:30.667 --> 00:01:35.273
-At a principal orientation, the shear on the
-rotated face is zero. Use half the
+00:01:25.757 --> 00:01:29.778
+Look at the two angle terms on
+the right. Both use twice theta.
 
 21
-00:01:35.273 --> 00:01:40.112
-two-argument arctangent of the original
-shear over the normal half-difference, with
+00:01:29.778 --> 00:01:32.970
+A ninety degree turn
+exchanges the original faces.
 
 22
-00:01:40.112 --> 00:01:44.952
-the arguments in that order. The quadrant
-information selects the maximum principal
+00:01:32.970 --> 00:01:37.374
+On the stress circle that moves us
+to the opposite end of a diameter.
 
 23
-00:01:44.952 --> 00:01:45.535
-direction.
+00:01:37.750 --> 00:01:41.379
+The third line gives the
+sliding stress on that new face.
 
 24
-00:01:46.583 --> 00:01:52.300
-Set up the plot for eighty megapascals of x
-normal stress, twenty of y normal stress,
+00:01:41.379 --> 00:01:45.199
+Our vertical plotting axis
+points upward for negative shear.
 
 25
-00:01:52.300 --> 00:01:57.681
-and positive thirty of in-plane shear. The
-horizontal axis is normal stress. The
+00:01:45.199 --> 00:01:50.292
+Positive shear on the starting x face
+therefore plots below the horizontal line.
 
 26
-00:01:57.681 --> 00:01:59.766
-vertical axis uses minus shear.
+00:01:50.292 --> 00:01:54.111
+A principal face has no sliding
+stress. Where would it plot?
 
 27
-00:02:00.167 --> 00:02:05.119
-The two perpendicular faces give opposite
-endpoints of a diameter. Plot eighty with
+00:01:57.500 --> 00:02:02.417
+On the horizontal axis. To find its
+angle, use the two input arctangent.
 
 28
-00:02:05.119 --> 00:02:10.250
-minus thirty and twenty with plus thirty.
-Halfway between their horizontal coordinates
+00:02:02.417 --> 00:02:06.242
+Enter shear first and the
+signed half difference second.
 
 29
-00:02:10.250 --> 00:02:12.219
-sits the fifty-megapascal centre.
+00:02:06.242 --> 00:02:10.271
+Halve the returned angle.
+Keeping both signs lets us choose
 
 30
-00:02:12.625 --> 00:02:17.535
-From the centre to either endpoint, the
-horizontal leg is thirty and the vertical
+00:02:10.271 --> 00:02:14.096
+the direction of the larger
+normal stress. Let’s try it.
 
 31
-00:02:17.535 --> 00:02:22.627
-leg has magnitude thirty. Their hypotenuse
-is the radius, forty-two point four three
+00:02:15.167 --> 00:02:20.073
+Suppose the x face has eighty megapascals
+in tension and the y face has twenty.
 
 32
-00:02:22.627 --> 00:02:23.354
-megapascals.
+00:02:20.073 --> 00:02:23.985
+The positive shear stress is
+thirty. We want the plane carrying
 
 33
-00:02:23.750 --> 00:02:29.273
-Add and subtract the radius from the centre
-to find the two in-plane principal stresses.
+00:02:23.985 --> 00:02:28.456
+the larger principal stress. First
+calculate the signed half difference.
 
 34
-00:02:29.273 --> 00:02:34.295
-They are ninety-two point four three and
-seven point five seven megapascals. The
+00:02:31.833 --> 00:02:35.138
+Eighty minus twenty, divided
+by two, gives thirty.
 
 35
-00:02:34.295 --> 00:02:37.935
-angle turned on Mohr’s circle is twice the
-physical angle.
+00:02:35.138 --> 00:02:39.433
+Starting at the circle centre,
+move right thirty and down thirty.
 
 36
-00:02:38.333 --> 00:02:43.854
-The third principal stress is zero for this
-plane stress state. Compare the full range
+00:02:39.433 --> 00:02:42.737
+The downward move follows
+our negative shear axis.
 
 37
-00:02:43.854 --> 00:02:49.247
-from zero to ninety-two point four three.
-Half that range is forty-six point two one
+00:02:42.737 --> 00:02:45.315
+Those equal legs make a right triangle.
 
 38
-00:02:49.247 --> 00:02:51.815
-megapascals, the absolute maximum shear.
+00:02:45.708 --> 00:02:50.277
+Turn the red radius counterclockwise
+to the positive horizontal direction.
+
+39
+00:02:50.277 --> 00:02:54.538
+That is forty five degrees. The
+calculator gives the same result from
+
+40
+00:02:54.538 --> 00:02:59.168
+the two inputs thirty and thirty. How
+far should the actual element rotate?
+
+41
+00:03:02.583 --> 00:03:07.430
+Only twenty two and a half degrees.
+That is the angle between x and x prime.
+
+42
+00:03:07.430 --> 00:03:11.065
+Now swap the normal stresses
+but keep the shear positive.
+
+43
+00:03:11.065 --> 00:03:14.699
+Is the new direction still
+twenty two and a half degrees?
+
+44
+00:03:18.083 --> 00:03:22.503
+The half difference is now negative.
+Start on the left side of the plot,
+
+45
+00:03:22.503 --> 00:03:26.615
+still below the axis. The radius
+must turn through a hundred thirty
+
+46
+00:03:26.615 --> 00:03:30.421
+five degrees, so the physical
+angle is sixty seven and a half.
+
+47
+00:03:30.421 --> 00:03:33.613
+A single ratio could lose
+that quadrant information.
+
+48
+00:03:34.667 --> 00:03:38.568
+Set up the plot for eighty
+megapascals of x normal stress,
+
+49
+00:03:38.568 --> 00:03:42.939
+twenty of y normal stress, and
+positive thirty of in-plane shear.
+
+50
+00:03:42.939 --> 00:03:47.849
+The horizontal axis is normal stress.
+The vertical axis uses minus shear.
+
+51
+00:03:48.250 --> 00:03:52.188
+The two perpendicular faces give
+opposite endpoints of a diameter.
+
+52
+00:03:52.188 --> 00:03:55.648
+Plot eighty with minus thirty
+and twenty with plus thirty.
+
+53
+00:03:55.648 --> 00:04:00.302
+Halfway between their horizontal coordinates
+sits the fifty-megapascal centre.
+
+54
+00:04:00.708 --> 00:04:03.982
+From the centre to either
+endpoint, the horizontal leg
+
+55
+00:04:03.982 --> 00:04:07.134
+is thirty and the vertical
+leg has magnitude thirty.
+
+56
+00:04:07.134 --> 00:04:11.438
+Their hypotenuse is the radius,
+forty-two point four three megapascals.
+
+57
+00:04:11.833 --> 00:04:16.186
+Read the horizontal intercepts as
+the centre plus or minus the radius.
+
+58
+00:04:16.186 --> 00:04:18.736
+Both principal stresses here are tensile.
+
+59
+00:04:18.736 --> 00:04:23.338
+The largest shear in this plane is the
+radius, forty two point four three.
+
+60
+00:04:23.338 --> 00:04:26.509
+Can a plane tilted out of
+the page carry even more?
+
+61
+00:04:30.917 --> 00:04:34.115
+Yes. Include the third
+principal stress, zero.
+
+62
+00:04:34.115 --> 00:04:38.704
+Now the largest separation runs
+from zero to just over ninety two.
+
+63
+00:04:38.704 --> 00:04:42.806
+Half of that spread is forty
+six point two one megapascals.
+
+64
+00:04:42.806 --> 00:04:45.657
+We kept extra digits
+until the last step.
+
+65
+00:04:46.042 --> 00:04:50.273
+The dashed circle uses the larger
+diameter. If one in-plane principal
+
+66
+00:04:50.273 --> 00:04:54.442
+were tensile and the other compressive,
+zero would sit between them.
+
+67
+00:04:54.442 --> 00:04:58.489
+In that case, adding zero would
+leave the maximum shear unchanged.
+
+68
+00:04:58.489 --> 00:05:01.678
+Always sort all three before
+taking half the spread.
