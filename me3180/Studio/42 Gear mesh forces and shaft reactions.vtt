@@ -1,0 +1,850 @@
+WEBVTT
+
+00:00:00.090 --> 00:00:03.000
+Keep the three gear speed
+increaser from the last lecture.
+
+00:00:03.000 --> 00:00:05.480
+Look along the shafts from the same end.
+
+00:00:05.480 --> 00:00:07.860
+The forty tooth input
+turns counterclockwise
+
+00:00:07.860 --> 00:00:09.880
+at three hundred revolutions per minute.
+
+00:00:10.748 --> 00:00:12.538
+The middle gear is the idler.
+
+00:00:12.538 --> 00:00:15.278
+It turns clockwise at four
+hundred revolutions per minute.
+
+00:00:16.043 --> 00:00:19.443
+The smaller output turns
+counterclockwise at six hundred.
+
+00:00:19.443 --> 00:00:23.093
+We could cancel the idler tooth
+count in that speed calculation.
+
+00:00:23.827 --> 00:00:26.447
+But there are two contacts
+on that middle gear.
+
+00:00:26.447 --> 00:00:27.927
+Each neighbor pushes on it.
+
+00:00:28.590 --> 00:00:32.670
+If the idler turns at constant speed,
+do you think those two pushes cancel?
+
+00:00:32.670 --> 00:00:35.350
+Which shaft would you put
+the strongest bearings on?
+
+00:00:39.290 --> 00:00:41.510
+Zoom in on just the left mesh.
+
+00:00:41.510 --> 00:00:45.190
+Find the force exerted by
+the input gear on the idler.
+
+00:00:45.190 --> 00:00:47.300
+The idler receives that force.
+
+00:00:48.185 --> 00:00:51.455
+Gear one turns counterclockwise.
+At its rightmost point,
+
+00:00:51.455 --> 00:00:54.095
+the moving surface goes up
+along the vertical tangent.
+
+00:00:54.995 --> 00:00:57.955
+The teeth push on each other
+along their common normal.
+
+00:00:57.955 --> 00:01:00.585
+Call the magnitude of that push W.
+
+00:01:00.585 --> 00:01:04.245
+The driving tooth lifts its neighbor
+and pushes it away to the right.
+
+00:01:05.062 --> 00:01:09.532
+The pressure angle, phi, lies between
+the common normal and the tangent.
+
+00:01:09.532 --> 00:01:11.252
+Here it is twenty degrees.
+
+00:01:12.193 --> 00:01:15.073
+We will neglect friction,
+inertia and weight.
+
+00:01:15.073 --> 00:01:18.303
+During steady running the resultant
+force on each complete
+
+00:01:18.303 --> 00:01:21.633
+gear must balance, including
+the force from its shaft.
+
+00:01:22.277 --> 00:01:24.717
+Resolve the blue arrow into two parts.
+
+00:01:24.717 --> 00:01:27.317
+First go straight up, along the tangent.
+
+00:01:27.317 --> 00:01:31.787
+Call its magnitude W sub t.
+This is the transmitted load.
+
+00:01:32.733 --> 00:01:35.523
+Then move right along
+the line through both centers.
+
+00:01:35.523 --> 00:01:37.963
+Call the magnitude W sub r.
+
+00:01:37.963 --> 00:01:40.353
+This component tries
+to separate the gears.
+
+00:01:41.137 --> 00:01:43.867
+The dashed lines complete
+the force triangle.
+
+00:01:43.867 --> 00:01:47.247
+Which red component has no leverage
+about the center of gear two?
+
+00:01:50.102 --> 00:01:52.942
+The horizontal component acts
+right through the center.
+
+00:01:52.942 --> 00:01:57.142
+It contributes no torque, but the shaft
+still has to carry sideways force.
+
+00:01:57.788 --> 00:02:01.218
+For straight spur teeth, both
+components lie in this end view.
+
+00:02:01.218 --> 00:02:04.558
+Our ideal mesh adds no
+thrust along the shaft.
+
+00:02:05.295 --> 00:02:09.165
+Switch bodies. We are looking
+at the input gear now.
+
+00:02:09.165 --> 00:02:11.565
+The idler pushes down on the input,
+
+00:02:11.565 --> 00:02:14.865
+equal and opposite to the
+upward force we just drew.
+
+00:02:14.865 --> 00:02:17.005
+Keep only the force that affects torque.
+
+00:02:17.783 --> 00:02:19.983
+Measure the perpendicular distance from
+
+00:02:19.983 --> 00:02:21.973
+the input axis to that vertical line.
+
+00:02:21.973 --> 00:02:25.393
+This is the input pitch radius,
+half the pitch diameter.
+
+00:02:26.148 --> 00:02:28.378
+Call the applied motor torque T one.
+
+00:02:28.378 --> 00:02:30.908
+Take counterclockwise as positive.
+
+00:02:30.908 --> 00:02:34.278
+The motor turns the gear forward
+and the mesh pushes back.
+
+00:02:34.278 --> 00:02:36.058
+Their moments sum to zero.
+
+00:02:36.895 --> 00:02:41.645
+Move the tooth moment
+to the right and divide by radius.
+
+00:02:41.645 --> 00:02:45.875
+The tangential force equals input
+torque divided by pitch radius,
+
+00:02:45.875 --> 00:02:48.495
+or twice the torque
+divided by pitch diameter.
+
+00:02:49.172 --> 00:02:52.812
+If your torque is in newton meters,
+express that radius in meters.
+
+00:02:52.812 --> 00:02:55.082
+A millimeter slipped in here would change
+
+00:02:55.082 --> 00:02:56.922
+the answer by a factor of a thousand.
+
+00:02:57.708 --> 00:02:59.928
+Our input gear has forty teeth.
+
+00:02:59.928 --> 00:03:02.618
+Multiply by the two millimeter module.
+
+00:03:02.618 --> 00:03:05.278
+The pitch diameter is eighty millimeters.
+
+00:03:05.973 --> 00:03:08.943
+Halve the diameter and convert.
+
+00:03:08.943 --> 00:03:13.263
+The lever arm is forty millimeters,
+or zero point zero four meters.
+
+00:03:14.053 --> 00:03:18.583
+Divide the twenty newton meter drive
+torque by zero point zero four meters.
+
+00:03:18.583 --> 00:03:21.703
+The meters cancel.
+We get five hundred newtons.
+
+00:03:22.382 --> 00:03:25.442
+Check the result in reverse.
+Five hundred newtons acting
+
+00:03:25.442 --> 00:03:28.442
+at forty millimeters does
+give twenty newton meters.
+
+00:03:29.300 --> 00:03:33.150
+That is the downward force on
+gear one. Go back to the idler.
+
+00:03:33.150 --> 00:03:36.610
+At this same contact it receives
+five hundred newtons upward.
+
+00:03:37.337 --> 00:03:40.387
+Take the forces off the picture
+and make a larger triangle.
+
+00:03:40.387 --> 00:03:44.477
+The vertical side is the tangential
+load, five hundred newtons upward.
+
+00:03:45.432 --> 00:03:48.522
+Slide the horizontal component
+to the top of that arrow.
+
+00:03:48.522 --> 00:03:50.882
+This side is the radial load we need.
+
+00:03:51.698 --> 00:03:54.428
+The diagonal gives
+the total contact force.
+
+00:03:54.428 --> 00:03:56.558
+Start at the bottom vertex.
+
+00:03:56.558 --> 00:03:59.528
+The pressure angle is measured
+from the vertical side.
+
+00:04:00.305 --> 00:04:02.575
+Tangent means opposite over adjacent.
+
+00:04:02.575 --> 00:04:05.725
+The radial component
+lies opposite the angle,
+
+00:04:05.725 --> 00:04:09.145
+so tangent of phi equals radial
+force over tangential force.
+
+00:04:09.928 --> 00:04:11.528
+Multiply by five hundred.
+
+00:04:11.528 --> 00:04:15.038
+Our radial force is about
+a hundred eighty two newtons.
+
+00:04:15.038 --> 00:04:17.138
+A smaller pressure angle would reduce
+
+00:04:17.138 --> 00:04:19.298
+the separating force for the same torque.
+
+00:04:20.175 --> 00:04:22.905
+The diagonal is longer
+than either component.
+
+00:04:22.905 --> 00:04:25.555
+The adjacent side
+divided by the hypotenuse
+
+00:04:25.555 --> 00:04:27.375
+gives the cosine of the pressure angle.
+
+00:04:27.987 --> 00:04:30.877
+Divide five hundred by
+the cosine of twenty degrees.
+
+00:04:30.877 --> 00:04:34.537
+The contact force has magnitude
+five hundred thirty two newtons.
+
+00:04:35.355 --> 00:04:37.915
+Use the two perpendicular
+components as a check.
+
+00:04:37.915 --> 00:04:42.145
+The square root of five
+hundred squared plus a hundred
+
+00:04:42.145 --> 00:04:44.595
+eighty two squared gives
+the same rounded value.
+
+00:04:45.477 --> 00:04:49.527
+When drawing a free body, choose
+the diagonal or its two components.
+
+00:04:49.527 --> 00:04:52.587
+Including all three would
+count the same push twice.
+
+00:04:53.257 --> 00:04:55.847
+Keep only moments about the idler axis.
+
+00:04:55.847 --> 00:04:59.077
+The upward push at the left
+creates clockwise torque.
+
+00:04:59.837 --> 00:05:01.817
+With no resisting torque from the shaft,
+
+00:05:01.817 --> 00:05:05.227
+the other contact must turn
+the idler counterclockwise.
+
+00:05:05.227 --> 00:05:08.357
+At the right edge should
+its force point up or down?
+
+00:05:11.765 --> 00:05:15.325
+Choose upward on the right as
+positive for the unknown force.
+
+00:05:15.325 --> 00:05:18.265
+Both pitch radii are thirty millimeters.
+
+00:05:18.265 --> 00:05:20.975
+The left push gives a negative moment.
+
+00:05:20.975 --> 00:05:23.075
+The right push gives a positive one.
+
+00:05:23.915 --> 00:05:27.385
+Cancel the common radius to get
+another five hundred newtons upward.
+
+00:05:27.385 --> 00:05:28.985
+Our direction was correct.
+
+00:05:29.872 --> 00:05:32.912
+The two forces turn the gear
+opposite ways because
+
+00:05:32.912 --> 00:05:35.922
+they act on opposite sides.
+Both arrows point up.
+
+00:05:36.570 --> 00:05:39.470
+Restore the separating
+force at the left contact.
+
+00:05:39.470 --> 00:05:42.540
+Gear one pushes the idler
+away, to the right.
+
+00:05:43.343 --> 00:05:47.523
+Gear three also pushes the idler
+away, this time to the left.
+
+00:05:47.523 --> 00:05:49.903
+Both pressure angles are twenty degrees,
+
+00:05:49.903 --> 00:05:51.743
+and both tangential loads are equal.
+
+00:05:52.662 --> 00:05:55.362
+The horizontal forces cancel
+because the centers are
+
+00:05:55.362 --> 00:05:58.442
+on one straight line and
+these separating forces match.
+
+00:05:59.170 --> 00:06:00.730
+The vertical forces add.
+
+00:06:00.730 --> 00:06:03.680
+Five hundred plus five hundred
+gives a thousand newtons up.
+
+00:06:04.410 --> 00:06:09.060
+Zero net torque from the two meshes
+can coexist with a large net force.
+
+00:06:09.060 --> 00:06:12.000
+We need a third contact
+to hold the idler in place.
+
+00:06:12.662 --> 00:06:14.162
+Take upward as positive.
+
+00:06:14.162 --> 00:06:16.822
+Add the vertical force
+from the shaft on the gear
+
+00:06:16.822 --> 00:06:20.472
+to the thousand newtons from
+the meshes. The total must vanish.
+
+00:06:21.412 --> 00:06:24.762
+The shaft pushes downward on
+the gear with a thousand newtons.
+
+00:06:24.762 --> 00:06:27.342
+That is the central arrow in this diagram.
+
+00:06:28.197 --> 00:06:31.347
+Now put the idler aside
+and hold its shaft instead.
+
+00:06:31.347 --> 00:06:33.997
+What direction does
+the gear push on the shaft?
+
+00:06:37.165 --> 00:06:39.095
+Upward with a thousand newtons.
+
+00:06:39.095 --> 00:06:42.685
+Newton’s third law swaps
+the bodies and reverses the arrow.
+
+00:06:43.370 --> 00:06:46.080
+Transfer that one upward
+load to the shaft.
+
+00:06:46.080 --> 00:06:48.350
+We already combined the two contacts,
+
+00:06:48.350 --> 00:06:51.170
+so we leave the tooth
+forces on the gear diagram.
+
+00:06:51.968 --> 00:06:55.168
+Turn to a side view along
+the length of the idler shaft.
+
+00:06:55.168 --> 00:06:58.858
+In this design the gear
+is fixed to a rotating shaft.
+
+00:06:58.858 --> 00:07:01.868
+Two bearings support the shaft
+a hundred millimeters apart.
+
+00:07:02.618 --> 00:07:05.398
+Place the upward load
+at the middle of the gear hub.
+
+00:07:05.398 --> 00:07:07.738
+The opposing tooth moments canceled,
+
+00:07:07.738 --> 00:07:10.858
+so we have no net drive torque
+to transfer into this shaft.
+
+00:07:11.778 --> 00:07:14.278
+The gear center lies
+forty millimeters from
+
+00:07:14.278 --> 00:07:15.998
+the left bearing and sixty from the right.
+
+00:07:16.802 --> 00:07:19.282
+Both bearings must push
+down on this shaft.
+
+00:07:19.282 --> 00:07:20.977
+Which bearing carries more load?
+
+00:07:23.653 --> 00:07:26.983
+The left one is closer to the force.
+It should carry more.
+
+00:07:26.983 --> 00:07:30.393
+We neglect weight and
+any other attachments
+
+00:07:30.393 --> 00:07:32.513
+so we can check that prediction directly.
+
+00:07:33.283 --> 00:07:35.793
+Use the two labels as downward magnitudes.
+
+00:07:35.793 --> 00:07:38.033
+Take moments about the left bearing.
+
+00:07:38.033 --> 00:07:41.433
+The thousand newton force acts
+through forty millimeters.
+
+00:07:41.433 --> 00:07:43.803
+The right reaction opposes
+it through a hundred.
+
+00:07:44.505 --> 00:07:46.075
+Divide through by a hundred.
+
+00:07:46.075 --> 00:07:48.705
+The right reaction is four
+hundred newtons downward.
+
+00:07:49.362 --> 00:07:50.932
+Sum the vertical forces.
+
+00:07:50.932 --> 00:07:54.642
+One thousand upward balances
+the two downward bearing reactions.
+
+00:07:55.318 --> 00:07:57.488
+Subtract four hundred from a thousand.
+
+00:07:57.488 --> 00:08:01.508
+The left bearing carries six hundred
+newtons, the larger share as predicted.
+
+00:08:02.152 --> 00:08:03.522
+Check about the right support.
+
+00:08:03.522 --> 00:08:07.272
+Six hundred times a hundred
+balances one thousand times sixty.
+
+00:08:07.272 --> 00:08:10.072
+Each moment is sixty
+thousand newton millimeters.
+
+00:08:10.965 --> 00:08:13.955
+The idler provides no net
+drive torque to its shaft.
+
+00:08:13.955 --> 00:08:16.525
+Does the shaft still bend?
+
+00:08:16.525 --> 00:08:20.435
+The upward load between two downward
+reactions bends it in hogging.
+
+00:08:21.190 --> 00:08:22.930
+Use positive for sagging.
+
+00:08:22.930 --> 00:08:26.950
+For a left cut at distance x in
+millimeters, before the gear,
+
+00:08:26.950 --> 00:08:30.090
+the bending moment equals
+negative six hundred times x.
+
+00:08:30.917 --> 00:08:32.977
+At the gear the moment reaches negative
+
+00:08:32.977 --> 00:08:34.927
+twenty four thousand newton millimeters.
+
+00:08:34.927 --> 00:08:37.557
+The magnitude is twenty
+four newton meters.
+
+00:08:38.345 --> 00:08:41.435
+To the right of the gear the shear
+is positive four hundred.
+
+00:08:41.435 --> 00:08:43.475
+Move sixty millimeters.
+
+00:08:43.475 --> 00:08:46.965
+The moment increases back to zero,
+as it should at the simple support.
+
+00:08:47.955 --> 00:08:50.805
+As this shaft turns under
+a fixed bending direction,
+
+00:08:50.805 --> 00:08:53.765
+a surface point cycles from
+tension to compression.
+
+00:08:53.765 --> 00:08:57.395
+Carry that alternating stress
+into the shaft fatigue check.
+
+00:08:58.198 --> 00:09:02.868
+The inner rings rotate under fixed
+radial loads and there is no thrust.
+
+00:09:02.868 --> 00:09:05.998
+Use the basic ninety percent
+life for each ball bearing.
+
+00:09:06.752 --> 00:09:10.582
+The equivalent running loads
+equal the radial reactions.
+
+00:09:10.582 --> 00:09:14.622
+Six hundred on the left and
+four hundred on the right.
+
+00:09:15.487 --> 00:09:19.047
+Use the speed of the shaft that
+actually carries these bearings.
+
+00:09:19.047 --> 00:09:22.257
+The idler turns at four
+hundred revolutions per minute.
+
+00:09:22.257 --> 00:09:24.387
+Direction makes no
+difference to the count.
+
+00:09:25.148 --> 00:09:27.978
+For a ten thousand hour target,
+multiply sixty minutes per hour
+
+00:09:27.978 --> 00:09:31.314
+by four hundred turns per minute
+and by ten thousand hours.
+
+00:09:32.215 --> 00:09:34.515
+That is two hundred forty million turns.
+
+00:09:34.515 --> 00:09:37.275
+The catalog reference life is one million,
+
+00:09:37.275 --> 00:09:39.715
+so the life ratio is two hundred forty.
+
+00:09:40.502 --> 00:09:43.472
+Use the ball bearing rating
+equation from the last unit.
+
+00:09:43.472 --> 00:09:47.112
+Multiply the design force by
+the cube root of the life ratio.
+
+00:09:47.887 --> 00:09:52.477
+For this example assume an application
+factor of one point two,
+
+00:09:52.477 --> 00:09:56.097
+applied once. The life
+ratio is two hundred forty.
+
+00:09:56.807 --> 00:09:59.687
+At the left, multiply one point two by six
+
+00:09:59.687 --> 00:10:01.957
+hundred and by the cube
+root of two hundred forty.
+
+00:10:01.957 --> 00:10:04.697
+The required dynamic rating is about four
+
+00:10:04.697 --> 00:10:06.597
+thousand four hundred
+seventy four newtons.
+
+00:10:07.457 --> 00:10:10.837
+The right bearing needs about
+two thousand nine hundred
+
+00:10:10.837 --> 00:10:13.227
+eighty three newtons. Same
+life and speed, smaller load.
+
+00:10:14.032 --> 00:10:17.462
+For example, the twenty
+millimeter bore row in the deep
+
+00:10:17.462 --> 00:10:21.722
+groove table gives twelve
+point seven kilonewtons.
+
+00:10:21.722 --> 00:10:24.462
+That clears both dynamic requirements.
+
+00:10:24.462 --> 00:10:28.362
+Still check bore, static capacity
+and the actual installation.
+
+00:10:29.067 --> 00:10:30.657
+Look at the whole train again.
+
+00:10:30.657 --> 00:10:34.027
+Gear one receives the opposite
+of the left push on the idler,
+
+00:10:34.027 --> 00:10:37.607
+downward and to the left.
+Its shaft carries that gear load.
+
+00:10:38.457 --> 00:10:39.847
+At the other mesh the output gear receives
+
+00:10:39.847 --> 00:10:43.017
+the opposite of the right
+push on the idler.
+
+00:10:43.017 --> 00:10:45.017
+That means downward and to the right.
+
+00:10:45.733 --> 00:10:49.423
+Each outer gear sees a five hundred
+thirty two newton resultant.
+
+00:10:49.423 --> 00:10:50.993
+The middle one sees a thousand.
+
+00:10:50.993 --> 00:10:55.063
+The idler has the largest
+gear force even though
+
+00:10:55.063 --> 00:10:58.333
+it transfers no net drive
+torque to its shaft.
+
+00:10:58.965 --> 00:11:00.405
+Check the output torque.
+
+00:11:00.405 --> 00:11:06.525
+Five hundred newtons at a twenty
+millimeter radius gives ten newton meters.
+
+00:11:06.525 --> 00:11:09.255
+We doubled the speed
+and halved the torque.
+
+00:11:10.052 --> 00:11:11.712
+We can rank gear forces.
+
+00:11:11.712 --> 00:11:14.932
+The bearing ratings still
+depend on gear placement,
+
+00:11:14.932 --> 00:11:17.392
+shaft speed, life and any other loads.
+
+00:11:17.392 --> 00:11:20.642
+The largest gear force alone
+cannot rank the bearings.
+
+00:11:21.518 --> 00:11:25.398
+Move all three gears together along
+their axes so the teeth still line up.
+
+00:11:25.398 --> 00:11:29.168
+Put the idler gear twenty
+millimeters from the left bearing.
+
+00:11:29.168 --> 00:11:31.868
+Keep the bearing span
+and the same gear loads.
+
+00:11:32.487 --> 00:11:34.787
+Predict how the two reactions change.
+
+00:11:34.787 --> 00:11:38.287
+Does the peak shaft bending
+moment get bigger or smaller?
+
+00:11:41.953 --> 00:11:44.833
+Take moments about the left bearing.
+
+00:11:44.833 --> 00:11:47.223
+One thousand times twenty divided by one
+
+00:11:47.223 --> 00:11:50.813
+hundred gives two hundred
+newtons at the right.
+
+00:11:51.878 --> 00:11:54.248
+That leaves eight hundred
+newtons at the left.
+
+00:11:54.248 --> 00:11:58.288
+Our largest bearing reaction just grew
+from six hundred to eight hundred.
+
+00:11:58.943 --> 00:12:01.273
+But the peak bending moment has fallen.
+
+00:12:01.273 --> 00:12:05.393
+Eight hundred times zero point zero
+two gives sixteen newton meters,
+
+00:12:05.393 --> 00:12:08.413
+down from twenty four.
+The shorter arm matters.
+
+00:12:09.148 --> 00:12:12.648
+We have followed the force all
+the way out to the supports.
+
+00:12:12.648 --> 00:12:14.638
+Come back to one tooth.
+
+00:12:14.638 --> 00:12:16.698
+The contact force acts above
+the base of that tooth.
+
+00:12:17.380 --> 00:12:21.180
+Like a short cantilever, the tooth
+can bend and crack near its root.
+
+00:12:22.060 --> 00:12:24.450
+The contact itself also produces a small,
+
+00:12:24.450 --> 00:12:27.000
+highly stressed region on the flank.
+
+00:12:27.000 --> 00:12:30.070
+That surface can pit even
+when the root survives.
+
+00:12:30.737 --> 00:12:33.187
+Keep the five hundred
+newton tangential load.
+
+00:12:33.187 --> 00:12:36.797
+We will use it to estimate
+bending stress in a single tooth,
+
+00:12:36.797 --> 00:12:38.497
+then check the contact separately.
+

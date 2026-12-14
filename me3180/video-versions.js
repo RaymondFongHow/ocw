@@ -162,5 +162,9 @@ window.ocwVideoVersions = {
   "Studio/41 Involute action and signed gear train ratios.mp4": {
     "version": 1,
     "sha256": "9c6f544f03c4bf92829e802615bef994d092bfbae1bf0bc47e9eca4c4bb7650d"
+  },
+  "Studio/42 Gear mesh forces and shaft reactions.mp4": {
+    "version": 1,
+    "sha256": "99ff0f7945e70f61d5342fc42bc8997e0635970e0038d4c06a40403171d46c8a"
   }
 };

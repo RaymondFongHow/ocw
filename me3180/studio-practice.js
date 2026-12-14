@@ -5130,5 +5130,140 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "Imagine the camera turning with the carrier. The fixed ring then appears to turn opposite to the carrier. Use \\((n_R-n_C)/(n_S-n_C)=-N_S/N_R\\). Both numerator and denominator are speeds relative to the same carrier."
     }
+  ],
+  "studio-42": [
+    {
+      "prompt": "A standard spur gear has a 100 mm pitch diameter and receives a 24 N·m torque. What tangential tooth force balances the torque?",
+      "unit": "N",
+      "answer": 480,
+      "tolerance": 0.15,
+      "hints": [
+        [
+          "Concept",
+          "Only the tangential part turns the gear."
+        ],
+        [
+          "Setup",
+          "Measure the moment arm from the center to the pitch circle."
+        ]
+      ],
+      "solution": [
+        "\\(r=100/2=50\\) mm or \\(0.050\\) m.",
+        "\\(W_t=T/r=24/0.050=480\\) N."
+      ],
+      "feedback": "The pitch radius supplies the torque arm.",
+      "mistakes": [
+        {
+          "value": 240,
+          "feedback": "You used the whole diameter as the lever arm."
+        },
+        {
+          "value": 0.48,
+          "feedback": "Convert the radius to meters if torque is in N·m."
+        }
+      ],
+      "tryAgain": "Only the tangential part turns the gear. Measure the moment arm from the center to the pitch circle."
+    },
+    {
+      "prompt": "With the tangential load held at 480 N, the new pair uses a 25° pressure angle. Find the separating force.",
+      "unit": "N",
+      "answer": 223.83,
+      "tolerance": 0.3,
+      "hints": [
+        [
+          "Concept",
+          "The pressure angle starts at the tangent."
+        ],
+        [
+          "Setup",
+          "The radial force lies opposite that angle."
+        ]
+      ],
+      "solution": [
+        "\\(\\tan\\phi=W_r/W_t\\).",
+        "\\(W_r=480\\tan25^\\circ=223.8\\) N. This component loads the shaft even though its torque about the shaft is zero."
+      ],
+      "feedback": "The larger angle increases the separating force.",
+      "mistakes": [
+        {
+          "value": 174.7,
+          "feedback": "The new pair uses 25°, not 20°."
+        },
+        {
+          "value": 529.62,
+          "feedback": "That is the magnitude along the common normal."
+        }
+      ],
+      "tryAgain": "The pressure angle starts at the tangent. The radial force lies opposite that angle."
+    },
+    {
+      "prompt": "A clockwise idler has an upward mesh force on its left edge. The three centers are in a horizontal line. At steady speed, with no torque from the shaft, which direction does the other tangential force on the idler point?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Down at the right edge",
+          "feedback": "Both forces would create clockwise moments."
+        },
+        {
+          "label": "Toward the center",
+          "feedback": "That direction produces no balancing torque."
+        },
+        {
+          "label": "Up at the right edge",
+          "feedback": "Upward forces at opposite sides create opposing torques."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Isolate the middle gear. Work about the gear axis first."
+        ],
+        [
+          "Setup",
+          "The left contact drives clockwise. Choose the right arrow to oppose that rotation."
+        ]
+      ],
+      "solution": [
+        "The right force must give a counterclockwise moment. Its point of application lies to the right, so it must act upward.",
+        "The shaft supplies a downward reaction to balance both upward forces."
+      ]
+    },
+    {
+      "prompt": "Two equal 480 N tangential forces push up on a centered idler. Its horizontal forces cancel. The shaft bearings are 120 mm apart and the idler sits 30 mm from the left bearing. Find the magnitude of the left bearing force on the shaft.",
+      "unit": "N",
+      "answer": 720,
+      "tolerance": 0.2,
+      "hints": [
+        [
+          "Concept",
+          "Transfer the net load from gear to shaft. Then isolate the shaft."
+        ],
+        [
+          "Setup",
+          "Take moments about the right bearing to eliminate its reaction."
+        ]
+      ],
+      "solution": [
+        "The gear pushes up with \\(480+480=960\\) N.",
+        "The left bearing pushes down. Its arm is 120 mm and the gear arm is \\(120-30=90\\) mm.",
+        "\\(A_y=960(90/120)=720\\) N. The other 240 N comes from the right bearing."
+      ],
+      "feedback": "The nearer bearing takes the larger share.",
+      "mistakes": [
+        {
+          "value": 240,
+          "feedback": "That is the right bearing force."
+        },
+        {
+          "value": 480,
+          "feedback": "The force lies away from the midpoint."
+        },
+        {
+          "value": 360,
+          "feedback": "Both contacts load the shaft."
+        }
+      ],
+      "tryAgain": "Transfer the net load from gear to shaft. Then isolate the shaft. Take moments about the right bearing to eliminate its reaction."
+    }
   ]
 });
