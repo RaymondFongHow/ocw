@@ -1,0 +1,871 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:02.680
+Our spool is now attached to its shaft.
+
+00:00:02.680 --> 00:00:06.900
+We still need a path from the spinning
+shaft into the stationary housing.
+
+00:00:06.900 --> 00:00:09.930
+A bearing carries force while
+permitting relative motion.
+
+00:00:10.670 --> 00:00:13.020
+The force across the shaft is radial.
+
+00:00:13.020 --> 00:00:15.810
+We use the subscript r for its magnitude.
+
+00:00:15.810 --> 00:00:20.250
+A radial load can point in any direction
+perpendicular to the shaft axis.
+
+00:00:20.982 --> 00:00:23.092
+A force along the shaft is axial.
+
+00:00:23.092 --> 00:00:28.372
+We also call it thrust.
+The subscript a here means axial.
+
+00:00:28.372 --> 00:00:30.812
+Imagine an added pull toward the right.
+
+00:00:31.705 --> 00:00:33.355
+Call the shaft direction x.
+
+00:00:33.355 --> 00:00:36.345
+Our two bearings already
+have transverse reactions.
+
+00:00:36.345 --> 00:00:40.315
+Which support should prevent
+the entire shaft from sliding along x?
+
+00:00:43.265 --> 00:00:46.845
+The ring beside the spool only
+locates the hub on the shaft.
+
+00:00:46.845 --> 00:00:50.235
+A thrust path into the housing
+still has to cross a bearing.
+
+00:00:51.022 --> 00:00:53.832
+Start with a simple sleeve,
+also called a bushing.
+
+00:00:53.832 --> 00:00:57.542
+The part of the shaft supported
+by the bearing is its journal.
+
+00:00:57.542 --> 00:01:00.102
+We are looking directly at the shaft end.
+
+00:01:01.057 --> 00:01:03.497
+As the shaft turns inside
+a stationary sleeve,
+
+00:01:03.497 --> 00:01:05.887
+the two surfaces have
+relative sliding motion.
+
+00:01:06.698 --> 00:01:09.278
+The blue arc marks the enlarged interface.
+
+00:01:09.278 --> 00:01:13.078
+A lubricant film or
+a suitable sliding material
+
+00:01:13.078 --> 00:01:15.688
+helps the surfaces
+carry load while moving.
+
+00:01:16.340 --> 00:01:20.420
+Check the pressure, sliding speed,
+lubrication and heat generated.
+
+00:01:20.420 --> 00:01:23.300
+A plain bearing calls for
+its own design method.
+
+00:01:24.063 --> 00:01:27.093
+The cylindrical surface
+carries radial load.
+
+00:01:27.093 --> 00:01:29.663
+An appropriate flange or a separate thrust
+
+00:01:29.663 --> 00:01:32.953
+face can also provide an axial load path.
+
+00:01:33.760 --> 00:01:36.710
+A rolling bearing replaces
+the broad sliding interface with
+
+00:01:36.710 --> 00:01:40.910
+rolling contacts. Start
+at the shaft and move outward.
+
+00:01:40.910 --> 00:01:42.860
+The first band is the inner ring.
+
+00:01:43.707 --> 00:01:46.047
+The outermost band is the outer ring.
+
+00:01:46.047 --> 00:01:48.687
+Its outside surface fits into the housing.
+
+00:01:49.560 --> 00:01:51.370
+Between the rings are balls.
+
+00:01:51.370 --> 00:01:54.650
+The shaped tracks they run
+on are called raceways.
+
+00:01:54.650 --> 00:01:56.300
+Both rings have a raceway.
+
+00:01:57.223 --> 00:02:00.603
+A cage keeps the rolling elements
+spaced around the bearing.
+
+00:02:00.603 --> 00:02:03.903
+The dashed circle marks
+the cage location schematically.
+
+00:02:04.628 --> 00:02:07.258
+Trace the path in this order.
+
+00:02:07.258 --> 00:02:10.578
+Shaft, inner ring, loaded balls,
+outer ring and housing.
+
+00:02:10.578 --> 00:02:12.798
+The cage mainly maintains spacing.
+
+00:02:13.565 --> 00:02:16.565
+Compare two idealized
+contacts before deformation.
+
+00:02:16.565 --> 00:02:19.115
+Start with a ball on a flat surface.
+
+00:02:19.115 --> 00:02:21.715
+The undeformed geometry
+touches at a point.
+
+00:02:22.370 --> 00:02:24.650
+Look along the side
+of a cylindrical roller.
+
+00:02:24.650 --> 00:02:27.390
+Its straight length
+can touch along a line.
+
+00:02:27.390 --> 00:02:29.350
+We have drawn that line in red.
+
+00:02:29.985 --> 00:02:34.145
+Under load the surfaces deform.
+Recall the contact stress lesson.
+
+00:02:34.145 --> 00:02:38.095
+The sketches underneath show the small
+areas over which pressure acts.
+
+00:02:38.977 --> 00:02:42.787
+In a curved raceway a ball often
+leaves an elliptical contact.
+
+00:02:42.787 --> 00:02:46.217
+A roller spreads load over
+an elongated footprint.
+
+00:02:46.217 --> 00:02:48.677
+Contact shape helps explain the radial
+
+00:02:48.677 --> 00:02:50.737
+capacity of rollers of comparable size.
+
+00:02:51.402 --> 00:02:53.392
+Cut the bearing along the shaft.
+
+00:02:53.392 --> 00:02:57.102
+Follow a downward load from
+the shaft into the inner ring.
+
+00:02:57.102 --> 00:03:00.722
+The drawing shows the load path
+through one portion of the section.
+
+00:03:01.702 --> 00:03:04.602
+The ring presses against
+a ball on the loaded side.
+
+00:03:04.602 --> 00:03:07.702
+The two small contact
+patches transmit compression.
+
+00:03:08.470 --> 00:03:10.520
+The ball pushes on the outer ring.
+
+00:03:10.520 --> 00:03:13.240
+The outer ring presses against
+the bore of the housing.
+
+00:03:14.063 --> 00:03:16.923
+Several rolling elements
+can share this load.
+
+00:03:16.923 --> 00:03:20.283
+Their forces generally differ,
+so dividing the reaction
+
+00:03:20.283 --> 00:03:23.233
+equally among all the balls
+gives a poor contact estimate.
+
+00:03:24.307 --> 00:03:26.977
+The arrows trace force transmission
+through successive parts.
+
+00:03:26.977 --> 00:03:29.607
+If you isolate just the ball,
+
+00:03:29.607 --> 00:03:32.487
+the two contact forces on
+that ball oppose one another.
+
+00:03:33.102 --> 00:03:35.002
+To see how thrust crosses a bearing,
+
+00:03:35.002 --> 00:03:37.212
+draw the radial direction through a ball.
+
+00:03:37.212 --> 00:03:39.622
+The shaft runs horizontally in this view.
+
+00:03:40.267 --> 00:03:43.027
+Tilt the line of contact
+away from the radial plane.
+
+00:03:43.027 --> 00:03:47.787
+Call the angle alpha. The contact
+force lies along this inclined line.
+
+00:03:48.585 --> 00:03:51.105
+The radial component
+is adjacent to the angle.
+
+00:03:51.105 --> 00:03:54.585
+Its magnitude is the contact
+force times cosine of alpha.
+
+00:03:55.425 --> 00:03:57.965
+The axial component is opposite the angle.
+
+00:03:57.965 --> 00:04:00.985
+Its magnitude is the force
+times sine of alpha.
+
+00:04:00.985 --> 00:04:03.515
+Increasing the angle
+increases that fraction.
+
+00:04:04.302 --> 00:04:06.002
+A single angular contact row is arranged
+
+00:04:06.002 --> 00:04:09.132
+to carry thrust mainly in one direction.
+
+00:04:09.132 --> 00:04:12.092
+An opposing row can carry
+thrust the other way.
+
+00:04:12.092 --> 00:04:14.722
+Check the orientation
+before relying on that pair.
+
+00:04:15.532 --> 00:04:18.512
+A deep groove ball
+bearing can handle radial
+
+00:04:18.512 --> 00:04:20.612
+force and some thrust in either direction.
+
+00:04:20.612 --> 00:04:22.722
+We will evaluate one
+for the right support.
+
+00:04:23.360 --> 00:04:25.310
+For greater thrust in a known direction,
+
+00:04:25.310 --> 00:04:27.850
+consider an angular contact ball bearing.
+
+00:04:27.850 --> 00:04:30.420
+The orientation
+of the raceways now matters.
+
+00:04:31.158 --> 00:04:33.038
+Where the shaft needs to move axially,
+
+00:04:33.038 --> 00:04:38.668
+one option is a cylindrical roller
+bearing with an unflanged inner ring.
+
+00:04:38.668 --> 00:04:42.768
+The N U configuration allows relative
+axial movement inside the bearing.
+
+00:04:43.412 --> 00:04:46.342
+Tapered rollers also
+support combined loads.
+
+00:04:46.342 --> 00:04:48.702
+A radial load can induce thrust,
+
+00:04:48.702 --> 00:04:51.572
+so opposing bearings must
+be analyzed together.
+
+00:04:51.572 --> 00:04:55.692
+The ball bearing table we use next
+belongs to its own bearing type.
+
+00:04:56.530 --> 00:04:59.960
+Select bearing B on the right
+as our locating bearing.
+
+00:04:59.960 --> 00:05:02.090
+Its inner ring is retained on the shaft
+
+00:05:02.090 --> 00:05:04.360
+and its outer ring
+is retained in the housing.
+
+00:05:05.087 --> 00:05:08.877
+Add a pull of two hundred eighty newtons
+along the shaft axis to the right.
+
+00:05:08.877 --> 00:05:12.247
+The locating bearing exerts
+an equal reaction to the left.
+
+00:05:13.002 --> 00:05:15.642
+Choose a ball bearing at the left and let
+
+00:05:15.642 --> 00:05:17.732
+its outer ring slide in the housing.
+
+00:05:17.732 --> 00:05:21.742
+As the shaft warms and grows,
+that ring can move to the left.
+
+00:05:22.362 --> 00:05:26.252
+Idealize the axial reaction
+at the floating end as zero.
+
+00:05:26.252 --> 00:05:29.872
+Add the signed forces along
+the axis. They balance.
+
+00:05:30.747 --> 00:05:33.287
+Floating describes
+the permitted axial movement.
+
+00:05:33.287 --> 00:05:37.497
+Both bearings still carry radial
+load. If we locked both ends,
+
+00:05:37.497 --> 00:05:40.727
+differential expansion could
+create extra internal thrust.
+
+00:05:41.362 --> 00:05:43.262
+Fix the load direction in the room.
+
+00:05:43.262 --> 00:05:46.742
+The top of the bearing
+is the loaded side in this sketch.
+
+00:05:46.742 --> 00:05:48.892
+Mark the outer ring at the top.
+
+00:05:48.892 --> 00:05:50.982
+That material stays under the load.
+
+00:05:51.822 --> 00:05:55.682
+Now put a blue mark on the inner ring,
+directly below the fixed mark.
+
+00:05:55.682 --> 00:05:57.872
+The inner ring turns with the shaft.
+
+00:05:58.628 --> 00:06:00.928
+Turn the shaft through
+a quarter revolution.
+
+00:06:00.928 --> 00:06:03.988
+The blue mark has moved
+left, away from the top.
+
+00:06:03.988 --> 00:06:07.068
+A different piece of the inner
+ring now carries the load.
+
+00:06:07.905 --> 00:06:10.365
+Half a turn brings our mark to the bottom.
+
+00:06:10.365 --> 00:06:12.755
+The load direction
+stayed fixed in the room,
+
+00:06:12.755 --> 00:06:15.065
+but it moved around
+the material of the inner ring.
+
+00:06:15.883 --> 00:06:18.623
+The ring under a rotating
+load needs a secure
+
+00:06:18.623 --> 00:06:21.363
+seat to resist creeping
+around its mating surface.
+
+00:06:21.363 --> 00:06:23.803
+Choose the fit from bearing guidance.
+
+00:06:23.803 --> 00:06:26.743
+Our removable spool fit
+served a different purpose.
+
+00:06:27.452 --> 00:06:32.052
+To use the course equation, identify
+which ring rotates under a fixed load.
+
+00:06:32.052 --> 00:06:34.772
+In our shaft example it is the inner ring.
+
+00:06:35.563 --> 00:06:39.303
+The rotation factor, capital V,
+equals one for this case.
+
+00:06:39.303 --> 00:06:42.733
+Multiplying by one leaves
+the radial load unchanged.
+
+00:06:43.402 --> 00:06:46.032
+Now imagine a wheel on a stationary axle.
+
+00:06:46.032 --> 00:06:49.982
+The outer ring turns with the wheel
+while the load direction remains fixed.
+
+00:06:50.692 --> 00:06:53.832
+For that arrangement the course
+equation uses one point two.
+
+00:06:53.832 --> 00:06:56.542
+It raises the radial
+term by twenty percent.
+
+00:06:57.293 --> 00:07:00.653
+These factors belong
+to the stated ball bearing model.
+
+00:07:00.653 --> 00:07:04.093
+Check the manufacturer’s definition
+when using a specific catalog.
+
+00:07:04.093 --> 00:07:07.493
+A symbol on another table may
+follow another convention.
+
+00:07:08.252 --> 00:07:12.582
+Return to support B. Look at the plane
+perpendicular to the shaft.
+
+00:07:12.582 --> 00:07:15.282
+The reaction on the shaft has a vertical
+
+00:07:15.282 --> 00:07:16.982
+component of positive
+four hundred newtons.
+
+00:07:17.792 --> 00:07:21.502
+The other radial component is negative
+six hundred newtons along z.
+
+00:07:21.502 --> 00:07:24.062
+Draw it to the left from
+the tip of the first arrow.
+
+00:07:24.933 --> 00:07:27.443
+Join the starting point
+to the final arrowhead.
+
+00:07:27.443 --> 00:07:31.373
+These two perpendicular components
+make one radial resultant.
+
+00:07:31.373 --> 00:07:33.743
+Square both components and add them.
+
+00:07:34.482 --> 00:07:35.812
+Take the square root.
+
+00:07:35.812 --> 00:07:40.062
+The radial load magnitude is about
+seven hundred twenty one newtons.
+
+00:07:40.062 --> 00:07:43.399
+The bearing feels the opposite
+force with the same magnitude.
+
+00:07:44.037 --> 00:07:46.557
+Keep the two hundred eighty
+newtons of thrust separate.
+
+00:07:46.557 --> 00:07:49.077
+It points perpendicular to this drawing.
+
+00:07:49.077 --> 00:07:51.997
+It influences bearing life
+through a different load factor.
+
+00:07:52.853 --> 00:07:55.673
+At the right locating bearing
+enter seven hundred twenty one
+
+00:07:55.673 --> 00:07:58.693
+newtons of radial load and two
+hundred eighty newtons of thrust.
+
+00:07:59.630 --> 00:08:02.290
+At the floating left bearing
+enter eight hundred fifty
+
+00:08:02.290 --> 00:08:05.040
+four newtons of radial load
+and no thrust in this model.
+
+00:08:05.743 --> 00:08:09.173
+That left radial magnitude comes
+from the other pair of reactions,
+
+00:08:09.173 --> 00:08:11.843
+eight hundred and three hundred newtons.
+
+00:08:11.843 --> 00:08:14.283
+Use only components from the same support.
+
+00:08:14.963 --> 00:08:17.053
+The left radial force is higher.
+
+00:08:17.053 --> 00:08:20.553
+Does that guarantee the left
+bearing has a shorter life?
+
+00:08:20.553 --> 00:08:23.833
+We still need to account for
+the thrust and the bearing ratings.
+
+00:08:26.223 --> 00:08:28.403
+Try a single row deep groove ball bearing
+
+00:08:28.403 --> 00:08:30.953
+for the thirty millimeter right journal.
+
+00:08:30.953 --> 00:08:34.043
+The row on the left comes from
+the textbook selection table.
+
+00:08:34.693 --> 00:08:37.193
+First check that the bearing can fit.
+
+00:08:37.193 --> 00:08:38.943
+Its bore is thirty millimeters.
+
+00:08:38.943 --> 00:08:43.623
+Its outside diameter is sixty
+two and its width is sixteen.
+
+00:08:43.623 --> 00:08:46.223
+These last two dimensions
+matter to the housing.
+
+00:08:46.982 --> 00:08:50.652
+Capital C sub zero is the
+basic static load rating.
+
+00:08:50.652 --> 00:08:52.442
+This bearing has ten kilonewtons.
+
+00:08:52.442 --> 00:08:57.412
+We will use that number to find
+the correct row in a load factor table.
+
+00:08:58.210 --> 00:09:01.750
+Capital C sub ten is the basic
+dynamic load rating.
+
+00:09:01.750 --> 00:09:04.910
+Here it is nineteen
+point five kilonewtons.
+
+00:09:04.910 --> 00:09:07.290
+Save that number for the life calculation.
+
+00:09:08.103 --> 00:09:11.083
+Both numbers are properties
+of this candidate bearing.
+
+00:09:11.083 --> 00:09:13.203
+Neither one is our operating load.
+
+00:09:14.042 --> 00:09:18.112
+Imagine testing our bearing under
+the actual radial force and thrust.
+
+00:09:18.112 --> 00:09:21.072
+Record the fatigue life
+predicted for that combination.
+
+00:09:21.755 --> 00:09:24.025
+In a second test remove the thrust.
+
+00:09:24.025 --> 00:09:28.125
+Adjust a purely radial load until
+the model gives the same life.
+
+00:09:28.125 --> 00:09:32.785
+That replacement load is the equivalent
+dynamic radial load, F sub e.
+
+00:09:33.483 --> 00:09:36.043
+The course formula adds
+two weighted terms.
+
+00:09:36.043 --> 00:09:41.118
+X times the rotation factor times
+radial force, plus Y times axial force.
+
+00:09:41.797 --> 00:09:43.917
+Capital X and Y are table factors.
+
+00:09:43.917 --> 00:09:47.067
+The table decides how much each component
+
+00:09:47.067 --> 00:09:48.937
+contributes to fatigue for this bearing.
+
+00:09:49.790 --> 00:09:52.400
+Keep the real forces in
+the free body diagram.
+
+00:09:52.400 --> 00:09:55.080
+Use the equivalent force for bearing life.
+
+00:09:55.080 --> 00:09:58.580
+A three dimensional vector magnitude
+would answer a different question.
+
+00:09:59.365 --> 00:10:00.685
+Look at the first column.
+
+00:10:00.685 --> 00:10:03.955
+Divide the axial load by
+the basic static rating.
+
+00:10:03.955 --> 00:10:05.985
+Notice the subscript zero.
+
+00:10:05.985 --> 00:10:08.545
+The dynamic rating stays
+out of this lookup.
+
+00:10:09.475 --> 00:10:11.265
+Use newtons for both quantities.
+
+00:10:11.265 --> 00:10:15.475
+Two hundred eighty divided by ten
+thousand gives zero point zero two eight.
+
+00:10:16.232 --> 00:10:18.152
+Find that exact row on the left.
+
+00:10:18.152 --> 00:10:21.912
+The second column gives
+a threshold called little e.
+
+00:10:21.912 --> 00:10:23.892
+Here it is zero point two two.
+
+00:10:24.578 --> 00:10:28.698
+Read the row all the way across.
+There are two pairs of factors.
+
+00:10:28.698 --> 00:10:30.978
+The threshold tells us which pair will be
+
+00:10:30.978 --> 00:10:33.378
+appropriate once we
+calculate a second ratio.
+
+00:10:34.267 --> 00:10:37.087
+Our first ratio lands exactly on a row.
+
+00:10:37.087 --> 00:10:39.487
+For an intermediate
+value use the specified
+
+00:10:39.487 --> 00:10:42.337
+interpolation method and
+respect the table limits.
+
+00:10:43.017 --> 00:10:44.967
+Now change only the denominator.
+
+00:10:44.967 --> 00:10:49.077
+Divide the same thrust by
+the rotation factor times radial load.
+
+00:10:49.077 --> 00:10:52.457
+For our inner ring rotation
+that factor is one.
+
+00:10:53.210 --> 00:10:55.770
+The ratio is about zero
+point three eight eight.
+
+00:10:55.770 --> 00:10:59.650
+Compare that with the threshold
+of zero point two two.
+
+00:10:59.650 --> 00:11:01.470
+Which two columns should we use?
+
+00:11:04.222 --> 00:11:08.992
+The ratio is larger. Move
+to the two columns on the right.
+
+00:11:08.992 --> 00:11:13.372
+X sub two is zero point five six and
+Y sub two is one point nine nine.
+
+00:11:14.027 --> 00:11:16.227
+If the ratio were equal
+to or below the threshold we
+
+00:11:16.227 --> 00:11:19.697
+would use the first pair.
+Then the equivalent load
+
+00:11:19.697 --> 00:11:22.237
+would reduce to the rotation
+factor times radial force.
+
+00:11:22.982 --> 00:11:26.092
+Selecting a different bearing
+can change its static rating,
+
+00:11:26.092 --> 00:11:28.562
+which can change the row
+and the threshold.
+
+00:11:28.562 --> 00:11:30.892
+Redo the lookup when
+the candidate changes.
+
+00:11:31.647 --> 00:11:33.887
+Put our factors back into the equation.
+
+00:11:33.887 --> 00:11:36.277
+The diagram on the left will show how much
+
+00:11:36.277 --> 00:11:38.557
+each term contributes
+to the equivalent load.
+
+00:11:39.385 --> 00:11:41.195
+Multiply zero point five six by one
+
+00:11:41.195 --> 00:11:44.535
+and by seven hundred
+twenty one point one one.
+
+00:11:44.535 --> 00:11:47.915
+The radial term contributes
+about four hundred four newtons.
+
+00:11:48.668 --> 00:11:52.878
+Multiply the axial force of two
+hundred eighty by one point nine nine.
+
+00:11:52.878 --> 00:11:56.628
+The thrust term contributes about
+five hundred fifty seven newtons.
+
+00:11:57.348 --> 00:11:59.138
+Add the weighted contributions.
+
+00:11:59.138 --> 00:12:01.808
+Bearing B has an equivalent dynamic radial
+
+00:12:01.808 --> 00:12:04.288
+load of about nine
+hundred sixty one newtons.
+
+00:12:05.043 --> 00:12:07.793
+Compare with eight hundred
+fifty four at the other
+
+00:12:07.793 --> 00:12:11.283
+end for a rotating inner
+ring with zero thrust.
+
+00:12:11.283 --> 00:12:13.573
+The bearing with the smaller radial
+
+00:12:13.573 --> 00:12:15.523
+force now has the larger equivalent load.
+
+00:12:16.243 --> 00:12:19.883
+For the right bearing, keep zero
+point nine six one kilonewtons
+
+00:12:19.883 --> 00:12:23.113
+as the equivalent operating load
+before any application factor.
+
+00:12:23.767 --> 00:12:26.617
+Suppose the shaft runs at eighteen
+hundred revolutions per minute.
+
+00:12:27.387 --> 00:12:30.647
+The customer needs ten thousand
+operating hours at that speed.
+
+00:12:31.458 --> 00:12:35.518
+Specify a ninety percent survival
+target for this individual bearing.
+
+00:12:35.518 --> 00:12:39.368
+We still need to check bearing life,
+static loading and installation.
+
+00:12:40.107 --> 00:12:43.447
+Our catalog gives a dynamic
+rating in units of force.
+
+00:12:43.447 --> 00:12:45.107
+Our customer gives a duration in hours.
+
+00:12:45.107 --> 00:12:47.767
+What could we count
+to connect those quantities?
+
+00:12:47.767 --> 00:12:51.007
+We will start there in the next lesson.
+

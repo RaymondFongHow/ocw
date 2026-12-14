@@ -4534,5 +4534,144 @@ Object.assign(window.me3180PracticeQuestions, {
         "Then install the key, align the hub slot, fit the outer spacer and seat the retaining ring. Verify endplay and ring engagement."
       ]
     }
+  ],
+  "studio-38": [
+    {
+      "prompt": "A shaft warms up. Bearing B fixes its axial position at the right. Bearing A at the left carries radial load and can slide along the housing. The shaft grows more than the housing. What happens at A?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "The radial reaction falls to zero.",
+          "feedback": "The sliding direction runs along the shaft. The housing still provides a radial constraint."
+        },
+        {
+          "label": "The bearing moves left and continues supporting the shaft radially.",
+          "feedback": "With the right end located, the extra length appears at the free left end."
+        },
+        {
+          "label": "The bearing must push toward B with half the thrust.",
+          "feedback": "Sharing thrust would require an axial restraint at A."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Separate the free direction from the constrained directions."
+        ],
+        [
+          "Setup",
+          "Hold the right end of your sketch still and make the shaft a little longer."
+        ]
+      ],
+      "solution": [
+        "The left end moves away from B as the shaft grows.",
+        "With enough room to slide, this motion avoids a large thermal thrust. Radial forces can still pass through A."
+      ]
+    },
+    {
+      "prompt": "At a locating bearing, the axial reaction is −280 N. The two perpendicular reactions across the shaft are 600 N and −800 N. Find the radial force magnitude.",
+      "unit": "N",
+      "answer": 1000,
+      "tolerance": 0.2,
+      "hints": [
+        [
+          "Concept",
+          "First identify the plane normal to the shaft."
+        ],
+        [
+          "Setup",
+          "Use the two components in that plane."
+        ]
+      ],
+      "solution": [
+        "\\(F_r=\\sqrt{600^2+(-800)^2}=1000\\) N.",
+        "Keep \\(F_a=280\\) N separate for the equivalent load calculation."
+      ],
+      "feedback": "These two components are perpendicular and both enter the radial load.",
+      "mistakes": [
+        {
+          "value": 1400,
+          "feedback": "The components act in different directions."
+        },
+        {
+          "value": 1038.46,
+          "feedback": "That includes the axial force in the vector length."
+        },
+        {
+          "value": 200,
+          "feedback": "The signs describe different axes."
+        }
+      ],
+      "tryAgain": "First identify the plane normal to the shaft. Use the two components in that plane."
+    },
+    {
+      "prompt": "A rotating inner ring runs under a stationary load. The radial load is 1000 N, thrust is 280 N and the static rating is 10 kN. For a thrust to static rating ratio of 0.028, use e = 0.22. Below or at e use X = 1 and Y = 0. Above e use X = 0.56 and Y = 1.99. Find the equivalent dynamic radial load with V = 1.",
+      "unit": "N",
+      "answer": 1117.2,
+      "tolerance": 0.25,
+      "hints": [
+        [
+          "Concept",
+          "The static rating picks the table row. A second ratio selects the pair of factors."
+        ],
+        [
+          "Setup",
+          "Compare \\(F_a/(VF_r)\\) with \\(e\\), then evaluate \\(XVF_r+YF_a\\)."
+        ]
+      ],
+      "solution": [
+        "\\(280/10{,}000=0.028\\) selects the given row.",
+        "\\(280/1000=0.28>0.22\\) selects the second pair.",
+        "\\(F_e=0.56(1000)+1.99(280)=1117.2\\) N."
+      ],
+      "feedback": "The two tests do different jobs.",
+      "mistakes": [
+        {
+          "value": 1000,
+          "feedback": "Compare 0.28 with e. The smaller ratio of 0.028 picks the row."
+        },
+        {
+          "value": 1280,
+          "feedback": "Each component has a weight."
+        },
+        {
+          "value": 1038.46,
+          "feedback": "A vector length cannot reproduce the life weighting."
+        }
+      ],
+      "tryAgain": "The static rating picks the table row. A second ratio selects the pair of factors. Compare \\(F_a/(VF_r)\\) with \\(e\\), then evaluate \\(XVF_r+YF_a\\)."
+    },
+    {
+      "prompt": "Keep the same bearing and thrust of 280 N. Increase the radial load to 1400 N. Take V = 1 and e = 0.22. Use X = 1 and Y = 0 at or below the threshold, X = 0.56 and Y = 1.99 above it. What equivalent dynamic load follows?",
+      "unit": "N",
+      "answer": 1400,
+      "tolerance": 0.25,
+      "hints": [
+        [
+          "Concept",
+          "The static rating and thrust still select the same row."
+        ],
+        [
+          "Setup",
+          "Recalculate the ratio with the new radial force."
+        ]
+      ],
+      "solution": [
+        "\\(F_a/(VF_r)=280/1400=0.20\\leq 0.22\\).",
+        "\\(F_e=1(1400)+0(280)=1400\\) N. The real 280 N thrust still belongs in the axial force balance."
+      ],
+      "feedback": "Raising radial load changed the applicable columns.",
+      "mistakes": [
+        {
+          "value": 1341.2,
+          "feedback": "That uses the previous branch. The new load ratio is only 0.20."
+        },
+        {
+          "value": 1680,
+          "feedback": "The equivalent life model uses the selected weights."
+        }
+      ],
+      "tryAgain": "The static rating and thrust still select the same row. Recalculate the ratio with the new radial force."
+    }
   ]
 });
