@@ -1,0 +1,785 @@
+WEBVTT
+
+00:00:00.270 --> 00:00:04.250
+Return to the two histories
+at the end of our last lesson.
+
+00:00:04.250 --> 00:00:07.790
+Our gauge turns with the shaft.
+Its normal stress from
+
+00:00:07.790 --> 00:00:10.630
+bending swings between plus
+and minus ninety megapascals.
+
+00:00:11.267 --> 00:00:13.817
+Read the second gauge
+against the same clock.
+
+00:00:13.817 --> 00:00:16.537
+It measures shear along the local tangent.
+
+00:00:16.537 --> 00:00:20.757
+With steady torque, the shear stays
+positive at forty megapascals.
+
+00:00:21.593 --> 00:00:23.373
+Look at the first vertical guide.
+
+00:00:23.373 --> 00:00:27.233
+The readings at that instant are
+positive ninety and positive forty.
+
+00:00:28.172 --> 00:00:31.282
+Half a turn later the normal
+stress is negative ninety.
+
+00:00:31.282 --> 00:00:33.772
+The shear is still positive forty.
+
+00:00:33.772 --> 00:00:36.682
+One component reversed and
+the other stayed fixed.
+
+00:00:37.340 --> 00:00:42.090
+We have two jobs. Find fatigue coordinates
+that represent the whole cycle.
+
+00:00:42.090 --> 00:00:44.470
+Then find the most severe stress state
+
+00:00:44.470 --> 00:00:46.410
+that actually occurs during the cycle.
+
+00:00:47.230 --> 00:00:49.470
+Start with the signed normal stress.
+
+00:00:49.470 --> 00:00:52.960
+Its two extremes are negative
+ninety and positive ninety.
+
+00:00:53.792 --> 00:00:57.192
+For shear both the low and high
+readings are positive forty.
+
+00:00:57.192 --> 00:00:59.882
+A steady stress is allowed
+in a fatigue problem.
+
+00:01:00.557 --> 00:01:03.647
+Take the midpoint and half
+range of the normal stresses.
+
+00:01:03.647 --> 00:01:06.677
+Zero mean and ninety amplitude
+describe the bending.
+
+00:01:07.440 --> 00:01:10.450
+Apply exactly the same two
+operations to the shear.
+
+00:01:10.450 --> 00:01:13.800
+Its midpoint is forty.
+Its half range is zero.
+
+00:01:14.523 --> 00:01:16.813
+Draw two copies of the same little square.
+
+00:01:16.813 --> 00:01:19.553
+Use the same axes on both.
+
+00:01:19.553 --> 00:01:22.633
+The horizontal direction
+runs along the shaft.
+
+00:01:22.633 --> 00:01:25.483
+The vertical direction
+follows the local tangent.
+
+00:01:26.102 --> 00:01:27.872
+Put the amplitudes on the left.
+
+00:01:27.872 --> 00:01:31.782
+At the positive end of the sinusoid,
+the normal arrows point out.
+
+00:01:31.782 --> 00:01:34.462
+There is no alternating
+shear in this example.
+
+00:01:35.080 --> 00:01:37.020
+Put the means on the right.
+
+00:01:37.020 --> 00:01:40.790
+Draw positive shear on all four
+faces so the element balances.
+
+00:01:40.790 --> 00:01:42.960
+That shear persists through the turn.
+
+00:01:43.870 --> 00:01:47.820
+These drawings describe two parts
+of the stress at a single location.
+
+00:01:47.820 --> 00:01:50.520
+We have separated the steady
+part from the repeating part.
+
+00:01:51.233 --> 00:01:53.843
+At the first instant,
+add the two drawings.
+
+00:01:53.843 --> 00:01:56.693
+Half a turn later reverse
+the left drawing while
+
+00:01:56.693 --> 00:01:58.973
+keeping the right drawing
+exactly as it was.
+
+00:01:59.772 --> 00:02:04.492
+For one normal stress and one shear
+stress, use the von Mises equivalent.
+
+00:02:04.492 --> 00:02:06.272
+Square the normal stress, add three times
+
+00:02:06.272 --> 00:02:09.752
+the shear stress squared
+and take the square root.
+
+00:02:10.572 --> 00:02:12.842
+Work only on the left element.
+
+00:02:12.842 --> 00:02:16.732
+The prime on sigma sub a means
+equivalent alternating stress.
+
+00:02:16.732 --> 00:02:19.872
+Insert ninety for normal
+stress and zero for shear.
+
+00:02:20.787 --> 00:02:23.587
+The answer stays ninety megapascals.
+
+00:02:23.587 --> 00:02:26.627
+A single normal stress
+already has the form we need.
+
+00:02:27.317 --> 00:02:29.387
+Now work only on the right element.
+
+00:02:29.387 --> 00:02:33.637
+The prime on sigma sub m indicates
+the equivalent mean stress.
+
+00:02:33.637 --> 00:02:36.667
+Use zero for normal stress
+and forty for shear.
+
+00:02:37.390 --> 00:02:41.160
+The square root of three
+times forty squared
+
+00:02:41.160 --> 00:02:44.140
+gives about sixty nine
+point three megapascals.
+
+00:02:44.140 --> 00:02:48.180
+Shear enters through the factor
+of three inside the root.
+
+00:02:49.050 --> 00:02:51.870
+Notice that our two equivalent
+stresses use a prime.
+
+00:02:51.870 --> 00:02:55.940
+With sigma in these equations, the prime
+indicates a von Mises equivalent.
+
+00:02:56.730 --> 00:02:58.950
+The same mark attached
+to the endurance strength
+
+00:02:58.950 --> 00:03:01.400
+meant something else
+in our earlier lesson.
+
+00:03:01.400 --> 00:03:03.794
+It identified the polished test specimen.
+
+00:03:04.733 --> 00:03:06.683
+Use the corrected part limit here.
+
+00:03:06.683 --> 00:03:10.173
+We have one hundred sixty
+megapascals of endurance
+
+00:03:10.173 --> 00:03:12.193
+strength at this smooth machined section.
+
+00:03:12.930 --> 00:03:17.430
+Our combined bending and torsion
+calculation uses a load factor of one.
+
+00:03:17.430 --> 00:03:19.660
+Keep the tensile strength of six hundred
+
+00:03:19.660 --> 00:03:22.050
+and yield strength of four
+hundred megapascals.
+
+00:03:22.755 --> 00:03:26.945
+Do not also multiply the endurance
+limit by the pure torsion factor.
+
+00:03:26.945 --> 00:03:31.035
+The equivalent stress calculation already
+converted the effect of the shear.
+
+00:03:31.783 --> 00:03:34.273
+Return to the modified Goodman diagram.
+
+00:03:34.273 --> 00:03:38.023
+Start at sixty nine point
+three on the horizontal axis.
+
+00:03:38.023 --> 00:03:39.773
+Go up to an amplitude of ninety.
+
+00:03:40.673 --> 00:03:44.103
+For a common load multiplier,
+follow the ray through that point.
+
+00:03:44.103 --> 00:03:46.683
+Use the same straight boundary as before.
+
+00:03:46.683 --> 00:03:49.590
+Now both stress inputs
+are equivalent values.
+
+00:03:50.325 --> 00:03:53.705
+Divide ninety by the part endurance
+limit of one hundred sixty.
+
+00:03:53.705 --> 00:03:55.705
+Add sixty nine point two eight divided
+
+00:03:55.705 --> 00:03:58.273
+by the ultimate strength of six hundred.
+
+00:03:58.962 --> 00:04:00.072
+Invert the sum.
+
+00:04:00.072 --> 00:04:04.282
+Our estimated fatigue factor
+is about one point four seven five.
+
+00:04:05.045 --> 00:04:08.765
+This result assumes the bending load
+and the steady torque grow together.
+
+00:04:08.765 --> 00:04:11.275
+A fixed torque and a changing bending
+
+00:04:11.275 --> 00:04:12.765
+moment would move the point vertically.
+
+00:04:13.402 --> 00:04:18.162
+Here is a quick test of the order
+of operations. Turn the torque off.
+
+00:04:18.162 --> 00:04:21.312
+Let phi be the angle through
+which the shaft has turned.
+
+00:04:21.312 --> 00:04:23.532
+The bending stress still reverses.
+
+00:04:24.233 --> 00:04:26.643
+If we take a von Mises
+equivalent at every instant,
+
+00:04:26.643 --> 00:04:29.373
+we get the absolute value
+of the normal stress.
+
+00:04:29.373 --> 00:04:31.413
+The negative halves fold upward.
+
+00:04:32.118 --> 00:04:34.728
+The folded trace runs from zero to ninety.
+
+00:04:34.728 --> 00:04:37.128
+Its half range is forty five.
+
+00:04:37.128 --> 00:04:40.628
+Is that the amplitude the bending
+specimen actually sees?
+
+00:04:43.222 --> 00:04:47.602
+No. The signed history runs from
+negative ninety to positive ninety.
+
+00:04:47.602 --> 00:04:52.372
+Its amplitude is ninety. Use signed
+components for the fatigue split.
+
+00:04:52.372 --> 00:04:55.432
+We will use instantaneous
+equivalents to find yielding.
+
+00:04:56.070 --> 00:04:57.770
+Restore the steady torque.
+
+00:04:57.770 --> 00:05:02.140
+For yield we want the largest equivalent
+stress reached at any instant.
+
+00:05:02.140 --> 00:05:04.480
+Return to the two synchronized traces.
+
+00:05:05.202 --> 00:05:09.262
+At the first guide, square ninety
+and add three times forty squared.
+
+00:05:09.262 --> 00:05:11.012
+Take the square root.
+
+00:05:11.012 --> 00:05:15.422
+The equivalent stress is about one
+hundred thirteen point six megapascals.
+
+00:05:16.168 --> 00:05:19.168
+At half a turn, the normal
+stress is negative ninety.
+
+00:05:19.168 --> 00:05:21.398
+Squaring removes its sign.
+
+00:05:21.398 --> 00:05:25.078
+The shear is unchanged,
+so the equivalent has the same value.
+
+00:05:25.875 --> 00:05:28.445
+At a quarter turn
+the bending stress vanishes.
+
+00:05:28.445 --> 00:05:32.425
+The remaining shear gives sixty
+nine point three megapascals.
+
+00:05:33.110 --> 00:05:35.670
+Because the shear is constant,
+the biggest absolute
+
+00:05:35.670 --> 00:05:38.710
+bending stress must give
+the biggest equivalent.
+
+00:05:38.710 --> 00:05:41.150
+We have found the peak
+for this entire turn.
+
+00:05:41.928 --> 00:05:45.288
+Rewrite the equivalent stress
+as the hypotenuse of a triangle.
+
+00:05:45.288 --> 00:05:48.168
+Put normal stress on the horizontal axis.
+
+00:05:48.168 --> 00:05:52.318
+Put the square root of three times
+shear stress on the vertical axis.
+
+00:05:53.065 --> 00:05:56.525
+With steady torque the point travels
+along this horizontal segment.
+
+00:05:56.525 --> 00:05:59.575
+Its height stays at sixty
+nine point three.
+
+00:05:59.575 --> 00:06:03.715
+Its horizontal coordinate sweeps from
+negative ninety to positive ninety.
+
+00:06:04.632 --> 00:06:08.352
+The blue diagonal runs from
+the origin to one end of the segment.
+
+00:06:08.352 --> 00:06:12.202
+Its length is the actual
+maximum equivalent stress,
+
+00:06:12.202 --> 00:06:14.372
+one hundred thirteen
+point six megapascals.
+
+00:06:15.317 --> 00:06:17.617
+Adding the mean and
+alternating equivalents
+
+00:06:17.617 --> 00:06:20.417
+follows the two sides
+of the triangle instead.
+
+00:06:20.417 --> 00:06:23.887
+That longer route gives one
+hundred fifty nine point three.
+
+00:06:24.738 --> 00:06:27.198
+The sum gives a conservative
+upper bound here.
+
+00:06:27.198 --> 00:06:30.618
+If you use that shortcut,
+identify it as a bound.
+
+00:06:30.618 --> 00:06:34.128
+A diagonal and the path along
+two sides have different lengths.
+
+00:06:34.938 --> 00:06:38.028
+The yield safety factor
+is the yield strength divided
+
+00:06:38.028 --> 00:06:40.388
+by the largest instantaneous
+equivalent stress.
+
+00:06:41.027 --> 00:06:43.837
+Four hundred divided
+by one hundred thirteen
+
+00:06:43.837 --> 00:06:46.117
+point six gives about
+three point five two.
+
+00:06:46.117 --> 00:06:48.957
+That is our margin against
+first cycle yielding.
+
+00:06:49.692 --> 00:06:53.002
+The fatigue factor was about
+one point four seven five.
+
+00:06:53.002 --> 00:06:56.912
+If both loads scale up together,
+which model reaches its boundary first?
+
+00:06:59.495 --> 00:07:02.795
+Fatigue controls.
+The smaller factor tells us which
+
+00:07:02.795 --> 00:07:05.345
+boundary we would reach
+first on this loading path.
+
+00:07:06.067 --> 00:07:09.397
+A required factor of one point
+five would call for a change.
+
+00:07:09.397 --> 00:07:12.487
+Carry the unrounded answers
+through this comparison.
+
+00:07:12.487 --> 00:07:15.627
+Rounding to one decimal place
+would hide the shortfall.
+
+00:07:16.357 --> 00:07:19.567
+Make one change. Keep
+the same rotating bending,
+
+00:07:19.567 --> 00:07:22.177
+ninety times the cosine
+of the shaft angle.
+
+00:07:22.177 --> 00:07:25.087
+All stresses on this board
+are in megapascals.
+
+00:07:25.765 --> 00:07:27.305
+Now let the torque vary.
+
+00:07:27.305 --> 00:07:31.155
+The shear is forty plus
+twenty times that same cosine.
+
+00:07:31.155 --> 00:07:33.995
+It rises and falls about
+the old level of forty.
+
+00:07:34.772 --> 00:07:37.142
+At zero degrees the cosine is one.
+
+00:07:37.142 --> 00:07:38.592
+Normal stress reaches positive ninety
+
+00:07:38.592 --> 00:07:42.062
+at the same instant
+the shear reaches sixty.
+
+00:07:42.895 --> 00:07:45.495
+At half a turn the cosine is negative one.
+
+00:07:45.495 --> 00:07:49.175
+The normal stress is negative
+ninety and the shear is twenty.
+
+00:07:50.020 --> 00:07:53.490
+Both changing parts follow
+the same clock and peak together.
+
+00:07:53.490 --> 00:07:57.260
+We call the alternating
+components in phase.
+
+00:07:57.260 --> 00:07:59.670
+That gives us a single
+alternating stress element.
+
+00:08:00.288 --> 00:08:04.448
+Begin on the right. The midpoints
+are still zero and forty.
+
+00:08:04.448 --> 00:08:07.458
+That leaves the entire
+mean element unchanged.
+
+00:08:08.250 --> 00:08:10.160
+Move to the alternating element.
+
+00:08:10.160 --> 00:08:12.440
+The shear half range is now twenty,
+
+00:08:12.440 --> 00:08:15.970
+so we add shear arrows to the
+original normal stress arrows.
+
+00:08:16.692 --> 00:08:19.092
+Combine the two in phase amplitudes.
+
+00:08:19.092 --> 00:08:22.472
+Square ninety and add
+three times twenty squared.
+
+00:08:22.472 --> 00:08:24.072
+Then take the square root.
+
+00:08:24.985 --> 00:08:28.125
+The equivalent amplitude rises from ninety
+
+00:08:28.125 --> 00:08:30.205
+to ninety six point four four megapascals.
+
+00:08:30.980 --> 00:08:34.290
+The equivalent mean stays
+at sixty nine point three.
+
+00:08:34.290 --> 00:08:38.170
+On the Goodman diagram, in which
+direction will our operating point move?
+
+00:08:40.660 --> 00:08:43.710
+The point rises a little,
+at fixed equivalent mean.
+
+00:08:43.710 --> 00:08:47.020
+The new pair is sixty nine point three
+
+00:08:47.020 --> 00:08:49.130
+horizontally and ninety
+six point four vertically.
+
+00:08:49.888 --> 00:08:54.058
+Update the two fractions. Only
+the amplitude numerator changed.
+
+00:08:54.058 --> 00:08:57.058
+Use the same endurance and
+tensile strengths as before.
+
+00:08:57.825 --> 00:09:00.745
+The fatigue factor falls
+to one point three nine.
+
+00:09:00.745 --> 00:09:03.855
+The torque variation used
+some of our fatigue margin.
+
+00:09:04.697 --> 00:09:07.837
+For yield, return to the
+simultaneous peak readings.
+
+00:09:07.837 --> 00:09:10.627
+Positive ninety and sixty occur together.
+
+00:09:10.627 --> 00:09:14.077
+They also have the largest
+absolute values of both components.
+
+00:09:14.995 --> 00:09:17.735
+The peak equivalent stress is one hundred
+
+00:09:17.735 --> 00:09:19.795
+thirty seven point five megapascals.
+
+00:09:19.795 --> 00:09:24.485
+The yield factor drops to two point
+nine one. Fatigue still controls.
+
+00:09:25.152 --> 00:09:29.252
+Change timing alone. Keep normal
+stress proportional to cosine.
+
+00:09:29.252 --> 00:09:30.752
+Look for the first crest.
+
+00:09:31.452 --> 00:09:34.002
+Delay the shear wave by a quarter turn.
+
+00:09:34.002 --> 00:09:36.852
+The oscillating part now follows sine.
+
+00:09:36.852 --> 00:09:40.382
+The extreme shear values
+are still twenty and sixty.
+
+00:09:41.047 --> 00:09:43.527
+At zero degrees, normal stress peaks.
+
+00:09:43.527 --> 00:09:47.497
+Read straight down to the shear
+trace. The shear is forty.
+
+00:09:48.202 --> 00:09:51.032
+At ninety degrees, shear peaks at sixty.
+
+00:09:51.032 --> 00:09:54.842
+Now read upward. The normal
+stress has fallen to zero.
+
+00:09:55.767 --> 00:09:58.547
+The old pair of ninety
+and sixty never occurs.
+
+00:09:58.547 --> 00:10:02.427
+How can we find the true peak without
+guessing which component matters more?
+
+00:10:05.038 --> 00:10:08.598
+At each angle, evaluate both
+stresses at that same angle.
+
+00:10:08.598 --> 00:10:10.548
+Compute the equivalent
+stress for that pair.
+
+00:10:10.548 --> 00:10:14.038
+We can plot those values
+through the entire turn.
+
+00:10:14.883 --> 00:10:16.483
+Look at the resulting curve.
+
+00:10:16.483 --> 00:10:19.993
+Two similar high spots appear
+during the first half turn.
+
+00:10:19.993 --> 00:10:22.893
+The bottom of the curve
+occurs when the shear
+
+00:10:22.893 --> 00:10:24.543
+is low and bending passes through zero.
+
+00:10:25.453 --> 00:10:29.943
+The highest readings are about one
+hundred seventeen point two megapascals.
+
+00:10:29.943 --> 00:10:33.383
+They occur near twenty degrees
+and one hundred sixty degrees,
+
+00:10:33.383 --> 00:10:34.873
+between the component peaks.
+
+00:10:35.567 --> 00:10:37.607
+Dividing the yield
+strength by this peak gives
+
+00:10:37.607 --> 00:10:41.507
+a yield factor of about
+three point four one.
+
+00:10:41.507 --> 00:10:44.317
+That calculation answered
+an instantaneous yield question.
+
+00:10:45.255 --> 00:10:48.095
+The alternating components
+no longer peak together.
+
+00:10:48.095 --> 00:10:50.765
+Our in phase fatigue calculation cannot
+
+00:10:50.765 --> 00:10:52.875
+describe the changing stress direction.
+
+00:10:52.875 --> 00:10:55.815
+Use a fatigue model
+validated for this load
+
+00:10:55.815 --> 00:10:57.503
+history before assigning a fatigue margin.
+
+00:10:58.222 --> 00:11:01.092
+Keep the two checks together
+as we move along a shaft.
+
+00:11:01.092 --> 00:11:04.022
+The bending moment varies
+with axial position.
+
+00:11:04.022 --> 00:11:06.882
+Here the moment diagram peaks
+to the left of a shoulder.
+
+00:11:07.707 --> 00:11:10.897
+At the first guide the bending
+moment reaches its maximum.
+
+00:11:10.897 --> 00:11:13.317
+The section there is large and smooth.
+
+00:11:14.067 --> 00:11:16.937
+At the second guide the moment is lower.
+
+00:11:16.937 --> 00:11:18.807
+But the shaft has a smaller diameter
+
+00:11:18.807 --> 00:11:20.777
+and a stress concentration at the fillet.
+
+00:11:21.707 --> 00:11:25.427
+Build a complete local stress
+history at each candidate section.
+
+00:11:25.427 --> 00:11:28.027
+Combining the largest moment
+at one point with the smallest
+
+00:11:28.027 --> 00:11:31.967
+diameter somewhere else would
+describe a fictitious section.
+
+00:11:32.782 --> 00:11:36.672
+In the next lesson we will choose
+a shaft diameter from those local
+
+00:11:36.672 --> 00:11:40.062
+histories, round it to a practical
+size and check the actual design again.
+

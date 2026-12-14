@@ -3993,5 +3993,135 @@ Object.assign(window.me3180PracticeQuestions, {
         "\\(50/160+360/600=0.9125\\). A passing fatigue screen does not make the yielded design acceptable."
       ]
     }
+  ],
+  "studio-34": [
+    {
+      "prompt": "At one point, a shaft has fully reversed normal stress of amplitude 75 MPa and steady torsional shear of 32 MPa. Find the equivalent alternating stress.",
+      "unit": "MPa",
+      "answer": 75,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Sort the signed components by mean and amplitude."
+        ],
+        [
+          "Setup",
+          "The shear has the same value at both extremes."
+        ]
+      ],
+      "solution": [
+        "\\(\\sigma_a=75\\) MPa and \\(\\tau_a=(32-32)/2=0\\).",
+        "\\(\\sigma^\\prime_a=\\sqrt{75^2+3(0)^2}=75\\) MPa."
+      ],
+      "feedback": "The steady shear enters the mean element.",
+      "mistakes": [
+        {
+          "value": 93.25770745627409,
+          "feedback": "You computed the instantaneous equivalent peak."
+        },
+        {
+          "value": 37.5,
+          "feedback": "Use the original signed extremes before forming an equivalent."
+        }
+      ],
+      "tryAgain": "Sort the signed components by mean and amplitude. The shear has the same value at both extremes."
+    },
+    {
+      "prompt": "The same point has mean normal stress zero and steady shear 32 MPa. Find the equivalent mean stress.",
+      "unit": "MPa",
+      "answer": 55.42562584220407,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "The mean element contains only shear."
+        ],
+        [
+          "Setup",
+          "Use the square root of three times the shear magnitude."
+        ]
+      ],
+      "solution": [
+        "\\(\\sigma^\\prime_m=\\sqrt{0^2+3(32)^2}\\).",
+        "This gives \\(55.43\\) MPa for the mean coordinate."
+      ],
+      "feedback": "The shear stress contributes through the factor of three under the square root.",
+      "mistakes": [
+        {
+          "value": 32,
+          "feedback": "Convert the shear to an equivalent normal stress."
+        },
+        {
+          "value": 96,
+          "feedback": "The factor of three goes inside the square root."
+        }
+      ],
+      "tryAgain": "The mean element contains only shear. Use the square root of three times the shear magnitude."
+    },
+    {
+      "prompt": "A smooth bar has equivalent stress amplitude 80 MPa, equivalent mean 90 MPa, corrected endurance limit 160 MPa and ultimate strength 600 MPa. Both loads grow proportionally. Find the modified Goodman fatigue factor.",
+      "unit": "",
+      "answer": 1.5384615384615383,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Pair the amplitude with the endurance limit."
+        ],
+        [
+          "Setup",
+          "Use the reciprocal of the sum of the two stress ratios."
+        ]
+      ],
+      "solution": [
+        "\\(1/n_f=80/160+90/600=0.65\\).",
+        "\\(n_f=1/0.65=1.538\\). Yield still needs its own check."
+      ],
+      "feedback": "This is the proportional load multiplier for the fatigue model.",
+      "mistakes": [
+        {
+          "value": 0.65,
+          "feedback": "You calculated the reciprocal of the factor."
+        },
+        {
+          "value": 2,
+          "feedback": "Include the mean stress contribution."
+        }
+      ],
+      "tryAgain": "Pair the amplitude with the endurance limit. Use the reciprocal of the sum of the two stress ratios."
+    },
+    {
+      "prompt": "A material point sees normal stress proportional to cosine and shear proportional to sine at the same frequency. Which procedure gives the actual peak for a first-cycle yield check?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Combine the two individual maxima.",
+          "feedback": "The two maxima occur a quarter period apart. Their combination can serve as an upper bound."
+        },
+        {
+          "label": "Add the mean and alternating equivalents.",
+          "feedback": "That sum can overestimate the largest instantaneous value."
+        },
+        {
+          "label": "Maximize the equivalent stress evaluated at matching times.",
+          "feedback": "A shared time coordinate preserves the physical pairs of stress components."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Trace a vertical guide across the synchronized histories."
+        ],
+        [
+          "Setup",
+          "Every candidate for the peak must be a stress state that can occur."
+        ]
+      ],
+      "solution": [
+        "Compute \\(\\sqrt{\\sigma(t)^2+3\\tau(t)^2}\\) for simultaneous values over the complete cycle.",
+        "Compare the maximum with yield strength. A separate fatigue analysis must account for the phase difference."
+      ]
+    }
   ]
 });
