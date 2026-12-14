@@ -1,0 +1,489 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:03.140
+Here's our winding machine,
+seen from the end.
+
+00:00:03.140 --> 00:00:06.780
+For this test, the motor is off,
+and the fabric hangs slack.
+
+00:00:06.780 --> 00:00:09.220
+We want to measure how much the steel rail
+
+00:00:09.220 --> 00:00:11.800
+bends under the weight of the roll alone.
+
+00:00:11.800 --> 00:00:13.850
+Where could we get the strongest signal?
+
+00:00:14.723 --> 00:00:18.253
+We'll bond one sensor, called
+a strain gauge, along the rail.
+
+00:00:18.253 --> 00:00:22.333
+It measures strain, the change in
+length divided by the original length.
+
+00:00:22.333 --> 00:00:23.623
+Between the two feet, which face will give
+
+00:00:23.623 --> 00:00:26.383
+the bigger reading if we ignore the sign?
+
+00:00:29.548 --> 00:00:31.658
+Look at the rail from the end.
+
+00:00:31.658 --> 00:00:33.968
+A cut straight across
+it exposes this T shape.
+
+00:00:33.968 --> 00:00:37.168
+See how much of the steel
+sits near the top?
+
+00:00:37.168 --> 00:00:39.068
+We'll find out why that matters.
+
+00:00:39.932 --> 00:00:42.192
+First, look at the bend from the side.
+
+00:00:42.192 --> 00:00:44.542
+I've exaggerated it so
+you can see what happens
+
+00:00:44.542 --> 00:00:47.852
+to two strips of steel that
+began at the same length.
+
+00:00:48.485 --> 00:00:51.815
+Follow the top strip. It's
+on the inside of the bend.
+
+00:00:51.815 --> 00:00:55.685
+It has to fit along a shorter arc,
+so the material there is compressed.
+
+00:00:56.407 --> 00:00:57.957
+Now follow the bottom strip.
+
+00:00:57.957 --> 00:01:01.427
+It has to reach around the outside
+of the bend, so it stretches.
+
+00:01:01.427 --> 00:01:02.697
+We call that tension.
+
+00:01:03.507 --> 00:01:06.667
+Somewhere between them,
+a strip keeps its original length.
+
+00:01:06.667 --> 00:01:10.877
+On the cut face, we call the line
+through that level the neutral axis.
+
+00:01:10.877 --> 00:01:12.927
+That's where the bending stress is zero.
+
+00:01:13.887 --> 00:01:16.047
+Both strips turn through the same angle.
+
+00:01:16.047 --> 00:01:18.467
+Move twice as far from the neutral axis,
+
+00:01:18.467 --> 00:01:20.557
+and the change in arc length doubles.
+
+00:01:20.557 --> 00:01:24.227
+So does the strain.
+In elastic steel, stress,
+
+00:01:24.227 --> 00:01:27.297
+the force per unit area,
+is proportional to strain.
+
+00:01:27.297 --> 00:01:29.887
+So which face is farther
+from the neutral axis?
+
+00:01:31.733 --> 00:01:33.283
+Here's the connection we need.
+
+00:01:33.283 --> 00:01:35.803
+For a straight beam made of one material,
+
+00:01:35.803 --> 00:01:39.263
+bending elastically in this plane
+with no axial push or pull,
+
+00:01:39.263 --> 00:01:42.273
+the neutral axis passes
+through the center of area.
+
+00:01:42.273 --> 00:01:44.063
+We call that point the centroid.
+
+00:01:44.812 --> 00:01:46.682
+Why should area enter the picture?
+
+00:01:46.682 --> 00:01:49.632
+The beam has no net
+force along its length.
+
+00:01:49.632 --> 00:01:55.262
+All the pull below the axis has
+to cancel all the push above it.
+
+00:01:55.262 --> 00:01:57.512
+A wider strip of steel contributes
+more force at the same stress,
+
+00:01:57.512 --> 00:01:59.552
+because force is stress times area.
+
+00:02:00.142 --> 00:02:03.532
+Try a line at half the height.
+The narrow central strip
+
+00:02:03.532 --> 00:02:06.832
+has the same amount of material
+above and below that line.
+
+00:02:06.832 --> 00:02:10.252
+But at the top, there's
+extra steel on both sides.
+
+00:02:10.252 --> 00:02:13.592
+Would that line give too much
+compression, or too much tension?
+
+00:02:17.282 --> 00:02:18.602
+Too much compression.
+
+00:02:18.602 --> 00:02:22.112
+Moving the line up shortens
+the distances on the compression side,
+
+00:02:22.112 --> 00:02:24.442
+and increases them on the tension side.
+
+00:02:24.442 --> 00:02:28.162
+We should get an answer above half
+height. Let's put a number on it.
+
+00:02:29.380 --> 00:02:33.070
+We'll use the bottom edge
+of the whole section as our datum.
+
+00:02:33.070 --> 00:02:37.070
+That means every height starts at this
+same zero line and increases upward.
+
+00:02:37.070 --> 00:02:39.800
+The letter y will stand
+for height above that line.
+
+00:02:40.582 --> 00:02:44.042
+The height we want is the height
+of the centroid of the entire section.
+
+00:02:44.042 --> 00:02:49.072
+We write it as y bar. The bar means
+we're averaging over the area.
+
+00:02:49.072 --> 00:02:51.442
+We still have to find
+where that puts the line.
+
+00:02:52.078 --> 00:02:54.378
+Let's split the shape into rectangles.
+
+00:02:54.378 --> 00:02:57.528
+The wide plate at the top
+is called the flange.
+
+00:02:57.528 --> 00:03:00.498
+It's sixty millimeters wide
+and ten millimeters thick.
+
+00:03:01.180 --> 00:03:03.280
+The upright strip is called the web.
+
+00:03:03.280 --> 00:03:06.540
+It's ten millimeters wide
+and forty millimeters high.
+
+00:03:06.540 --> 00:03:08.890
+End it at the underside of the flange.
+
+00:03:08.890 --> 00:03:12.460
+If we continued to the top, we'd
+count the middle of the flange twice.
+
+00:03:13.178 --> 00:03:15.178
+We need the area of each piece.
+
+00:03:15.178 --> 00:03:19.478
+I'll use capital A for area,
+and the subscript f for the flange.
+
+00:03:19.478 --> 00:03:23.678
+Sixty times ten gives a flange area
+of six hundred square millimeters.
+
+00:03:24.337 --> 00:03:26.687
+The subscript w refers to the web.
+
+00:03:26.687 --> 00:03:30.977
+Its area is ten times forty,
+or four hundred square millimeters.
+
+00:03:30.977 --> 00:03:34.807
+Together those two rectangles give
+us a thousand square millimeters.
+
+00:03:35.572 --> 00:03:38.432
+Now we need the height of each
+rectangle's own center.
+
+00:03:38.432 --> 00:03:40.172
+Let's take the web first.
+
+00:03:40.172 --> 00:03:43.902
+Starting at our datum, go halfway
+up the forty millimeter web.
+
+00:03:43.902 --> 00:03:48.142
+That's twenty millimeters.
+I'll call that height y sub w.
+
+00:03:48.877 --> 00:03:52.767
+For the flange, how far up do you go
+before you even reach its lower edge?
+
+00:03:55.863 --> 00:04:00.253
+Forty millimeters. Then go halfway
+through the flange, another five.
+
+00:04:00.253 --> 00:04:03.013
+So the flange center, y sub f,
+
+00:04:03.013 --> 00:04:05.773
+is forty five millimeters
+above the same datum.
+
+00:04:05.773 --> 00:04:08.153
+Five alone would measure
+from the wrong edge.
+
+00:04:09.348 --> 00:04:11.938
+Could we just average
+twenty and forty five?
+
+00:04:11.938 --> 00:04:15.018
+That gives thirty two
+and a half millimeters.
+
+00:04:15.018 --> 00:04:17.638
+That method gives each rectangle one vote,
+
+00:04:17.638 --> 00:04:19.938
+even though they contain
+different amounts of steel.
+
+00:04:20.797 --> 00:04:22.587
+Here's a way to see the right weighting.
+
+00:04:22.587 --> 00:04:26.907
+Divide the section into equal squares,
+each ten millimeters on a side.
+
+00:04:26.907 --> 00:04:30.207
+Each square has the same area,
+so each gets one vote.
+
+00:04:30.207 --> 00:04:32.377
+Count how many belong to each piece.
+
+00:04:34.773 --> 00:04:37.063
+Six squares belong to the flange.
+
+00:04:37.063 --> 00:04:40.243
+All six centers are forty
+five millimeters up.
+
+00:04:40.243 --> 00:04:43.243
+So that height enters
+our average six times.
+
+00:04:44.140 --> 00:04:47.850
+The four squares in the web
+sit at different heights.
+
+00:04:47.850 --> 00:04:52.160
+Their centers are at five, fifteen,
+twenty five and thirty five millimeters.
+
+00:04:52.160 --> 00:04:53.750
+Their average is twenty,
+
+00:04:53.750 --> 00:04:56.548
+so their combined contribution
+is four times twenty.
+
+00:04:57.360 --> 00:04:59.460
+That gives six copies
+of the flange height,
+
+00:04:59.460 --> 00:05:03.030
+plus four copies of the web height,
+divided by ten squares.
+
+00:05:03.030 --> 00:05:04.980
+You can replace the counts with areas,
+
+00:05:04.980 --> 00:05:06.950
+because every square has the same area.
+
+00:05:07.447 --> 00:05:10.527
+So here is the general
+rule for our two pieces.
+
+00:05:10.527 --> 00:05:15.077
+For each rectangle, take its area
+times the height of its own centroid.
+
+00:05:15.077 --> 00:05:18.357
+Add those products, then
+divide by the total area.
+
+00:05:18.357 --> 00:05:20.967
+That's y bar, the height
+of the whole centroid.
+
+00:05:22.142 --> 00:05:26.392
+Now read across the flange row.
+Six hundred goes with forty five.
+
+00:05:26.392 --> 00:05:29.202
+In the web row, four
+hundred goes with twenty.
+
+00:05:29.202 --> 00:05:32.042
+The denominator is the sum
+of the two areas.
+
+00:05:33.153 --> 00:05:35.823
+Twenty seven thousand plus
+eight thousand gives thirty
+
+00:05:35.823 --> 00:05:38.323
+five thousand cubic
+millimeters in the numerator.
+
+00:05:38.323 --> 00:05:41.033
+Divide by a thousand square millimeters.
+
+00:05:41.033 --> 00:05:44.653
+That leaves thirty five millimeters,
+measured up from the bottom edge.
+
+00:05:45.967 --> 00:05:50.207
+Place the neutral axis at thirty five
+millimeters on the actual section.
+
+00:05:50.207 --> 00:05:53.277
+That's above the halfway mark
+of twenty five, as we expected.
+
+00:05:53.277 --> 00:05:56.377
+It's also closer to the center
+of the larger piece.
+
+00:05:57.175 --> 00:05:59.645
+The top is fifty
+millimeters above the datum.
+
+00:05:59.645 --> 00:06:01.775
+Subtract thirty five, and we get fifteen
+
+00:06:01.775 --> 00:06:04.605
+millimeters from the neutral
+axis to the top face.
+
+00:06:05.295 --> 00:06:08.555
+The bottom is thirty five
+millimeters from the neutral axis.
+
+00:06:08.555 --> 00:06:12.005
+With just those distances, which
+face would you choose for the gauge?
+
+00:06:15.517 --> 00:06:18.847
+Put the gauge underneath.
+The bottom stretches by about
+
+00:06:18.847 --> 00:06:22.107
+two and a third times as
+much as the top shortens.
+
+00:06:22.107 --> 00:06:26.147
+At this section, that's also the ratio
+of their bending stress magnitudes.
+
+00:06:27.323 --> 00:06:29.563
+Now turn the same rail upside down.
+
+00:06:29.563 --> 00:06:32.423
+Keep the load and supports
+exactly where they were.
+
+00:06:32.423 --> 00:06:34.973
+Keep measuring upward from the new bottom.
+
+00:06:34.973 --> 00:06:38.843
+Where is the neutral axis now,
+and which face would you choose?
+
+00:06:38.843 --> 00:06:40.823
+Pause here and mark both.
+
+00:06:46.105 --> 00:06:47.895
+The old top is now the bottom.
+
+00:06:47.895 --> 00:06:51.685
+The neutral axis was fifteen
+millimeters away from that face.
+
+00:06:51.685 --> 00:06:54.835
+So y bar is now fifteen millimeters.
+
+00:06:54.835 --> 00:06:56.875
+The more sensitive face is the top,
+
+00:06:56.875 --> 00:06:59.355
+and this time the gauge sees compression.
+
+00:07:00.135 --> 00:07:02.885
+Turning the rail over
+exchanged the distances.
+
+00:07:02.885 --> 00:07:05.325
+Moving just the zero on
+your ruler would leave
+
+00:07:05.325 --> 00:07:07.375
+the distances to the neutral
+axis unchanged.
+
+00:07:07.375 --> 00:07:11.265
+We've found which face
+gives the larger reading.
+
+00:07:11.265 --> 00:07:12.995
+To predict the actual reading,
+
+00:07:12.995 --> 00:07:15.665
+we still need to know how stiff
+the section is in bending.
+
