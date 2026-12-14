@@ -1,0 +1,1461 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:03.110
+Return to the smaller fillet on our shaft.
+
+00:00:03.110 --> 00:00:07.160
+The tensile bending stress at the
+shoulder reached eighty megapascals,
+
+00:00:07.160 --> 00:00:10.020
+above the sixty three
+point seven near midspan.
+
+00:00:10.020 --> 00:00:13.620
+Hold the shaft against rotation
+so we can examine steady loading.
+
+00:00:14.448 --> 00:00:16.968
+Now hold a torque on the shaft as well.
+
+00:00:16.968 --> 00:00:19.998
+At that same point on
+the shoulder the torque
+
+00:00:19.998 --> 00:00:22.528
+adds thirty megapascals of local shear.
+
+00:00:22.528 --> 00:00:25.488
+Both stresses already include
+the effects of the fillet.
+
+00:00:26.333 --> 00:00:29.033
+A material test tells
+us the stress at which
+
+00:00:29.033 --> 00:00:31.113
+a bar begins to yield in a straight pull.
+
+00:00:31.113 --> 00:00:33.823
+Our shaft has both a pull and a shear.
+
+00:00:33.823 --> 00:00:36.133
+How should we compare the two situations?
+
+00:00:38.585 --> 00:00:40.915
+Zoom in and lay the tangent plane flat.
+
+00:00:40.915 --> 00:00:44.485
+The horizontal direction
+runs along the shaft.
+
+00:00:44.485 --> 00:00:47.505
+The vertical direction
+follows the circumference.
+
+00:00:47.505 --> 00:00:50.875
+Red arrows pull. Brown arrows shear.
+
+00:00:50.875 --> 00:00:53.415
+Assume plane stress at this free surface.
+
+00:00:54.332 --> 00:00:58.332
+Use a ductile steel with the same yield
+strength in tension and compression.
+
+00:00:58.332 --> 00:01:01.732
+The dot on this idealized
+tensile curve marks
+
+00:01:01.732 --> 00:01:04.262
+yield at two hundred
+and fifty megapascals.
+
+00:01:04.262 --> 00:01:07.862
+The letter S with a subscript
+y denotes that yield strength.
+
+00:01:08.600 --> 00:01:12.440
+Suppose even a small permanent strain
+at this fillet is unacceptable.
+
+00:01:12.440 --> 00:01:14.960
+Our limit is the onset of local yielding.
+
+00:01:14.960 --> 00:01:18.940
+A tiny yielded zone can
+develop before the whole
+
+00:01:18.940 --> 00:01:20.450
+section loses its ability to carry load.
+
+00:01:21.343 --> 00:01:25.063
+Both numbers on our element are
+below two hundred and fifty.
+
+00:01:25.063 --> 00:01:28.223
+That observation alone
+cannot settle the question.
+
+00:01:28.223 --> 00:01:30.493
+Yielding depends on their combined effect.
+
+00:01:31.153 --> 00:01:32.803
+The kind of failure matters.
+
+00:01:32.803 --> 00:01:37.343
+A ductile bar can take a substantial
+permanent stretch before it breaks.
+
+00:01:37.343 --> 00:01:41.023
+If permanent set is our concern,
+use its yield strengths.
+
+00:01:41.023 --> 00:01:43.873
+The last letters identify
+tension and compression.
+
+00:01:44.668 --> 00:01:47.908
+A brittle bar can break after
+very little permanent stretch.
+
+00:01:47.908 --> 00:01:52.518
+For a fracture check, use its ultimate
+strengths in tension and compression.
+
+00:01:52.518 --> 00:01:53.658
+Record both as positive numbers.
+
+00:01:53.658 --> 00:01:57.778
+We’ll bring back the signs
+when we look at the stresses.
+
+00:01:58.615 --> 00:02:01.565
+Look at how far each curve
+reaches before fracture.
+
+00:02:01.565 --> 00:02:03.415
+Shigley uses about five percent elongation
+
+00:02:03.415 --> 00:02:06.675
+at fracture to sort these behaviors.
+
+00:02:06.675 --> 00:02:09.905
+A value below five percent
+points to the brittle branch.
+
+00:02:10.800 --> 00:02:12.270
+That cutoff is a guide.
+
+00:02:12.270 --> 00:02:15.690
+Temperature and loading
+rate can alter the response.
+
+00:02:15.690 --> 00:02:18.520
+Use test data for the actual conditions.
+
+00:02:18.520 --> 00:02:21.900
+Let’s return to our ductile
+shaft and its first yield limit.
+
+00:02:22.953 --> 00:02:26.473
+Use Mohr’s circle to put these
+numbers into principal directions.
+
+00:02:26.473 --> 00:02:29.983
+The center is the average
+of the two normal stresses.
+
+00:02:29.983 --> 00:02:33.893
+Eighty plus zero, divided by two,
+gives forty megapascals.
+
+00:02:34.670 --> 00:02:37.940
+For the radius, take half
+the difference of the normal stresses.
+
+00:02:37.940 --> 00:02:41.520
+Square that forty,
+add the square of the shear, thirty,
+
+00:02:41.520 --> 00:02:45.700
+then take the square root.
+The radius is fifty megapascals.
+
+00:02:46.663 --> 00:02:49.823
+The right intercept is forty
+plus fifty, or ninety.
+
+00:02:49.823 --> 00:02:54.503
+The left is forty minus
+fifty, or negative ten.
+
+00:02:54.503 --> 00:02:58.063
+The letters A and B label these
+two in-plane principal stresses.
+
+00:02:58.857 --> 00:03:00.727
+There’s a third principal stress.
+
+00:03:00.727 --> 00:03:04.647
+The outward normal to this free
+surface carries zero stress.
+
+00:03:04.647 --> 00:03:06.467
+That gives us the missing number.
+
+00:03:07.333 --> 00:03:09.703
+Order all three from largest to smallest.
+
+00:03:09.703 --> 00:03:12.253
+Ninety, zero, negative ten megapascals.
+
+00:03:12.253 --> 00:03:16.833
+Notice where zero landed.
+This time it’s in the middle.
+
+00:03:17.858 --> 00:03:20.138
+Here’s one way to connect the two tests.
+
+00:03:20.138 --> 00:03:23.518
+Picture the principal stresses
+as marks on a number line.
+
+00:03:23.518 --> 00:03:27.568
+At yield in simple tension,
+the largest is two hundred and fifty.
+
+00:03:27.568 --> 00:03:29.938
+Both transverse stresses are zero.
+
+00:03:30.782 --> 00:03:34.452
+The maximum shear is half the distance
+between the extreme marks.
+
+00:03:34.452 --> 00:03:38.882
+In simple tension at yield that gives
+a hundred and twenty five megapascals.
+
+00:03:39.560 --> 00:03:42.050
+Do the same thing at the shoulder.
+
+00:03:42.050 --> 00:03:44.650
+We have ninety minus negative ten.
+
+00:03:44.650 --> 00:03:46.920
+The distance is one hundred megapascals.
+
+00:03:46.920 --> 00:03:49.270
+The maximum shear here is fifty.
+
+00:03:50.105 --> 00:03:53.105
+The maximum shear stress
+theory, also called Tresca,
+
+00:03:53.105 --> 00:03:57.305
+predicts that yielding begins
+when these shear values match.
+
+00:03:57.305 --> 00:03:59.325
+The name tells us what to compare.
+
+00:03:59.325 --> 00:04:02.415
+The tensile test tells us the limit.
+
+00:04:03.120 --> 00:04:07.010
+Imagine increasing both the bending
+load and the torque by the same factor.
+
+00:04:07.010 --> 00:04:10.410
+How far can we go before fifty
+reaches a hundred and twenty five?
+
+00:04:13.788 --> 00:04:17.918
+On this graph one means the present
+bending load and torque.
+
+00:04:17.918 --> 00:04:21.128
+The dot gives the fifty
+megapascals of shear we just found.
+
+00:04:21.128 --> 00:04:25.048
+In the elastic model, doubling
+both loads doubles every stress.
+
+00:04:25.765 --> 00:04:29.665
+Draw a horizontal line at the shear
+limit of a hundred and twenty five.
+
+00:04:29.665 --> 00:04:33.785
+Extend the loading line up to it.
+
+00:04:33.785 --> 00:04:37.765
+Call the load multiplier at that
+intersection the safety factor, n.
+
+00:04:38.455 --> 00:04:40.855
+Divide a hundred and twenty five by fifty.
+
+00:04:40.855 --> 00:04:44.065
+The safety factor by
+Tresca is two point five.
+
+00:04:44.065 --> 00:04:48.105
+The stress units cancel. Read the same
+number below the intersection.
+
+00:04:48.968 --> 00:04:50.588
+The thousand newton force would reach
+
+00:04:50.588 --> 00:04:52.448
+twenty five hundred newtons at this limit.
+
+00:04:52.448 --> 00:04:56.758
+At the same time we would need two
+and a half times the current torque.
+
+00:04:57.683 --> 00:05:01.783
+What if the motor torque stays fixed
+and only the transverse force grows?
+
+00:05:01.783 --> 00:05:05.023
+The two stresses then change
+in different proportions.
+
+00:05:05.023 --> 00:05:08.833
+Recalculate them at each trial load
+before you apply the yield rule.
+
+00:05:09.567 --> 00:05:11.097
+We can make this check shorter.
+
+00:05:11.097 --> 00:05:14.857
+Put the shear strength, half
+the tensile yield strength, on top.
+
+00:05:14.857 --> 00:05:19.517
+Put the actual maximum shear, half
+the principal stress range, underneath.
+
+00:05:20.425 --> 00:05:23.865
+Both terms have a factor
+of one half. Cancel them.
+
+00:05:23.865 --> 00:05:27.645
+Now the top of the fraction holds
+the ordinary tensile yield strength.
+
+00:05:28.500 --> 00:05:31.850
+The denominator holds the full
+range of the principal stresses.
+
+00:05:31.850 --> 00:05:36.390
+We call that the Tresca stress.
+A bar pulled to this tensile
+
+00:05:36.390 --> 00:05:39.140
+stress would have the same
+maximum shear as our shaft.
+
+00:05:40.090 --> 00:05:42.400
+The Tresca stress
+is a hundred megapascals.
+
+00:05:42.400 --> 00:05:45.310
+Two hundred and fifty
+divided by one hundred
+
+00:05:45.310 --> 00:05:47.710
+gives the same factor of two point five.
+
+00:05:48.703 --> 00:05:51.233
+A common wrong answer here is five.
+
+00:05:51.233 --> 00:05:55.543
+That comes from dividing the tensile
+yield strength by the actual shear.
+
+00:05:55.543 --> 00:05:59.233
+If you use the shear on the bottom,
+use the shear limit on top.
+
+00:05:59.893 --> 00:06:03.423
+Try this change. A thin sheet
+has two in-plane principal
+
+00:06:03.423 --> 00:06:07.293
+stresses of eighty and forty
+megapascals, both tensile.
+
+00:06:07.293 --> 00:06:09.783
+Will the absolute maximum
+shear be twenty or forty?
+
+00:06:09.783 --> 00:06:12.543
+Place the third stress on the line.
+
+00:06:16.440 --> 00:06:19.030
+Inside the plane, the gap from forty
+
+00:06:19.030 --> 00:06:21.000
+to eighty gives a maximum shear of twenty.
+
+00:06:21.000 --> 00:06:24.770
+This is the radius found by rotating
+the stress element on the page.
+
+00:06:25.595 --> 00:06:27.615
+The faces of the sheet are free.
+
+00:06:27.615 --> 00:06:30.215
+The third principal stress is zero.
+
+00:06:30.215 --> 00:06:34.425
+That makes a larger gap,
+from zero to eighty.
+
+00:06:34.425 --> 00:06:37.535
+Over all orientations the largest
+shear is forty megapascals.
+
+00:06:38.557 --> 00:06:41.987
+The Tresca stress for this sheet
+is eighty megapascals.
+
+00:06:41.987 --> 00:06:44.767
+Including the zero has changed the result.
+
+00:06:44.767 --> 00:06:47.037
+Always sort the three values first.
+
+00:06:47.805 --> 00:06:50.675
+Tresca uses just the two extreme stresses.
+
+00:06:50.675 --> 00:06:53.315
+Here’s another approach
+for a ductile metal.
+
+00:06:53.315 --> 00:06:56.785
+Imagine squeezing a cube
+equally on all six faces.
+
+00:06:56.785 --> 00:07:01.055
+The cube gets smaller, but the ratios
+of its side lengths stay the same.
+
+00:07:01.955 --> 00:07:05.005
+Compare that with a pull
+sideways and a push vertically.
+
+00:07:05.005 --> 00:07:07.805
+The old square outline
+becomes a rectangle.
+
+00:07:07.805 --> 00:07:10.355
+Changing the shape
+of the material takes energy.
+
+00:07:11.178 --> 00:07:14.678
+The distortion energy theory predicts
+yield when the energy of shape
+
+00:07:14.678 --> 00:07:19.058
+change per unit volume reaches the value
+from the tensile test at yield.
+
+00:07:19.058 --> 00:07:22.678
+How can we measure shape change
+using our three principal stresses?
+
+00:07:23.622 --> 00:07:26.242
+Here are the three signed
+stresses at the shoulder.
+
+00:07:26.242 --> 00:07:29.402
+Imagine adding the same
+pressure in every direction.
+
+00:07:29.402 --> 00:07:31.872
+Each number shifts by
+exactly the same amount.
+
+00:07:31.872 --> 00:07:35.172
+Which part of the calculation
+could ignore that change?
+
+00:07:35.902 --> 00:07:40.262
+Subtract stresses in pairs.
+The common shift cancels every time.
+
+00:07:40.262 --> 00:07:43.262
+Travel round the triangle
+to get three differences.
+
+00:07:43.262 --> 00:07:45.702
+Ninety, ten, and negative one hundred.
+
+00:07:46.472 --> 00:07:50.662
+Distortion energy gives this combination.
+Square each difference.
+
+00:07:50.662 --> 00:07:54.692
+Add all three squares, divide by
+two, then take the square root.
+
+00:07:54.692 --> 00:07:57.422
+The result is the von Mises stress.
+
+00:07:57.422 --> 00:08:00.052
+On the formula sheet
+you’ll see sigma prime.
+
+00:08:00.917 --> 00:08:06.317
+Why divide by two? For a simple pull,
+only one principal stress is nonzero.
+
+00:08:06.317 --> 00:08:10.597
+The three squared differences give
+two identical squares and one zero.
+
+00:08:10.597 --> 00:08:12.727
+Dividing by two before
+the square root returns
+
+00:08:12.727 --> 00:08:15.257
+the size of the applied tensile stress.
+
+00:08:16.295 --> 00:08:19.275
+That puts us on the same
+scale as the tensile test.
+
+00:08:19.275 --> 00:08:22.885
+Compare sigma prime directly
+with the tensile yield strength.
+
+00:08:22.885 --> 00:08:24.825
+If all three stresses are equal,
+
+00:08:24.825 --> 00:08:28.025
+every difference vanishes and
+this model predicts no yielding.
+
+00:08:28.805 --> 00:08:30.645
+Now return to our shaft.
+
+00:08:30.645 --> 00:08:33.745
+Keep the signs until you have
+taken the three differences.
+
+00:08:33.745 --> 00:08:35.895
+Put ninety squared,
+ten squared and negative one
+
+00:08:35.895 --> 00:08:39.269
+hundred squared over two,
+all under the square root.
+
+00:08:40.093 --> 00:08:43.233
+Squaring the negative hundred
+gives positive ten thousand.
+
+00:08:43.233 --> 00:08:45.303
+Add eighty one hundred and a hundred.
+
+00:08:45.303 --> 00:08:47.513
+The sum is eighteen thousand two hundred.
+
+00:08:48.265 --> 00:08:50.645
+Divide by two and take the square root.
+
+00:08:50.645 --> 00:08:55.545
+We find a von Mises stress of about
+ninety five point four megapascals.
+
+00:08:56.337 --> 00:08:58.937
+Divide the yield strength
+by that equivalent stress.
+
+00:08:58.937 --> 00:09:01.537
+Two hundred and fifty over
+ninety five point four gives
+
+00:09:01.537 --> 00:09:05.427
+a safety factor of about two point
+six two by distortion energy.
+
+00:09:06.182 --> 00:09:08.362
+Tresca gave two point five.
+
+00:09:08.362 --> 00:09:11.312
+The stress element has
+stayed exactly the same.
+
+00:09:11.312 --> 00:09:14.102
+The theories disagree slightly about how
+
+00:09:14.102 --> 00:09:15.902
+close this particular
+combination is to yield.
+
+00:09:16.570 --> 00:09:19.430
+You can also work directly
+from the plane stress element.
+
+00:09:19.430 --> 00:09:22.540
+Read the expression left to right.
+
+00:09:22.540 --> 00:09:26.170
+Square the first normal stress,
+subtract the product of the two
+
+00:09:26.170 --> 00:09:29.070
+normal stresses, add the second
+normal stress squared,
+
+00:09:29.070 --> 00:09:33.110
+then add three times the shear
+stress squared. Take one square root.
+
+00:09:34.193 --> 00:09:36.803
+The second normal stress here is zero.
+
+00:09:36.803 --> 00:09:40.013
+That removes the cross
+product and its own square.
+
+00:09:40.013 --> 00:09:42.343
+We’re left with the square
+of the bending stress plus three
+
+00:09:42.343 --> 00:09:45.743
+times the square of the torsional
+shear, under the root.
+
+00:09:46.433 --> 00:09:48.363
+Substitute eighty and thirty.
+
+00:09:48.363 --> 00:09:50.983
+The three multiplies the square of thirty.
+
+00:09:50.983 --> 00:09:54.393
+Squaring three times thirty would
+give the wrong weight to shear.
+
+00:09:55.190 --> 00:09:59.930
+Sixty four hundred plus twenty seven
+hundred gives ninety one hundred.
+
+00:09:59.930 --> 00:10:03.050
+Its square root is the same ninety
+five point four megapascals.
+
+00:10:03.955 --> 00:10:06.925
+The answer must agree after
+a rotation of the element.
+
+00:10:06.925 --> 00:10:11.425
+If a second normal stress acts,
+keep both its value and its sign.
+
+00:10:11.425 --> 00:10:14.515
+The cross term can either
+raise or lower the result.
+
+00:10:15.215 --> 00:10:17.205
+Let’s see where the two theories disagree.
+
+00:10:17.205 --> 00:10:20.565
+Put one in-plane principal
+stress on each axis,
+
+00:10:20.565 --> 00:10:22.885
+keeping the third fixed at zero.
+
+00:10:22.885 --> 00:10:26.305
+For our shoulder move
+right ninety and down ten.
+
+00:10:26.305 --> 00:10:29.355
+The dot represents the entire
+principal stress state.
+
+00:10:30.050 --> 00:10:31.870
+Double the bending and torque.
+
+00:10:31.870 --> 00:10:36.180
+Our new point is twice as far
+right and twice as far down.
+
+00:10:36.180 --> 00:10:39.620
+Scaling both loads traces
+a straight path from the origin.
+
+00:10:40.360 --> 00:10:42.850
+Which point on that
+path gives first yield?
+
+00:10:42.850 --> 00:10:46.960
+We’ll build the boundary,
+called a yield envelope.
+
+00:10:46.960 --> 00:10:49.550
+Start with a pull or push
+along just one direction.
+
+00:10:49.550 --> 00:10:52.210
+The four red points are our known limits.
+
+00:10:53.093 --> 00:10:56.303
+In the lower right region we have
+tension and compression together.
+
+00:10:56.303 --> 00:11:00.463
+Subtract the negative vertical value
+from the positive horizontal one.
+
+00:11:00.463 --> 00:11:02.113
+The points whose difference is two
+
+00:11:02.113 --> 00:11:04.063
+hundred and fifty make this straight line.
+
+00:11:04.937 --> 00:11:06.857
+Repeat the range test elsewhere.
+
+00:11:06.857 --> 00:11:11.147
+For example, with both values
+positive the smallest stress is zero,
+
+00:11:11.147 --> 00:11:14.207
+so the larger value can
+reach two hundred and fifty.
+
+00:11:14.207 --> 00:11:18.057
+Repeating this around the graph gives
+the six sides of the Tresca envelope.
+
+00:11:18.817 --> 00:11:21.487
+Points near the origin
+fall inside this boundary.
+
+00:11:21.487 --> 00:11:23.937
+Under Tresca they remain elastic.
+
+00:11:23.937 --> 00:11:26.867
+On the boundary we predict
+the onset of yielding.
+
+00:11:27.698 --> 00:11:30.938
+Now use the von Mises equation
+in principal directions.
+
+00:11:30.938 --> 00:11:35.268
+Set sigma prime equal to the yield
+strength and square both sides.
+
+00:11:35.268 --> 00:11:38.188
+The resulting curve is the dashed ellipse.
+
+00:11:38.188 --> 00:11:40.718
+It touches the same four uniaxial points.
+
+00:11:41.573 --> 00:11:44.463
+Follow the line from the origin
+through our shoulder point.
+
+00:11:44.463 --> 00:11:47.763
+The first boundary we meet
+is the solid red line.
+
+00:11:47.763 --> 00:11:50.363
+That crossing is two
+and a half times as far
+
+00:11:50.363 --> 00:11:52.143
+from the origin as the shoulder point.
+
+00:11:53.040 --> 00:11:56.410
+A little farther along,
+the line crosses the dashed ellipse.
+
+00:11:56.410 --> 00:11:59.700
+That distance ratio is two point six two.
+
+00:11:59.700 --> 00:12:03.230
+The crossings are close because
+our two estimates are close.
+
+00:12:04.193 --> 00:12:07.473
+The red boundary stays inside
+the dashed one or touches it.
+
+00:12:07.473 --> 00:12:10.663
+Tresca is the more
+conservative prediction here.
+
+00:12:10.663 --> 00:12:13.583
+For a straight pull, both
+theories give the same result.
+
+00:12:14.417 --> 00:12:16.997
+Remove the bending and leave just torsion.
+
+00:12:16.997 --> 00:12:19.577
+A pure shear of positive
+magnitude tau gives one
+
+00:12:19.577 --> 00:12:23.347
+principal stress of plus
+tau and one of minus tau.
+
+00:12:23.347 --> 00:12:25.917
+That’s the diagonal
+loading path on this plot.
+
+00:12:26.660 --> 00:12:28.180
+Tresca takes the difference.
+
+00:12:28.180 --> 00:12:31.100
+Tau minus negative tau gives twice tau.
+
+00:12:31.100 --> 00:12:34.700
+Yield starts when twice tau
+reaches two hundred and fifty,
+
+00:12:34.700 --> 00:12:38.460
+so the shear limit is a hundred
+and twenty five megapascals.
+
+00:12:39.233 --> 00:12:40.413
+For distortion energy, only three times
+
+00:12:40.413 --> 00:12:43.883
+the square of the shear
+remains under the root.
+
+00:12:43.883 --> 00:12:49.003
+Divide the tensile strength at yield
+by the square root of three.
+
+00:12:49.003 --> 00:12:51.743
+The shear limit is about a hundred
+and forty four megapascals.
+
+00:12:52.703 --> 00:12:54.603
+What if we simply waited for the largest
+
+00:12:54.603 --> 00:12:57.023
+principal stress to reach
+two hundred and fifty?
+
+00:12:57.023 --> 00:13:01.293
+The shear would have to reach
+two hundred and fifty too.
+
+00:13:01.293 --> 00:13:04.583
+That would badly overestimate the shear
+capacity of this ductile steel.
+
+00:13:05.257 --> 00:13:07.407
+Suppose pure torsion produces a calculated
+
+00:13:07.407 --> 00:13:10.627
+elastic shear of a hundred
+and fifty megapascals.
+
+00:13:10.627 --> 00:13:13.157
+Is the first yield load still ahead of us?
+
+00:13:13.157 --> 00:13:15.907
+Estimate the safety factor
+from our shear limit.
+
+00:13:19.178 --> 00:13:21.948
+The factor is zero point nine six two.
+
+00:13:21.948 --> 00:13:25.268
+A factor less than one predicts
+yielding because only ninety
+
+00:13:25.268 --> 00:13:28.928
+six point two percent of the applied
+load would reach the limit.
+
+00:13:28.928 --> 00:13:33.058
+Beyond that point, the linear elastic
+stress estimate needs rethinking.
+
+00:13:33.837 --> 00:13:37.347
+Reduce the calculated shear
+to a hundred megapascals.
+
+00:13:37.347 --> 00:13:40.117
+The factor becomes one point four four.
+
+00:13:40.117 --> 00:13:42.037
+Now first yield is ahead of us.
+
+00:13:42.757 --> 00:13:44.607
+Suppose our design
+requires a factor of two.
+
+00:13:44.607 --> 00:13:49.367
+One point four four clears the onset
+of yield at the working load.
+
+00:13:49.367 --> 00:13:52.117
+It still falls short
+of the required reserve.
+
+00:13:52.117 --> 00:13:55.237
+Always compare the factor you
+calculate with the factor you need.
+
+00:13:56.033 --> 00:14:00.133
+Until now the steel had the same yield
+strength in tension and compression.
+
+00:14:00.133 --> 00:14:02.803
+Some materials have
+quite different limits.
+
+00:14:02.803 --> 00:14:05.403
+Write down a positive tensile
+strength and a positive
+
+00:14:05.403 --> 00:14:07.953
+compressive strength from separate tests.
+
+00:14:08.753 --> 00:14:11.083
+If we are checking a ductile
+material for yield,
+
+00:14:11.083 --> 00:14:13.153
+use its two yield strengths.
+
+00:14:13.153 --> 00:14:16.793
+For a brittle fracture check,
+use the two ultimate strengths.
+
+00:14:16.793 --> 00:14:19.483
+Keep the loading conditions
+the same as in the tests.
+
+00:14:20.333 --> 00:14:24.453
+Coulomb–Mohr compares each extreme
+stress to its own strength.
+
+00:14:24.453 --> 00:14:27.733
+In plane stress, include
+zero and order all three.
+
+00:14:27.733 --> 00:14:30.253
+Divide the largest by tensile strength.
+
+00:14:30.253 --> 00:14:33.533
+Subtract the smallest divided
+by compressive strength.
+
+00:14:33.533 --> 00:14:36.433
+This sum of fractions gives
+one over the safety factor.
+
+00:14:37.182 --> 00:14:40.212
+Set the two strengths equal
+to the same yield strength.
+
+00:14:40.212 --> 00:14:44.562
+The common denominator gives
+the largest stress minus the smallest,
+
+00:14:44.562 --> 00:14:48.082
+divided by yield strength.
+That’s exactly the Tresca rule.
+
+00:14:49.008 --> 00:14:52.078
+Here’s a brittle casting with one
+hundred and twenty megapascals
+
+00:14:52.078 --> 00:14:55.318
+of tensile strength and three
+hundred and sixty in compression.
+
+00:14:55.318 --> 00:14:58.208
+The faces in this plane
+carry forty in tension
+
+00:14:58.208 --> 00:15:00.228
+and a hundred and twenty in compression.
+
+00:15:00.228 --> 00:15:03.878
+With no shear on these faces,
+the numbers are principal stresses.
+
+00:15:04.658 --> 00:15:07.858
+The tensile stress uses forty
+out of a hundred and twenty.
+
+00:15:07.858 --> 00:15:11.498
+That’s one third of the tensile
+limit. Call this fraction u.
+
+00:15:12.325 --> 00:15:14.535
+Compression carries a minus sign.
+
+00:15:14.535 --> 00:15:18.775
+Divide negative one hundred and twenty
+by positive three hundred and sixty.
+
+00:15:18.775 --> 00:15:21.855
+Then apply the minus sign
+in front of that fraction.
+
+00:15:21.855 --> 00:15:25.395
+We get positive one third again.
+Call this fraction v.
+
+00:15:26.290 --> 00:15:29.170
+If each stress reaches one
+third of its separate limit,
+
+00:15:29.170 --> 00:15:31.530
+would you report a safety factor of three?
+
+00:15:31.530 --> 00:15:34.100
+Think about how the two
+stresses could interact.
+
+00:15:37.338 --> 00:15:39.468
+Here’s a graph just for the mixed case.
+
+00:15:39.468 --> 00:15:41.648
+Travel right by the tensile fraction.
+
+00:15:41.648 --> 00:15:43.978
+Travel down by the compression fraction.
+
+00:15:43.978 --> 00:15:47.078
+With a third in each direction,
+we land at the marked point.
+
+00:15:48.038 --> 00:15:51.468
+The maximum normal stress theory
+checks the limits separately.
+
+00:15:51.468 --> 00:15:54.038
+Increase both loads along the diagonal.
+
+00:15:54.038 --> 00:15:56.228
+Either fraction can reach one.
+
+00:15:56.228 --> 00:15:59.748
+Here both reach one together,
+at three times the starting load.
+
+00:16:00.663 --> 00:16:04.543
+Brittle Coulomb–Mohr joins the two
+individual limits with a straight line.
+
+00:16:04.543 --> 00:16:07.853
+Now the fractions must
+add up to one at fracture.
+
+00:16:07.853 --> 00:16:11.633
+At our point, one third plus
+one third gives two thirds.
+
+00:16:12.548 --> 00:16:16.838
+That two thirds is the reciprocal
+of the safety factor. Flip the fraction.
+
+00:16:16.838 --> 00:16:20.168
+The prediction is one and
+a half times our present load.
+
+00:16:20.168 --> 00:16:23.138
+Look how much sooner the diagonal
+meets the red boundary.
+
+00:16:23.902 --> 00:16:27.332
+Checking each normal stress
+separately misses the combined effect.
+
+00:16:27.332 --> 00:16:29.712
+For brittle materials with mixed signs,
+
+00:16:29.712 --> 00:16:32.492
+that can give an overly
+optimistic assessment.
+
+00:16:32.492 --> 00:16:34.892
+Can we get a closer fit to fracture tests?
+
+00:16:35.790 --> 00:16:39.150
+Modified Mohr adjusts the brittle
+boundary using fracture data,
+
+00:16:39.150 --> 00:16:42.240
+especially for materials
+such as gray cast iron.
+
+00:16:42.240 --> 00:16:45.280
+You may also see the name
+modified Coulomb–Mohr.
+
+00:16:46.035 --> 00:16:47.545
+Follow the brown outline.
+
+00:16:47.545 --> 00:16:50.615
+Its corner occurs where
+the compression and tension have
+
+00:16:50.615 --> 00:16:53.915
+equal magnitudes, each equal
+to the tensile strength.
+
+00:16:53.915 --> 00:16:57.245
+Our two strengths differ
+by a factor of three.
+
+00:16:57.245 --> 00:16:59.995
+So that corner is at one
+across, one third down.
+
+00:17:00.743 --> 00:17:02.953
+Trace a line from zero to the corner.
+
+00:17:02.953 --> 00:17:05.113
+On loading paths above that line,
+
+00:17:05.113 --> 00:17:08.743
+compression is no larger than
+tension in actual stress units.
+
+00:17:08.743 --> 00:17:10.633
+The vertical edge sets the limit.
+
+00:17:10.633 --> 00:17:13.063
+Use the tensile fraction alone there.
+
+00:17:13.817 --> 00:17:16.067
+Our compression magnitude
+is a hundred and twenty,
+
+00:17:16.067 --> 00:17:17.987
+compared with forty in tension.
+
+00:17:17.987 --> 00:17:21.567
+The loading path reaches
+the sloping segment instead.
+
+00:17:21.567 --> 00:17:25.357
+Test the actual stresses for this choice,
+before using the fractions.
+
+00:17:26.200 --> 00:17:28.930
+We can find the formula
+from those two endpoints.
+
+00:17:28.930 --> 00:17:33.620
+Call the ratio of tensile strength
+to compressive strength k.
+
+00:17:33.620 --> 00:17:37.230
+Here k is one third.
+The sloping segment runs from
+
+00:17:37.230 --> 00:17:40.220
+zero across and one down
+to one across and k down.
+
+00:17:41.162 --> 00:17:42.482
+For each unit we move right,
+
+00:17:42.482 --> 00:17:46.002
+the allowed downward fraction
+decreases by one minus k.
+
+00:17:46.002 --> 00:17:49.032
+Along the brown line, take one minus k.
+
+00:17:49.032 --> 00:17:53.052
+Multiply that by the tensile fraction
+and add the compression fraction.
+
+00:17:53.052 --> 00:17:54.892
+The result must equal one.
+
+00:17:55.850 --> 00:17:58.040
+At the marked starting point each fraction
+
+00:17:58.040 --> 00:18:02.600
+must grow by a factor
+of n to hit that line.
+
+00:18:02.600 --> 00:18:06.250
+Substitute n times each fraction
+and divide through by n.
+
+00:18:06.250 --> 00:18:09.440
+Now the right hand side is one over n.
+
+00:18:10.342 --> 00:18:14.942
+Use the values. Take one minus
+one third, multiply by one third,
+
+00:18:14.942 --> 00:18:18.462
+then add the compression
+fraction of one third.
+
+00:18:18.462 --> 00:18:21.222
+Two ninths plus three
+ninths gives five ninths.
+
+00:18:22.063 --> 00:18:24.763
+Invert that fraction
+to get one point eight.
+
+00:18:24.763 --> 00:18:28.293
+This boundary allows more load
+than brittle Coulomb–Mohr.
+
+00:18:28.293 --> 00:18:30.643
+Use the model specified for the material,
+
+00:18:30.643 --> 00:18:33.083
+and choose it before seeing
+which prediction passes.
+
+00:18:33.797 --> 00:18:38.197
+Let’s collect the rules for
+a brittle part in plane stress.
+
+00:18:38.197 --> 00:18:40.947
+Start with the two principal
+stresses in the plane.
+
+00:18:40.947 --> 00:18:43.857
+Label the larger one
+A and the smaller one B.
+
+00:18:43.857 --> 00:18:46.417
+Record both strengths as positive numbers.
+
+00:18:47.132 --> 00:18:50.952
+If both stresses are tensile,
+the larger tensile stress controls.
+
+00:18:50.952 --> 00:18:53.192
+Both brittle models give the same answer.
+
+00:18:53.922 --> 00:18:56.982
+If both are compressive,
+use the more negative stress.
+
+00:18:56.982 --> 00:19:00.292
+Take its magnitude and divide
+by compressive strength.
+
+00:19:00.292 --> 00:19:02.062
+Again, the two models agree.
+
+00:19:02.978 --> 00:19:06.018
+When the signs differ,
+brittle Coulomb–Mohr adds the two
+
+00:19:06.018 --> 00:19:09.098
+positive fractions.
+That’s our straight boundary.
+
+00:19:09.968 --> 00:19:14.028
+For modified Mohr, first compare
+the magnitudes of the actual stresses.
+
+00:19:14.028 --> 00:19:18.238
+Use the tension fraction alone
+if tension is at least as large.
+
+00:19:18.238 --> 00:19:20.848
+Otherwise use the sloping
+segment we just built.
+
+00:19:20.848 --> 00:19:24.178
+Each expression gives one
+over the safety factor.
+
+00:19:24.982 --> 00:19:27.292
+Let’s choose a model
+from the material data.
+
+00:19:27.292 --> 00:19:30.262
+Start by naming the event
+we want to avoid.
+
+00:19:30.262 --> 00:19:32.842
+If even a small permanent set matters
+
+00:19:32.842 --> 00:19:34.802
+in a ductile part, use yield strengths.
+
+00:19:35.667 --> 00:19:38.907
+For a typical ductile metal with
+nearly equal yield strengths,
+
+00:19:38.907 --> 00:19:41.397
+distortion energy
+is a good starting point.
+
+00:19:41.397 --> 00:19:44.227
+Tresca gives a conservative alternative.
+
+00:19:44.227 --> 00:19:47.027
+Follow the specified
+criterion when one is given.
+
+00:19:47.785 --> 00:19:50.915
+When tensile and compressive yield
+strengths differ appreciably,
+
+00:19:50.915 --> 00:19:54.355
+ductile Coulomb–Mohr lets the two
+strengths enter separately.
+
+00:19:55.088 --> 00:19:57.598
+For a brittle part use ultimate strengths.
+
+00:19:57.598 --> 00:20:00.998
+Modified Mohr can fit
+mixed loading data better.
+
+00:20:00.998 --> 00:20:04.778
+Brittle Coulomb–Mohr
+is the conservative alternative
+
+00:20:04.778 --> 00:20:07.138
+of these two for the usual
+stronger-in-compression case.
+
+00:20:08.000 --> 00:20:09.760
+One more step for a machine.
+
+00:20:09.760 --> 00:20:13.520
+The factor we found at the shoulder
+applies to that material point.
+
+00:20:13.520 --> 00:20:16.230
+Check the other plausible
+sites and failure modes
+
+00:20:16.230 --> 00:20:18.410
+before deciding which
+one governs the design.
+
+00:20:19.060 --> 00:20:22.610
+Try one more casting.
+The strengths are unchanged.
+
+00:20:22.610 --> 00:20:24.470
+The principal stresses in the plane are
+
+00:20:24.470 --> 00:20:27.100
+eighty in tension and
+forty in compression.
+
+00:20:27.100 --> 00:20:30.950
+We require a factor of one
+point four using modified Mohr.
+
+00:20:30.950 --> 00:20:34.680
+Which branch applies, and does the part
+meet the requirement at this point?
+
+00:20:39.378 --> 00:20:40.638
+The signs differ.
+
+00:20:40.638 --> 00:20:44.698
+This time the tensile stress is larger
+in magnitude than the compression.
+
+00:20:44.698 --> 00:20:47.458
+We reach the vertical edge
+of the modified boundary.
+
+00:20:48.313 --> 00:20:50.233
+Use just the tensile fraction.
+
+00:20:50.233 --> 00:20:53.343
+Eighty over one hundred
+and twenty is two thirds.
+
+00:20:53.343 --> 00:20:56.143
+The reciprocal gives one point five.
+
+00:20:56.143 --> 00:20:58.593
+That clears the required one point four.
+
+00:20:59.598 --> 00:21:03.298
+What if the specification had instead
+required brittle Coulomb–Mohr?
+
+00:21:03.298 --> 00:21:07.588
+Adding the compression fraction
+raises the total to seven ninths.
+
+00:21:07.588 --> 00:21:11.358
+The factor then drops to about one
+point two nine, below the target.
+
+00:21:12.230 --> 00:21:14.540
+Same part. Same loads.
+
+00:21:14.540 --> 00:21:17.570
+The different predictions
+explain why the material
+
+00:21:17.570 --> 00:21:20.240
+behavior and the specified
+model have to guide our choice.
+
+00:21:20.975 --> 00:21:22.935
+Now go back to the fabric winder.
+
+00:21:22.935 --> 00:21:26.495
+A steel tie links the wall
+to the fabric guide’s carriage.
+
+00:21:26.495 --> 00:21:28.385
+It’s four hundred millimeters long,
+
+00:21:28.385 --> 00:21:30.995
+with a cross section
+of a hundred square millimeters.
+
+00:21:30.995 --> 00:21:34.615
+Suppose it clears the strength check
+under an eight kilonewton pull.
+
+00:21:35.458 --> 00:21:38.898
+As the tie stretches, the guide
+eye shifts to the dashed position.
+
+00:21:38.898 --> 00:21:40.798
+Even if it springs back afterward,
+
+00:21:40.798 --> 00:21:43.408
+the fabric may run off track
+while the machine is working.
+
+00:21:44.292 --> 00:21:47.822
+The steel has an elastic modulus
+of two hundred gigapascals.
+
+00:21:47.822 --> 00:21:49.512
+How far will the guide move,
+
+00:21:49.512 --> 00:21:52.412
+and what changes will keep
+it within the allowed travel?
+
+00:21:52.412 --> 00:21:54.852
+That takes us from strength to stiffness.
+

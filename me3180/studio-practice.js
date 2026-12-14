@@ -2257,6 +2257,156 @@ Object.assign(window.me3180PracticeQuestions, {
       ]
     }
   ],
+  "studio-21": [
+    {
+      "prompt": "A thin sheet has in-plane principal stresses of −30 and −110 MPa. Its two broad surfaces are free. The material has a yield strength of 220 MPa in either tension or compression. What safety factor does Tresca predict?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "2.75",
+          "feedback": "That uses the range between the two in-plane stresses. Can a face tilted out of the sheet see a larger shear?"
+        },
+        {
+          "label": "2.00",
+          "feedback": "The largest principal stress is zero. The most negative is −110 MPa. Their full span sets the Tresca stress."
+        },
+        {
+          "label": "4.00",
+          "feedback": "A maximum shear of 55 MPa must be compared with the shear limit of 110 MPa in Tresca."
+        },
+        {
+          "label": "No yield limit applies in compression.",
+          "feedback": "A ductile metal can yield under compressive loading. The signs matter when finding the extremes."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Find the missing principal stress from the free surfaces. Place all three signed values on a number line."
+        ],
+        [
+          "Setup",
+          "Order \\(\\sigma_1\\ge\\sigma_2\\ge\\sigma_3\\). For Tresca the equivalent tensile stress is the full range, \\(\\sigma_1-\\sigma_3\\)."
+        ]
+      ],
+      "solution": [
+        "The ordered stresses in MPa are \\(0,-30,-110\\). The full range is \\(110\\,\\mathrm{MPa}\\).",
+        "The factor is \\(220/110=2.00\\). Equivalently the absolute maximum shear is 55 MPa and the shear yield strength by Tresca is 110 MPa."
+      ]
+    },
+    {
+      "prompt": "A thin bracket has \\(\\sigma_x=120\\,\\mathrm{MPa}\\), \\(\\sigma_y=40\\,\\mathrm{MPa}\\) and \\(\\tau_{xy}=-40\\,\\mathrm{MPa}\\) at the same surface point. The isotropic ductile material yields at 300 MPa in tension or compression. Find the distortion-energy safety factor under proportional loading.",
+      "unit": "",
+      "answer": 2.372,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Both normal stresses are tensile. Keep their product with its minus sign. Squaring negative shear makes a positive term."
+        ],
+        [
+          "Setup",
+          "Use the plane stress form \\({\\sigma^\\prime}^2=\\sigma_x^2-\\sigma_x\\sigma_y+\\sigma_y^2+3\\tau_{xy}^2\\), then \\(n=S_y/\\sigma^\\prime\\)."
+        ]
+      ],
+      "solution": [
+        "Substitute all three signed components. \\({\\sigma^\\prime}^2=120^2-120(40)+40^2+3(-40)^2=16{,}000\\,\\mathrm{MPa^2}\\).",
+        "Take the square root to obtain \\(\\sigma^\\prime=126.49\\,\\mathrm{MPa}\\). The factor \\(300/126.49\\approx2.37\\) has no units."
+      ],
+      "feedback": "This point clears a factor of two. It would fall short of 2.5.",
+      "mistakes": [
+        {
+          "value": 2.17,
+          "feedback": "That value drops the second normal stress. Keep its square and its cross term."
+        },
+        {
+          "value": 1.875,
+          "feedback": "Check the sign on the product of the two normal stresses. Both are positive here."
+        },
+        {
+          "value": 126.49,
+          "feedback": "This is the equivalent stress in MPa. The question asks for a dimensionless safety factor."
+        },
+        {
+          "value": 0.422,
+          "feedback": "The applied equivalent stress divided by strength gives the reciprocal of the safety factor."
+        }
+      ],
+      "tryAgain": "Both normal stresses are tensile. Keep their product with its minus sign. Squaring negative shear makes a positive term. Use the plane stress form \\({\\sigma^\\prime}^2=\\sigma_x^2-\\sigma_x\\sigma_y+\\sigma_y^2+3\\tau_{xy}^2\\), then \\(n=S_y/\\sigma^\\prime\\)."
+    },
+    {
+      "prompt": "Keep the same local principal stresses of +90, 0 and −10 MPa from the lecture. Now evaluate an idealized brittle casting with ultimate strengths of 120 MPa in tension and 360 MPa in compression. Which statement follows from modified Mohr?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Use 250 MPa over 95.4 MPa to get 2.62.",
+          "feedback": "That checks the earlier ductile steel against yielding. Identify the limit for this casting."
+        },
+        {
+          "label": "Use both fractions to get 1.29.",
+          "feedback": "Adding the two fractions is the brittle Coulomb–Mohr result. Compare the magnitudes of the two signed stresses before choosing a modified Mohr branch."
+        },
+        {
+          "label": "Tension controls and the factor is 1.33.",
+          "feedback": "The 90 MPa tensile stress exceeds the 10 MPa compression magnitude. Use the tensile branch of modified Mohr."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Changing material changes the relevant strength and failure mechanism. Hold the specified local stresses fixed for this comparison."
+        ],
+        [
+          "Setup",
+          "The signs differ. Compare \\(|-10|\\) with \\(90\\) in MPa before dividing by any strength."
+        ]
+      ],
+      "solution": [
+        "For mixed signs with \\(|\\sigma_B|\\le \\sigma_A\\), modified Mohr gives \\(1/n=\\sigma_A/S_{\\rm ut}=90/120\\).",
+        "The factor is \\(120/90\\approx1.33\\). Brittle Coulomb–Mohr gives \\(1/(90/120+10/360)\\approx1.29\\). A grade change can require a fresh stress analysis in an actual machine."
+      ]
+    },
+    {
+      "prompt": "A brittle casting has tensile and compressive ultimate strengths of 150 and 450 MPa, respectively. At a different point, the principal stresses in the plane are +30 MPa and −150 MPa. Find the modified Mohr safety factor for proportional loading.",
+      "unit": "",
+      "answer": 2.143,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "The compression magnitude exceeds the tension magnitude. The sloping part of the modified boundary controls."
+        ],
+        [
+          "Setup",
+          "Use \\(u=30/150\\), \\(v=-(-150)/450\\), and \\(k=150/450\\). On the sloping segment, \\(1/n=(1-k)u+v\\)."
+        ]
+      ],
+      "solution": [
+        "The tensile fraction \\(u=1/5\\), compression fraction \\(v=1/3\\), and strength ratio \\(k=1/3\\).",
+        "The reciprocal is \\((1-1/3)(1/5)+1/3=7/15\\). Invert it to get \\(n=15/7\\approx2.14\\)."
+      ],
+      "feedback": "The result lies above the brittle Coulomb–Mohr factor of 1.875 and below the separate-limit factor of 3.",
+      "mistakes": [
+        {
+          "value": 0.467,
+          "feedback": "That is the reciprocal of the safety factor."
+        },
+        {
+          "value": 1.875,
+          "feedback": "Adding the fractions gives the unmodified brittle Coulomb–Mohr model."
+        },
+        {
+          "value": 3,
+          "feedback": "This checks compression in isolation. Modified Mohr accounts for the simultaneous tensile stress."
+        },
+        {
+          "value": 5,
+          "feedback": "The tension-only branch requires the tensile magnitude to be at least as large as the compression magnitude."
+        }
+      ],
+      "tryAgain": "The compression magnitude exceeds the tension magnitude. The sloping part of the modified boundary controls. Use \\(u=30/150\\), \\(v=-(-150)/450\\), and \\(k=150/450\\). On the sloping segment, \\(1/n=(1-k)u+v\\)."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
