@@ -3455,5 +3455,135 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "A complete return to the starting stress pattern counts once. Find revolutions first and then apply the pulses per revolution."
     }
+  ],
+  "studio-30": [
+    {
+      "prompt": "The straight part of a fully reversed stress–life curve joins 640 MPa at 1,000 cycles to 250 MPa at 1,000,000 cycles. What strength lies halfway across this segment on a log–log plot?",
+      "unit": "MPa",
+      "answer": 400.0,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "Equal vertical steps multiply stress by equal factors."
+        ],
+        [
+          "Setup",
+          "If the midpoint is M, the ratio 640/M equals M/250."
+        ]
+      ],
+      "solution": [
+        "Cross multiplication gives \\(M^2=640(250)=160{,}000\\).",
+        "The positive root gives \\(400\\) MPa. Each half divides stress by \\(1.6\\)."
+      ],
+      "feedback": "Correct. The geometric mean locates the halfway point on this vertical scale.",
+      "mistakes": [
+        {
+          "value": 445,
+          "feedback": "An arithmetic average would split a linear scale in half."
+        }
+      ],
+      "tryAgain": "Equal vertical steps multiply stress by equal factors. If the midpoint is M, the ratio 640/M equals M/250."
+    },
+    {
+      "prompt": "A fully reversed test has a fitted strength \\(S_f=1000N^{-0.1}\\) MPa from \\(10^3\\) to \\(10^6\\) cycles. Estimate the life at 398.107 MPa.",
+      "unit": "cycles",
+      "answer": 10000,
+      "tolerance": 10,
+      "hints": [
+        [
+          "Concept",
+          "Undo the exponent after dividing the stresses."
+        ],
+        [
+          "Setup",
+          "Raise the ratio 398.107/1000 to the power −10."
+        ]
+      ],
+      "solution": [
+        "\\(N_f=(398.107/1000)^{1/(-0.1)}\\approx10{,}000\\) cycles.",
+        "Check the interval. The predicted life is inside the fitted segment."
+      ],
+      "feedback": "The negative reciprocal exponent gives a large positive cycle count.",
+      "mistakes": [
+        {
+          "value": 0.0001,
+          "feedback": "Keep the minus sign in the exponent."
+        },
+        {
+          "value": 100000,
+          "feedback": "Check the inverse power and the location on the plot."
+        }
+      ],
+      "tryAgain": "Undo the exponent after dividing the stresses. Raise the ratio 398.107/1000 to the power −10."
+    },
+    {
+      "prompt": "A compressor runs for 100,000 cycles at a level with life 500,000, then 60,000 cycles at a level with life 100,000. What damage sum does Miner’s rule predict?",
+      "unit": "",
+      "answer": 0.8,
+      "tolerance": 0.001,
+      "hints": [
+        [
+          "Concept",
+          "Divide the cycles spent at each amplitude by the life for that amplitude."
+        ],
+        [
+          "Setup",
+          "Write one fraction per level and add them."
+        ]
+      ],
+      "solution": [
+        "\\(D_1=100{,}000/500{,}000=0.20\\).",
+        "\\(D_2=60{,}000/100{,}000=0.60\\). The total is \\(0.80\\). The model leaves \\(0.20\\) to its nominal threshold."
+      ],
+      "feedback": "The shorter block contributed more damage.",
+      "mistakes": [
+        {
+          "value": 0.2,
+          "feedback": "That is the first term alone, or the model’s remaining fraction."
+        },
+        {
+          "value": 0.6,
+          "feedback": "Include the first block as well."
+        },
+        {
+          "value": 0.267,
+          "feedback": "Adding counts before taking the ratio gives the wrong weights."
+        }
+      ],
+      "tryAgain": "Divide the cycles spent at each amplitude by the life for that amplitude. Write one fraction per level and add them."
+    },
+    {
+      "prompt": "Three specimens fail near 200,000 cycles. A fourth test at the same amplitude ends after 300,000 cycles with the specimen intact. What does the fourth result establish?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "It failed at 300,000 cycles.",
+          "feedback": "The test ended while the bar was still intact."
+        },
+        {
+          "label": "The material has unlimited life at this stress.",
+          "feedback": "One finite observation cannot establish that conclusion."
+        },
+        {
+          "label": "The specimen survived at least 300,000 cycles.",
+          "feedback": "Correct. The runout sets a lower bound on life for that specimen."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Ask which event stopped the test."
+        ],
+        [
+          "Setup",
+          "A recorded failure gives an endpoint. Stopping an intact test gives a bound."
+        ]
+      ],
+      "solution": [
+        "Mark the fourth result with a right-facing arrow. Its actual failure count remains unknown.",
+        "Keep the other three test results. Scatter at a single stress level is normal."
+      ]
+    }
   ]
 });
