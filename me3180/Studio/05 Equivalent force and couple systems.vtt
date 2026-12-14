@@ -1,0 +1,471 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:03.450
+Suppose you're designing the rail
+that carries our fabric winder.
+
+00:00:03.450 --> 00:00:06.210
+You know how much force
+reaches each bearing.
+
+00:00:06.210 --> 00:00:09.230
+Can you draw those forces
+directly on the rail?
+
+00:00:09.230 --> 00:00:11.150
+There's a detail that matters here.
+
+00:00:12.492 --> 00:00:16.502
+Look down on the shaft.
+The fabric pulls with twenty newtons.
+
+00:00:16.502 --> 00:00:20.952
+The two bearings push back on the shaft
+with five and fifteen newtons.
+
+00:00:20.952 --> 00:00:23.772
+We're following the sideways loads only.
+
+00:00:23.772 --> 00:00:25.602
+Weight acts in a different plane.
+
+00:00:26.368 --> 00:00:29.788
+Let's isolate the contact
+at the right bearing, labeled B.
+
+00:00:29.788 --> 00:00:33.488
+Here's the fifteen newton force
+again, acting on the shaft.
+
+00:00:33.488 --> 00:00:35.888
+Which way does the shaft
+push on the bearing?
+
+00:00:38.788 --> 00:00:40.338
+In the opposite direction.
+
+00:00:40.338 --> 00:00:43.778
+The shaft pushes on the bearing
+with fifteen newtons.
+
+00:00:43.778 --> 00:00:46.338
+The arrows belong to different bodies.
+
+00:00:46.338 --> 00:00:49.298
+When we study the support,
+we follow this second arrow.
+
+00:00:50.307 --> 00:00:52.997
+The bearing sits in a housing
+fastened to the rail.
+
+00:00:52.997 --> 00:00:55.357
+Let's walk around
+to the right end of the shaft
+
+00:00:55.357 --> 00:00:58.437
+and look from bearing B
+toward the left bearing.
+
+00:00:58.437 --> 00:01:00.527
+Keep track of that force on the bearing.
+
+00:01:01.942 --> 00:01:03.972
+Here we are at the end of the shaft.
+
+00:01:03.972 --> 00:01:06.982
+The sideways push now points to our right.
+
+00:01:06.982 --> 00:01:09.782
+The housing has to carry
+it down to the rail.
+
+00:01:09.782 --> 00:01:12.412
+We'll use F for
+the magnitude of this force.
+
+00:01:13.180 --> 00:01:16.160
+Mark a point on the rail centerline,
+directly below the shaft.
+
+00:01:16.160 --> 00:01:18.160
+Let's call that point O.
+
+00:01:18.160 --> 00:01:20.890
+This is where we'd like
+to describe the load on the rail.
+
+00:01:21.698 --> 00:01:25.098
+The center of the bearing sits
+eighty millimeters above that point.
+
+00:01:25.098 --> 00:01:27.258
+We'll call this height h.
+
+00:01:27.258 --> 00:01:29.958
+Can we just move the force
+down by that distance?
+
+00:01:32.892 --> 00:01:37.062
+Try it. On the right, we've kept
+the same size and direction of the push.
+
+00:01:37.062 --> 00:01:39.522
+Imagine putting a hinge at point O.
+
+00:01:39.522 --> 00:01:42.062
+Which push would turn
+the support about that hinge?
+
+00:01:45.895 --> 00:01:49.825
+Start on the left. The force acts
+to the right above the pivot.
+
+00:01:49.825 --> 00:01:53.765
+The top would swing to the right,
+giving a clockwise turn.
+
+00:01:53.765 --> 00:01:56.675
+The perpendicular distance
+to the force line is the full height.
+
+00:01:57.430 --> 00:01:59.810
+On the right, the force
+passes through the pivot.
+
+00:01:59.810 --> 00:02:01.710
+Its moment arm is zero.
+
+00:02:01.710 --> 00:02:05.580
+We kept the push, but lost
+the entire turning effect about O.
+
+00:02:05.580 --> 00:02:07.240
+How can we put that turn back?
+
+00:02:08.692 --> 00:02:10.552
+Let's build the replacement on paper.
+
+00:02:10.552 --> 00:02:13.082
+Keep the original force at the bearing.
+
+00:02:13.082 --> 00:02:16.689
+We'll represent the support by a line
+joining the bearing to the rail.
+
+00:02:17.560 --> 00:02:21.830
+On the middle drawing, add two equal
+and opposite forces at the rail point.
+
+00:02:21.830 --> 00:02:24.530
+Both match the original push in size.
+
+00:02:24.530 --> 00:02:26.750
+They act through exactly the same point.
+
+00:02:27.613 --> 00:02:29.583
+Those two new arrows cancel.
+
+00:02:29.583 --> 00:02:33.193
+Together they add zero force,
+and zero moment about any point.
+
+00:02:33.193 --> 00:02:36.733
+So the middle drawing still
+describes the original loading.
+
+00:02:37.512 --> 00:02:39.912
+Now set aside the lower
+arrow pointing right.
+
+00:02:39.912 --> 00:02:42.752
+That's the force we wanted on the rail.
+
+00:02:42.752 --> 00:02:45.012
+What do the other two arrows do together?
+
+00:02:47.797 --> 00:02:51.777
+Take the upper push to the right,
+and the lower push to the left.
+
+00:02:51.777 --> 00:02:54.287
+They cancel as forces.
+But their lines are separated,
+
+00:02:54.287 --> 00:02:57.427
+so together they turn
+the support clockwise.
+
+00:02:57.427 --> 00:02:59.007
+We call this pair a couple.
+
+00:03:00.362 --> 00:03:03.662
+One curved arrow represents
+the turning effect of the pair.
+
+00:03:03.662 --> 00:03:06.852
+That leaves the straight arrow
+we set aside, plus the couple.
+
+00:03:06.852 --> 00:03:10.072
+These are the two loads
+we'll draw at the rail.
+
+00:03:11.467 --> 00:03:14.307
+We still need to tell someone
+how large that couple is.
+
+00:03:14.307 --> 00:03:16.527
+Look at the two forces that form it.
+
+00:03:16.527 --> 00:03:18.957
+Take moments about the rail point, O.
+
+00:03:18.957 --> 00:03:20.827
+Which of the two has a moment arm?
+
+00:03:23.433 --> 00:03:26.583
+The lower force acts through O,
+so it contributes zero.
+
+00:03:26.583 --> 00:03:29.923
+The upper force acts
+a distance h above the point.
+
+00:03:29.923 --> 00:03:31.543
+Its moment is clockwise.
+
+00:03:32.285 --> 00:03:34.735
+Use M for the magnitude
+of the couple moment.
+
+00:03:34.735 --> 00:03:38.015
+Multiply the size of one
+force by the perpendicular gap
+
+00:03:38.015 --> 00:03:42.695
+between the two lines.
+In symbols, M equals F times h.
+
+00:03:42.695 --> 00:03:46.065
+We'll keep the clockwise direction
+alongside that magnitude.
+
+00:03:47.090 --> 00:03:49.020
+Each force is fifteen newtons.
+
+00:03:49.020 --> 00:03:52.640
+To get the moment in newton meters,
+convert the gap to meters.
+
+00:03:52.640 --> 00:03:57.130
+Eighty millimeters divided by a thousand
+gives zero point zero eight meters.
+
+00:03:58.262 --> 00:04:02.882
+Now substitute. Fifteen newtons
+times zero point zero eight
+
+00:04:02.882 --> 00:04:05.912
+meters gives one point two
+zero newton meters, clockwise.
+
+00:04:07.503 --> 00:04:10.043
+Go back to the complete
+replacement at the rail.
+
+00:04:10.043 --> 00:04:13.223
+The straight arrow gives
+fifteen newtons to the right.
+
+00:04:13.223 --> 00:04:16.013
+It has zero moment about O.
+
+00:04:16.013 --> 00:04:19.133
+The curved arrow supplies all
+one point two zero newton meters.
+
+00:04:20.167 --> 00:04:22.137
+So the two descriptions agree at O.
+
+00:04:22.137 --> 00:04:24.957
+What if someone checks the moment
+from a different point?
+
+00:04:24.957 --> 00:04:26.967
+Will the same replacement still work?
+
+00:04:29.338 --> 00:04:32.898
+Let's check a point halfway
+up the housing. Call it Q.
+
+00:04:32.898 --> 00:04:36.288
+The original force is forty
+millimeters above this point.
+
+00:04:36.288 --> 00:04:39.088
+The replacement force
+is forty millimeters below it.
+
+00:04:40.020 --> 00:04:42.310
+This time we'll add moments with signs.
+
+00:04:42.310 --> 00:04:44.800
+Take counterclockwise as positive.
+
+00:04:44.800 --> 00:04:48.170
+Clockwise is negative. Before calculating,
+
+00:04:48.170 --> 00:04:51.680
+which way does each straight arrow
+tend to turn the housing about Q?
+
+00:04:55.515 --> 00:04:59.105
+On the left, a push to the right
+above Q turns clockwise.
+
+00:04:59.105 --> 00:05:02.375
+The signed moment is negative
+F times half the height.
+
+00:05:03.178 --> 00:05:06.328
+Half the height is zero
+point zero four meters.
+
+00:05:06.328 --> 00:05:09.998
+Multiply by fifteen newtons
+and keep the minus sign.
+
+00:05:09.998 --> 00:05:13.918
+The original moment is negative
+zero point six zero newton meters.
+
+00:05:15.108 --> 00:05:18.848
+On the right, the same push
+below Q turns counterclockwise.
+
+00:05:18.848 --> 00:05:21.008
+That contribution is positive.
+
+00:05:21.008 --> 00:05:24.718
+We also have the clockwise couple,
+so we subtract its magnitude.
+
+00:05:25.572 --> 00:05:30.122
+Why can we use the same couple here?
+Picture its two forces again.
+
+00:05:30.122 --> 00:05:33.822
+About the midpoint, each one turns
+clockwise with half the original arm.
+
+00:05:33.822 --> 00:05:36.432
+Together they give
+the full clockwise moment.
+
+00:05:37.698 --> 00:05:40.128
+Now add the two
+contributions on the right.
+
+00:05:40.128 --> 00:05:43.848
+Positive zero point six zero,
+minus one point two zero,
+
+00:05:43.848 --> 00:05:47.038
+gives negative zero point
+six zero newton meters.
+
+00:05:47.038 --> 00:05:49.108
+That's exactly the moment on the left.
+
+00:05:50.730 --> 00:05:53.300
+Both drawings give the same net force.
+
+00:05:53.300 --> 00:05:56.810
+Moving the reference point
+leaves that force unchanged.
+
+00:05:56.810 --> 00:05:59.010
+The moments in the two drawings change
+
+00:05:59.010 --> 00:06:01.440
+by exactly the same amount,
+so they still agree.
+
+00:06:03.047 --> 00:06:04.817
+Here's the choice we started with.
+
+00:06:04.817 --> 00:06:07.067
+On a drawing that includes the housing,
+
+00:06:07.067 --> 00:06:09.497
+we can show the actual
+push at bearing height.
+
+00:06:09.497 --> 00:06:13.877
+On a drawing of the rail alone,
+we show the force and the couple together.
+
+00:06:14.758 --> 00:06:16.198
+Choose one description.
+
+00:06:16.198 --> 00:06:20.138
+If we kept the original push and
+added the replacement as well,
+
+00:06:20.138 --> 00:06:23.778
+we'd count the bearing load
+twice. Neither diagram tells
+
+00:06:23.778 --> 00:06:26.718
+us how that load divides between
+individual mounting bolts.
+
+00:06:27.493 --> 00:06:29.353
+Suppose the shaft stays where it is,
+
+00:06:29.353 --> 00:06:31.683
+but we raise the rail halfway toward it.
+
+00:06:31.683 --> 00:06:33.243
+Keep the bearing force fixed.
+
+00:06:33.243 --> 00:06:37.783
+What should happen to the straight
+arrow and the curved arrow on the rail?
+
+00:06:41.945 --> 00:06:44.745
+The straight arrow stays
+at fifteen newtons.
+
+00:06:44.745 --> 00:06:47.215
+The gap is now forty millimeters.
+
+00:06:47.215 --> 00:06:51.095
+With half the original arm,
+we get half the moment.
+
+00:06:51.095 --> 00:06:53.995
+That gives zero point six
+zero newton meters clockwise.
+
+00:06:55.095 --> 00:06:57.415
+Bring the rail all the way
+up to the force line.
+
+00:06:57.415 --> 00:07:00.275
+The gap is now zero,
+so the couple disappears.
+
+00:07:01.482 --> 00:07:05.522
+Return to the original rail.
+We know what the bearing puts into it.
+
+00:07:05.522 --> 00:07:08.462
+If we cut through the rail
+just beside that bearing,
+
+00:07:08.462 --> 00:07:12.132
+what would the missing piece have
+to do to hold the rest in equilibrium?
+

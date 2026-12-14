@@ -90,5 +90,33 @@ window.ocwVideoVersions = {
   "23 Integrated gear and shaft redesign.mp4": {
     "version": 2,
     "sha256": "95453c35e32f40375382bdf36b3f9b2f8383e4eeada33c933b59bdf200f277b1"
+  },
+  "Studio/01 Torque and moment arms.mp4": {
+    "version": 1,
+    "sha256": "274e702d0d6b42296d7721d394c6ca298ef636b8d2ccf11e2a8d08c6a69d43ab"
+  },
+  "Studio/02 Rotational power and efficiency.mp4": {
+    "version": 1,
+    "sha256": "368d9d0f25c8a31a31afcb1de7afb02b629be3d3b138a86264681c6c5225bce3"
+  },
+  "Studio/03 Free-body diagrams and load paths.mp4": {
+    "version": 1,
+    "sha256": "2b890e819b523e4d65b2b8e9cc363622a6e5be3a0cb8c3d5b9fa11b6aaf8d9d4"
+  },
+  "Studio/04 Support constraints and reaction forces.mp4": {
+    "version": 1,
+    "sha256": "f480509688e404000432d50aa24ec3988c51fb9141bf9566d9e1373c684a806e"
+  },
+  "Studio/05 Equivalent force and couple systems.mp4": {
+    "version": 1,
+    "sha256": "37fa99dc2e77dab2093b8a482564a2504df6151286bd5bf8c1fb69cc3c667615"
+  },
+  "Studio/11 Centroids and neutral axes.mp4": {
+    "version": 1,
+    "sha256": "3dcf48b930a223a470a133ab2591d369aa93197e48927088ac5db7472fe5d14a"
+  },
+  "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
+    "version": 1,
+    "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
   }
 };

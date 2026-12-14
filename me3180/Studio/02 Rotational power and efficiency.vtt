@@ -1,0 +1,389 @@
+WEBVTT
+
+00:00:00.390 --> 00:00:02.300
+Here’s our fabric winder again.
+
+00:00:02.300 --> 00:00:05.330
+The fabric pulls to the right
+with twenty newtons.
+
+00:00:05.330 --> 00:00:09.660
+As the roll fills, the distance
+from the shaft to that pull doubles.
+
+00:00:09.660 --> 00:00:13.690
+So the shaft torque we need rises
+from two to four newton meters.
+
+00:00:14.623 --> 00:00:17.813
+The original motor could deliver
+only three newton meters.
+
+00:00:17.813 --> 00:00:22.113
+It couldn’t finish the roll.
+Today we’re specifying a replacement.
+
+00:00:22.113 --> 00:00:24.923
+We’ll work out what it
+must deliver at the shaft,
+
+00:00:24.923 --> 00:00:27.823
+assuming steady running and
+negligible friction at the roll.
+
+00:00:28.760 --> 00:00:31.050
+The customer adds a speed requirement.
+
+00:00:31.050 --> 00:00:34.470
+Keep the fabric moving to the left
+at one meter per second,
+
+00:00:34.470 --> 00:00:38.470
+with no slipping. We’ll call
+this straight-line speed v.
+
+00:00:38.470 --> 00:00:40.720
+The machine has to take up the same length
+
+00:00:40.720 --> 00:00:42.910
+of cloth every second, at either radius.
+
+00:00:43.952 --> 00:00:47.692
+When the torque doubles, do we have
+to buy twice as much motor power?
+
+00:00:47.692 --> 00:00:49.982
+Before you decide, think about the number
+
+00:00:49.982 --> 00:00:52.122
+of turns the shaft
+completes in one second.
+
+00:00:55.515 --> 00:00:58.005
+Watch one complete turn
+of the starting roll.
+
+00:00:58.005 --> 00:01:01.695
+Picture peeling off just that
+outer wrap and laying it flat.
+
+00:01:01.695 --> 00:01:05.495
+Its length is the distance around
+the circle, the circumference.
+
+00:01:05.495 --> 00:01:09.755
+Assume the cloth is thin enough that
+one layer hardly changes the radius.
+
+00:01:10.715 --> 00:01:14.855
+Call the radius r, and call the length
+of strip taken up in one turn s.
+
+00:01:14.855 --> 00:01:18.805
+The distance around a circle
+is two pi times its radius.
+
+00:01:18.805 --> 00:01:22.065
+With a radius of a tenth of a meter,
+
+00:01:22.065 --> 00:01:24.045
+that gives about 0.628 meters of fabric.
+
+00:01:24.953 --> 00:01:29.913
+Now look at the full roll.
+Its radius is two tenths of a meter.
+
+00:01:29.913 --> 00:01:32.423
+One turn takes up about
+1.257 meters of cloth.
+
+00:01:32.423 --> 00:01:35.883
+Compare the two lengths on the same scale.
+
+00:01:35.883 --> 00:01:37.883
+The bottom strip is twice as long.
+
+00:01:38.762 --> 00:01:42.302
+How long does each turn
+take? Call that time t.
+
+00:01:42.302 --> 00:01:46.462
+Divide the length of cloth by
+its speed. At one meter per second,
+
+00:01:46.462 --> 00:01:50.202
+the starting roll takes
+about 0.628 seconds per turn.
+
+00:01:51.118 --> 00:01:54.798
+The full roll takes twice as
+long. It turns half as often,
+
+00:01:54.798 --> 00:01:57.878
+even though the fabric moves
+at exactly the same speed.
+
+00:01:57.878 --> 00:02:00.848
+Hold onto that distinction
+between the motion
+
+00:02:00.848 --> 00:02:02.398
+of the strip and
+the rotation of the shaft.
+
+00:02:03.765 --> 00:02:06.265
+Let’s ask how much energy
+the drum gives the fabric.
+
+00:02:06.265 --> 00:02:11.195
+The drum pulls the fabric to the left,
+in the direction the fabric moves.
+
+00:02:11.195 --> 00:02:15.195
+When a force acts along the motion,
+we call the energy it transfers work.
+
+00:02:16.265 --> 00:02:19.965
+Work equals the force times
+the distance traveled along that force.
+
+00:02:19.965 --> 00:02:21.815
+For one turn of the starting roll,
+
+00:02:21.815 --> 00:02:26.175
+multiply twenty newtons by
+the length of that first wrap.
+
+00:02:26.175 --> 00:02:30.035
+That’s about 12.57 joules.
+A joule is a unit of energy.
+
+00:02:31.025 --> 00:02:36.435
+On the full roll, the force is unchanged
+and the distance per turn doubles.
+
+00:02:36.435 --> 00:02:38.585
+That gives about 25.13 joules.
+
+00:02:38.585 --> 00:02:41.105
+So one turn really does
+take twice the work.
+
+00:02:41.105 --> 00:02:43.765
+But remember how long that turn takes.
+
+00:02:44.557 --> 00:02:48.387
+Power, capital P, tells us how
+much work we do per second.
+
+00:02:48.387 --> 00:02:52.087
+Divide the work for one turn
+by the time for that same turn.
+
+00:02:52.087 --> 00:02:55.047
+The starting roll needs
+twenty joules per second.
+
+00:02:55.047 --> 00:02:56.647
+We call that twenty watts.
+
+00:02:57.532 --> 00:03:00.502
+Now divide the full roll’s
+work by its longer time.
+
+00:03:00.502 --> 00:03:04.172
+Both numbers doubled,
+so their ratio stays the same.
+
+00:03:04.172 --> 00:03:06.962
+We still need twenty
+watts of useful power.
+
+00:03:06.962 --> 00:03:09.772
+We’ve kept the unrounded
+values in the calculation.
+
+00:03:11.145 --> 00:03:13.585
+There’s a quicker way to see it.
+
+00:03:13.585 --> 00:03:17.015
+Work is force times distance,
+and distance divided by time is speed.
+
+00:03:17.015 --> 00:03:21.295
+That means the useful power
+equals force times fabric speed.
+
+00:03:21.295 --> 00:03:24.225
+Twenty newtons, moving
+at one meter per second,
+
+00:03:24.225 --> 00:03:26.085
+gives twenty watts at either radius.
+
+00:03:27.335 --> 00:03:29.655
+A motor supplier needs a rotation rate.
+
+00:03:29.655 --> 00:03:31.995
+We’ll measure angle in radians.
+
+00:03:31.995 --> 00:03:35.655
+On the circle, mark off
+an arc as long as one radius.
+
+00:03:35.655 --> 00:03:38.885
+The angle it sweeps out
+at the center is one radian.
+
+00:03:39.690 --> 00:03:42.580
+A whole turn covers two
+pi radii around the rim,
+
+00:03:42.580 --> 00:03:44.980
+so it sweeps through two pi radians.
+
+00:03:44.980 --> 00:03:49.700
+Angular speed, the Greek letter omega,
+is the angle turned per second.
+
+00:03:49.700 --> 00:03:53.380
+For one turn, divide two pi
+radians by the time for that turn.
+
+00:03:54.360 --> 00:03:56.180
+That gives ten radians per second on
+
+00:03:56.180 --> 00:03:59.180
+the starting roll and
+five on the full roll.
+
+00:03:59.180 --> 00:04:03.800
+To get revolutions per minute,
+divide by two pi radians per revolution,
+
+00:04:03.800 --> 00:04:06.450
+then multiply by sixty seconds per minute.
+
+00:04:06.450 --> 00:04:08.770
+The supplier would see about ninety-five
+
+00:04:08.770 --> 00:04:10.540
+and forty-eight revolutions per minute.
+
+00:04:11.873 --> 00:04:15.553
+Here’s why the shaft calculation
+agrees with the fabric calculation.
+
+00:04:15.553 --> 00:04:18.983
+Each radian of rotation
+pulls in one radius of cloth.
+
+00:04:18.983 --> 00:04:22.393
+So fabric speed equals
+radius times angular speed.
+
+00:04:22.393 --> 00:04:24.723
+Substitute that into force times speed.
+
+00:04:25.755 --> 00:04:27.685
+Force times radius is our torque, T.
+
+00:04:27.685 --> 00:04:32.295
+That leaves power equal
+to torque times angular speed,
+
+00:04:32.295 --> 00:04:33.835
+in radians per second.
+
+00:04:33.835 --> 00:04:36.645
+Two times ten and four times
+five both give twenty watts.
+
+00:04:36.645 --> 00:04:41.685
+Would you get the same answer if we
+kept the shaft speed fixed instead?
+
+00:04:45.183 --> 00:04:46.633
+At ten radians per second,
+
+00:04:46.633 --> 00:04:49.813
+the full roll would pull
+in two meters every second.
+
+00:04:49.813 --> 00:04:53.013
+Four newton meters times ten radians per
+
+00:04:53.013 --> 00:04:54.583
+second really would take forty watts.
+
+00:04:54.583 --> 00:04:58.103
+That would violate
+the customer’s speed requirement.
+
+00:04:59.205 --> 00:05:02.905
+So far we’ve calculated useful
+power at the output shaft.
+
+00:05:02.905 --> 00:05:06.755
+Some energy also goes into
+heating the motor and its drive.
+
+00:05:06.755 --> 00:05:11.155
+The electrical supply must provide both
+the useful output and those losses.
+
+00:05:12.003 --> 00:05:16.673
+Efficiency, the Greek letter eta,
+is the useful output divided by the input.
+
+00:05:16.673 --> 00:05:19.683
+Suppose the drive converts
+eighty percent of its input
+
+00:05:19.683 --> 00:05:23.183
+into useful shaft power
+at both operating points.
+
+00:05:23.183 --> 00:05:26.243
+For every hundred joules going in,
+eighty reach the shaft.
+
+00:05:27.025 --> 00:05:29.415
+Divide twenty watts by zero point eight.
+
+00:05:29.415 --> 00:05:33.205
+We draw twenty-five watts,
+and five watts leave as heat.
+
+00:05:33.205 --> 00:05:37.455
+Ask the supplier to confirm both
+torque and speed combinations.
+
+00:05:37.455 --> 00:05:40.685
+A power rating alone can’t
+tell us whether the shaft can
+
+00:05:40.685 --> 00:05:44.135
+deliver four newton meters
+at five radians per second.
+
+00:05:45.712 --> 00:05:49.512
+That settles what the replacement
+drive must deliver in steady operation.
+
+00:05:49.512 --> 00:05:52.452
+Look back at the twenty-newton
+pull on the drum.
+
+00:05:52.452 --> 00:05:55.582
+The shaft sits in bearings
+attached to a rail.
+
+00:05:55.582 --> 00:05:58.582
+If the machine stays in place,
+how does that sideways force
+
+00:05:58.582 --> 00:06:01.642
+reach the rail, and how much
+goes through each bearing?
+

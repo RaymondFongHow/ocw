@@ -1,0 +1,563 @@
+WEBVTT
+
+00:00:00.280 --> 00:00:03.450
+You’re looking straight down
+at the shaft of our fabric winder.
+
+00:00:03.450 --> 00:00:07.280
+The fabric pulls toward the top
+of the page with twenty newtons.
+
+00:00:07.280 --> 00:00:10.280
+We need to know how much of that
+pull reaches each bearing.
+
+00:00:11.148 --> 00:00:13.308
+The shaft runs from left to right.
+
+00:00:13.308 --> 00:00:16.108
+Bearing A on the left and bearing B on
+
+00:00:16.108 --> 00:00:18.178
+the right are four
+hundred millimeters apart.
+
+00:00:18.178 --> 00:00:20.813
+For now, the pull acts
+halfway between them.
+
+00:00:21.910 --> 00:00:24.000
+The two red arrows
+pointing down the page are
+
+00:00:24.000 --> 00:00:26.690
+the forces the bearings
+exert on the shaft.
+
+00:00:26.690 --> 00:00:32.150
+We call these reactions.
+The labels are R sub A and R sub B.
+
+00:00:32.150 --> 00:00:35.170
+A positive value means
+the force points as drawn.
+
+00:00:36.185 --> 00:00:38.165
+The shaft doesn’t accelerate sideways,
+
+00:00:38.165 --> 00:00:41.025
+so these two forces together
+have to cancel the pull.
+
+00:00:41.025 --> 00:00:43.455
+They must add up to twenty newtons.
+
+00:00:43.455 --> 00:00:46.315
+The sixty newtons
+of weight act vertically.
+
+00:00:46.315 --> 00:00:48.235
+We handle that load in the side view.
+
+00:00:49.147 --> 00:00:52.507
+Here are two guesses.
+Ten newtons at each bearing.
+
+00:00:52.507 --> 00:00:55.327
+Or five on the left and
+fifteen on the right.
+
+00:00:55.327 --> 00:00:59.497
+Both add up to twenty.
+Why would you rule one of them out?
+
+00:01:03.163 --> 00:01:05.913
+Imagine pushing harder on
+the right than on the left.
+
+00:01:05.913 --> 00:01:08.803
+The shaft would tend
+to turn in this top view.
+
+00:01:08.803 --> 00:01:10.713
+Before we use that observation,
+
+00:01:10.713 --> 00:01:14.103
+we need to know whether the supports
+themselves can resist a turn.
+
+00:01:14.952 --> 00:01:18.442
+Let’s take a side view of a beam
+for a moment. At a support,
+
+00:01:18.442 --> 00:01:23.002
+ask what movement the beam would
+make if we took that support away.
+
+00:01:23.002 --> 00:01:24.402
+A constraint prevents a movement.
+
+00:01:24.402 --> 00:01:27.022
+A reaction is what
+enforces the constraint.
+
+00:01:28.098 --> 00:01:31.868
+A smooth roller lets the beam
+slide along the surface and turn.
+
+00:01:31.868 --> 00:01:36.488
+While the beam is in contact,
+the roller can push straight up on it.
+
+00:01:36.488 --> 00:01:38.228
+That gives us one reaction force.
+
+00:01:39.307 --> 00:01:42.927
+A pin keeps the end from moving
+either horizontally or vertically.
+
+00:01:42.927 --> 00:01:44.707
+It still lets the beam turn.
+
+00:01:44.707 --> 00:01:47.257
+So we draw two force
+components at the pin.
+
+00:01:48.288 --> 00:01:50.888
+A clamp also prevents
+the end from turning.
+
+00:01:50.888 --> 00:01:55.378
+The wall can supply a turning effect
+of its own, called a reaction moment.
+
+00:01:55.378 --> 00:01:57.818
+The curved arrow represents that moment.
+
+00:01:58.830 --> 00:02:00.350
+Back to our shaft.
+
+00:02:00.350 --> 00:02:04.550
+We model each bearing as a simple
+support against sideways motion.
+
+00:02:04.550 --> 00:02:07.840
+It allows a small change
+in the slope of the shaft.
+
+00:02:07.840 --> 00:02:10.810
+Neither bearing supplies
+a reaction moment in this model.
+
+00:02:11.962 --> 00:02:14.112
+That small tilt
+is different from the normal
+
+00:02:14.112 --> 00:02:16.562
+spinning of the shaft
+about its own length.
+
+00:02:16.562 --> 00:02:20.042
+We’re asking whether the shaft
+line turns on this page.
+
+00:02:20.042 --> 00:02:22.112
+In steady operation, it stays put.
+
+00:02:23.228 --> 00:02:25.648
+The two guesses had the same total force.
+
+00:02:25.648 --> 00:02:28.858
+To tell them apart, let’s
+compare their turning effects.
+
+00:02:28.858 --> 00:02:31.158
+We can add moments about any point.
+
+00:02:31.158 --> 00:02:34.018
+Which point would make one
+of our unknowns drop out?
+
+00:02:37.303 --> 00:02:38.783
+Choose the left bearing.
+
+00:02:38.783 --> 00:02:42.763
+The line of action of its reaction
+goes right through the point we chose.
+
+00:02:42.763 --> 00:02:44.673
+Its moment arm is zero.
+
+00:02:44.673 --> 00:02:47.533
+That’s why we can solve for
+the other reaction first.
+
+00:02:48.608 --> 00:02:51.358
+We’ll count counterclockwise
+moments as positive.
+
+00:02:51.358 --> 00:02:55.048
+Imagine holding the shaft at the left
+bearing and letting the fabric pull.
+
+00:02:55.048 --> 00:02:58.118
+The right end would swing up the page,
+
+00:02:58.118 --> 00:03:00.058
+so the fabric gives a positive moment.
+
+00:03:01.000 --> 00:03:04.280
+Call the pull F.
+Use the lowercase letter a for
+
+00:03:04.280 --> 00:03:06.940
+its perpendicular distance
+from the left bearing.
+
+00:03:06.940 --> 00:03:10.640
+The moment from the fabric
+is positive F times that distance.
+
+00:03:11.475 --> 00:03:15.355
+Now look at the right bearing.
+Its arrow points down the page.
+
+00:03:15.355 --> 00:03:17.795
+It tends to turn the shaft clockwise.
+
+00:03:17.795 --> 00:03:22.345
+Multiply R sub B by the span L,
+and give that moment a minus sign.
+
+00:03:23.347 --> 00:03:27.387
+These two moments cancel. The large
+Greek letter sigma means add up.
+
+00:03:27.387 --> 00:03:29.997
+Read the line from left to right.
+
+00:03:29.997 --> 00:03:33.487
+The sum of moments about the left
+bearing equals the fabric
+
+00:03:33.487 --> 00:03:37.307
+force times its arm, minus
+the right reaction times the span.
+
+00:03:37.307 --> 00:03:38.847
+That sum must be zero.
+
+00:03:39.742 --> 00:03:42.032
+Move the negative term to the other side.
+
+00:03:42.032 --> 00:03:45.302
+The force at B acts over the full span.
+
+00:03:45.302 --> 00:03:47.822
+The fabric force acts
+over only part of it.
+
+00:03:48.745 --> 00:03:50.945
+Now divide both sides by the span.
+
+00:03:50.945 --> 00:03:52.585
+The right bearing carries
+the pull times the fraction
+
+00:03:52.585 --> 00:03:56.075
+of the span we’ve traveled
+from the left bearing.
+
+00:03:56.075 --> 00:03:58.465
+Look where that fraction
+comes from in the drawing.
+
+00:03:59.620 --> 00:04:02.250
+Recover the left reaction
+from force balance.
+
+00:04:02.250 --> 00:04:04.730
+Take the total pull and subtract the part
+
+00:04:04.730 --> 00:04:06.450
+already carried by the right bearing.
+
+00:04:07.295 --> 00:04:10.035
+Let’s use those two results
+on the centered roll.
+
+00:04:10.035 --> 00:04:13.425
+The distance to the pull
+is two hundred millimeters.
+
+00:04:13.425 --> 00:04:15.915
+The span is four hundred millimeters.
+
+00:04:15.915 --> 00:04:18.725
+So what fraction of the pull
+reaches the right bearing?
+
+00:04:21.565 --> 00:04:26.535
+One half. The millimeters cancel,
+leaving twenty newtons times one half.
+
+00:04:26.535 --> 00:04:28.525
+That’s ten newtons at B.
+
+00:04:29.318 --> 00:04:30.958
+Subtract ten from twenty.
+
+00:04:30.958 --> 00:04:33.998
+That leaves ten newtons
+at the left bearing.
+
+00:04:33.998 --> 00:04:37.508
+Equal sharing works here because
+the pull sits at the midpoint.
+
+00:04:38.288 --> 00:04:40.158
+Let’s see why the other guess fails.
+
+00:04:40.158 --> 00:04:43.428
+Fifteen newtons acting over
+four hundred millimeters would
+
+00:04:43.428 --> 00:04:46.838
+give a clockwise moment of six
+thousand newton millimeters.
+
+00:04:46.838 --> 00:04:50.178
+The fabric supplies only four
+thousand in the opposite direction.
+
+00:04:51.255 --> 00:04:53.145
+Now move the fabric pull toward B,
+
+00:04:53.145 --> 00:04:56.275
+to three hundred millimeters
+from the left bearing.
+
+00:04:56.275 --> 00:04:58.515
+Keep the pull at twenty newtons.
+
+00:04:58.515 --> 00:05:01.895
+Before calculating, which
+reaction must get larger?
+
+00:05:01.895 --> 00:05:04.755
+Think about the two lever
+arms measured from the left.
+
+00:05:08.765 --> 00:05:10.965
+The fabric gets a longer lever arm.
+
+00:05:10.965 --> 00:05:13.355
+The right bearing is still
+in the same place,
+
+00:05:13.355 --> 00:05:15.815
+so it needs more force
+to counter that moment.
+
+00:05:15.815 --> 00:05:18.265
+Three hundred over four
+hundred gives three quarters.
+
+00:05:19.258 --> 00:05:22.668
+Three quarters of twenty
+gives fifteen newtons at B.
+
+00:05:22.668 --> 00:05:25.238
+The remaining five newtons act at A.
+
+00:05:25.238 --> 00:05:29.238
+Our second guess works
+perfectly for this new geometry.
+
+00:05:30.047 --> 00:05:32.907
+Let’s check by taking
+moments about B instead.
+
+00:05:32.907 --> 00:05:36.557
+We need the small gap between
+the fabric and the right bearing.
+
+00:05:36.557 --> 00:05:39.557
+The span minus the distance we moved from
+
+00:05:39.557 --> 00:05:41.137
+the left gives one hundred millimeters.
+
+00:05:41.923 --> 00:05:44.273
+About this new point, five newtons on
+
+00:05:44.273 --> 00:05:46.473
+the left turn the shaft counterclockwise.
+
+00:05:46.473 --> 00:05:49.293
+The twenty newton pull turns it clockwise.
+
+00:05:49.293 --> 00:05:53.643
+Both moments have magnitude two thousand
+newton millimeters. They cancel.
+
+00:05:55.065 --> 00:05:57.125
+Suppose we extend the shaft past the right
+
+00:05:57.125 --> 00:05:59.805
+bearing and mount the roll
+on that extension.
+
+00:05:59.805 --> 00:06:03.655
+The pull now acts five hundred
+millimeters from the left bearing.
+
+00:06:03.655 --> 00:06:05.605
+We call this an overhung load.
+
+00:06:06.463 --> 00:06:08.013
+We haven’t moved the bearings.
+
+00:06:08.013 --> 00:06:10.663
+Five hundred over four
+hundred is one and a quarter.
+
+00:06:10.663 --> 00:06:13.663
+So the right reaction
+is twenty five newtons.
+
+00:06:13.663 --> 00:06:16.693
+Can one bearing really carry
+more than the whole pull?
+
+00:06:19.792 --> 00:06:21.242
+Use the force balance.
+
+00:06:21.242 --> 00:06:25.792
+Twenty minus twenty five gives negative
+five newtons for the left reaction.
+
+00:06:25.792 --> 00:06:28.882
+What does the minus sign
+tell us to do to the drawing?
+
+00:06:32.017 --> 00:06:34.357
+Reverse the arrow at the left bearing.
+
+00:06:34.357 --> 00:06:38.867
+That bearing pushes the shaft toward
+the top of the page with five newtons.
+
+00:06:38.867 --> 00:06:41.667
+The fabric adds twenty
+in the same direction.
+
+00:06:41.667 --> 00:06:44.667
+Together they balance
+the twenty five at B.
+
+00:06:45.573 --> 00:06:48.903
+A bearing that surrounds the shaft
+can press from either side.
+
+00:06:48.903 --> 00:06:52.983
+But a support that can only
+push one way might lose contact.
+
+00:06:52.983 --> 00:06:54.573
+Let’s test that distinction.
+
+00:06:55.352 --> 00:06:58.152
+Try the same distances
+on an overhanging plank.
+
+00:06:58.152 --> 00:07:01.562
+In this side view, a twenty
+newton weight pulls down.
+
+00:07:01.562 --> 00:07:04.742
+The plank just rests
+on two smooth rollers.
+
+00:07:04.742 --> 00:07:08.782
+Ignore the plank’s own weight.
+What happens to its left end?
+
+00:07:12.413 --> 00:07:16.133
+The left end rises.
+Holding it down at the left
+
+00:07:16.133 --> 00:07:18.593
+support would take five
+newtons of downward force.
+
+00:07:18.593 --> 00:07:20.803
+The roller underneath can only push up.
+
+00:07:20.803 --> 00:07:23.733
+The assumed equilibrium
+is impossible unless we add
+
+00:07:23.733 --> 00:07:27.293
+a strap to hold the plank
+down or change the layout.
+
+00:07:28.138 --> 00:07:30.978
+Return to the winder, with the pull
+between the bearings again,
+
+00:07:30.978 --> 00:07:33.158
+three hundred millimeters from the left.
+
+00:07:33.158 --> 00:07:37.308
+These five and fifteen newton
+arrows are forces on the shaft.
+
+00:07:37.308 --> 00:07:39.638
+We now want the forces on the supports.
+
+00:07:40.513 --> 00:07:42.033
+Start with the right bearing.
+
+00:07:42.033 --> 00:07:44.873
+The bearing pushes
+the shaft down the page.
+
+00:07:44.873 --> 00:07:47.963
+By Newton’s third law,
+the shaft pushes the bearing
+
+00:07:47.963 --> 00:07:50.513
+up the page with the same fifteen newtons.
+
+00:07:50.513 --> 00:07:52.813
+The arrows belong on different bodies.
+
+00:07:53.790 --> 00:07:56.720
+The same reversal gives
+five newtons on the left.
+
+00:07:56.720 --> 00:07:58.900
+Through their housings, the two bearings
+
+00:07:58.900 --> 00:08:01.420
+pass the full twenty newtons to the rail.
+
+00:08:01.420 --> 00:08:03.980
+These are still just the sideways forces.
+
+00:08:04.787 --> 00:08:07.407
+Now look along the shaft
+at the right housing.
+
+00:08:07.407 --> 00:08:11.547
+That sideways force acts horizontally,
+at the height of the shaft.
+
+00:08:11.547 --> 00:08:14.057
+The housing is bolted to the rail below.
+
+00:08:14.057 --> 00:08:17.877
+If we move the arrow down to the rail,
+what happens to its turning effect?
+

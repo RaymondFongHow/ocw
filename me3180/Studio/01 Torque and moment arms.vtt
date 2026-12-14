@@ -1,0 +1,443 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:03.530
+This machine wraps a long
+strip of fabric around a drum.
+
+00:00:03.530 --> 00:00:06.250
+We're looking straight
+at the end of the drum.
+
+00:00:06.250 --> 00:00:09.100
+As more layers wrap around it,
+the roll gets thicker.
+
+00:00:10.048 --> 00:00:12.218
+The shaft is the rod through the center.
+
+00:00:12.218 --> 00:00:17.078
+A motor behind the roll turns that
+shaft. Watch the top of the drum.
+
+00:00:17.078 --> 00:00:20.288
+To bring in fabric from the right,
+which way should the top move?
+
+00:00:23.067 --> 00:00:25.967
+To the left. From our end of the shaft,
+
+00:00:25.967 --> 00:00:28.607
+that means the drum
+turns counterclockwise.
+
+00:00:28.607 --> 00:00:31.067
+Follow the curved arrow around to the top.
+
+00:00:32.260 --> 00:00:36.150
+Now think about the pull.
+The drum pulls the fabric to the left.
+
+00:00:36.150 --> 00:00:39.260
+The fabric pulls back on
+the drum, to the right.
+
+00:00:39.260 --> 00:00:41.910
+This straight arrow shows
+the force on the drum.
+
+00:00:42.770 --> 00:00:46.640
+We want the fabric to stay
+taut so it wraps evenly.
+
+00:00:46.640 --> 00:00:50.280
+We'll keep that pulling force,
+called the tension, at twenty newtons.
+
+00:00:50.280 --> 00:00:52.280
+The newton is a unit of force.
+
+00:00:53.275 --> 00:00:57.185
+Here's the design question.
+If that pull stays exactly the same,
+
+00:00:57.185 --> 00:00:59.905
+will the motor that starts
+the roll be able to finish it?
+
+00:00:59.905 --> 00:01:02.435
+Think about what changes
+as the roll fills.
+
+00:01:05.708 --> 00:01:09.798
+Let's take the fabric off for a moment
+and fit a hand crank to the shaft.
+
+00:01:09.798 --> 00:01:12.928
+The handle is a hundred
+millimeters from the center.
+
+00:01:12.928 --> 00:01:15.038
+Imagine grabbing it at the very top.
+
+00:01:15.925 --> 00:01:17.845
+Pull to the right with twenty newtons.
+
+00:01:17.845 --> 00:01:21.735
+If the shaft is free to turn,
+the crank starts moving clockwise.
+
+00:01:21.735 --> 00:01:25.345
+We call the turning effect
+of a force about an axis its torque.
+
+00:01:26.118 --> 00:01:29.278
+Now put the handle over
+to the right. Same crank.
+
+00:01:29.278 --> 00:01:31.758
+Same force, still pulling to the right.
+
+00:01:31.758 --> 00:01:34.198
+What would happen if you
+pulled here from rest?
+
+00:01:37.618 --> 00:01:39.338
+The crank wouldn't start turning.
+
+00:01:39.338 --> 00:01:42.058
+The force points straight
+away from the shaft.
+
+00:01:42.058 --> 00:01:44.478
+Its line passes right through the center.
+
+00:01:44.478 --> 00:01:46.538
+You can load the shaft
+without twisting it.
+
+00:01:47.587 --> 00:01:50.327
+Extend the first arrow
+into a straight line too.
+
+00:01:50.327 --> 00:01:52.727
+This is the line of action of the force.
+
+00:01:52.727 --> 00:01:55.167
+How far does this line miss the center by?
+
+00:01:55.952 --> 00:01:58.882
+Measure the shortest distance
+from the center to that line.
+
+00:01:58.882 --> 00:02:01.832
+The little square marks a right angle.
+
+00:02:01.832 --> 00:02:03.712
+This distance is called the moment arm.
+
+00:02:03.712 --> 00:02:05.872
+Here it's the full hundred millimeters.
+
+00:02:06.768 --> 00:02:08.388
+Try the position in between.
+
+00:02:08.388 --> 00:02:11.718
+The handle is still a hundred
+millimeters from the shaft center,
+
+00:02:11.718 --> 00:02:13.878
+but only sixty millimeters above it.
+
+00:02:13.878 --> 00:02:15.808
+Which distance is the moment arm?
+
+00:02:19.583 --> 00:02:22.843
+Sixty millimeters. The pull is horizontal,
+
+00:02:22.843 --> 00:02:25.523
+so we measure vertically
+to its line of action.
+
+00:02:25.523 --> 00:02:29.553
+The length of the crank hasn't
+changed. The moment arm has.
+
+00:02:30.765 --> 00:02:32.925
+Read the moment arms from left to right.
+
+00:02:32.925 --> 00:02:36.185
+A hundred millimeters,
+zero, and sixty millimeters.
+
+00:02:36.185 --> 00:02:39.755
+With the same pull, a longer moment
+arm gives a bigger turning effect.
+
+00:02:39.755 --> 00:02:42.335
+How do we put a number on that effect?
+
+00:02:43.793 --> 00:02:45.173
+Start with the force.
+
+00:02:45.173 --> 00:02:48.713
+I'll use the letter F for the size
+of the pull, measured in newtons.
+
+00:02:49.500 --> 00:02:51.790
+Lowercase d stands for the moment arm.
+
+00:02:51.790 --> 00:02:55.720
+Measure from the shaft center,
+at right angles to the force line.
+
+00:02:55.720 --> 00:02:57.860
+We'll use meters for this distance.
+
+00:02:58.655 --> 00:03:03.145
+We define the size of the torque,
+capital T, as force times moment arm.
+
+00:03:03.145 --> 00:03:04.695
+Read that as T equals F times d.
+
+00:03:04.695 --> 00:03:09.795
+A newton times a meter gives us
+the unit of torque, the newton meter.
+
+00:03:10.960 --> 00:03:12.600
+Back to the winding machine.
+
+00:03:12.600 --> 00:03:15.920
+The fabric comes in from
+the right along a straight line.
+
+00:03:15.920 --> 00:03:20.150
+That line just touches the roll
+at the top. We call it a tangent.
+
+00:03:21.052 --> 00:03:23.632
+A radius runs from the center to the edge.
+
+00:03:23.632 --> 00:03:25.952
+At the point where
+the fabric meets the roll,
+
+00:03:25.952 --> 00:03:28.392
+this radius is perpendicular to the strip.
+
+00:03:28.392 --> 00:03:31.132
+So here the moment arm
+equals the roll radius.
+
+00:03:32.308 --> 00:03:35.228
+We're starting with a radius
+of one hundred millimeters.
+
+00:03:35.228 --> 00:03:37.708
+There are a thousand
+millimeters in a meter.
+
+00:03:37.708 --> 00:03:41.038
+Divide by a thousand, and our
+moment arm is a tenth of a meter.
+
+00:03:42.320 --> 00:03:43.840
+Now use the two measurements.
+
+00:03:43.840 --> 00:03:47.150
+Twenty newtons of pull, times
+a tenth of a meter of moment arm.
+
+00:03:48.302 --> 00:03:50.522
+That gives two newton meters of torque.
+
+00:03:50.522 --> 00:03:53.480
+Which way would the fabric
+alone try to turn the drum?
+
+00:03:56.542 --> 00:04:00.492
+Clockwise. At the top of the roll,
+the fabric pulls to the right.
+
+00:04:00.492 --> 00:04:02.522
+That would unwind the roll.
+
+00:04:02.522 --> 00:04:04.942
+The motor has to oppose
+that turning effect.
+
+00:04:05.732 --> 00:04:08.082
+Consider a short stretch
+of steady running.
+
+00:04:08.082 --> 00:04:11.612
+The roll is turning without
+speeding up or slowing down.
+
+00:04:11.612 --> 00:04:14.002
+For this first estimate, ignore friction
+
+00:04:14.002 --> 00:04:16.492
+and the small change in
+radius during that stretch.
+
+00:04:17.303 --> 00:04:21.113
+The motor has to apply two newton
+meters of torque, counterclockwise.
+
+00:04:21.113 --> 00:04:24.783
+The two torques cancel.
+The drum can keep rotating,
+
+00:04:24.783 --> 00:04:28.353
+because zero net torque means
+no change in its rotation rate.
+
+00:04:29.540 --> 00:04:32.850
+The motor we're considering
+can supply up to three newton
+
+00:04:32.850 --> 00:04:35.850
+meters at the shaft. It can
+meet the two we need here.
+
+00:04:35.850 --> 00:04:38.940
+The next question is how much
+the full roll will demand.
+
+00:04:39.962 --> 00:04:41.292
+At the second operating point,
+
+00:04:41.292 --> 00:04:44.002
+the radius has doubled
+to two hundred millimeters.
+
+00:04:44.002 --> 00:04:46.752
+The fabric still pulls
+with twenty newtons.
+
+00:04:46.752 --> 00:04:50.082
+Before calculating, predict what
+happens to the motor torque.
+
+00:04:53.490 --> 00:04:55.100
+The moment arm has doubled.
+
+00:04:55.100 --> 00:04:57.550
+Two hundred millimeters
+is two tenths of a meter.
+
+00:04:58.462 --> 00:05:02.262
+Keep the twenty newtons.
+Multiply by two tenths of a meter.
+
+00:05:02.262 --> 00:05:04.592
+That gives four newton meters of torque.
+
+00:05:06.010 --> 00:05:09.820
+Now we're asking for four,
+and this motor can supply only three.
+
+00:05:09.820 --> 00:05:13.790
+It can't keep the full roll turning
+steadily at the required tension.
+
+00:05:13.790 --> 00:05:17.540
+Where, between these two sizes,
+do we first reach its limit?
+
+00:05:20.695 --> 00:05:23.855
+This time we know the available
+torque and the required pull.
+
+00:05:23.855 --> 00:05:26.075
+The unknown is the moment arm.
+
+00:05:26.075 --> 00:05:28.325
+How could you get that distance by itself?
+
+00:05:31.223 --> 00:05:33.163
+Divide both sides by the force.
+
+00:05:33.163 --> 00:05:36.193
+The force cancels on the right,
+leaving the moment arm.
+
+00:05:36.193 --> 00:05:39.513
+So the distance we want
+is the torque divided by the force.
+
+00:05:40.677 --> 00:05:42.857
+Use the motor's limit
+of three newton meters
+
+00:05:42.857 --> 00:05:45.357
+and the required twenty
+newtons of tension.
+
+00:05:45.357 --> 00:05:47.637
+The newtons cancel, leaving meters.
+
+00:05:48.780 --> 00:05:51.380
+The limiting radius is fifteen
+hundredths of a meter,
+
+00:05:51.380 --> 00:05:53.480
+or a hundred and fifty millimeters.
+
+00:05:53.480 --> 00:05:56.470
+That's halfway between
+our two trial radii.
+
+00:05:56.470 --> 00:06:00.880
+The required torque is halfway between
+two and four, just as we'd expect.
+
+00:06:02.328 --> 00:06:06.388
+Suppose a supplier offers us a roll
+three hundred millimeters in diameter.
+
+00:06:06.388 --> 00:06:08.268
+Would that roll reach the limit,
+
+00:06:08.268 --> 00:06:10.848
+or would it be twice as
+large as we can handle?
+
+00:06:10.848 --> 00:06:13.248
+Point to the distance
+that actually matters.
+
+00:06:18.012 --> 00:06:20.332
+The diameter goes all the way across.
+
+00:06:20.332 --> 00:06:23.212
+The moment arm only goes from
+the center to the fabric.
+
+00:06:23.212 --> 00:06:25.982
+Half of three hundred
+is a hundred and fifty,
+
+00:06:25.982 --> 00:06:28.122
+so that roll is right at our ideal limit.
+
+00:06:29.518 --> 00:06:32.788
+That leaves no extra torque for
+friction or for speeding up.
+
+00:06:32.788 --> 00:06:35.688
+For the original full roll,
+we'd need more than
+
+00:06:35.688 --> 00:06:38.298
+four newton meters once
+we allow for losses.
+
+00:06:38.298 --> 00:06:41.628
+We'd also need to know how
+fast the motor must turn.
+
+00:06:41.628 --> 00:06:43.298
+That's where power comes in.
+
