@@ -1,4 +1,4 @@
-/* OCW self-paced reader 1.2 | Hao Fang
+/* OCW self-paced reader 1.3 | Hao Fang
    Shared controls, visual and note pairing, and step links. One reader per course page. */
 (() => {
   "use strict";
@@ -6,6 +6,37 @@
     const parts = hash.replace(/^#/,"").split("/");
     return {key:parts[0], step:/^\d+$/.test(parts[1]) ? Math.max(1, Number(parts[1])) : 1};
   };
+  function typeset(node) {
+    if (!window.katex) return node;
+    const fragments=[];
+    const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+    while(walker.nextNode()){
+      const t=walker.currentNode;
+      if(t.data.includes("\\(") && !t.parentElement?.closest(".katex,.ocw-math,pre,code,textarea,option,script,style")) fragments.push(t);
+    }
+    for(const t of fragments){
+      const result=document.createDocumentFragment();
+      let end=0;
+      for(const m of t.data.matchAll(/\\\((.+?)\\\)/gs)){
+        result.append(t.data.slice(end,m.index));
+        const span=document.createElement("span");
+        span.className="ocw-math";
+        try{
+          katex.render(m[1],span,{displayMode:false,output:"htmlAndMathml",throwOnError:true,strict:"ignore",trust:false});
+          result.append(span);
+        }catch{
+          result.append(m[1]);
+        }
+        end=m.index+m[0].length;
+      }
+      if(end){result.append(t.data.slice(end));t.replaceWith(result);}
+    }
+    return node;
+  }
+  function text(node,value){
+    node.textContent=value;
+    return typeset(node);
+  }
   function mount(host, {onBoundary, onChange, onExpand}={}) {
     if (typeof host==="string") host=document.querySelector(host);
     if(!host || document.getElementById("ocw-reader")) throw Error("OCW reader needs a unique host.");
@@ -128,7 +159,7 @@
       box.style.top=(originY+y*unit)+"px";
       box.dataset.side=Math.abs(dx/w)>Math.abs(dy/h)?(dx>0?"right":"left"):(dy>0?"bottom":"top");
       box.style.visibility="visible";
-      if(box.scrollHeight>box.clientHeight+1 || box.getBoundingClientRect().height>h*unit+1){
+      if(box.scrollWidth>box.clientWidth+1 || box.scrollHeight>box.clientHeight+1 || box.getBoundingClientRect().height>h*unit+1){
         box.classList.remove("on-board");box.removeAttribute("style");box.removeAttribute("data-side");lastPos=null;return;
       }
       lastPos=best;
@@ -144,7 +175,7 @@
       }
       if(!showing)detail.open=false;
       showing={at:n,ok,anchor:row.anchors?.[n-1]};
-      box.textContent=note;
+      text(box,note);
       arrange();
     }
     dock.addEventListener("change",()=>{
@@ -153,7 +184,11 @@
     });
     const refresh=()=>{if(showing)arrange();};
     new ResizeObserver(refresh).observe(shell);
-    if(document.fonts)document.fonts.ready.then(refresh);
+    if(document.fonts){
+      document.fonts.ready.then(refresh);
+      // New glyphs, including radicals and large operators, can load a later font.
+      document.fonts.addEventListener?.("loadingdone",refresh);
+    }
     function focusBoard(){
       reader.focus({preventScroll:true});
       reader.scrollIntoView({block:"start",behavior:"instant"});
@@ -211,7 +246,7 @@
         }
         visible=n;
         get("step-count").textContent="Step "+n+" / "+all;
-        copy.textContent=row.notes[n-1];
+        text(copy,row.notes[n-1]);
         jump.href=path;
         jump.textContent="Copy step link";
         get("step-hint").textContent=n<all ? "Use the ← and → keys to move between steps." : row.hint || "Try the practice questions below before moving on.";
@@ -307,5 +342,5 @@
     });
     return Object.freeze({open,close,show,focus:focusBoard,get step(){return visible;}});
   }
-  window.OCWReader=Object.freeze({mount,anchor,version:"1.2"});
+  window.OCWReader=Object.freeze({mount,anchor,text,typeset,version:"1.3"});
 })();

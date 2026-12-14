@@ -54,7 +54,7 @@
       const lesson=all[active];if(!lesson||key(lesson.id)!==k)return;
       const [label,,equations,think]=lesson.steps[step-1];
       document.title=lesson.id+' · '+lesson.title+' · Step '+step+' | ME 3017';
-      reveal.textContent=(think?'Pause and predict · ':'')+label;
+      OCWReader.text(reveal,(think?'Pause and predict · ':'')+label);
       formulae.replaceChildren();
       for(const expr of equations){
         const eq=make('div');
@@ -75,14 +75,14 @@
       reveal.textContent='';formulae.replaceChildren();
       $('category').textContent='Lesson '+l.id+' of '+all.length+' · '+l.group;
       $('lesson-title').textContent=l.title;
-      $('goal').textContent=l.goal;
+      OCWReader.text($('goal'),l.goal);
       $('prior').replaceChildren('Builds on ');
       if(i===0)$('prior').append('basic speed and force.');
       else for(const p of l.needs.split(' ')){
         $('prior').append(goLink('#'+key(p)+'/1','Lesson '+p),' ');
       }
       $('transfer').textContent=l.transfer;
-      $('next').textContent=l.next+' ';
+      OCWReader.text($('next'),l.next+' ');
       if(i+1<rows.length)$('next').append(goLink('#'+rows[i+1].key+'/1','Continue to Lesson '+all[i+1].id));
       chapters.length=0;
       $('sections').replaceChildren();

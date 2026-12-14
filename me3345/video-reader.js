@@ -26,9 +26,6 @@ const reader=OCWReader.mount("#step-host",{
     get("sync").textContent="Video at "+prettyTime(start);
     get("tag").textContent=label(selected)+" · "+data(selected).starts.length+" steps";
     document.title=l.title+" · Step "+step+" · ME 3345";
-    window.renderMathInElement?.(get("step-note"),{
-      delimiters:[{left:"\\(",right:"\\)",display:false}],throwOnError:false,trust:false,strict:"ignore"
-    });
     get("step-host").dataset.current=key+"/"+step;
   },
   onBoundary(dir){

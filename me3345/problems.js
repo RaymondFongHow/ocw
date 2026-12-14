@@ -21,7 +21,7 @@
   for(const id of ["jump-index","jump-papers","jump-scope"]){
     el(id).addEventListener("click",e=>{e.preventDefault();visit(el(id).hash.slice(1));});
   }
-  const simple=s=>s.toLowerCase().normalize("NFKD").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+  const simple=s=>s.replace(/\\(?:mathrm|operatorname|text|rm)\b/g,"").replace(/\\,/g," ").toLowerCase().normalize("NFKD").replace(/[^\p{L}\p{N}]+/gu," ").trim();
   const searchable=new Map();
   function selectProblem(p,step=1){
     if(location.hash==="#"+p.key+"/"+step)open(p,step,true);
@@ -72,7 +72,7 @@
     const plain=p.key.startsWith("paper-")||p.key.startsWith("start-")||p.key.startsWith("bank-");
     el("source").textContent=p.label+" · "+(plain?"Original practice":"Analogous example · changed data");
     el("name").textContent=p.title;
-    el("prompt").textContent=p.prompt;typeset(el("prompt"));
+    OCWReader.text(el("prompt"),p.prompt);
     el("solution").replaceChildren();el("math").open=false;
     const prereqs=el("prereqs"),related=el("related");
     prereqs.replaceChildren(node("strong","Review the method"));
@@ -99,7 +99,8 @@
     const label=step===1?"Question":p.rows[step-2][0];
     const equation=step===1?p.prompt:"\\["+p.rows[step-2][1]+"\\]";
     active.replaceChildren(node("strong",label),node("p",equation));
-    typeset(active);
+    if(step===1)OCWReader.typeset(active);
+    else typeset(active);
     const box=el("solution");
     while(box.childElementCount>step-1)box.lastElementChild.remove();
     while(box.childElementCount<step-1){
@@ -120,7 +121,6 @@
     },
     onChange({key,step}){
       if(key!==current?.key)return;
-      typeset(el("step-note"));
       solution(current,step);
     }
   });

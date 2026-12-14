@@ -23,9 +23,9 @@
   let active, current = 1, visible = rows, sequence = rows;
   const links = new Map();
   const captions = {
-    h3q1:'The step settles at 1.5 mm. The periodic command keeps the follower moving.',
+    h3q1:'The step settles at \\(1.5\\,\\mathrm{mm}\\). The periodic command keeps the follower moving.',
     h3q2a:'A unit-area road impulse produces a large wheel transient and slower body motion. The two panels have different scales.',
-    h3q2b:'At 500 N·s/m the rising and falling edges excite separate bursts. The plot shows the first 2 s of the 5 s RMS test.',
+    h3q2b:'At \\(500\\,\\mathrm{N\\,s/m}\\) the rising and falling edges excite separate bursts. The plot shows the first \\(2\\,\\mathrm{s}\\) of the \\(5\\,\\mathrm{s}\\) RMS test.',
     h3q3:'Averaging roughly halves the largest angle while retaining the same peak trolley speed.',
     h4q5:'Electrical power briefly goes negative as the drive returns energy. Its mean over a full cycle is positive.'
   };
@@ -33,7 +33,7 @@
     const fig=make('figure',null,'trace'), img=make('img');
     img.src='workshop/'+row.key+'/response.svg?v='+row.plot;
     img.alt=row.title+' · Time histories';
-    fig.append(img,make('figcaption',captions[row.key]));return fig;
+    fig.append(img,OCWReader.typeset(make('figcaption',captions[row.key])));return fig;
   }
   const sketch=make('div');
   const reader = OCWReader.mount('#step-host',{
@@ -100,7 +100,7 @@
       nav.scrollTop += link.getBoundingClientRect().top - nav.getBoundingClientRect().top - 62;
       $('ref').textContent=row.ref+' · '+(row.key.startsWith('m')?'Original mock':'Worked variant');
       $('title').textContent=row.title;
-      $('ask').textContent=row.ask;
+      OCWReader.text($('ask'),row.ask);
       $('lesson').textContent=pad(row.lesson)+' · '+titles[row.lesson];
       $('lesson').href='./#studio-'+pad(row.lesson)+'/1';
       $('formula').href='studio/Formulas.pdf#page='+row.page;
@@ -127,7 +127,7 @@
       a.href='#'+row.key+'/'+(i+1);
       activate(a,()=>{solution.open=false;navigate(row,i+1)});
       formula(equation,tex);
-      item.append(a,equation,make('p',row.notes[i]));
+      item.append(a,equation,OCWReader.typeset(make('p',row.notes[i])));
       if (row.plot && i===row.eq.length-1) item.append(trace(row));
       $('worked').append(item);
     });
@@ -161,7 +161,7 @@
       .replace(/midterm\s*(?:q(?:uestion)?\s*)?(\d+)\b/g,'midtermq$1');
     const q=raw.split(/\s+/).map(normalize);
     visible=rows.filter(r=>{
-      const text=normalize([r.ref, r.title, r.skill, r.set, r.key, r.tags,titles[r.lesson],r.ask].join(' '));
+      const text=normalize([r.ref, r.title, r.skill, r.set, r.key, r.tags,titles[r.lesson],r.askIndex || r.ask].join(' '));
       const ok=(!$('set').value||r.set===$('set').value)&&q.every(t=>/^midtermq\d+$/.test(t)?normalize(r.ref)===t:text.includes(t));
       links.get(r.key).hidden=!ok;
       return ok;
