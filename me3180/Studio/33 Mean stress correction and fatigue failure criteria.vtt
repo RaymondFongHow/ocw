@@ -1,0 +1,794 @@
+WEBVTT
+
+00:00:00.230 --> 00:00:03.000
+Pick up the smooth shaft
+from our last example.
+
+00:00:03.000 --> 00:00:05.650
+The gray trace swings between negative
+
+00:00:05.650 --> 00:00:08.290
+ninety and positive ninety megapascals.
+
+00:00:08.290 --> 00:00:10.980
+Both readings belong
+to the same material point.
+
+00:00:11.812 --> 00:00:14.112
+Superimpose a steady axial pull.
+
+00:00:14.112 --> 00:00:17.842
+It adds sixty megapascals
+of tension at every instant.
+
+00:00:17.842 --> 00:00:19.642
+Watch the whole trace rise.
+
+00:00:20.428 --> 00:00:22.838
+The lower extreme becomes negative thirty.
+
+00:00:22.838 --> 00:00:25.958
+The peak rises to positive
+one hundred fifty.
+
+00:00:25.958 --> 00:00:29.008
+The surface now spends more
+of each cycle in tension.
+
+00:00:29.802 --> 00:00:32.202
+The dashed midline sits at sixty.
+
+00:00:32.202 --> 00:00:35.062
+From that line to the peak
+is still ninety.
+
+00:00:35.062 --> 00:00:38.802
+We have a mean of sixty and
+an amplitude of ninety megapascals.
+
+00:00:39.675 --> 00:00:43.155
+A tensile mean tends to hold
+a crack open for more of the cycle.
+
+00:00:43.155 --> 00:00:46.875
+How can we compare two histories
+when their amplitudes are identical?
+
+00:00:49.687 --> 00:00:53.447
+Make a new plot. Read
+the horizontal axis first.
+
+00:00:53.447 --> 00:00:56.727
+It gives the mean stress of a whole cycle.
+
+00:00:56.727 --> 00:00:58.957
+Time no longer appears on this graph.
+
+00:00:59.680 --> 00:01:02.150
+The vertical axis measures amplitude.
+
+00:01:02.150 --> 00:01:06.310
+Amplitude is a nonnegative distance
+from the midline to an extreme.
+
+00:01:07.095 --> 00:01:11.705
+Place the fully reversed cycle
+at zero mean and ninety amplitude.
+
+00:01:11.705 --> 00:01:13.495
+It sits on the vertical axis.
+
+00:01:14.212 --> 00:01:18.062
+Move sixty megapascals to the right,
+staying at the same height.
+
+00:01:18.062 --> 00:01:21.492
+The blue point, P, represents
+the entire shifted history.
+
+00:01:22.402 --> 00:01:26.172
+Adding more steady tension would
+slide the point farther to the right.
+
+00:01:26.172 --> 00:01:28.462
+The amplitude would stay at ninety.
+
+00:01:29.170 --> 00:01:31.260
+First consider the vertical axis.
+
+00:01:31.260 --> 00:01:34.190
+With zero mean, the corrected
+part endurance limit
+
+00:01:34.190 --> 00:01:38.230
+sets the allowable amplitude
+at the fatigue boundary.
+
+00:01:38.230 --> 00:01:41.500
+Use one hundred sixty megapascals
+from our machined shaft.
+
+00:01:42.392 --> 00:01:45.682
+At that upper point the stress
+swings from negative
+
+00:01:45.682 --> 00:01:47.672
+one hundred sixty to positive
+one hundred sixty.
+
+00:01:47.672 --> 00:01:49.612
+There is no steady tension.
+
+00:01:50.277 --> 00:01:53.887
+Now go to zero amplitude.
+The stress holds steady.
+
+00:01:53.887 --> 00:01:57.137
+Mark the ultimate tensile strength at six
+
+00:01:57.137 --> 00:01:59.237
+hundred megapascals on
+the horizontal axis.
+
+00:02:00.222 --> 00:02:02.022
+That gives the static tensile intercept
+
+00:02:02.022 --> 00:02:04.611
+used to construct
+the modified Goodman line.
+
+00:02:05.305 --> 00:02:07.485
+This ductile steel yields earlier.
+
+00:02:07.485 --> 00:02:10.995
+Assume a yield strength
+of four hundred megapascals.
+
+00:02:10.995 --> 00:02:14.515
+Mark it separately so the construction
+cannot hide the yield check.
+
+00:02:15.253 --> 00:02:18.763
+Connect the endurance intercept
+to the ultimate strength intercept.
+
+00:02:18.763 --> 00:02:23.063
+The modified Goodman model uses
+this straight boundary for a tensile mean.
+
+00:02:23.765 --> 00:02:26.445
+Test the left end. At zero mean,
+
+00:02:26.445 --> 00:02:29.285
+the allowable amplitude on
+the line is the endurance limit.
+
+00:02:30.003 --> 00:02:32.913
+Test the right end. At zero amplitude,
+
+00:02:32.913 --> 00:02:36.123
+the mean on this line equals
+the ultimate tensile strength.
+
+00:02:36.937 --> 00:02:39.497
+Divide each coordinate
+by its own intercept.
+
+00:02:39.497 --> 00:02:42.257
+On the line, the two fractions add to one.
+
+00:02:42.257 --> 00:02:45.777
+At each endpoint one fraction
+is one and the other is zero.
+
+00:02:46.703 --> 00:02:50.333
+For a point below the line
+the sum is smaller than one.
+
+00:02:50.333 --> 00:02:53.473
+That predicts a margin against
+fatigue under this criterion.
+
+00:02:53.473 --> 00:02:55.593
+Keep the separate yield test in mind.
+
+00:02:56.347 --> 00:02:59.787
+How high can the alternating stress
+go if the steady pull stays fixed?
+
+00:02:59.787 --> 00:03:03.367
+Draw a vertical path from
+the blue point up to the line.
+
+00:03:04.177 --> 00:03:06.437
+Solve the boundary equation for amplitude.
+
+00:03:06.437 --> 00:03:09.237
+Subtract the mean stress fraction from
+
+00:03:09.237 --> 00:03:11.937
+one and multiply by the endurance limit.
+
+00:03:12.663 --> 00:03:16.473
+Sixty divided by six hundred uses one
+tenth of the horizontal intercept.
+
+00:03:16.473 --> 00:03:20.163
+That leaves nine tenths
+of the original amplitude limit.
+
+00:03:20.953 --> 00:03:25.593
+Nine tenths of one hundred sixty gives
+one hundred forty four megapascals.
+
+00:03:25.593 --> 00:03:28.393
+A positive mean has lowered
+our permitted amplitude.
+
+00:03:29.118 --> 00:03:30.418
+We already have ninety.
+
+00:03:30.418 --> 00:03:33.698
+An additional fifty four
+megapascals of amplitude would
+
+00:03:33.698 --> 00:03:36.918
+put the point on the line,
+provided the mean stays fixed.
+
+00:03:37.660 --> 00:03:40.610
+Now make a different change.
+Suppose the bending moment
+
+00:03:40.610 --> 00:03:43.370
+and the steady pull both
+grow in the same proportion.
+
+00:03:44.238 --> 00:03:48.748
+Call the load multiplier n.
+Both coordinates scale by n.
+
+00:03:48.748 --> 00:03:51.168
+The stress point moves along a ray from
+
+00:03:51.168 --> 00:03:53.368
+the origin through our operating point.
+
+00:03:54.147 --> 00:03:58.077
+Name the intersection B.
+Its mean is n times the original
+
+00:03:58.077 --> 00:04:02.027
+mean and its amplitude is n
+times the original amplitude.
+
+00:04:02.773 --> 00:04:06.413
+Substitute those two scaled
+coordinates into the boundary equation.
+
+00:04:06.413 --> 00:04:09.083
+Both fractions now include
+the same multiplier.
+
+00:04:09.845 --> 00:04:11.955
+The value of n that lands us on the line
+
+00:04:11.955 --> 00:04:14.895
+is the fatigue safety factor
+for proportional loading.
+
+00:04:14.895 --> 00:04:18.145
+Look how this intersection differs
+from the one directly overhead.
+
+00:04:19.028 --> 00:04:22.178
+Factor out the common multiplier
+and divide through by it.
+
+00:04:22.178 --> 00:04:24.128
+Now the two stress fractions add up to one
+
+00:04:24.128 --> 00:04:26.388
+divided by the fatigue safety factor.
+
+00:04:27.048 --> 00:04:30.748
+Put ninety over one hundred sixty,
+and sixty over six hundred.
+
+00:04:30.748 --> 00:04:33.378
+The sum is zero point six six two five.
+
+00:04:34.118 --> 00:04:35.368
+Take the reciprocal.
+
+00:04:35.368 --> 00:04:39.238
+The fatigue safety factor
+is about one point five one.
+
+00:04:39.238 --> 00:04:41.988
+Can you locate the two
+stresses at that intersection?
+
+00:04:44.738 --> 00:04:47.898
+Multiply each original coordinate
+by the unrounded factor.
+
+00:04:47.898 --> 00:04:50.938
+The new mean is about ninety one.
+
+00:04:50.938 --> 00:04:54.588
+The amplitude is about one
+hundred thirty six megapascals.
+
+00:04:55.295 --> 00:04:59.405
+Increasing only the amplitude would
+give a multiplier of one point six.
+
+00:04:59.405 --> 00:05:03.515
+Increasing the tensile mean at the same
+time reaches the limit earlier.
+
+00:05:04.202 --> 00:05:05.352
+A third change.
+
+00:05:05.352 --> 00:05:09.392
+Keep the alternating stress fixed
+and increase only the steady pull.
+
+00:05:09.392 --> 00:05:13.692
+Trace the horizontal path.
+Which variable is now the unknown?
+
+00:05:16.405 --> 00:05:19.445
+This time solve the line
+equation for mean stress.
+
+00:05:19.445 --> 00:05:24.035
+Multiply the ultimate strength by
+one minus the amplitude fraction.
+
+00:05:24.733 --> 00:05:27.153
+Insert six hundred for ultimate strength.
+
+00:05:27.153 --> 00:05:30.573
+The amplitude fraction is ninety
+divided by one hundred sixty.
+
+00:05:31.315 --> 00:05:33.855
+The intersection has a mean stress of two
+
+00:05:33.855 --> 00:05:35.945
+hundred sixty two point five megapascals.
+
+00:05:36.670 --> 00:05:38.770
+Subtract the starting mean of sixty.
+
+00:05:38.770 --> 00:05:42.590
+The available increase
+is two hundred two point
+
+00:05:42.590 --> 00:05:44.320
+five megapascals before
+that fatigue boundary.
+
+00:05:44.320 --> 00:05:47.730
+A multiplier and an added stress
+answer different questions.
+
+00:05:48.372 --> 00:05:52.252
+An excursion can cause yielding
+long before a fatigue crack grows.
+
+00:05:52.252 --> 00:05:55.222
+With a tensile mean, the most severe
+
+00:05:55.222 --> 00:05:57.549
+uniaxial peak is the mean
+plus the amplitude.
+
+00:05:58.173 --> 00:06:00.643
+Set that peak equal to yield strength.
+
+00:06:00.643 --> 00:06:04.343
+The red dashed line shows where
+the sum reaches four hundred.
+
+00:06:04.343 --> 00:06:08.243
+Even a point below the fatigue line
+can lie beyond this yield boundary.
+
+00:06:09.122 --> 00:06:12.902
+For our original point,
+the tensile peak is sixty plus ninety.
+
+00:06:12.902 --> 00:06:16.372
+Under proportional loading
+the yield factor is four hundred
+
+00:06:16.372 --> 00:06:19.670
+divided by one hundred fifty,
+about two point six seven.
+
+00:06:20.378 --> 00:06:22.658
+Compare the two factors on the same path.
+
+00:06:22.658 --> 00:06:26.088
+Fatigue reaches its limit
+first at one point five one.
+
+00:06:26.805 --> 00:06:28.885
+Look at point Q near the lower right.
+
+00:06:28.885 --> 00:06:31.735
+Five hundred plus ten
+exceeds four hundred.
+
+00:06:31.735 --> 00:06:34.455
+This point passes
+the straight fatigue line
+
+00:06:34.455 --> 00:06:36.755
+check but yields on its very first peak.
+
+00:06:37.413 --> 00:06:40.403
+Keep the same material and
+the same operating point.
+
+00:06:40.403 --> 00:06:43.333
+We have drawn the straight
+modified Goodman line.
+
+00:06:44.217 --> 00:06:47.557
+The Gerber model bends upward
+between the same endpoints.
+
+00:06:47.557 --> 00:06:49.147
+At a given tensile mean it permits
+
+00:06:49.147 --> 00:06:51.337
+a larger amplitude than the straight line.
+
+00:06:52.127 --> 00:06:55.387
+The ASME elliptic model uses
+a quarter of an ellipse.
+
+00:06:55.387 --> 00:06:58.287
+Read its right endpoint carefully.
+
+00:06:58.287 --> 00:07:00.927
+This one ends at the yield
+strength of four hundred.
+
+00:07:01.750 --> 00:07:04.760
+Compare all three along
+the same ray from the origin.
+
+00:07:04.760 --> 00:07:09.100
+The curved boundaries happen to be
+very close together near our load path.
+
+00:07:10.068 --> 00:07:12.828
+These curves are different
+models of limiting behavior.
+
+00:07:12.828 --> 00:07:16.518
+Follow the specified
+criterion or justify one from
+
+00:07:16.518 --> 00:07:20.848
+appropriate data before comparing
+a margin to a requirement.
+
+00:07:21.725 --> 00:07:23.205
+Look at the Gerber boundary.
+
+00:07:23.205 --> 00:07:26.405
+The amplitude ratio
+appears to the first power.
+
+00:07:26.405 --> 00:07:29.695
+The entire mean stress ratio is squared.
+
+00:07:29.695 --> 00:07:32.275
+That single square
+creates the curved line.
+
+00:07:33.213 --> 00:07:34.943
+Move along our load ray.
+
+00:07:34.943 --> 00:07:38.003
+Replace both stresses
+by their scaled values.
+
+00:07:38.003 --> 00:07:40.493
+Since the mean stress
+is inside the square,
+
+00:07:40.493 --> 00:07:42.893
+its multiplier must be inside as well.
+
+00:07:43.697 --> 00:07:47.897
+Ninety over one hundred sixty
+gives zero point five six two five.
+
+00:07:47.897 --> 00:07:50.777
+Sixty over six hundred gives one tenth.
+
+00:07:50.777 --> 00:07:53.847
+Keep the multiplier inside
+the second pair of parentheses.
+
+00:07:54.645 --> 00:07:58.065
+Square the product and
+move the one to the left.
+
+00:07:58.065 --> 00:08:02.305
+We have a quadratic equation with
+leading coefficient zero point zero one.
+
+00:08:03.053 --> 00:08:06.323
+We need the load multiplier
+that carries our point outward.
+
+00:08:06.323 --> 00:08:09.383
+Think about its sign before
+using the quadratic formula.
+
+00:08:10.157 --> 00:08:12.297
+The linear coefficient is positive.
+
+00:08:12.297 --> 00:08:14.277
+Put its negative in the numerator.
+
+00:08:14.277 --> 00:08:17.297
+Inside the square root
+the product term adds point
+
+00:08:17.297 --> 00:08:20.637
+zero four because the constant
+term was negative one.
+
+00:08:21.478 --> 00:08:23.528
+The two roots are about negative fifty
+
+00:08:23.528 --> 00:08:26.488
+eight and positive one
+point seven two five.
+
+00:08:26.488 --> 00:08:28.858
+Which one is consistent
+with increasing this load?
+
+00:08:31.448 --> 00:08:32.938
+Choose the positive root.
+
+00:08:32.938 --> 00:08:36.928
+A negative multiplier would also
+give a negative amplitude coordinate,
+
+00:08:36.928 --> 00:08:38.823
+which has no place on this diagram.
+
+00:08:39.583 --> 00:08:42.523
+Now use the ellipse. Two things change.
+
+00:08:42.523 --> 00:08:46.813
+Both ratios are squared, and the mean
+stress is divided by yield strength.
+
+00:08:47.585 --> 00:08:49.105
+Scale both coordinates.
+
+00:08:49.105 --> 00:08:52.175
+Both terms acquire the same
+multiplier squared.
+
+00:08:52.175 --> 00:08:54.185
+Factor that square outside the brackets.
+
+00:08:54.185 --> 00:08:57.475
+Notice the four hundred in
+the mean stress denominator.
+
+00:08:58.232 --> 00:09:01.582
+Take the positive square root and invert.
+
+00:09:01.582 --> 00:09:07.122
+The two ratios are zero point five
+six two five and zero point one five.
+
+00:09:07.888 --> 00:09:10.218
+The result is about one
+point seven one eight.
+
+00:09:10.218 --> 00:09:14.328
+Its proximity to the Gerber result
+is a feature of this example.
+
+00:09:14.328 --> 00:09:17.388
+The two curves have different
+shapes and different intercepts.
+
+00:09:18.108 --> 00:09:20.798
+Line the results up. Following the ray,
+
+00:09:20.798 --> 00:09:24.378
+we reach the straight Goodman line
+first at about one point five one.
+
+00:09:25.277 --> 00:09:27.757
+Gerber predicts about
+one point seven two five.
+
+00:09:28.633 --> 00:09:31.313
+The ellipse predicts about
+one point seven one eight.
+
+00:09:32.083 --> 00:09:33.573
+All three predict a fatigue limit before
+
+00:09:33.573 --> 00:09:36.173
+first cycle yield for this load path.
+
+00:09:36.173 --> 00:09:39.333
+The yield factor remains
+two point six seven.
+
+00:09:39.333 --> 00:09:42.383
+The yield intersection lies
+above the plotted window.
+
+00:09:43.078 --> 00:09:45.818
+If a specification calls
+for modified Goodman
+
+00:09:45.818 --> 00:09:49.498
+and a factor of one point six,
+would you accept the part?
+
+00:09:49.498 --> 00:09:53.928
+It falls short. Switching
+to a larger number from
+
+00:09:53.928 --> 00:09:55.927
+a different model cannot
+satisfy that specification.
+
+00:09:58.218 --> 00:10:02.448
+Now keep our amplitude of ninety and
+change the mean to negative sixty.
+
+00:10:02.448 --> 00:10:05.358
+That moves us left of the vertical axis.
+
+00:10:05.358 --> 00:10:07.538
+The stress has a compressive bias.
+
+00:10:08.373 --> 00:10:10.923
+Compression can help a crack stay closed.
+
+00:10:10.923 --> 00:10:15.243
+A conservative extension gives no
+extra credit for that possible benefit.
+
+00:10:15.243 --> 00:10:17.363
+Use the flat boundary on the left.
+
+00:10:18.127 --> 00:10:20.617
+Divide the endurance
+limit by the amplitude.
+
+00:10:20.617 --> 00:10:23.757
+The fatigue factor is about
+one point seven eight.
+
+00:10:24.553 --> 00:10:27.183
+The most severe extreme
+is now compressive.
+
+00:10:27.183 --> 00:10:29.373
+Subtract ninety from negative sixty to get
+
+00:10:29.373 --> 00:10:32.013
+negative one hundred fifty megapascals.
+
+00:10:32.673 --> 00:10:35.633
+Assume equal tensile and
+compressive yield strengths.
+
+00:10:35.633 --> 00:10:38.603
+Use the larger absolute extreme for yield.
+
+00:10:38.603 --> 00:10:41.173
+Four hundred divided by one hundred fifty
+
+00:10:41.173 --> 00:10:43.423
+gives the same yield factor as before.
+
+00:10:44.188 --> 00:10:48.448
+One last test. Put the mean at two
+hundred and the amplitude at eighty.
+
+00:10:48.448 --> 00:10:50.928
+The modified Goodman line is specified.
+
+00:10:51.900 --> 00:10:54.900
+Could we double the amplitude
+while holding the mean fixed?
+
+00:10:54.900 --> 00:10:57.700
+Before calculating, point
+to the direction of travel.
+
+00:11:01.272 --> 00:11:04.472
+Move straight up.
+Doubling overshoots the line.
+
+00:11:04.472 --> 00:11:07.322
+The height at the intersection
+is one hundred
+
+00:11:07.322 --> 00:11:10.862
+sixty times one minus two
+hundred over six hundred.
+
+00:11:10.862 --> 00:11:12.912
+That gives about one hundred seven.
+
+00:11:13.598 --> 00:11:16.078
+Divide the limiting amplitude by eighty.
+
+00:11:16.078 --> 00:11:18.578
+The alternating load can grow by a factor
+
+00:11:18.578 --> 00:11:21.148
+of about one point three
+three to reach the line.
+
+00:11:21.898 --> 00:11:24.678
+At that limit the peak
+remains below yield.
+
+00:11:24.678 --> 00:11:27.898
+Both checks are now tied
+to the same change in the loading.
+
+00:11:28.618 --> 00:11:30.798
+Return to fully reversed bending.
+
+00:11:30.798 --> 00:11:35.258
+The normal stress has zero mean and
+an amplitude of ninety megapascals.
+
+00:11:36.053 --> 00:11:39.603
+Add a steady torque with forty
+megapascals of local shear.
+
+00:11:39.603 --> 00:11:42.733
+The shear has a mean
+of forty and zero amplitude.
+
+00:11:43.462 --> 00:11:46.372
+The diagram we used today had one mean
+
+00:11:46.372 --> 00:11:48.402
+coordinate and one amplitude coordinate.
+
+00:11:48.402 --> 00:11:51.222
+We now have normal stress and shear.
+
+00:11:51.222 --> 00:11:54.012
+What values should go on those axes?
+
+00:11:54.763 --> 00:11:57.043
+Keep the signed histories
+separate for now.
+
+00:11:57.043 --> 00:11:59.813
+In the next lesson we will
+combine them for fatigue
+
+00:11:59.813 --> 00:12:02.473
+and reconstruct the actual
+peak state for yield.
+

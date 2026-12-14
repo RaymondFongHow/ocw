@@ -3859,5 +3859,139 @@ Object.assign(window.me3180PracticeQuestions, {
         "The textbook fatigue convention would instead produce \\(K_fM_a=160\\,\\mathrm{N\\,m}\\). State which equation you are using."
       ]
     }
+  ],
+  "studio-33": [
+    {
+      "prompt": "A spring changes the steady axial pull on a shaft. Its bending amplitude stays fixed. In a diagram with mean stress on the horizontal axis, how does the point move as the pull increases?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Straight up",
+          "feedback": "A vertical movement changes the amplitude."
+        },
+        {
+          "label": "Horizontally to the right",
+          "feedback": "The steady pull raises the mean while the alternating stress remains fixed."
+        },
+        {
+          "label": "Outward along the line through the origin",
+          "feedback": "That multiplies both coordinates by the same factor."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Imagine sliding a stress history upward with its shape fixed."
+        ],
+        [
+          "Setup",
+          "Identify which coordinate changed."
+        ]
+      ],
+      "solution": [
+        "Adding constant tension raises both extremes by the same amount.",
+        "The half-range stays fixed. Plot the new mean at the old height."
+      ]
+    },
+    {
+      "prompt": "Use modified Goodman with \\(S_e=160\\) MPa and \\(S_{ut}=600\\) MPa. If the tensile mean stays fixed at 150 MPa, what amplitude reaches the boundary?",
+      "unit": "MPa",
+      "answer": 120,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "The target is the height at a fixed horizontal coordinate."
+        ],
+        [
+          "Setup",
+          "Subtract the mean fraction from one and multiply by the endurance limit."
+        ]
+      ],
+      "solution": [
+        "\\(\\sigma_m/S_{ut}=150/600=0.25\\).",
+        "\\(\\sigma_{a,\\mathrm{lim}}=160(1-0.25)=120\\) MPa."
+      ],
+      "feedback": "At this mean one quarter of the original amplitude limit is lost.",
+      "mistakes": [
+        {
+          "value": 160,
+          "feedback": "The full endurance limit applies at zero mean."
+        },
+        {
+          "value": 40,
+          "feedback": "You found the reduction in amplitude."
+        }
+      ],
+      "tryAgain": "The target is the height at a fixed horizontal coordinate. Subtract the mean fraction from one and multiply by the endurance limit."
+    },
+    {
+      "prompt": "A smooth bar cycles between +20 and +180 MPa. The entire loading scales proportionally. Use the modified Goodman fatigue criterion with an endurance limit of 160 MPa and ultimate strength of 600 MPa. Find the fatigue factor.",
+      "unit": "",
+      "answer": 1.5,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Calculate the midpoint and the half-range of the two extremes."
+        ],
+        [
+          "Setup",
+          "Add the amplitude fraction and the mean fraction, then invert."
+        ]
+      ],
+      "solution": [
+        "\\(\\sigma_m=100\\) MPa and \\(\\sigma_a=80\\) MPa.",
+        "\\(n_f=1/(80/160+100/600)=1.50\\). The scaled point is \\((150,120)\\) MPa."
+      ],
+      "feedback": "The scaled point satisfies the straight-line equation.",
+      "mistakes": [
+        {
+          "value": 0.6666666666666666,
+          "feedback": "This is the sum of the two fractions. Take its reciprocal."
+        },
+        {
+          "value": 2,
+          "feedback": "The mean consumes part of the fatigue margin."
+        }
+      ],
+      "tryAgain": "Calculate the midpoint and the half-range of the two extremes. Add the amplitude fraction and the mean fraction, then invert."
+    },
+    {
+      "prompt": "A ductile steel has yield strength 400 MPa, tensile strength 600 MPa and part endurance limit 160 MPa. It operates at a mean of 360 MPa and amplitude of 50 MPa. Which check fails at the current load?",
+      "answer": 0,
+      "options": [
+        {
+          "label": "Yield only",
+          "feedback": "The peak is 410 MPa. The modified Goodman sum is below one."
+        },
+        {
+          "label": "Modified Goodman fatigue only",
+          "feedback": "Check the peak stress against 400 MPa and then the sum against one."
+        },
+        {
+          "label": "Both checks",
+          "feedback": "The fatigue fractions add to 0.9125."
+        },
+        {
+          "label": "Neither check",
+          "feedback": "The tensile peak exceeds the yield strength."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Test the full excursion and the two fatigue coordinates separately."
+        ],
+        [
+          "Setup",
+          "Compare mean plus amplitude with yield, then evaluate the modified Goodman sum."
+        ]
+      ],
+      "solution": [
+        "\\(360+50=410\\) MPa, above yield.",
+        "\\(50/160+360/600=0.9125\\). A passing fatigue screen does not make the yielded design acceptable."
+      ]
+    }
   ]
 });

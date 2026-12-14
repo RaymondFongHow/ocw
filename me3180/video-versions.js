@@ -218,5 +218,9 @@ window.ocwVideoVersions = {
   "Studio/32 Notch sensitivity and fatigue stress concentration.mp4": {
     "version": 1,
     "sha256": "c56e34a5d139e263bb5ed648195c2454ed790e28c60b015e9cabb54e1d18d366"
+  },
+  "Studio/33 Mean stress correction and fatigue failure criteria.mp4": {
+    "version": 1,
+    "sha256": "4777778df063023aebdbf1c70b60e60ff1c9cafe7b87e68c97e66e1f35f18fd7"
   }
 };
