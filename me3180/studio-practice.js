@@ -2839,6 +2839,140 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "Find the moment magnitude from the table, then inspect the direction of the external couple at the right support. The left and right distances are \\(a\\) and \\(b\\). The right moment magnitude is \\(Fa^2b/L^2\\) for this load."
     }
   ],
+  "studio-25": [
+    {
+      "prompt": "A pinned joint carries 900 N downward. Its horizontal tie runs to the left. The other bar runs down to the left with 3 units of rise per 4 units of horizontal run. Find the magnitude of the compressive force in that diagonal.",
+      "unit": "N",
+      "answer": 1500,
+      "tolerance": 1,
+      "hints": [
+        [
+          "Concept",
+          "Isolate the end pin. Only one member can supply a vertical component."
+        ],
+        [
+          "Setup",
+          "The vertical direction cosine has magnitude \\(3/5\\). Balance the vertical force."
+        ]
+      ],
+      "solution": [
+        "\\((3/5)P-900=0\\), so the diagonal pushes with \\(P=1\\,500\\) N.",
+        "The horizontal tie carries \\(4P/5=1\\,200\\) N in tension."
+      ],
+      "feedback": "Correct. The diagonal push points up and to the right on the joint.",
+      "mistakes": [
+        {
+          "value": 900,
+          "feedback": "That is the vertical component of the member force."
+        },
+        {
+          "value": 1200,
+          "feedback": "That is the horizontal tie force."
+        },
+        {
+          "value": 540,
+          "feedback": "The known vertical force is a fraction of the unknown total force. Divide by the fraction."
+        }
+      ],
+      "tryAgain": "Isolate the end pin. Only one member can supply a vertical component. The vertical direction cosine has magnitude \\(3/5\\). Balance the vertical force."
+    },
+    {
+      "prompt": "An upright rigid arm of length 0.50 m has a rotational spring of 90 N·m/rad at the base. The applied force stays vertical and acts at the moving top. Find the small-angle critical force for this model.",
+      "unit": "N",
+      "answer": 180,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "At the threshold, the small-angle restoring moment and load moment change at the same rate with angle."
+        ],
+        [
+          "Setup",
+          "Write \\(PL\\theta-k_\\theta\\theta=0\\) for a tiny nonzero tilt."
+        ]
+      ],
+      "solution": [
+        "Cancel the common tilt, giving \\(PL=k_\\theta\\).",
+        "The critical force is \\(90/0.50=180\\) N. This result applies to the rigid arm on its spring."
+      ],
+      "feedback": "Correct. This model stores elastic energy at the hinge.",
+      "mistakes": [
+        {
+          "value": 45,
+          "feedback": "Compare the units of spring stiffness divided by length with those of spring stiffness times length."
+        }
+      ],
+      "tryAgain": "At the threshold, the small-angle restoring moment and load moment change at the same rate with angle. Write \\(PL\\theta-k_\\theta\\theta=0\\) for a tiny nonzero tilt."
+    },
+    {
+      "prompt": "For the same rigid arm and spring, a downward force of 240 N is applied at the tip. With a clockwise tilt of 0.02 rad, what does the first-order model predict?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "A 0.60 N·m restoring moment",
+          "feedback": "The spring opposes the tilt. Check which of the two moments is larger."
+        },
+        {
+          "label": "A zero moment because the upright arm is balanced",
+          "feedback": "The question concerns a small nonzero tilt. Follow the force line to its new position."
+        },
+        {
+          "label": "A 0.60 N·m clockwise net moment",
+          "feedback": "The load supplies 2.40 N·m and the spring opposes it with 1.80 N·m."
+        },
+        {
+          "label": "A 2.40 N·m clockwise net moment",
+          "feedback": "This is the applied contribution alone. Include the spring."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Use the positive clockwise convention and compare the two signed moments."
+        ],
+        [
+          "Setup",
+          "Compute \\(M_{\\rm net}\\simeq(PL-k_\\theta)\\theta\\)."
+        ]
+      ],
+      "solution": [
+        "The load contributes \\(240(0.50)(0.02)=2.40\\) N·m. The spring contributes \\(-90(0.02)=-1.80\\) N·m.",
+        "The net is \\(+0.60\\) N·m, so the initial rotation tends to increase."
+      ]
+    },
+    {
+      "prompt": "Two pinned elastic braces have the same material, area and section shape. One is twice as long. Give them the same small midpoint offset in a half-sine shape and the same axial load. Which comparison is correct?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "The long brace has twice the load moment.",
+          "feedback": "The lever arm is the sideways offset at the cut. That offset was held fixed."
+        },
+        {
+          "label": "The load moments match, and the long brace provides a quarter of the restoring moment.",
+          "feedback": "The load moment is P times offset. The curvature at the midpoint scales as the inverse square of the span."
+        },
+        {
+          "label": "Both moments match because the axial stresses match.",
+          "feedback": "Equal axial stress leaves out the curvature and bending stiffness."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Draw one upper-half free body for each brace."
+        ],
+        [
+          "Setup",
+          "Keep \\(P\\), midpoint offset and \\(EI\\) fixed. Compare \\(P\\delta\\) and \\(EI|\\kappa|\\) separately."
+        ]
+      ],
+      "solution": [
+        "Doubling span leaves \\(P\\delta\\) unchanged. Each derivative with respect to position brings in a factor of one half.",
+        "The curvature and the restoring moment each fall to one quarter."
+      ]
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
