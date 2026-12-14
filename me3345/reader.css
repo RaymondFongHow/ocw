@@ -1,4 +1,4 @@
-/* OCW self-paced reader 1.0 | Hao Fang */
+/* OCW self-paced reader 1.1 | Hao Fang */
 #ocw-reader{--reader-ink:#292423;--reader-line:#ded1c7;--reader-accent:#722c3c;--reader-wash:#fbf7f1;--reader-focus:#fff2cf;--reader-muted:#645953;
   margin:0;color:var(--reader-ink);background:white;scroll-margin-top:8px;min-width:0;width:100%;font-family:var(--ocw-font,system-ui,sans-serif);line-height:1.5}
 #ocw-reader *,#ocw-reader{box-sizing:border-box}
@@ -72,4 +72,31 @@
 @media(max-width:365px){
  #ocw-reader .step-controls button{font-size:.78rem;min-width:59px;padding-inline:5px}
  #ocw-reader #step-count{font-size:.73rem}
+}
+/* A warm marginal note. Keep its entire footprint inside verified whitespace. */
+#ocw-reader{position:relative}
+#ocw-reader #step-canvas{position:static}
+#ocw-reader #step-focus{line-height:1.34;font-size:clamp(.95rem,1.18vw,1.06rem);font-weight:510;box-sizing:border-box;
+  padding:.49em .74em;background:#fdf2dc;border:1px solid #eedabc;border-left:3px solid #943e2c;
+  color:#462825;border-radius:4px;letter-spacing:0;overflow-wrap:anywhere;text-wrap:pretty;text-align:left;user-select:text}
+#ocw-reader #step-focus.on-board{position:absolute;z-index:1;margin:0;font-size:clamp(.91rem,1.17vw,1.04rem);border:1px solid #e7cda6;line-height:1.3}
+#ocw-reader #step-focus[data-side=top]{box-shadow:inset 0 3px #923c28}
+#ocw-reader #step-focus[data-side=left]{box-shadow:inset 3px 0 #923c28}
+#ocw-reader #step-focus[data-side=bottom]{box-shadow:inset 0 -3px #923c28}
+#ocw-reader #step-focus[data-side=right]{box-shadow:inset -3px 0 #923c28}
+#ocw-reader .step-copy{position:static}
+#ocw-reader .step-copy.has-callout{padding-block:10px}
+#ocw-reader .step-copy.has-callout #step-note{min-height:0;font-size:1rem;margin:.55em 0 .25em;line-height:1.5}
+#ocw-reader #step-focus:not(.on-board){margin:0 0 .5em}
+#ocw-reader .step-links{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;justify-content:space-between;line-height:1.45}
+#ocw-reader .step-links summary{font-size:.92rem;color:var(--reader-accent);font-weight:640;cursor:pointer}
+#ocw-reader .step-links details{flex:1;min-width:0}
+#ocw-reader .step-links details[open]{flex-basis:100%}
+#ocw-reader .step-links label{display:flex;align-items:center;gap:6px;cursor:pointer;font-size:.86rem;color:var(--reader-muted)}
+#ocw-reader .step-links input{margin:0;accent-color:var(--reader-accent);width:15px;height:15px}
+#ocw-reader:not(.can-place) #dock-label{display:none}
+#ocw-reader .step-copy.has-callout .step-extras{margin-top:4px}
+@media(max-width:550px){
+ #ocw-reader #step-focus:not(.on-board){font-size:1rem}
+ #ocw-reader .step-copy.has-callout .step-extras{margin-top:0}
 }
