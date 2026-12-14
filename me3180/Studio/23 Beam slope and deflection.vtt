@@ -1,0 +1,759 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.950
+Reach out from the winder
+frame with a horizontal rail.
+
+00:00:02.950 --> 00:00:08.070
+The left end is clamped. The right
+end carries a downward force F.
+
+00:00:08.070 --> 00:00:10.900
+A beam supported like
+this is called a cantilever.
+
+00:00:11.508 --> 00:00:15.338
+Watch the center line.
+How far down does the free end go?
+
+00:00:15.338 --> 00:00:18.428
+We’ll measure vertical deflection
+from the unloaded position.
+
+00:00:19.270 --> 00:00:22.420
+Imagine that the old rail
+ended halfway along this one.
+
+00:00:22.420 --> 00:00:26.970
+Now double its length. The same
+force goes at the new free end.
+
+00:00:26.970 --> 00:00:29.530
+Material and cross section stay fixed.
+
+00:00:30.385 --> 00:00:33.335
+You saw length enter just
+once for a stretched tie.
+
+00:00:33.335 --> 00:00:36.125
+For this bent rail, would the drop double,
+
+00:00:36.125 --> 00:00:39.795
+quadruple, or grow eight
+times? Make a prediction.
+
+00:00:43.168 --> 00:00:46.888
+Measure x to the right from
+the wall. Positive y points up.
+
+00:00:46.888 --> 00:00:49.398
+This picture shows the beam’s center line,
+
+00:00:49.398 --> 00:00:52.078
+so the letter y now describes
+its vertical motion.
+
+00:00:52.937 --> 00:00:55.837
+At the tip, measure from
+the old height to the new one.
+
+00:00:55.837 --> 00:00:58.807
+This displacement is negative
+because the tip went down.
+
+00:00:59.615 --> 00:01:02.115
+Lay a straightedge along
+the curve at the tip.
+
+00:01:02.115 --> 00:01:05.485
+Its angle to the horizontal
+is the rotation, theta.
+
+00:01:05.485 --> 00:01:10.815
+For small angles in radians, the angle
+is nearly the slope, d y over d x.
+
+00:01:11.565 --> 00:01:12.925
+Curvature, written kappa,
+
+00:01:12.925 --> 00:01:16.245
+tells us how quickly that
+direction changes along the beam.
+
+00:01:16.245 --> 00:01:19.075
+Here we use the second
+derivative of deflection,
+
+00:01:19.075 --> 00:01:21.015
+the rate at which the slope changes.
+
+00:01:21.922 --> 00:01:23.792
+These are three different measurements.
+
+00:01:23.792 --> 00:01:26.002
+Movement has units of length.
+
+00:01:26.002 --> 00:01:28.762
+Slope has units of length over length.
+
+00:01:28.762 --> 00:01:31.492
+Curvature has units of inverse length.
+
+00:01:31.492 --> 00:01:33.812
+The small slope assumption connects them.
+
+00:01:34.435 --> 00:01:36.745
+Make a cut at x and look to the right.
+
+00:01:36.745 --> 00:01:39.335
+The distance from the cut to the applied
+
+00:01:39.335 --> 00:01:41.725
+force is the remaining length, L minus x.
+
+00:01:42.612 --> 00:01:47.172
+The force turns the right
+piece clockwise about the cut.
+
+00:01:47.172 --> 00:01:49.592
+The cut must supply a counterclockwise
+couple on that piece.
+
+00:01:49.592 --> 00:01:53.612
+That means negative bending moment
+in our sagging positive convention.
+
+00:01:54.497 --> 00:01:57.437
+At the wall the moment
+is negative F times L.
+
+00:01:57.437 --> 00:01:59.677
+At the tip the arm vanishes.
+
+00:01:59.677 --> 00:02:03.107
+Between those two values the moment
+varies along a straight line.
+
+00:02:03.737 --> 00:02:07.447
+Recall the bending lesson.
+Divide the moment by Young’s
+
+00:02:07.447 --> 00:02:11.817
+modulus E and the second moment
+of area I to obtain curvature.
+
+00:02:11.817 --> 00:02:14.497
+Their product is called flexural rigidity.
+
+00:02:15.312 --> 00:02:17.632
+The section and material are uniform.
+
+00:02:17.632 --> 00:02:21.192
+The greatest curvature magnitude
+therefore occurs at the wall.
+
+00:02:21.192 --> 00:02:24.712
+The tip moves farthest even though
+the curvature there is zero.
+
+00:02:25.402 --> 00:02:28.902
+Read this chain from the top.
+Away from concentrated loads,
+
+00:02:28.902 --> 00:02:32.592
+the slope of the shear diagram
+gives signed distributed load.
+
+00:02:32.592 --> 00:02:35.052
+The slope of the moment
+diagram gives shear.
+
+00:02:35.795 --> 00:02:39.565
+Once we know the moment,
+divide by flexural rigidity.
+
+00:02:39.565 --> 00:02:42.235
+That gives the second
+derivative of the beam’s
+
+00:02:42.235 --> 00:02:43.925
+vertical movement in
+our small slope model.
+
+00:02:44.598 --> 00:02:47.618
+Integrate once. That means
+accumulating curvature
+
+00:02:47.618 --> 00:02:51.318
+along the beam to find how
+much the slope changes.
+
+00:02:51.318 --> 00:02:54.188
+A constant is left because
+we need a starting angle.
+
+00:02:54.820 --> 00:02:56.440
+Integrate a second time.
+
+00:02:56.440 --> 00:02:58.990
+Accumulating slope gives
+the change in height.
+
+00:02:58.990 --> 00:03:02.540
+Another constant enters because
+we need a reference height.
+
+00:03:03.323 --> 00:03:05.023
+This is where the supports matter.
+
+00:03:05.023 --> 00:03:07.663
+The loads tell us how the curve bends.
+
+00:03:07.663 --> 00:03:09.663
+The supports tell us how to position it.
+
+00:03:10.338 --> 00:03:12.458
+Test the wall with a forbidden motion.
+
+00:03:12.458 --> 00:03:15.828
+Could you shift the whole
+rail downward? No.
+
+00:03:15.828 --> 00:03:18.318
+At the wall the vertical
+movement must be zero.
+
+00:03:19.275 --> 00:03:22.385
+Could the rail pivot like
+a door about the wall?
+
+00:03:22.385 --> 00:03:24.005
+A clamp prevents that motion too.
+
+00:03:24.005 --> 00:03:26.595
+At x equal to zero, the slope is zero.
+
+00:03:27.337 --> 00:03:31.697
+Our blue center line starts at the
+original point with a horizontal tangent.
+
+00:03:31.697 --> 00:03:34.482
+Farther out, the rail
+is free to curve downward.
+
+00:03:35.340 --> 00:03:39.210
+At the tip, we have no applied couple,
+so the bending moment is zero.
+
+00:03:39.210 --> 00:03:42.890
+That does not constrain the tip
+slope or the tip height to zero.
+
+00:03:43.758 --> 00:03:46.508
+Use primes for derivatives
+with respect to x.
+
+00:03:46.508 --> 00:03:49.668
+Start with flexural rigidity
+times y double prime equal
+
+00:03:49.668 --> 00:03:53.218
+to the bending moment.
+Keep the leading minus sign.
+
+00:03:53.962 --> 00:03:58.142
+Expand the brackets.
+Negative F times L is constant.
+
+00:03:58.142 --> 00:04:01.042
+The second term is positive F times x.
+
+00:04:01.785 --> 00:04:05.955
+Integrate term by term.
+The constant picks up a factor of x.
+
+00:04:05.955 --> 00:04:08.865
+The x term becomes x squared over two.
+
+00:04:08.865 --> 00:04:11.225
+Add the unknown constant, C one.
+
+00:04:12.052 --> 00:04:16.732
+Use the clamp. At x equal to zero,
+the slope y prime is zero.
+
+00:04:16.732 --> 00:04:19.522
+Both terms containing
+x vanish on the right.
+
+00:04:20.293 --> 00:04:23.503
+The only term left is C one.
+It must equal zero.
+
+00:04:24.152 --> 00:04:27.802
+Divide by flexural rigidity
+and factor out F over two.
+
+00:04:27.802 --> 00:04:31.762
+The slope is proportional to x
+squared minus twice L times x.
+
+00:04:31.762 --> 00:04:35.922
+Check its sign. The rail slopes
+downward as we move right.
+
+00:04:36.818 --> 00:04:40.068
+We have the slope at every
+station. Put flexural rigidity
+
+00:04:40.068 --> 00:04:42.985
+back on the left so the next
+integration is easier to see.
+
+00:04:43.640 --> 00:04:45.040
+Integrate the first term.
+
+00:04:45.040 --> 00:04:49.680
+The factor x becomes x squared
+over two. The negative sign stays.
+
+00:04:50.390 --> 00:04:54.870
+In the second term, integrating x
+squared gives x cubed over three.
+
+00:04:54.870 --> 00:04:58.920
+Combine that three with the existing
+two in the denominator to make six.
+
+00:04:59.640 --> 00:05:03.040
+Put the two terms together
+and add a new constant, C two.
+
+00:05:03.040 --> 00:05:05.320
+This constant will set
+the vertical position.
+
+00:05:05.973 --> 00:05:08.703
+The clamp fixes the height at zero.
+
+00:05:08.703 --> 00:05:13.093
+Set both x and y equal to zero.
+The constant C two vanishes.
+
+00:05:13.977 --> 00:05:16.667
+Divide by flexural rigidity and factor
+
+00:05:16.667 --> 00:05:19.917
+out F times x squared over six E times I.
+
+00:05:19.917 --> 00:05:23.417
+The bracket left behind
+is x minus three L.
+
+00:05:23.417 --> 00:05:28.067
+That is the cantilever end
+load formula in the beam table.
+
+00:05:28.775 --> 00:05:30.495
+We have two functions of position.
+
+00:05:30.495 --> 00:05:34.415
+On the left is the angle.
+On the right is vertical movement.
+
+00:05:34.415 --> 00:05:37.465
+For the free end,
+put the full length in place of x.
+
+00:05:38.252 --> 00:05:43.132
+Start with slope. The bracket becomes
+L squared minus twice L squared.
+
+00:05:44.088 --> 00:05:46.588
+That leaves negative F times length
+
+00:05:46.588 --> 00:05:48.538
+squared over twice the flexural rigidity.
+
+00:05:48.538 --> 00:05:52.028
+The negative angle matches
+the clockwise rotation at the tip.
+
+00:05:52.813 --> 00:05:54.713
+Now take the displacement formula.
+
+00:05:54.713 --> 00:05:58.743
+The last bracket becomes L minus
+three L, which is negative two L.
+
+00:05:59.562 --> 00:06:03.672
+Cancel the two against six,
+and combine the powers of length.
+
+00:06:03.672 --> 00:06:07.962
+The tip deflection is negative F
+times L cubed over three E times I.
+
+00:06:08.702 --> 00:06:11.762
+Now answer the opening question.
+Doubling the length
+
+00:06:11.762 --> 00:06:14.472
+multiplies the slope by four
+and the deflection by eight.
+
+00:06:14.472 --> 00:06:19.192
+The longer arm raises the moment,
+then we integrate twice to find movement.
+
+00:06:19.970 --> 00:06:22.410
+Here is a rail we can check numerically.
+
+00:06:22.410 --> 00:06:26.950
+Look straight at its end.
+The bending axis runs horizontally.
+
+00:06:26.950 --> 00:06:31.050
+In the rectangle formula, cube
+the dimension perpendicular to that axis.
+
+00:06:31.965 --> 00:06:35.195
+Use forty eight millimeters for
+width and thirty for height.
+
+00:06:35.195 --> 00:06:38.425
+Forty eight times thirty
+cubed, divided by twelve,
+
+00:06:38.425 --> 00:06:40.885
+gives a hundred eight thousand
+millimeters to the fourth.
+
+00:06:41.688 --> 00:06:43.328
+The steel has a Young’s
+modulus of two hundred
+
+00:06:43.328 --> 00:06:45.448
+thousand newtons per square millimeter.
+
+00:06:46.150 --> 00:06:48.640
+Multiply modulus and second moment.
+
+00:06:48.640 --> 00:06:51.280
+Flexural rigidity is two
+point one six times
+
+00:06:51.280 --> 00:06:54.600
+ten to the tenth newton
+millimeters squared.
+
+00:06:54.600 --> 00:06:56.250
+Keep that number for this rail.
+
+00:06:57.162 --> 00:06:59.512
+Mount the rail with a six
+hundred millimeter reach
+
+00:06:59.512 --> 00:07:02.872
+and put three hundred newtons
+at its tip. For the angle,
+
+00:07:02.872 --> 00:07:06.132
+use three hundred times six
+hundred squared, with a minus sign.
+
+00:07:06.737 --> 00:07:09.137
+Divide by twice the flexural rigidity.
+
+00:07:09.137 --> 00:07:13.077
+The tip turns clockwise through two
+and a half thousandths of a radian.
+
+00:07:13.077 --> 00:07:15.527
+An angle sensor would
+report that rotation.
+
+00:07:16.273 --> 00:07:18.983
+For vertical movement,
+cube the six hundred instead.
+
+00:07:18.983 --> 00:07:22.483
+The denominator is now three
+times the flexural rigidity.
+
+00:07:23.192 --> 00:07:25.452
+The result is negative one millimeter.
+
+00:07:25.452 --> 00:07:28.422
+A displacement gauge reads
+a one millimeter drop.
+
+00:07:28.422 --> 00:07:32.352
+Notice how the force units
+cancel and one length survives.
+
+00:07:33.147 --> 00:07:37.347
+The drop is only one six hundredth
+of the span, and the angle is small.
+
+00:07:37.347 --> 00:07:39.917
+Both are good checks on
+the assumptions we made.
+
+00:07:40.678 --> 00:07:43.098
+Move the gauge halfway
+along the same rail.
+
+00:07:43.098 --> 00:07:46.548
+The load stays at the end.
+Should we replace every
+
+00:07:46.548 --> 00:07:49.188
+length in the formula with
+three hundred millimeters?
+
+00:07:52.285 --> 00:07:54.275
+Only replace the coordinate x.
+
+00:07:54.275 --> 00:07:57.805
+The physical span L is still
+six hundred millimeters.
+
+00:07:57.805 --> 00:08:01.155
+Use x equal to L over two
+in the position formula.
+
+00:08:01.958 --> 00:08:03.748
+The square gives one quarter.
+
+00:08:03.748 --> 00:08:06.818
+The bracket gives
+negative five halves of L.
+
+00:08:06.818 --> 00:08:12.258
+That yields negative five F times
+L cubed over forty eight E times I.
+
+00:08:13.103 --> 00:08:15.483
+Compare with the one millimeter tip drop.
+
+00:08:15.483 --> 00:08:20.093
+Five over forty eight divided by
+one third gives five sixteenths.
+
+00:08:20.093 --> 00:08:23.933
+This gauge moves down only point
+three one two five millimeters.
+
+00:08:24.548 --> 00:08:28.258
+If we had shortened the whole
+beam and moved the load with it,
+
+00:08:28.258 --> 00:08:30.788
+we would have obtained one
+eighth of the original drop.
+
+00:08:30.788 --> 00:08:33.268
+Moving the gauge gives
+a different experiment.
+
+00:08:34.093 --> 00:08:36.173
+Open table A nine in Shigley.
+
+00:08:36.173 --> 00:08:40.073
+Cover the equations first and
+match the supports and load.
+
+00:08:40.073 --> 00:08:43.793
+The first sketch is our
+cantilever with a tip force.
+
+00:08:43.793 --> 00:08:46.103
+The expression here gives tip movement.
+
+00:08:46.767 --> 00:08:48.987
+Move the load inward and the row changes.
+
+00:08:48.987 --> 00:08:53.467
+In case two, the letter a is the distance
+from the clamp to the force.
+
+00:08:53.467 --> 00:08:56.407
+The requested tip still
+lies at the full length.
+
+00:08:57.118 --> 00:09:00.248
+Spread the load uniformly
+along the entire length.
+
+00:09:00.248 --> 00:09:04.758
+That is case three. Here w
+stands for force per unit length.
+
+00:09:04.758 --> 00:09:06.518
+Check the fourth power of span.
+
+00:09:07.173 --> 00:09:08.693
+Now change the supports.
+
+00:09:08.693 --> 00:09:12.863
+A pin and roller with a central
+point force belong to case five.
+
+00:09:12.863 --> 00:09:16.843
+Evaluate this expression at the middle,
+where symmetry makes the slope zero.
+
+00:09:17.507 --> 00:09:20.047
+Check the coordinate on
+the left of each formula.
+
+00:09:20.047 --> 00:09:22.327
+A row can contain the right
+sketch and still give
+
+00:09:22.327 --> 00:09:25.847
+the wrong answer if you read
+movement at the wrong place.
+
+00:09:26.605 --> 00:09:30.635
+Move the same force to the middle.
+Keep the gauge at the free end.
+
+00:09:30.635 --> 00:09:34.225
+The piece to the right
+of the load has no external loads.
+
+00:09:34.225 --> 00:09:35.955
+Its bending moment is zero.
+
+00:09:36.670 --> 00:09:39.070
+Zero moment means zero curvature.
+
+00:09:39.070 --> 00:09:42.970
+The slope stays constant.
+Does constant have to mean zero?
+
+00:09:43.682 --> 00:09:45.622
+Look at the section under the force.
+
+00:09:45.622 --> 00:09:49.152
+The first half bends, so that
+section has moved and turned.
+
+00:09:50.038 --> 00:09:53.328
+The unloaded half follows
+the tangent in a straight line.
+
+00:09:53.328 --> 00:09:57.858
+Add the height under the load
+to the remaining distance times the slope.
+
+00:09:57.858 --> 00:10:01.518
+The far end moves even though
+that half stays straight.
+
+00:10:02.343 --> 00:10:06.583
+With the force halfway along, case
+two gives the same point three one two
+
+00:10:06.583 --> 00:10:11.133
+five millimeter drop we just calculated
+with load and gauge exchanged.
+
+00:10:11.133 --> 00:10:14.593
+This agreement is a useful
+check for a linear elastic beam.
+
+00:10:15.245 --> 00:10:18.165
+Replace the point force with
+a uniform downward load.
+
+00:10:18.165 --> 00:10:21.035
+Every millimeter of rail
+carries two newtons.
+
+00:10:21.035 --> 00:10:24.355
+Keep the same steel section and
+six hundred millimeter span.
+
+00:10:25.107 --> 00:10:27.057
+Multiply intensity by length.
+
+00:10:27.057 --> 00:10:29.717
+The total force is twelve hundred newtons.
+
+00:10:29.717 --> 00:10:33.037
+For the wall reactions, you could
+place that force at the center.
+
+00:10:33.713 --> 00:10:36.243
+For the deflection,
+keep the distributed load.
+
+00:10:36.243 --> 00:10:39.933
+Case three uses the intensity
+w times length to the fourth,
+
+00:10:39.933 --> 00:10:43.523
+divided by eight times flexural
+rigidity, with a negative sign.
+
+00:10:44.323 --> 00:10:47.243
+Substitute two for the intensity
+and six hundred for the length.
+
+00:10:47.243 --> 00:10:50.173
+The free end drops one
+and a half millimeters.
+
+00:10:51.108 --> 00:10:55.238
+A single force at the center has
+the same total force and wall moment.
+
+00:10:55.238 --> 00:10:58.308
+But its internal moment diagram differs.
+
+00:10:58.308 --> 00:11:01.298
+That changes the curvature
+and the final displacement.
+
+00:11:02.045 --> 00:11:03.595
+Keep the uniform load.
+
+00:11:03.595 --> 00:11:07.175
+Without a prop, the end would
+drop one and a half millimeters.
+
+00:11:07.968 --> 00:11:11.208
+Place a roller support under
+the tip at its original height.
+
+00:11:11.208 --> 00:11:14.108
+It can exert an upward force R.
+
+00:11:14.108 --> 00:11:17.508
+The tip is now required to stay
+at zero vertical movement.
+
+00:11:18.412 --> 00:11:20.242
+The force from the prop must produce just
+
+00:11:20.242 --> 00:11:22.522
+enough upward movement to cancel the drop.
+
+00:11:22.522 --> 00:11:25.742
+We can write that requirement
+before we know the force.
+
+00:11:26.492 --> 00:11:29.922
+How do we combine the two beam
+cases to find that reaction?
+
+00:11:29.922 --> 00:11:32.082
+That is the first use we’ll make
+
+00:11:32.082 --> 00:11:34.172
+of superposition and
+displacement compatibility.
+
