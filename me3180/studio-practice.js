@@ -4404,5 +4404,135 @@ Object.assign(window.me3180PracticeQuestions, {
         "Check ring access and endplay in the complete assembly. Revise the drawing and parts list together."
       ]
     }
+  ],
+  "studio-37": [
+    {
+      "prompt": "A removable hub has hole limits 40.000 to 40.025 mm. The shaft limits are 39.975 to 39.991 mm. Find the minimum diametral clearance.",
+      "unit": "mm",
+      "answer": 0.009,
+      "tolerance": 0.0001,
+      "hints": [
+        [
+          "Concept",
+          "Match the two edges nearest one another."
+        ],
+        [
+          "Setup",
+          "Subtract the largest shaft from the smallest hole."
+        ]
+      ],
+      "solution": [
+        "\\(C_{\\min}=40.000-39.991=0.009\\) mm.",
+        "All pairs have positive diametral clearance. The centered radial gap at this limit is \\(0.0045\\) mm."
+      ],
+      "feedback": "That pair gives the tightest allowed fit.",
+      "mistakes": [
+        {
+          "value": 0.05,
+          "feedback": "The largest bore and smallest shaft give maximum clearance."
+        },
+        {
+          "value": 0.0045,
+          "feedback": "That is the centered radial gap on one side."
+        }
+      ],
+      "tryAgain": "Match the two edges nearest one another. Subtract the largest shaft from the smallest hole."
+    },
+    {
+      "prompt": "The hole can range from 0 to +21 μm above basic size. A shaft ranges from +2 to +15 μm. What kind of fit results?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Clearance for every pair",
+          "feedback": "The largest shaft can exceed the smallest hole."
+        },
+        {
+          "label": "Transition fit",
+          "feedback": "The intervals overlap and the sign depends on the actual parts."
+        },
+        {
+          "label": "Interference for every pair",
+          "feedback": "The largest hole can exceed the smallest shaft."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Plot the two intervals relative to the same zero."
+        ],
+        [
+          "Setup",
+          "Find both limiting values of hole minus shaft."
+        ]
+      ],
+      "solution": [
+        "\\(C_{\\min}=0-15=-15\\) μm and \\(C_{\\max}=21-2=19\\) μm.",
+        "The possible clearance changes sign. Some assemblies will slide and some will require pressure."
+      ]
+    },
+    {
+      "prompt": "In the unloaded span between a hub and a bearing, a groove moves from 50 to 75 mm from the bearing. The reactions and groove geometry stay fixed. If the original fully reversed bending amplitude was 64 MPa, what is the new amplitude?",
+      "unit": "MPa",
+      "answer": 96,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "Isolate the bearing side. At that cut the only external force is the reaction."
+        ],
+        [
+          "Setup",
+          "The local moment scales with the reaction arm. The geometry multiplier stays the same."
+        ]
+      ],
+      "solution": [
+        "\\(M_2/M_1=75/50=1.5\\).",
+        "With fixed diameter and concentration, \\(\\sigma_{a2}=64(1.5)=96\\) MPa."
+      ],
+      "feedback": "The increased reaction arm raises the bending stress.",
+      "mistakes": [
+        {
+          "value": 64,
+          "feedback": "The force is unchanged, but the distance to the cut grew."
+        },
+        {
+          "value": 42.67,
+          "feedback": "Check which arm belongs in the numerator."
+        }
+      ],
+      "tryAgain": "Isolate the bearing side. At that cut the only external force is the reaction. The local moment scales with the reaction arm. The geometry multiplier stays the same."
+    },
+    {
+      "prompt": "A plain inner spacer must reach the shoulder. A key protrudes above the shaft surface farther outboard. The spacer has no slot. What is the practical first step?",
+      "answer": 0,
+      "options": [
+        {
+          "label": "Slide the relieved spacer over the bare seat and up to the shoulder.",
+          "feedback": "The key is not in the way and the spacer relief clears the corner."
+        },
+        {
+          "label": "Fit the key before the inner spacer.",
+          "feedback": "The plain spacer may be blocked by the projecting key."
+        },
+        {
+          "label": "Fit the outer ring and then all the other parts.",
+          "feedback": "A seated external ring is an axial stop for those parts."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Trace every part from the open shaft end to its final position."
+        ],
+        [
+          "Setup",
+          "Ask which part has the smallest uninterrupted bore."
+        ]
+      ],
+      "solution": [
+        "First pass the plain spacer over the seat. Check its corner relief.",
+        "Then install the key, align the hub slot, fit the outer spacer and seat the retaining ring. Verify endplay and ring engagement."
+      ]
+    }
   ]
 });

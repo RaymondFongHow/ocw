@@ -234,5 +234,9 @@ window.ocwVideoVersions = {
   "Studio/36 Keys, pins, set screws and retaining rings.mp4": {
     "version": 1,
     "sha256": "b98f71ad76fdca2b622c885d708ff4cb5f1c7e34e51b5fbf3ff865ab74c37ed8"
+  },
+  "Studio/37 Shaft fits, grooves and assembly drawings.mp4": {
+    "version": 1,
+    "sha256": "98ca005728e11bef54712763546935cf1a7a2ed86d627374d19f0ec3831c0b44"
   }
 };
