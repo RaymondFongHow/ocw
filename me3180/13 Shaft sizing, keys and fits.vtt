@@ -1,321 +1,467 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:04.564
-At the shoulder, take the alternating
-bending moment as 100,000 newton
+00:00:00.250 --> 00:00:04.663
+Remember the shaft we checked for
+fatigue? We’re back at that shoulder.
 
 2
-00:00:04.564 --> 00:00:09.742
-millimeters. Steady transmitted torque is
-80,000 newton millimeters. In this example
+00:00:04.663 --> 00:00:08.579
+Each turn reverses the bending
+stress. The torque stays steady.
 
 3
-00:00:09.742 --> 00:00:14.919
-the steady bending and alternating torque
-are zero, so the two contributions go into
+00:00:08.579 --> 00:00:11.811
+Which of those loads goes
+into the alternating term?
 
 4
-00:00:14.919 --> 00:00:16.398
-different fatigue terms.
+00:00:14.708 --> 00:00:18.525
+Bending does. Read the upper
+line as the alternating group.
 
 5
-00:00:16.792 --> 00:00:21.372
-Distortion energy gives one equivalent
-measure for the alternating stresses and
+00:00:18.525 --> 00:00:23.506
+The lower line collects steady loads.
+The four comes from squaring the factor
 
 6
-00:00:21.372 --> 00:00:26.243
-another for the mean stresses. The bending
-coefficient contributes a four under each
+00:00:23.506 --> 00:00:28.680
+of two between the bending and torsion
+formulas. The three comes from von Mises.
 
 7
-00:00:26.243 --> 00:00:30.881
-square root because nominal bending stress
-has twice the diameter coefficient of
+00:00:29.083 --> 00:00:32.625
+Cross out alternating torque
+above and mean bending below.
 
 8
-00:00:30.881 --> 00:00:31.809
-torsional shear.
+00:00:32.625 --> 00:00:37.265
+That leaves twice the fatigue factor
+times the bending moment on top. Below,
 
 9
-00:00:32.208 --> 00:00:37.510
-Multiply bending and torsion by their
-respective fatigue concentration factors
+00:00:37.265 --> 00:00:42.394
+use the square root of three times the shear
+fatigue factor times the steady torque.
 
 10
-00:00:37.510 --> 00:00:43.560
-before combining them. Here only alternating
-bending and steady torque remain. That gives
+00:00:42.792 --> 00:00:45.734
+Divide the first group
+by endurance strength.
 
 11
-00:00:43.560 --> 00:00:48.793
-320,000 for the alternating moment
-combination and about 180,133 for the mean
+00:00:45.734 --> 00:00:49.919
+Divide the second by ultimate
+strength. Add those two fractions.
 
 12
-00:00:48.793 --> 00:00:51.172
-combination, in newton millimeters.
+00:00:49.919 --> 00:00:53.974
+Everything inside the brackets
+has units of cubic millimeters,
 
 13
-00:00:51.583 --> 00:00:57.313
-In Goodman sizing, divide the alternating
-combination by the corrected endurance limit
+00:00:53.974 --> 00:00:57.766
+so the cube root gives us a
+diameter of 26.85 millimeters.
 
 14
-00:00:57.313 --> 00:01:03.176
-and the mean combination by ultimate tensile
-strength. Multiply the sum by sixteen times
+00:00:58.167 --> 00:01:01.537
+If your stock choices are
+twenty-five or thirty millimeters,
 
 15
-00:01:03.176 --> 00:01:08.772
-the target fatigue factor over pi, then take
-the cube root. The required diameter is
+00:01:01.537 --> 00:01:05.188
+take thirty as the next trial. We
+can check that answer using the
 
 16
-00:01:08.772 --> 00:01:09.971
-26.85 millimeters.
+00:01:05.188 --> 00:01:08.896
+earlier shaft without memorizing
+either of those long expressions.
 
 17
-00:01:10.375 --> 00:01:15.367
-A 30-millimeter standard size is the next
-trial. Recompute the local geometry,
+00:01:09.958 --> 00:01:12.794
+The point on the plot is our original shaft.
 
 18
-00:01:15.367 --> 00:01:20.422
-concentration factors, and fatigue margin.
-Check yielding, deflection, and fits
+00:01:12.794 --> 00:01:17.370
+Twenty-five millimeters gives a
+fatigue factor just over one point six.
 
 19
-00:01:20.422 --> 00:01:25.606
-separately. Some of those checks can justify
-a larger shaft even when the fatigue
+00:01:17.370 --> 00:01:22.010
+The dashed line marks our target of
+two. How far right do we need to go?
 
 20
-00:01:25.606 --> 00:01:26.822
-calculation passes.
+00:01:24.917 --> 00:01:28.085
+Keep the loading, strength,
+and notch factors fixed.
 
 21
-00:01:27.875 --> 00:01:33.144
-The centerline diagram shows both deflection
-and slope. Deflection is the distance from
+00:01:28.085 --> 00:01:32.289
+Both stresses fall with the cube of
+diameter. The safety factor moves
 
 22
-00:01:33.144 --> 00:01:38.292
-the original centerline. Slope is the tilt
-of the tangent. A bearing can have a small
+00:01:32.289 --> 00:01:36.371
+the other way. Double the diameter
+and that factor grows eightfold.
 
 23
-00:01:38.292 --> 00:01:41.442
-displacement and still see significant
-misalignment.
+00:01:36.750 --> 00:01:38.841
+Take two divided by our old factor.
 
 24
-00:01:41.833 --> 00:01:46.891
-For the same loads and span, bending stress
-and torsional stress vary with diameter to
+00:01:38.841 --> 00:01:42.606
+Take the cube root of that ratio,
+then multiply by twenty-five.
 
 25
-00:01:46.891 --> 00:01:52.007
-the negative third power. Deflection varies
-with diameter to the negative fourth power.
+00:01:42.606 --> 00:01:45.773
+We get twenty-six point
+eight five millimeters again.
 
 26
-00:01:52.007 --> 00:01:56.595
-Combine the two perpendicular deflection
-components at the same shaft station.
+00:01:46.167 --> 00:01:48.821
+Now follow the curve to thirty millimeters.
 
 27
-00:01:57.000 --> 00:02:01.999
-A 20 percent diameter increase leaves about
-58 percent of the original stress and 48
+00:01:48.821 --> 00:01:51.908
+The fatigue factor rises
+to about two point eight.
 
 28
-00:02:01.999 --> 00:02:07.176
-percent of the original deflection in this
-comparison. That steeper deflection curve is
+00:01:51.908 --> 00:01:55.488
+That clears our target under
+the assumptions we just made.
 
 29
-00:02:07.176 --> 00:02:10.865
-why a modest size increase can help a
-stiffness-driven design.
+00:01:55.875 --> 00:01:59.607
+Which assumption would you check
+first? Look at the shoulder.
 
 30
-00:02:11.250 --> 00:02:16.283
-A simple one-mass vibration estimate uses
-angular natural frequency equal to the
+00:01:59.607 --> 00:02:03.584
+Changing the shaft size can change
+the fillet proportions and the
 
 31
-00:02:16.283 --> 00:02:21.378
-square root of stiffness over mass. You can
-obtain the same estimate from gravity
+00:02:03.584 --> 00:02:07.500
+endurance correction. Recalculate
+those before accepting thirty.
 
 32
-00:02:21.378 --> 00:02:26.348
-divided by static deflection inside the
-square root. Compare with the operating
+00:02:08.583 --> 00:02:10.492
+Zoom in on the
+curved corner.
 
 33
-00:02:26.348 --> 00:02:28.550
-speed range using consistent units.
+00:02:10.492 --> 00:02:14.902
+The radius controls how tightly
+the stress crowds into that fillet.
 
 34
-00:02:29.625 --> 00:02:34.973
-A key transfers torque through a tangential
-force. Picture the key as a link between the
+00:02:14.902 --> 00:02:19.247
+A geometry chart gives the elastic
+peak divided by nominal stress.
 
 35
-00:02:34.973 --> 00:02:40.079
-shaft and the hub. The force on its side
-acts along the circumference at a lever arm
+00:02:19.247 --> 00:02:22.406
+For this example, that
+ratio is one point eight.
 
 36
-00:02:40.079 --> 00:02:41.720
-of half the shaft diameter.
+00:02:22.792 --> 00:02:27.346
+Under repeated loading we also need
+the material’s notch sensitivity.
 
 37
-00:02:42.125 --> 00:02:47.471
-The torque is 100 newton meters, or 100,000
-newton millimeters. Divide by the
+00:02:27.346 --> 00:02:30.779
+We call it q. If q is zero,
+none of the excess above
 
 38
-00:02:47.471 --> 00:02:53.024
-12.5-millimeter radius. The tangential load
-transmitted through the key is 8,000
+00:02:30.779 --> 00:02:33.948
+one enters our fatigue
+factor. What if q is one?
 
 39
-00:02:53.024 --> 00:02:53.580
-newtons.
+00:02:36.833 --> 00:02:41.107
+Then the entire excess carries
+over. At three quarters sensitivity,
 
 40
-00:02:53.958 --> 00:02:59.866
-For direct shear, use the full key width of
-eight millimeters times the 25-millimeter
+00:02:41.107 --> 00:02:45.699
+keep three quarters of point eight.
+Add one back. That gives the bending
 
 41
-00:02:59.866 --> 00:03:05.635
-engagement length. That gives 200 square
-millimeters. Dividing the tangential force
+00:02:45.699 --> 00:02:49.717
+fatigue factor of one point six
+used in the sizing calculation.
 
 42
-00:03:05.635 --> 00:03:08.762
-by that area gives 40.0 megapascals in
-shear.
+00:02:50.125 --> 00:02:52.481
+For torsion, repeat with the shear data.
 
 43
-00:03:09.167 --> 00:03:14.401
-For bearing, use the projected face in
-contact with one mating part. In this
+00:02:52.481 --> 00:02:55.366
+Check the subscripts on
+the formula you’re given.
 
 44
-00:03:14.401 --> 00:03:20.531
-approximation the engaged height is half the
-seven-millimeter key height. That leaves 3.5
+00:02:55.366 --> 00:02:59.312
+A theoretical concentration comes
+from geometry. Applying a fatigue
 
 45
-00:03:20.531 --> 00:03:25.421
-times 25 square millimeters and gives 91.43
-megapascals in compression.
+00:02:59.312 --> 00:03:03.905
+correction requires the corresponding
+sensitivity. Count that correction once.
 
 46
-00:03:25.833 --> 00:03:30.466
-Shear and bearing are separate limits.
-Compare the shear stress with the selected
+00:03:04.958 --> 00:03:07.349
+Place a ruler along
+the unloaded shaft.
 
 47
-00:03:30.466 --> 00:03:35.098
-key shear allowable, and the bearing stress
-with the allowable for the contacting
+00:03:07.349 --> 00:03:11.702
+Deflection is the gap to that ruler.
+Slope is the angle of the tangent.
 
 48
-00:03:35.098 --> 00:03:40.131
-materials. Confirm the installed engagement
-length if the nominal key extends beyond the
+00:03:11.702 --> 00:03:15.688
+Can the gap be zero at a support
+while the shaft is still tilted?
 
 49
-00:03:40.131 --> 00:03:40.360
-hub.
+00:03:18.583 --> 00:03:21.276
+Yes. Look at the tangent near the bearing.
 
 50
-00:03:41.417 --> 00:03:45.731
-Each pair of bars shows the possible shaft
-and hole diameters before assembly. The
+00:03:21.276 --> 00:03:26.341
+Keeping the load and span fixed, stress
+falls with the third power of diameter.
 
 51
-00:03:45.731 --> 00:03:50.150
-shaft is smaller throughout the clearance
-case, the bands can overlap in transition,
+00:03:26.341 --> 00:03:29.739
+Deflection falls with the
+fourth. Which drops faster?
 
 52
-00:03:50.150 --> 00:03:53.149
-and the shaft is larger throughout the
-interference case.
+00:03:30.125 --> 00:03:34.945
+A 20 percent diameter increase leaves
+about 58 percent of the original stress and
 
 53
-00:03:53.542 --> 00:03:58.877
-Subtract shaft diameter from hole diameter.
-A positive result gives diametral clearance,
+00:03:34.945 --> 00:03:39.765
+48 percent of the original deflection in
+this comparison. That steeper deflection
 
 54
-00:03:58.877 --> 00:04:03.909
-and a negative result gives interference.
-Use the tolerance extremes to predict the
+00:03:39.765 --> 00:03:43.990
+curve is why a modest size increase
+can help a stiffness-driven design.
 
 55
-00:04:03.909 --> 00:04:07.364
-smallest and largest differences the build
-could produce.
+00:03:44.375 --> 00:03:48.967
+A simple one-mass vibration estimate
+uses angular natural frequency equal
 
 56
-00:04:07.750 --> 00:04:12.064
-With interference, elastic deformation
-establishes contact pressure. If that
+00:03:48.967 --> 00:03:53.686
+to the square root of stiffness over
+mass. You can obtain the same estimate
 
 57
-00:04:12.064 --> 00:04:16.889
-pressure is uniform, the available friction
-traction is coefficient of friction times
+00:03:53.686 --> 00:03:57.775
+from gravity divided by static
+deflection inside the square root.
 
 58
-00:04:16.889 --> 00:04:21.147
-pressure. Multiply by the cylindrical
-contact area, pi times diameter times
+00:03:57.775 --> 00:04:01.675
+Compare with the operating speed
+range using consistent units.
 
 59
-00:04:21.147 --> 00:04:24.666
-engagement length, for the total tangential
-friction capacity.
+00:04:02.750 --> 00:04:07.134
+Imagine pulling a key out of this
+hub. The shaft could slip inside.
 
 60
-00:04:25.042 --> 00:04:29.220
+00:04:07.134 --> 00:04:12.368
+Put the key back and look at its side.
+The force there acts at one shaft radius.
+
+61
+00:04:12.368 --> 00:04:16.359
+What radius should we use for
+a twenty-five millimeter shaft?
+
+62
+00:04:19.250 --> 00:04:23.624
+The torque is 100 newton meters,
+or 100,000 newton millimeters.
+
+63
+00:04:23.624 --> 00:04:26.192
+Divide by the 12.5-millimeter radius.
+
+64
+00:04:26.192 --> 00:04:30.705
+The tangential load transmitted
+through the key is 8,000 newtons.
+
+65
+00:04:31.083 --> 00:04:35.693
+For direct shear, use the full key
+width of eight millimeters times
+
+66
+00:04:35.693 --> 00:04:40.578
+the 25-millimeter engagement length.
+That gives 200 square millimeters.
+
+67
+00:04:40.578 --> 00:04:45.738
+Dividing the tangential force by that
+area gives 40.0 megapascals in shear.
+
+68
+00:04:46.125 --> 00:04:50.828
+For bearing, use the projected face
+in contact with one mating part.
+
+69
+00:04:50.828 --> 00:04:56.431
+In this approximation the engaged height
+is half the seven-millimeter key height.
+
+70
+00:04:56.431 --> 00:04:59.405
+That leaves 3.5 times
+25 square millimeters
+
+71
+00:04:59.405 --> 00:05:02.380
+and gives 91.43 megapascals in compression.
+
+72
+00:05:02.792 --> 00:05:05.637
+The larger stress here
+is the bearing stress.
+
+73
+00:05:05.637 --> 00:05:09.430
+Can we say crushing controls?
+We still need both allowables.
+
+74
+00:05:09.430 --> 00:05:13.414
+Compare each stress with the
+strength for its own failure mode.
+
+75
+00:05:13.414 --> 00:05:16.828
+Then check how much of the
+key really engages the hub.
+
+76
+00:05:17.875 --> 00:05:22.033
+Look at the two bands in each row.
+They show the range of diameters a
+
+77
+00:05:22.033 --> 00:05:26.312
+shop could produce. Start with the
+largest shaft and the smallest hole.
+
+78
+00:05:26.312 --> 00:05:28.903
+Could those two parts
+still slide together?
+
+79
+00:05:31.792 --> 00:05:34.410
+Subtract shaft diameter from hole diameter.
+
+80
+00:05:34.410 --> 00:05:37.089
+A positive result gives diametral clearance,
+
+81
+00:05:37.089 --> 00:05:41.230
+and a negative result gives
+interference. Use the tolerance extremes
+
+82
+00:05:41.230 --> 00:05:45.614
+to predict the smallest and largest
+differences the build could produce.
+
+83
+00:05:46.000 --> 00:05:49.873
+With interference, elastic deformation
+establishes contact pressure.
+
+84
+00:05:49.873 --> 00:05:52.778
+If that pressure is uniform,
+the available friction
+
+85
+00:05:52.778 --> 00:05:55.683
+traction is coefficient of
+friction times pressure.
+
+86
+00:05:55.683 --> 00:05:59.385
+Multiply by the cylindrical contact
+area, pi times diameter times
+
+87
+00:05:59.385 --> 00:06:02.916
+engagement length, for the total
+tangential friction capacity.
+
+88
+00:06:03.292 --> 00:06:07.470
 Since friction acts around the
 circumference, the lever arm is half the
 
-61
-00:04:29.220 --> 00:04:34.105
-shaft diameter. Multiply the total friction
-capacity by that radius. This gives the
+89
+00:06:07.470 --> 00:06:11.472
+shaft diameter. Multiply the total
+friction capacity by that radius.
 
-62
-00:04:34.105 --> 00:04:38.931
-torque capacity shown, proportional to
-pressure, engaged length, and the square of
+90
+00:06:11.472 --> 00:06:15.180
+This gives the torque capacity
+shown, proportional to pressure,
 
-63
-00:04:38.931 --> 00:04:39.696
-the diameter.
+91
+00:06:15.180 --> 00:06:17.946
+engaged length, and the
+square of the diameter.
 
-64
-00:04:40.083 --> 00:04:45.817
-Keys, splines, and press fits can transfer
-torque. Shoulders, retaining rings, or nuts
+92
+00:06:18.333 --> 00:06:21.681
+Keys, splines, and press
+fits can transfer torque.
 
-65
-00:04:45.817 --> 00:04:51.151
-can locate components axially. Include the
-relevant stress concentration where a
+93
+00:06:21.681 --> 00:06:26.100
+Shoulders, retaining rings, or
+nuts can locate components axially.
 
-66
-00:04:51.151 --> 00:04:56.018
-retention feature reduces the shaft section
+94
+00:06:26.100 --> 00:06:30.050
+Include the relevant stress
+concentration where a retention
+
+95
+00:06:30.050 --> 00:06:34.268
+feature reduces the shaft section
 or introduces a sharp groove.

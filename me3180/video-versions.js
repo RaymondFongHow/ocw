@@ -8,8 +8,8 @@ window.ocwVideoVersions = {
     "sha256": "633b8707b8d2bf6b9a66ee4832c6360cde1cf81b94031be2a1eb97439245297e"
   },
   "03 Section properties, axial stress and torsion.mp4": {
-    "version": 3,
-    "sha256": "75d26554806dde57982d1f8cbdbc14bc49820f7a2ccb2013f9d2dcea8ca136c0"
+    "version": 4,
+    "sha256": "4af30938b958c3e73248f31302aa203ab32b5f30a41ffdbc60496fa3375ca892"
   },
   "04 Beam shear, bending and stress concentrations.mp4": {
     "version": 2,
@@ -44,16 +44,16 @@ window.ocwVideoVersions = {
     "sha256": "3c7c8cc1feef59b76008958599dfbbcaff49d15aad4f489f8efc6034e51b9a07"
   },
   "12 Shaft reactions, bending and section stress.mp4": {
-    "version": 3,
-    "sha256": "81a1baa7b110de9bc45ac2e51a155931dd9ed563f4f81b0ee24e66899114fc95"
+    "version": 4,
+    "sha256": "cefbea6d5433b354158331211e5992627927e61799bd4df754056541a1bac4c8"
   },
   "13 Shaft sizing, keys and fits.mp4": {
-    "version": 1,
-    "sha256": "76619edf1393751ca23472d15d693e393312a541e93b2fb3c5ec7d5d63e52e08"
+    "version": 2,
+    "sha256": "a352a7184a5812dccb95de3e33261659e5cef616498aff5cb8010a14d983dbe2"
   },
   "14 Rolling bearings and rating life.mp4": {
-    "version": 1,
-    "sha256": "24949a987a7ecc09cf5da2bc105e197a633c1143d35f41409c701fdf62c4b337"
+    "version": 2,
+    "sha256": "43017c4d00030bd0992d5703ae4fc9dcb3cc4d6f08310c6fdb4224acd9bb63b2"
   },
   "15 Gear geometry, ratios and contact.mp4": {
     "version": 1,
