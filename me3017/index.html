@@ -10,304 +10,71 @@ runtime_seconds: 4976
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Hao Fang">
-<meta name="description" content="Watch the ME 3017 System Dynamics video lectures with English captions and chapter navigation.">
+<meta name="description" content="Learn system dynamics step by step. Build physical models, solve differential equations, predict vibration, and design feedback controllers with worked examples and practice.">
 <title>ME 3017 System Dynamics | Hao Fang</title>
+<script>
+if (/^E(0[1-9]|1[0-6])$/i.test(new URLSearchParams(location.search).get("episode")||"")) location.replace("videos.html"+location.search+location.hash);
+</script>
 <link rel="stylesheet" href="../assets/ocw-player.css?v=2">
 <link rel="stylesheet" href="../assets/ocw-navigation.css">
 <link rel="stylesheet" href="../assets/ocw-footer.css">
 <link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
-<link rel="stylesheet" href="practice.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+<link rel="stylesheet" href="studio/practice.css?v=4a088b7bd044">
+<link rel="stylesheet" href="studio/reader.css?v=8bb859304051">
+<link rel="stylesheet" href="studio/course.css?v=b4a296553198">
 </head>
 <body>
-<a class="skip" href="#player-heading">Skip to player</a>
+<a class="skip" href="#step-host">Skip to lesson</a>
 <div class="wrap">
 <header>
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a>
 <h1>ME 3017 System Dynamics</h1>
-<p>Video lectures by Hao Fang <span id="course-runtime"></span></p>
+<div class="byline"><p>Self-paced lessons by Hao Fang <span> · 22 lessons · 67 practice questions</span></p>
+<a href="videos.html">Earlier video lectures · 1:22:56</a></div>
 </header>
 <div class="layout">
-<main class="viewer" aria-labelledby="player-heading">
-<video id="player" controls playsinline preload="metadata" aria-labelledby="player-heading" hidden>
-Your browser does not support this video player.
-</video>
-<div class="pending" id="empty" hidden>No episodes are available yet.</div>
+<main class="viewer" aria-labelledby="lesson-title">
+<div id="step-host" tabindex="-1"></div>
+<noscript>Enable JavaScript for step navigation, or read the <a href="studio/Storyboard.pdf">full storyboard</a>.</noscript>
 <div class="meta">
-<p class="tag" id="episode-no" hidden></p>
-<h2 id="player-heading" tabindex="-1" aria-live="polite">Watch lectures</h2>
-<div class="links" id="player-tools" hidden>
-<a id="episode-storyboard" hidden>Storyboard PDF</a>
-<a id="episode-video">Download MP4</a>
-<a id="episode-captions">English captions</a>
-<label><input type="checkbox" id="autoplay" checked> Play next</label>
-</div>
-<p class="status" id="status" role="status"></p>
-<details class="chapter-panel" id="chapter-panel" hidden>
-<summary>Jump to a section</summary>
-<div class="chapter-key"><span>Start</span><span>Section</span><span class="section-length">Length</span></div>
-<ol id="chapters" aria-label="Episode chapters"></ol>
-</details>
+<p class="tag" id="category"></p>
+<h2 id="lesson-title"></h2>
+<p id="goal"></p>
+<div class="links"><a id="boards">Lesson PDF</a><a href="studio/Formulas.pdf" id="guide">Formula guide</a><a href="#lessons" id="jump-list">All lessons</a></div>
 <details class="chapter-panel practice" id="practice" hidden>
 <summary>Practice <span class="practice-count" id="practice-count"></span></summary>
 <div id="practice-questions"></div>
 </details>
+<details class="chapter-panel" id="chapter-panel">
+<summary>Sections and steps</summary>
+<ol id="sections" aria-label="Jump to a section"></ol>
+</details>
+<details class="chapter-panel" id="path">
+<summary>Prerequisites and applications</summary>
+<p id="prior"></p><p id="transfer"></p><p id="next"></p>
+</details>
 </div>
 </main>
-<aside aria-label="Lecture list">
-<h2>Lectures</h2><nav id="lecture-list" aria-label="Course episodes"></nav>
+<aside id="lessons" tabindex="-1" aria-label="Lesson list">
+<h2>Lectures</h2>
+<nav id="lecture-list" aria-label="Course lessons"></nav>
+<div class="downloads"><h3>Study materials</h3>
+<a href="studio/Layouts.pdf">Completed boards · 126 pages</a>
+<a href="studio/Formulas.pdf">Formula guide · 12 pages</a>
+<a href="studio/Storyboard.pdf">All 544 steps · PDF</a>
+</div>
 </aside>
 </div>
-{% capture course_resources %}<a href="Review/ME%203017%20Board%20Layouts.pdf">Board layouts PDF</a><a href="Review/ME%203017%20Storyboard.pdf">Full storyboard PDF</a>{% endcapture %}
-{% include ocw-footer.html resources=course_resources video=true %}
+{% capture course_resources %}<a href="../">OCW Home</a><a href="studio/Layouts.pdf">Completed boards</a><a href="studio/Formulas.pdf">Formula guide</a><a href="videos.html">Video lectures</a>{% endcapture %}
+{% include ocw-footer.html resources=course_resources %}
 </div>
-<script src="lectures.js"></script>
-{% include ocw-video-scripts.html %}
 <script src="../assets/katex-0.19.1/katex.min.js"></script>
 <script src="../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
-<script src="practice-bank.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
-<script src="practice.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
-<script>
-(() => {
-  'use strict';
-
-  const get = (id) => document.getElementById(id);
-  const player = get('player');
-  const autoplay = get('autoplay');
-  const title = get('player-heading');
-  const episodeNumber = get('episode-no');
-  const controls = get('player-tools');
-  const status = get('status');
-  const chapterPanel = get('chapter-panel');
-  const chapters = get('chapters');
-  const lectureList = get('lecture-list');
-  const storyboard = get('episode-storyboard');
-  const videoLink = get('episode-video');
-  const captionLink = get('episode-captions');
-  const filenamePattern = /^[^/\\\u0000-\u001f\u007f]+\.mp4$/i;
-  const data = Array.isArray(window.me3017Lectures) ? window.me3017Lectures : [];
-  const seen = new Set();
-  const episodes = data.filter((episode) => {
-    if (!episode || !/^E\d{2}$/.test(episode.id) || seen.has(episode.id) ||
-        typeof episode.title !== 'string' || typeof episode.file !== 'string' ||
-        !filenamePattern.test(episode.file)) return false;
-    seen.add(episode.id);
-    return true;
-  }).sort((a, b) => a.id.localeCompare(b.id));
-  if (!episodes.length) {
-    get('empty').hidden = false;
-    return;
-  }
-
-  const groups = [
-    [5, 'Mathematical foundations'],
-    [9, 'Physical system models'],
-    [12, 'Response and vibration'],
-    [Infinity, 'Feedback, stability, and review'],
-  ];
-  const lectureLinks = new Map();
-  let activeIndex = -1;
-  let activeChapter = -1;
-  let chapterButtons = [];
-  let chapterStarts = [];
-  let captions = null;
-  let pendingSeek = null;
-
-  function timestamp(seconds) {
-    const time = Math.round(Math.max(0, Number(seconds) || 0));
-    const hours = Math.floor(time / 3600);
-    const minutes = Math.floor(time % 3600 / 60);
-    const prefix = hours ? hours + ':' + String(minutes).padStart(2, '0') : String(minutes);
-    return prefix + ':' + String(time % 60).padStart(2, '0');
-  }
-
-  function cell(className, value) {
-    const element = document.createElement('span');
-    element.className = className;
-    element.textContent = value;
-    return element;
-  }
-
-  function episodeUrl(id) {
-    const url = new URL(window.location.href);
-    url.searchParams.set('episode', id);
-    return url.search + url.hash;
-  }
-
-  function buildLectureList() {
-    const timedEpisodes = episodes.filter((episode) => Number.isFinite(episode.seconds));
-    const total = timedEpisodes.reduce((sum, episode) => sum + episode.seconds, 0);
-    const runtime = timedEpisodes.length === episodes.length ? ' total runtime' : ' available runtime';
-    get('course-runtime').textContent = ' · ' + episodes.length + ' lessons' + (total ? ' · ' + timestamp(total) + runtime : '');
-    let previous = 0;
-    for (const [limit, name] of groups) {
-      const section = document.createElement('section');
-      const heading = document.createElement('h3');
-      const list = document.createElement('ol');
-      heading.textContent = name;
-      let groupSeconds = 0;
-      for (const [index, episode] of episodes.entries()) {
-        const number = Number(episode.id.slice(1));
-        if (number <= previous || number > limit) continue;
-        const item = document.createElement('li');
-        const link = document.createElement('a');
-        link.className = 'episode';
-        link.href = episodeUrl(episode.id);
-        link.append(cell('time', episode.id), cell('lecture-title', episode.title));
-        if (Number.isFinite(episode.seconds)) {
-          groupSeconds += episode.seconds;
-          link.append(cell('time', timestamp(episode.seconds)));
-        }
-        link.addEventListener('click', (event) => {
-          if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-          event.preventDefault();
-          chooseEpisode(index, false, true);
-          player.scrollIntoView?.({block: 'nearest'});
-        });
-        lectureLinks.set(episode.id, link);
-        item.append(link);
-        list.append(item);
-      }
-      if (list.children.length) {
-        if (groupSeconds) {
-          const groupRuntime = cell('time', timestamp(groupSeconds));
-          groupRuntime.setAttribute('aria-label', 'Group runtime ' + groupRuntime.textContent);
-          heading.append(groupRuntime);
-        }
-        section.append(heading, list);
-        lectureList.append(section);
-      }
-      previous = limit;
-    }
-  }
-
-  function tryPlay() {
-    const index = activeIndex;
-    const attempt = player.play();
-    if (attempt) attempt.catch((error) => {
-      if (index === activeIndex && error.name !== 'AbortError') {
-        status.textContent = 'Press play to continue.';
-      }
-    });
-  }
-
-  function markChapter() {
-    let current = -1;
-    for (const [index, start] of chapterStarts.entries()) {
-      if (start > player.currentTime + 0.02) break;
-      current = index;
-    }
-    if (current === activeChapter) return;
-    chapterButtons[activeChapter]?.removeAttribute('aria-current');
-    chapterButtons[current]?.setAttribute('aria-current', 'step');
-    activeChapter = current;
-  }
-
-  function buildChapters(entries, seconds) {
-    chapters.replaceChildren();
-    activeChapter = -1;
-    chapterButtons = [];
-    const list = (Array.isArray(entries) ? entries : []).filter((entry) =>
-      entry && typeof entry.title === 'string' && Number.isFinite(entry.start) && entry.start >= 0
-    ).sort((a, b) => a.start - b.start);
-    chapterStarts = list.map((entry) => entry.start);
-    chapterPanel.hidden = !list.length;
-
-    for (const [index, entry] of list.entries()) {
-      const item = document.createElement('li');
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'chapter';
-      const boundary = list[index + 1]?.start ?? seconds;
-      const length = cell('time section-length', '');
-      if (Number.isFinite(boundary)) {
-        length.textContent = timestamp(Math.round(boundary) - Math.round(entry.start));
-        length.setAttribute('aria-label', 'Chapter runtime ' + length.textContent);
-      }
-      button.append(
-        cell('time', timestamp(entry.start)),
-        cell('', entry.title),
-        length,
-      );
-      button.addEventListener('click', () => {
-        status.textContent = '';
-        if (player.readyState >= 1) player.currentTime = entry.start;
-        else pendingSeek = entry.start;
-        tryPlay();
-        player.scrollIntoView?.({block: 'nearest'});
-      });
-      chapterButtons.push(button);
-      item.append(button);
-      chapters.append(item);
-    }
-  }
-
-  function chooseEpisode(index, start, updateUrl) {
-    const episode = episodes[index];
-    if (!episode || activeIndex === index) return;
-
-    const showCaptions = !captions || captions.track.mode === 'showing';
-    const filePath = 'Videos/' + encodeURIComponent(episode.file);
-    const videoPath = window.ocwVersionedVideo?.(filePath) ?? filePath;
-    const captionPath = 'Videos/' + encodeURIComponent(episode.file.replace(/\.mp4$/i, '.vtt'));
-    if (activeIndex >= 0) lectureLinks.get(episodes[activeIndex].id)?.removeAttribute('aria-current');
-    lectureLinks.get(episode.id)?.setAttribute('aria-current', 'true');
-    activeIndex = index;
-    pendingSeek = null;
-    status.textContent = '';
-    player.pause();
-    if (captions) captions.remove();
-    captions = document.createElement('track');
-    captions.kind = 'captions';
-    captions.label = 'English';
-    captions.srclang = 'en';
-    captions.src = captionPath;
-    captions.default = showCaptions;
-    player.src = videoPath;
-    player.append(captions);
-    captions.track.mode = showCaptions ? 'showing' : 'disabled';
-    player.hidden = false;
-    controls.hidden = false;
-    player.load();
-
-    title.textContent = episode.title;
-    episodeNumber.textContent = [episode.id, Number.isFinite(episode.seconds) ? timestamp(episode.seconds) : ''].filter(Boolean).join(' · ');
-    episodeNumber.hidden = false;
-    videoLink.href = videoPath;
-    videoLink.download = episode.file;
-    captionLink.href = captionPath;
-    captionLink.download = episode.file.replace(/\.mp4$/i, '.vtt');
-    // Accept only storyboard files from this course's public review directory.
-    const expectedStoryboard = 'Review/Storyboards/' + episode.id + '.pdf';
-    storyboard.hidden = episode.storyboard !== expectedStoryboard;
-    if (storyboard.hidden) storyboard.removeAttribute('href');
-    else storyboard.href = expectedStoryboard;
-
-    buildChapters(episode.chapters, episode.seconds);
-    window.me3017Practice?.show(episode.id);
-    if (updateUrl) window.history.replaceState(null, '', episodeUrl(episode.id));
-    if (start) tryPlay();
-  }
-
-  player.addEventListener('loadedmetadata', () => {
-    if (pendingSeek !== null) {
-      player.currentTime = pendingSeek;
-      pendingSeek = null;
-    }
-    markChapter();
-  });
-  player.addEventListener('timeupdate', markChapter);
-  player.addEventListener('playing', () => { status.textContent = ''; });
-  player.addEventListener('error', () => { status.textContent = 'This episode could not load. Try the download link.'; });
-  player.addEventListener('ended', () => {
-    const next = activeIndex + 1;
-    if (autoplay.checked && next < episodes.length) chooseEpisode(next, true, true);
-  });
-
-  buildLectureList();
-  const requested = new URLSearchParams(window.location.search).get('episode');
-  const requestedIndex = episodes.findIndex((episode) => episode.id === requested);
-  chooseEpisode(Math.max(0, requestedIndex), false, false);
-})();
-</script>
+<script src="studio/practice-bank.js?v=bdac13878811"></script>
+<script src="studio/practice.js?v=85232590e060"></script>
+<script src="studio/course.js?v=19ed208f9e3c"></script>
+<script src="studio/math.js?v=fc44418cb7e9"></script>
+<script src="studio/reader.js?v=508695bc338a"></script>
+<script src="studio/lessons.js?v=f4c75d95ca32"></script>
 </body>
 </html>
