@@ -12,12 +12,12 @@ window.ocwVideoVersions = {
     "sha256": "426d99babe0527ceaed2590ad33bbe134a58740032d73c6c1e5feff28aea77b0"
   },
   "04 Beam shear, bending and stress concentrations.mp4": {
-    "version": 1,
-    "sha256": "904c6d93e2ab6703137350cb188e97c8a6a737fd4f12116acb83318e2f9298d2"
+    "version": 2,
+    "sha256": "842ad11df3ffcac14d63aa85da836ce91681779b3d7d5ff75e7bad29c8a0922c"
   },
   "05 Stress transformation and Mohr’s circle.mp4": {
-    "version": 1,
-    "sha256": "1c269045b6ee919f0f9b6b4c45b9fd89c6429189a6835214e9ad1976f9339041"
+    "version": 2,
+    "sha256": "e862601c6e45d981eb5bcee83039473f61ac8d2e92ff6fe60dca4d03aa6dfa86"
   },
   "06 Static failure and safety factors.mp4": {
     "version": 1,

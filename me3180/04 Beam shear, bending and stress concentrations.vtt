@@ -1,251 +1,421 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:05.838
-Start with the same simply supported beam. A
-downward point load divides the span into a
+00:00:00.250 --> 00:00:05.064
+Our beam is back. This time, imagine
+sliding a cut all the way across it.
 
 2
-00:00:05.838 --> 00:00:11.172
-one-metre segment and a two-metre segment.
-Align the diagrams below the beam so each
+00:00:05.064 --> 00:00:10.471
+We’ll draw the shear force V under each
+cut, then the bending moment M under that.
 
 3
-00:00:11.172 --> 00:00:13.902
-horizontal position refers to the same cut.
+00:00:10.471 --> 00:00:13.241
+Keep the same horizontal scale throughout.
 
 4
-00:00:14.292 --> 00:00:19.220
-The reactions are four kilonewtons up on the
-left and two up on the right. Use the
+00:00:13.625 --> 00:00:16.223
+Start with the reactions from equilibrium.
 
 5
-00:00:19.220 --> 00:00:23.848
-applied-load guide to mark the location
-where both free-body balances change.
+00:00:16.223 --> 00:00:20.739
+The left support pushes up with four
+kilonewtons. The right supplies two.
 
 6
-00:00:24.250 --> 00:00:28.687
-Before the point load, internal shear is
-plus four kilonewtons. The downward
+00:00:20.739 --> 00:00:24.760
+Watch what changes when our moving
+cut crosses the downward load.
 
 7
-00:00:28.687 --> 00:00:33.474
-six-kilonewton force drops it to minus two.
-It stays there until the right support
+00:00:25.167 --> 00:00:29.147
+The shear starts at plus four.
+At the guide, subtract six.
 
 8
-00:00:33.474 --> 00:00:35.342
-brings the balance back to zero.
+00:00:29.147 --> 00:00:33.540
+It stays at minus two until the
+right support brings it to zero.
 
 9
-00:00:35.750 --> 00:00:40.583
-The moment slope is equal to shear.
-Integrating plus four over the first metre
+00:00:33.540 --> 00:00:36.834
+A distributed load would
+change shear gradually.
 
 10
-00:00:40.583 --> 00:00:45.787
-brings the moment to four kilonewton-metres.
-Integrating minus two over the next two
+00:00:36.834 --> 00:00:40.952
+Now look at that first shaded
+rectangle. What are its units?
 
 11
-00:00:45.787 --> 00:00:50.682
-metres brings it to zero again. The moment
-is continuous under the point force.
+00:00:44.333 --> 00:00:49.734
+Kilonewtons times metres. The signed area
+gives a change in bending moment because
 
 12
-00:00:51.750 --> 00:00:56.797
-Use the centroidal axes of the rectangular
-section. The coordinate y measures vertical
+00:00:49.734 --> 00:00:54.740
+shear is the slope of the moment graph.
+Four times one gives a rise of four.
 
 13
-00:00:56.797 --> 00:01:01.434
-distance from the horizontal neutral axis,
-where bending normal stress is zero.
+00:00:54.740 --> 00:00:59.351
+The slope turns negative under the
+load. Where should the line finish?
 
 14
-00:01:01.833 --> 00:01:07.346
-With the moment sign drawn here, positive y
-is compressed and negative y is stretched.
+00:01:02.750 --> 00:01:06.957
+At zero. The second rectangle
+contributes negative two times two,
 
 15
-00:01:07.346 --> 00:01:12.796
-The normal stress varies linearly with y.
-Its largest bending magnitudes occur at the
+00:01:06.957 --> 00:01:11.035
+cancelling the first. The moment
+peaks directly under the load.
 
 16
-00:01:12.796 --> 00:01:13.885
-two outer fibres.
+00:01:11.035 --> 00:01:15.954
+A point force makes the shear jump, but
+the moment graph only changes slope.
 
 17
-00:01:14.292 --> 00:01:20.126
-A tensile axial force adds the same normal
-stress, N over A, at every point. The brown
+00:01:17.000 --> 00:01:22.325
+Look at the little side view. The beam sags
+under a positive bending moment about z.
 
 18
-00:01:20.126 --> 00:01:25.960
-line shifts sideways without changing slope.
-The zero-stress location therefore moves.
+00:01:22.325 --> 00:01:26.636
+Picture two pencil lines along the
+beam, one on the top edge and one
 
 19
-00:01:26.375 --> 00:01:31.584
-Bending about the other section axis
-contributes another signed term through the
+00:01:26.636 --> 00:01:30.503
+along the bottom. Which has to
+grow longer as the beam bends?
 
 20
-00:01:31.584 --> 00:01:36.989
-z coordinate. Evaluate the axial term and
-both bending terms at one physical point,
+00:01:33.917 --> 00:01:38.104
+The lower line stretches. We call
+these lengthwise lines fibres.
 
 21
-00:01:36.989 --> 00:01:38.747
-using that point’s y and z.
+00:01:38.104 --> 00:01:43.077
+Look at the minus sign in the equation.
+Multiply the moment by the height y,
 
 22
-00:01:39.792 --> 00:01:44.511
-Locate the horizontal glue line in this
-forty-millimetre square. The applied
+00:01:43.077 --> 00:01:46.545
+divide by the bending inertia,
+then reverse the sign.
 
 23
-00:01:44.511 --> 00:01:49.416
-transverse shear is a thousand newtons. The
-second moment I describes the whole
+00:01:46.545 --> 00:01:51.387
+The top has positive y, so its stress
+is negative. That means compression.
 
 24
-00:01:49.416 --> 00:01:51.652
-rectangle about its centroidal axis.
+00:01:51.792 --> 00:01:55.805
+The dashed horizontal line
+marks the original neutral axis.
 
 25
-00:01:52.042 --> 00:01:57.567
-For the first moment Q, shade just the area
-above the glue line. Its area is forty times
+00:01:55.805 --> 00:02:00.567
+Now pull on both ends as well. Add
+the same tensile stress everywhere,
 
 26
-00:01:57.567 --> 00:02:02.465
-twenty square millimetres, and its own
-centroid sits ten millimetres above the
+00:02:00.567 --> 00:02:04.989
+axial force divided by area. The
+whole sloping line shifts right.
 
 27
-00:02:02.465 --> 00:02:06.483
-neutral axis. Their product is eight
-thousand cubic millimetres.
+00:02:04.989 --> 00:02:07.982
+The point of zero total stress moves upward.
 
 28
-00:02:06.875 --> 00:02:11.626
-Multiply V by Q and divide by the
-whole-section I. This gives thirty-seven
+00:02:08.375 --> 00:02:11.777
+Finally add bending about y.
+Choose one physical point.
 
 29
-00:02:11.626 --> 00:02:17.148
-point five newtons per millimetre. Interpret
-this as the force transferred through one
+00:02:11.777 --> 00:02:15.242
+Use its signed height for the
+middle term and its signed
 
 30
-00:02:17.148 --> 00:02:19.652
-millimetre of glue line along the beam.
+00:02:15.242 --> 00:02:19.139
+sideways position for the last
+term. A maximum from the top and
 
 31
-00:02:20.042 --> 00:02:25.809
-To find average glue shear stress, divide by
-the forty-millimetre width at the joint. The
+00:02:19.139 --> 00:02:23.222
+another from the bottom cannot be
+added as if they acted together.
 
 32
-00:02:25.809 --> 00:02:31.253
-result is zero point nine three seven five
-megapascals. This is the same local-width
+00:02:24.292 --> 00:02:27.326
+Imagine two boards glued
+together and bent as one.
 
 33
-00:02:31.253 --> 00:02:33.715
-idea used to compare a web and flange.
+00:02:27.326 --> 00:02:31.027
+Their joint must keep one board
+from sliding along the other.
 
 34
-00:02:34.792 --> 00:02:40.502
-The wide pieces at the top and bottom are
-flanges. The thin part that connects them is
+00:02:31.027 --> 00:02:34.001
+The whole square supplies
+the bending inertia, I.
 
 35
-00:02:40.502 --> 00:02:44.220
-the web. The dashed line is the centroidal
-neutral axis.
+00:02:34.001 --> 00:02:37.581
+Which part of the square do we
+use for the first moment, Q?
 
 36
-00:02:44.625 --> 00:02:49.674
-The flanges put much of the material far
-from the neutral axis. This raises bending
+00:02:40.958 --> 00:02:44.491
+Take the material on one side
+of the glue, shaded here.
 
 37
-00:02:49.674 --> 00:02:54.844
-inertia and places the extreme fibres where
-bending stress has its largest magnitude.
+00:02:44.491 --> 00:02:47.830
+Its centre is ten millimetres
+from the neutral axis.
 
 38
-00:02:54.844 --> 00:02:58.554
-The straight stress profile crosses zero at
-the neutral axis.
+00:02:47.830 --> 00:02:50.656
+Multiply this partial area by that distance.
 
 39
-00:02:58.958 --> 00:03:05.212
-The web often carries the highest transverse
-shear. As you cross from a flange into the
+00:02:50.656 --> 00:02:53.482
+Q comes to eight thousand cubic millimetres.
 
 40
-00:03:05.212 --> 00:03:11.179
-thinner web, the local width in V Q over I b
-drops. The stress can jump across that
+00:02:53.482 --> 00:02:58.877
+Using the whole square would put its centre
+right on the axis and falsely give zero.
 
 41
-00:03:11.179 --> 00:03:14.701
-boundary while the shear flow remains
-continuous.
+00:02:59.292 --> 00:03:03.072
+Read the next line. Shear flow,
+little q, equals shear force
 
 42
-00:03:15.750 --> 00:03:20.957
-A stepped shaft includes a smaller diameter,
-a larger diameter and a shoulder fillet
+00:03:03.072 --> 00:03:06.915
+times the first moment, divided
+by the whole section inertia.
 
 43
-00:03:20.957 --> 00:03:25.669
-between them. The fillet radius controls how
-abruptly the load path changes.
+00:03:06.915 --> 00:03:12.082
+That gives thirty seven point five newtons
+per millimetre along the beam. Multiply
 
 44
-00:03:26.083 --> 00:03:30.728
-We compare the smooth section A with the
-shoulder at B. For the concentration chart,
+00:03:12.082 --> 00:03:16.933
+by ten millimetres of joint length to
+get three hundred seventy five newtons.
 
 45
-00:03:30.728 --> 00:03:35.483
-use the right loading mode and the ratios of
-large diameter and fillet radius to small
+00:03:17.333 --> 00:03:21.182
+The glue spreads this force
+across the forty millimetre width.
 
 46
-00:03:35.483 --> 00:03:35.981
-diameter.
+00:03:21.182 --> 00:03:25.031
+Divide by forty to get about
+zero point nine four megapascals.
 
 47
-00:03:36.375 --> 00:03:41.623
-Calculate nominal bending stress as moment
-times the surface distance divided by
+00:03:25.031 --> 00:03:27.949
+We used a length along
+the beam to count force,
 
 48
-00:03:41.623 --> 00:03:47.133
-inertia. Then multiply by the elastic stress
-concentration factor, K sub T, for that
+00:03:27.949 --> 00:03:31.860
+and a width across the beam to
+find stress. Keep them separate.
 
 49
-00:03:47.133 --> 00:03:48.576
-section and load type.
+00:03:32.917 --> 00:03:36.814
+Trace the capital I. The two
+wide strips are called flanges.
 
 50
-00:03:48.958 --> 00:03:54.168
-The lower sketch shows why both sections
-matter. The nominal peak can occur away from
+00:03:36.814 --> 00:03:39.672
+The thin upright connecting them is the web.
 
 51
-00:03:54.168 --> 00:03:59.500
-the shoulder while the concentration factor
-pushes the local peak higher at the fillet.
+00:03:39.672 --> 00:03:42.790
+The dashed line is the
+neutral axis for bending.
 
 52
-00:03:59.500 --> 00:04:02.013
-Compare both under the same applied load.
+00:03:42.790 --> 00:03:45.843
+Where do you expect the
+largest bending stress?
+
+53
+00:03:49.250 --> 00:03:51.253
+At the top and bottom surfaces.
+
+54
+00:03:51.253 --> 00:03:55.453
+Moving area away from the neutral
+axis increases bending inertia.
+
+55
+00:03:55.453 --> 00:04:00.557
+The straight graph on the right shows
+stress changing sign at the neutral axis.
+
+56
+00:04:00.557 --> 00:04:04.886
+That is where bending stress
+vanishes. Does shear vanish there too?
+
+57
+00:04:08.292 --> 00:04:12.675
+Look at the curved profile at the
+far right. Shear reaches its largest
+
+58
+00:04:12.675 --> 00:04:16.682
+value in the web here. Notice the
+small steps at both junctions.
+
+59
+00:04:16.682 --> 00:04:20.877
+We can explain them by taking two
+cuts almost on top of each other.
+
+60
+00:04:21.958 --> 00:04:26.793
+Zoom into the flange. Imagine the two
+coloured cuts closing in on the junction.
+
+61
+00:04:26.793 --> 00:04:29.854
+The area above them becomes
+the same in the limit.
+
+62
+00:04:29.854 --> 00:04:33.954
+Suppose the shear flow there is
+one hundred newtons per millimetre.
+
+63
+00:04:33.954 --> 00:04:36.464
+Which cut has the greater average stress?
+
+64
+00:04:39.875 --> 00:04:43.358
+Divide the flow by the local
+width. On the flange side,
+
+65
+00:04:43.358 --> 00:04:46.270
+fifty millimetres of
+material share that flow.
+
+66
+00:04:46.270 --> 00:04:49.499
+One hundred divided by
+fifty gives two megapascals.
+
+67
+00:04:49.499 --> 00:04:53.868
+Just below, the width shrinks to
+ten. Predict the factor of increase.
+
+68
+00:04:57.250 --> 00:05:01.212
+Five. The same flow passes
+through one fifth the width.
+
+69
+00:05:01.212 --> 00:05:05.967
+The average shear stress on the
+web side rises to ten megapascals.
+
+70
+00:05:05.967 --> 00:05:08.705
+That is the step in our earlier graph.
+
+71
+00:05:09.083 --> 00:05:12.190
+This beam formula averages
+stress across each width.
+
+72
+00:05:12.190 --> 00:05:15.775
+The actual stress near a sharp
+corner can vary considerably.
+
+73
+00:05:15.775 --> 00:05:20.495
+If we care about a local peak, we need
+more information about the corner shape.
+
+74
+00:05:21.542 --> 00:05:24.440
+A stepped shaft includes a smaller diameter,
+
+75
+00:05:24.440 --> 00:05:27.931
+a larger diameter and a
+shoulder fillet between them.
+
+76
+00:05:27.931 --> 00:05:32.015
+The fillet radius controls how
+abruptly the load path changes.
+
+77
+00:05:32.417 --> 00:05:35.268
+We compare the smooth section
+A with the shoulder at B.
+
+78
+00:05:35.268 --> 00:05:38.326
+For the concentration chart,
+use the right loading mode and
+
+79
+00:05:38.326 --> 00:05:41.695
+the ratios of large diameter and
+fillet radius to small diameter.
+
+80
+00:05:42.083 --> 00:05:47.280
+Start with the bending moment times the
+outer fibre distance, divided by inertia.
+
+81
+00:05:47.280 --> 00:05:51.002
+Multiply this nominal stress
+by the chart factor, K sub t.
+
+82
+00:05:51.002 --> 00:05:54.659
+Suppose section A has ninety
+megapascals and the shoulder
+
+83
+00:05:54.659 --> 00:05:58.445
+has sixty before concentration.
+What factor makes them tie?
+
+84
+00:06:02.833 --> 00:06:06.779
+One and a half. Multiply sixty
+by one and a half to get ninety.
+
+85
+00:06:06.779 --> 00:06:11.728
+Anything larger moves the critical location
+to the shoulder in this comparison.
+
+86
+00:06:11.728 --> 00:06:16.613
+The sketch shows that local peak in red.
+Check both locations before deciding.
