@@ -24,16 +24,16 @@ window.ocwVideoVersions = {
     "sha256": "a311b2761046a125b61c352ed59d25ce0ca4c3e403896927f41eff090ff3789a"
   },
   "07 Axial deformation, twist and beam deflection.mp4": {
-    "version": 1,
-    "sha256": "2302a74613402b4b804dac9c433f92046c4e97cb4ed0ad9da52fc4f15cfe6f66"
+    "version": 2,
+    "sha256": "1f35a147a5f40799bbffd07aa3489dbc2f909bf691a8c2b93d7360aa25648629"
   },
   "08 Stiffness, compatibility and Hertz contact.mp4": {
-    "version": 1,
-    "sha256": "081517904819d5ed4358187dd2aada36c853e9be62bbdd1cc98ac204506626c2"
+    "version": 2,
+    "sha256": "8ca16af0fdf870a470484af1a02cd888126767c23f8ec434898e1559be41edd4"
   },
   "09 Column buckling and combined design checks.mp4": {
-    "version": 1,
-    "sha256": "736353b67244c09cf457e8dd3d0a201f4153c0ad67228ac9de4d1b6bb6a58bf4"
+    "version": 2,
+    "sha256": "ef06ef4da1c2c27e7ee829b1a7a1ae00228d7da195d111d421097c317bff6250"
   },
   "10 Fatigue cycles and material endurance.mp4": {
     "version": 1,

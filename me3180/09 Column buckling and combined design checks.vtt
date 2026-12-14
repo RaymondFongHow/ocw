@@ -1,274 +1,544 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:05.486
+00:00:00.250 --> 00:00:05.478
 Start with both ends pinned. They can
 rotate, but their lateral positions are
 
 2
-00:00:05.486 --> 00:00:11.401
-fixed. The simplest buckled shape bows away
-from the straight centreline and returns to
+00:00:05.478 --> 00:00:10.639
+fixed. The simplest buckled shape bows
+away from the straight centreline and
 
 3
-00:00:11.401 --> 00:00:15.481
-zero displacement at both pins. Its ideal
-end factor C is 1.
+00:00:10.639 --> 00:00:15.459
+returns to zero displacement at both
+pins. Its ideal end factor C is 1.
 
 4
-00:00:15.875 --> 00:00:21.981
-In the fixed-free sketch, the base cannot
-translate or rotate. The loaded top can move
+00:00:15.875 --> 00:00:20.277
+In the fixed-free sketch, the
+base cannot translate or rotate.
 
 5
-00:00:21.981 --> 00:00:27.944
-sideways and rotate. That flexibility allows
-a more gradual bow and lowers the ideal
+00:00:20.277 --> 00:00:25.246
+The loaded top can move sideways and
+rotate. That flexibility allows a
 
 6
-00:00:27.944 --> 00:00:29.719
-Euler end factor to 0.25.
+00:00:25.246 --> 00:00:29.719
+more gradual bow and lowers the
+ideal Euler end factor to 0.25.
 
 7
-00:00:30.125 --> 00:00:35.047
-At a fixed end, the mode must have zero
-rotation as well as zero transverse
+00:00:30.125 --> 00:00:33.289
+At a fixed end, the mode
+must have zero rotation
 
 8
-00:00:35.047 --> 00:00:40.691
-displacement. Replacing the base pin with a
-clamp gives a fixed-pinned ideal factor of
+00:00:33.289 --> 00:00:35.926
+as well as zero transverse displacement.
 
 9
-00:00:40.691 --> 00:00:44.694
-2. Adding a clamp at the top gives a
-fixed-fixed factor of 4.
+00:00:35.926 --> 00:00:40.871
+Replacing the base pin with a clamp
+gives a fixed-pinned ideal factor of 2.
 
 10
-00:00:45.083 --> 00:00:50.465
-Euler’s critical load is C times pi squared
-times E I, divided by L squared. The table
+00:00:40.871 --> 00:00:44.694
+Adding a clamp at the top gives
+a fixed-fixed factor of 4.
 
 11
-00:00:50.465 --> 00:00:55.596
-may give recommended factors below the
-perfect-restraint values. Check the inertia
+00:00:45.083 --> 00:00:50.304
+Euler’s critical load is C times pi
+squared times E I, divided by L squared.
 
 12
-00:00:55.596 --> 00:01:01.039
-and the actual restraints in each possible
-buckling plane, then compare the capacities.
+00:00:50.304 --> 00:00:55.388
+The table may give recommended factors
+below the perfect-restraint values.
 
 13
-00:01:02.083 --> 00:01:07.000
-The vertical axis is critical load divided
-by area, so its units are stress. The
+00:00:55.388 --> 00:00:58.892
+Check the inertia and the
+actual restraints in each
 
 14
-00:01:07.000 --> 00:01:12.223
-horizontal axis is slenderness. The Johnson
-parabola starts near the material’s yield
+00:00:58.892 --> 00:01:02.533
+possible buckling plane,
+then compare the capacities.
 
 15
-00:01:12.223 --> 00:01:16.525
-stress and reduces critical stress as the
-column becomes more slender.
+00:01:03.583 --> 00:01:06.731
+The vertical axis is critical
+load divided by area,
 
 16
-00:01:16.917 --> 00:01:21.621
-Beyond the transition slenderness, use
-elastic Euler buckling. Its critical stress
+00:01:06.731 --> 00:01:10.434
+so its units are stress. The
+horizontal axis is slenderness.
 
 17
-00:01:21.621 --> 00:01:25.924
-falls with the inverse square of
-slenderness. The two branches join at half
+00:01:10.434 --> 00:01:14.383
+The Johnson parabola starts near
+the material’s yield stress and
 
 18
-00:01:25.924 --> 00:01:30.686
-the yield stress, so choosing a branch
-starts by comparing the column’s slenderness
+00:01:14.383 --> 00:01:18.025
+reduces critical stress as the
+column becomes more slender.
 
 19
-00:01:30.686 --> 00:01:31.891
-with that transition.
+00:01:18.417 --> 00:01:21.974
+Beyond the transition slenderness,
+use elastic Euler buckling.
 
 20
-00:01:32.292 --> 00:01:38.839
-For the 48-inch column, the radius of
-gyration is the square root of inertia
+00:01:21.974 --> 00:01:25.703
+Its critical stress falls with
+the inverse square of slenderness.
 
 21
-00:01:38.839 --> 00:01:45.903
-divided by area, or 0.3910 in. The resulting
-slenderness is 122.8. The transition,
+00:01:25.703 --> 00:01:29.605
+The two branches join at half the
+yield stress, so choosing a branch
 
 22
-00:01:45.903 --> 00:01:52.450
-computed with C equal to 1.2 and the
-supplied material properties, is 138.1.
+00:01:29.605 --> 00:01:33.391
+starts by comparing the column’s
+slenderness with that transition.
 
 23
-00:01:52.833 --> 00:01:57.980
-The selected point is left of the
-transition, on the Johnson curve. Use the
+00:01:33.792 --> 00:01:38.086
+Use the recommended restraint
+factor of 1.2 for this plane.
 
 24
-00:01:57.980 --> 00:02:03.950
-yield stress minus the displayed quadratic
-correction to find the critical stress. Then
+00:01:38.086 --> 00:01:42.599
+The radius of gyration is the
+square root of the second moment
 
 25
-00:02:03.950 --> 00:02:08.341
-multiply by the 0.6875 in² area to convert
-stress back to force.
+00:01:42.599 --> 00:01:47.766
+of area divided by area. The length
+divided by this radius gives 122.8.
 
 26
-00:02:08.750 --> 00:02:14.918
-The estimated critical load is 14.98 kip for
-this plane and the specified restraint. That
+00:01:47.766 --> 00:01:51.988
+The transition is 138.1. Which
+branch contains our column?
 
 27
-00:02:14.918 --> 00:02:20.600
-is the idealized limit load for the model.
-Divide by the required design factor to
+00:01:55.375 --> 00:01:59.295
+The blue circle sits to the left
+of the join. Use Johnson here.
 
 28
-00:02:20.600 --> 00:02:22.402
-obtain the allowable load.
+00:01:59.295 --> 00:02:04.272
+Start with yield strength, subtract the
+correction that grows with the square of
 
 29
-00:02:23.458 --> 00:02:28.749
-The force acts at the tip of the offset arm.
-To represent the same loading on the shaft
+00:02:04.272 --> 00:02:09.001
+slenderness, then multiply the resulting
+stress by the cross sectional area.
 
 30
-00:02:28.749 --> 00:02:33.979
-centreline, carry over the full force and
-add its moment about that axis. The vector r
+00:02:09.001 --> 00:02:12.547
+That final multiplication
+changes stress back into force.
 
 31
-00:02:33.979 --> 00:02:37.324
-points from the axis to the original
-application point.
+00:02:12.958 --> 00:02:16.565
+The critical load is just under
+fifteen kips for this plane.
 
 32
-00:02:37.708 --> 00:02:44.790
-Take r cross F. The x component, 8,000 N·mm,
-twists the shaft. The y and z components
+00:02:16.565 --> 00:02:20.411
+A kip means a thousand pounds of
+force. Divide the critical load
 
 33
-00:02:44.790 --> 00:02:51.872
-bend it about perpendicular axes. For this
-round section, their bending resultant has
+00:02:20.411 --> 00:02:23.837
+by the design factor to find
+how much load you can allow.
 
 34
-00:02:51.872 --> 00:02:53.622
-magnitude 5,000 N·mm.
+00:02:24.917 --> 00:02:27.752
+Leave the material, cross
+section and supports alone.
 
 35
-00:02:54.000 --> 00:03:00.861
-Pick the outer point aligned with maximum
-tensile bending. Here the direct axial force
+00:02:27.752 --> 00:02:31.979
+The dashed line marks the length that
+puts this column right at the transition.
 
 36
-00:03:00.861 --> 00:03:07.084
-and bending add to give 52.20 MPa of normal
-stress. Torsion gives 40.74 MPa of
+00:02:31.979 --> 00:02:35.510
+If we lengthen the member from
+forty eight inches to sixty inches,
 
 37
-00:03:07.084 --> 00:03:09.956
-tangential shear at that same point.
+00:02:35.510 --> 00:02:38.078
+which equation should we
+take to the calculator?
 
 38
-00:03:10.333 --> 00:03:16.608
-The small element shows normal stress on the
-x faces and tangential shear. Since these
+00:02:41.458 --> 00:02:43.892
+The longer bar crosses the dashed line.
 
 39
-00:03:16.608 --> 00:03:22.299
-stresses act at one point, combine them
-using the square root of normal stress
+00:02:43.892 --> 00:02:47.449
+Its slenderness rises above
+the transition, so use Euler.
 
 40
-00:03:22.299 --> 00:03:28.209
-squared plus three times shear stress
-squared. The von Mises result is 87.78 MPa.
+00:02:47.449 --> 00:02:51.505
+A change of length alone has
+changed which physical model we use.
 
 41
-00:03:28.625 --> 00:03:33.160
-Compare this nominal equivalent stress with
-the material’s yield strength or the
+00:02:51.917 --> 00:02:56.560
+Use the modulus in kips per square
+inch and all the dimensions in inches.
 
 42
-00:03:33.160 --> 00:03:38.149
-allowable stress. Check transverse shear or
-local concentrations when significant. Check
+00:02:56.560 --> 00:02:59.485
+The inertia contributes
+four powers of length.
 
 43
-00:03:38.149 --> 00:03:42.628
-displacement and buckling separately when
-the design has stiffness or stability
+00:02:59.485 --> 00:03:03.174
+The length squared downstairs
+cancels the two that remain.
 
 44
-00:03:42.628 --> 00:03:43.365
-requirements.
+00:03:03.174 --> 00:03:05.718
+The result is a force of about ten kips.
 
 45
-00:03:44.417 --> 00:03:49.419
-The cantilever length and width stay fixed
-while we choose the rectangular section’s
+00:03:06.125 --> 00:03:08.932
+That force estimates the
+onset of instability.
 
 46
-00:03:49.419 --> 00:03:54.481
-height. The tip force of 200 N creates both
-bending stress at the clamp and travel at
+00:03:08.932 --> 00:03:13.263
+With a design factor of two, the
+allowable load is just over five kips.
 
 47
-00:03:54.481 --> 00:03:57.578
-the tip. Each limit gives a minimum required
-height.
+00:03:13.263 --> 00:03:16.619
+Use the unrounded critical
+load for that last division.
 
 48
-00:03:57.958 --> 00:04:03.644
-For the bending limit, the section modulus
-scales with height squared, which gives a
+00:03:16.619 --> 00:03:20.524
+Repeat the check in the other
+plane before accepting the design.
 
 49
-00:04:03.644 --> 00:04:08.788
-square-root bound of 13.86 mm. For
-deflection, the second moment scales with
+00:03:21.583 --> 00:03:25.013
+Look along the shaft. Positive
+x points into the screen.
 
 50
-00:04:08.788 --> 00:04:14.000
-height cubed. The travel limit therefore
-gives a cube-root bound of 29.47 mm.
+00:03:25.013 --> 00:03:28.749
+The arm reaches forty millimeters
+up and thirty to the right.
 
 51
-00:04:14.375 --> 00:04:19.950
-The height has to meet both bounds.
-Stiffness calls for the taller section, so
+00:03:28.749 --> 00:03:31.443
+Which component of the applied force can you
 
 52
-00:04:19.950 --> 00:04:25.883
-it controls this choice. Round the 29.47 mm
-bound up to 30 mm, then use that actual
+00:03:31.443 --> 00:03:34.873
+leave out when calculating
+torque around the shaft axis?
 
 53
-00:04:25.883 --> 00:04:28.027
-dimension in the final checks.
+00:03:38.250 --> 00:03:41.894
+The axial force has no turning
+effect about its own direction.
 
 54
-00:04:28.417 --> 00:04:35.647
-At 30 mm, the stress is 26.67 MPa and the
-displacement is 0.474 mm. Both meet the
+00:03:41.894 --> 00:03:46.597
+The other two forces both try to turn
+this view clockwise. In the cross product,
 
 55
-00:04:35.647 --> 00:04:43.324
-given limits. The steel part has a mass of
-1.884 kg. Include the actual dimensions and
+00:03:46.597 --> 00:03:50.771
+subtracting the negative second term
+makes those two contributions add.
 
 56
-00:04:43.324 --> 00:04:48.234
-check any other governing criteria before
-selecting it.
+00:03:50.771 --> 00:03:53.886
+Together they give eight
+thousand newton millimeters.
+
+57
+00:03:54.292 --> 00:03:57.887
+Now bring the axial force
+back. It acts off center.
+
+58
+00:03:57.887 --> 00:04:02.258
+Multiplying by each perpendicular
+offset gives the two bending
+
+59
+00:04:02.258 --> 00:04:05.853
+components, with opposite
+signs in the chosen axes.
+
+60
+00:04:06.250 --> 00:04:10.453
+Combine only those two bending
+components by the Pythagorean theorem.
+
+61
+00:04:10.453 --> 00:04:15.388
+The three, four, five triangle gives five
+thousand newton millimeters of bending.
+
+62
+00:04:15.388 --> 00:04:19.347
+Keep the torque separate. It
+produces a different kind of stress.
+
+63
+00:04:20.417 --> 00:04:23.859
+In the end view, measure y
+upward and z to the right.
+
+64
+00:04:23.859 --> 00:04:28.470
+Start with bending alone. The moment
+around the horizontal axis carries
+
+65
+00:04:28.470 --> 00:04:32.432
+a minus sign in this equation.
+The moment itself is negative.
+
+66
+00:04:32.432 --> 00:04:36.394
+What sign will the vertical
+coordinate have in the numerator?
+
+67
+00:04:39.792 --> 00:04:44.549
+The two minus signs give a plus. Going
+up adds tension. Going right adds
+
+68
+00:04:44.549 --> 00:04:49.240
+tension too. The sloping line shows
+where one effect cancels the other.
+
+69
+00:04:49.240 --> 00:04:53.337
+To maximize tension, move away
+from that line at right angles.
+
+70
+00:04:53.750 --> 00:04:57.326
+The vertical coefficient is
+four thousand and the horizontal
+
+71
+00:04:57.326 --> 00:05:00.842
+one is three thousand. Those
+numbers tell us the direction.
+
+72
+00:05:00.842 --> 00:05:04.536
+Divide by their combined magnitude
+and multiply by the radius.
+
+73
+00:05:04.536 --> 00:05:08.767
+That puts the surface point four
+millimeters up and three to the right.
+
+74
+00:05:09.167 --> 00:05:13.487
+Substituting those coordinates gives
+just under fifty one megapascals
+
+75
+00:05:13.487 --> 00:05:17.746
+of tensile bending. The opposite
+edge has equal bending compression.
+
+76
+00:05:17.746 --> 00:05:21.816
+Our axial load pulls, so it makes
+the tensile side more critical.
+
+77
+00:05:22.875 --> 00:05:25.991
+Turn the view back to the
+side. Transfer the applied
+
+78
+00:05:25.991 --> 00:05:29.167
+force to the shaft centerline
+at the base of the arm.
+
+79
+00:05:29.167 --> 00:05:33.362
+Keep the original force there and
+include the moment we just computed.
+
+80
+00:05:33.362 --> 00:05:35.759
+We are checking this particular section.
+
+81
+00:05:36.167 --> 00:05:39.981
+Read across the moment vector.
+The first entry twists the shaft.
+
+82
+00:05:39.981 --> 00:05:43.677
+The remaining two entries bend
+it. We just combined those into
+
+83
+00:05:43.677 --> 00:05:47.432
+a single bending magnitude of
+five thousand newton millimeters.
+
+84
+00:05:47.432 --> 00:05:52.379
+Now we have to locate the surface point
+where that bending adds to the direct pull.
+
+85
+00:05:52.792 --> 00:05:57.947
+Use the outer point we just located.
+Four millimeters up, three across.
+
+86
+00:05:57.947 --> 00:06:02.739
+Direct tension and bending now add
+to about fifty two megapascals.
+
+87
+00:06:02.739 --> 00:06:08.113
+The twisting shear at that very same
+point is about forty one megapascals.
+
+88
+00:06:08.113 --> 00:06:11.308
+The little letter t marks the local tangent.
+
+89
+00:06:11.708 --> 00:06:15.761
+The small square lies along the
+shaft and its local tangent.
+
+90
+00:06:15.761 --> 00:06:21.096
+The outward arrows show tension. The
+arrows sliding along the edges show shear.
+
+91
+00:06:21.096 --> 00:06:26.567
+Square the tension, add three times the
+squared shear, then take the square root.
+
+92
+00:06:26.567 --> 00:06:30.416
+The equivalent stress is nearly
+eighty eight megapascals.
+
+93
+00:06:30.792 --> 00:06:34.420
+Compare this nominal equivalent
+stress with the material’s yield
+
+94
+00:06:34.420 --> 00:06:38.105
+strength or the allowable stress.
+Check transverse shear or local
+
+95
+00:06:38.105 --> 00:06:41.733
+concentrations when significant.
+Check displacement and buckling
+
+96
+00:06:41.733 --> 00:06:45.532
+separately when the design has
+stiffness or stability requirements.
+
+97
+00:06:46.583 --> 00:06:50.169
+The load is fixed. We can change
+the height of the section.
+
+98
+00:06:50.169 --> 00:06:54.422
+Read the two limits under the beam.
+The material can carry one hundred
+
+99
+00:06:54.422 --> 00:06:58.615
+twenty five megapascals, but the
+tip can move only half a millimeter.
+
+100
+00:06:58.615 --> 00:07:01.046
+Either limit could determine the height.
+
+101
+00:07:01.458 --> 00:07:05.950
+Bending stress falls with height
+squared. Travel falls with height cubed.
+
+102
+00:07:05.950 --> 00:07:10.072
+Solving each inequality gives the
+two minimum heights on the right.
+
+103
+00:07:10.072 --> 00:07:14.748
+Suppose you have a twenty millimeter
+tall section on hand. Would you use it?
+
+104
+00:07:18.125 --> 00:07:23.240
+Twenty clears the first bound and misses
+the second. That beam would bend too far.
+
+105
+00:07:23.240 --> 00:07:26.983
+To satisfy both requirements,
+round the larger minimum up to
+
+106
+00:07:26.983 --> 00:07:30.476
+thirty millimeters. Now check
+what the actual beam does.
+
+107
+00:07:30.875 --> 00:07:34.612
+For the thirty millimeter height,
+stress is far below the limit.
+
+108
+00:07:34.612 --> 00:07:39.108
+The deflection is much closer. It comes
+in at about forty seven hundredths of
+
+109
+00:07:39.108 --> 00:07:42.845
+a millimeter. That confirms that
+stiffness controls this choice.
+
+110
+00:07:42.845 --> 00:07:45.764
+Use the selected height
+when calculating the mass.
