@@ -111,6 +111,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "37fa99dc2e77dab2093b8a482564a2504df6151286bd5bf8c1fb69cc3c667615"
   },
+  "Studio/06 Internal forces and moments at a cut.mp4": {
+    "version": 1,
+    "sha256": "42e369c21b687febeb3aed1f2bed1616baa3167b6ccb7d6941752161657dbbe6"
+  },
   "Studio/11 Centroids and neutral axes.mp4": {
     "version": 1,
     "sha256": "3dcf48b930a223a470a133ab2591d369aa93197e48927088ac5db7472fe5d14a"

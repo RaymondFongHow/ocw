@@ -342,6 +342,121 @@ Object.assign(window.me3180PracticeQuestions, {
       ]
     }
   ],
+  "studio-06": [
+    {
+      "prompt": "A horizontal sign arm extends to the right from a wall. A sign pulls down on its free end. Cut the arm between the wall and the sign. The wall-side piece feels downward shear and clockwise bending at that cut. What does the sign-side piece feel there?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Upward shear and clockwise bending",
+          "feedback": "The shear reverses correctly. Keeping the moment clockwise on both pieces would leave a new couple when you put them back together."
+        },
+        {
+          "label": "Upward shear and counterclockwise bending",
+          "feedback": "Changing the isolated piece reverses each cut action. The internal force and moment each cancel when you reunite the arm."
+        },
+        {
+          "label": "Downward shear and counterclockwise bending",
+          "feedback": "The downward weight would join the downward cut force. The sign-side piece would accelerate downward."
+        },
+        {
+          "label": "Zero force and zero moment",
+          "feedback": "The cut is imaginary, but the two pieces already exchange forces and moments through the material."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Put the two free bodies back together. Which arrows should disappear from the drawing of the entire arm?"
+        ],
+        [
+          "Setup",
+          "Apply action and reaction at the same section. Reverse the force and the moment separately."
+        ]
+      ],
+      "solution": [
+        "The sign pulls the right-hand piece down and turns it clockwise about the cut. The missing piece must push up and turn it counterclockwise.",
+        "These actual arrows have the opposite directions on the two faces. Using the lesson’s section convention, both drawings still report positive shear and negative bending moment."
+      ]
+    },
+    {
+      "prompt": "On a separate test stand, a 600 mm cantilever extends right from a clamp. A 40 N force pulls down at the free end. A motor fixture there applies a 3 N·m counterclockwise bending couple in the same side view. Ignore self-weight. What signed bending moment M passes through the cut 350 mm from the clamp? Positive M turns the left piece counterclockwise.",
+      "unit": "N·m",
+      "answer": -7,
+      "tolerance": 0.025,
+      "hints": [
+        [
+          "Concept",
+          "Isolate the short piece to the right of the cut. The force at the tip and the applied couple turn it in opposite directions."
+        ],
+        [
+          "Setup",
+          "The remaining arm is \\(d=L-x\\). Positive \\(M\\) turns the right piece clockwise. Set the sum of counterclockwise moments about the cut to zero."
+        ]
+      ],
+      "solution": [
+        "The force arm is \\(d=600-350=250\\,\\mathrm{mm}=0.250\\,\\mathrm{m}\\). Its clockwise moment has magnitude \\(40(0.250)=10\\,\\mathrm{N\\,m}\\).",
+        "The fixture contributes \\(+3\\,\\mathrm{N\\,m}\\). With counterclockwise positive, \\(-M-10+3=0\\) gives \\(M=-7\\,\\mathrm{N\\,m}\\).",
+        "The right piece needs 7 N·m counterclockwise at its cut. The left piece feels 7 N·m clockwise."
+      ],
+      "feedback": "The fixture cancels 3 N·m of the weight’s 10 N·m clockwise contribution.",
+      "mistakes": [
+        {
+          "value": 7,
+          "feedback": "That is the counterclockwise moment acting on the right piece. Read the sign convention on the left piece before reporting M."
+        },
+        {
+          "value": -13,
+          "feedback": "The fixture turns counterclockwise. It opposes the moment of the weight."
+        },
+        {
+          "value": -10,
+          "feedback": "That accounts for the downward force alone. Include the fixture’s couple once."
+        },
+        {
+          "value": -11,
+          "feedback": "The 350 mm distance locates the cut from the clamp. Find the remaining arm from the cut to the tip."
+        },
+        {
+          "value": -21,
+          "feedback": "The full 600 mm arm would give the section moment at the clamp. Measure from the specified cut instead."
+        }
+      ],
+      "tryAgain": "Isolate the short piece to the right of the cut. The force at the tip and the applied couple turn it in opposite directions. The remaining arm is \\(d=L-x\\). Positive \\(M\\) turns the right piece clockwise. Set the sum of counterclockwise moments about the cut to zero."
+    },
+    {
+      "prompt": "A new test applies only a pure clockwise couple to the end of a round bar. Look along the bar from its free end toward the clamp. Which internal resultants must a transverse cut transmit?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Only a bending moment",
+          "feedback": "Check the axis of the turn. A bending moment turns about an axis across the bar."
+        },
+        {
+          "label": "A shear force and a torque",
+          "feedback": "A pure couple exerts zero net force. There is no applied force on the end segment for a shear force to balance."
+        },
+        {
+          "label": "Only a torque",
+          "feedback": "The couple turns about the length of the bar. It requires torque, with no net force or bending moment."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Locate the axis through the center of the circular end view. Ask whether the applied couple pushes the center sideways."
+        ],
+        [
+          "Setup",
+          "Keep the piece with the free end. Balance the forces first, then the moments about the long axis."
+        ]
+      ],
+      "solution": [
+        "The isolated piece has no applied force, so the axial and transverse resultants are zero. The only moment axis runs along the bar.",
+        "Keeping the same view, the cut turns the free-end piece counterclockwise and the clamp-side piece clockwise. The section torque is negative under the lecture convention."
+      ]
+    }
+  ],
   "studio-11": [
     {
       "prompt": "A U-shaped section has a 90 mm wide, 10 mm thick base. Two 10 mm by 30 mm upright sides sit on top. For elastic bending of this uniform material without axial load, how high is the neutral axis above the bottom?",
