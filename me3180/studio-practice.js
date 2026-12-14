@@ -3707,5 +3707,157 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "The old number already includes the old surface factor. Divide out the old multiplier before applying the new one."
     }
+  ],
+  "studio-32": [
+    {
+      "prompt": "A shoulder on a rotating shaft connects a 24 mm seat to a 36 mm section. The bending chart defines its reference with the smaller diameter. The bending moment is 85 N·m at the shoulder and 110 N·m at a smooth section farther along the shaft. Which input belongs in the shoulder fatigue check?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "110 N·m and 24 mm, using the largest available moment",
+          "feedback": "The largest moment occurs elsewhere. A shoulder factor applies to the moment and nominal stress at that shoulder."
+        },
+        {
+          "label": "85 N·m and 36 mm, using the larger shoulder diameter",
+          "feedback": "The section on the drawing specified for this chart is the small side. Cubing the larger diameter would understate the reference stress."
+        },
+        {
+          "label": "85 N·m and 24 mm, using the chart reference at the shoulder",
+          "feedback": "This pairs the station moment and the correct section. Check the smooth location separately."
+        },
+        {
+          "label": "85 N·m and 24 mm, multiplying first by the elastic factor and then by the fatigue factor",
+          "feedback": "Both factors start from the same nominal reference. The fatigue factor already incorporates the effect of the notch."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Circle the point you are checking. Read the moment at that point before choosing the section modulus."
+        ],
+        [
+          "Setup",
+          "For this chart the nominal reference is \\(32M/(\\pi d^3)\\), with \\(M\\) at the shoulder and \\(d\\) the smaller diameter."
+        ]
+      ],
+      "solution": [
+        "The nominal shoulder amplitude is \\(32(85\\,000)/[\\pi(24)^3]\\approx62.6\\,\\mathrm{MPa}\\).",
+        "With a fatigue-factor model, multiply this reference by the bending fatigue factor once. Compare the other station using its own geometry, local moment and applicable modifiers."
+      ]
+    },
+    {
+      "prompt": "A steel shoulder has radius \\(r=2.25\\) mm. For reversed bending use \\(\\sqrt a=0.300\\sqrt{\\mathrm{mm}}\\), \\(K_t=1.60\\) and nominal amplitude 80 MPa. Find the effective fatigue stress amplitude.",
+      "unit": "MPa",
+      "answer": 120,
+      "tolerance": 0.15,
+      "hints": [
+        [
+          "Concept",
+          "Only the amount of elastic concentration above one is scaled by notch sensitivity."
+        ],
+        [
+          "Setup",
+          "Use \\(q=1/(1+\\sqrt a/\\sqrt r)\\), then \\(K_f=1+q(K_t-1)\\)."
+        ]
+      ],
+      "solution": [
+        "The radius term is \\(\\sqrt r=1.5\\sqrt{\\mathrm{mm}}\\). The ratio is \\(0.300/1.5=0.20\\).",
+        "The sensitivity is \\(1/1.20=5/6\\), giving \\(K_f=1+(5/6)(0.60)=1.50\\).",
+        "The fatigue demand is \\(1.50(80)=120\\,\\mathrm{MPa}\\). The elastic peak separately equals \\(1.6(80)=128\\,\\mathrm{MPa}\\)."
+      ],
+      "feedback": "The fatigue demand lies between the nominal amplitude and the full elastic peak.",
+      "mistakes": [
+        {
+          "value": 128,
+          "feedback": "This is the full elastic peak. This question asks for the fatigue demand under the stated sensitivity model."
+        },
+        {
+          "value": 192,
+          "feedback": "That applies the fatigue factor to the elastic peak. Return to the nominal 80 MPa."
+        },
+        {
+          "value": 106.67,
+          "feedback": "Scale only the excess above one, then restore the smooth baseline."
+        },
+        {
+          "value": 1.5,
+          "feedback": "That is the fatigue concentration factor. A stress still requires multiplication by the nominal amplitude."
+        }
+      ],
+      "tryAgain": "Only the amount of elastic concentration above one is scaled by notch sensitivity. Use \\(q=1/(1+\\sqrt a/\\sqrt r)\\), then \\(K_f=1+q(K_t-1)\\)."
+    },
+    {
+      "prompt": "In a separate fully reversed torsion test, the nominal shear amplitude is 50 MPa. For the same notch, bending uses \\(K_t=2.0,\\ q=0.75\\), and torsion uses \\(K_{ts}=1.50,\\ q_s=0.90\\). Find the torsional fatigue stress amplitude.",
+      "unit": "MPa",
+      "answer": 72.5,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "Select both quantities from the loading mode that creates shear at this shoulder."
+        ],
+        [
+          "Setup",
+          "Use \\(K_{fs}=1+q_s(K_{ts}-1)\\), then \\(\\tau_a=K_{fs}\\tau_{a0}\\)."
+        ]
+      ],
+      "solution": [
+        "The torsion pair gives \\(1+0.90(1.50-1)=1.45\\).",
+        "The effective shear amplitude is \\(1.45(50)=72.5\\,\\mathrm{MPa}\\).",
+        "The elastic peak shear is \\(1.50(50)=75\\,\\mathrm{MPa}\\). The bending pair belongs to a different stress component."
+      ],
+      "feedback": "Use the torsion chart and torsion sensitivity together.",
+      "mistakes": [
+        {
+          "value": 75,
+          "feedback": "The theoretical shear concentration gives the local elastic peak. Include the supplied shear sensitivity for fatigue."
+        },
+        {
+          "value": 87.5,
+          "feedback": "That uses both bending inputs for torsion."
+        },
+        {
+          "value": 68.75,
+          "feedback": "The bending sensitivity slipped into the torsion calculation. Use 0.90."
+        },
+        {
+          "value": 95,
+          "feedback": "This answer combines the torsional sensitivity with the theoretical bending concentration."
+        }
+      ],
+      "tryAgain": "Select both quantities from the loading mode that creates shear at this shoulder. Use \\(K_{fs}=1+q_s(K_{ts}-1)\\), then \\(\\tau_a=K_{fs}\\tau_{a0}\\)."
+    },
+    {
+      "prompt": "A shaft sizing equation explicitly contains \\(K_t M_a\\). The problem supplies \\(K_t=1.80\\), \\(K_f=1.60\\), and a nominal alternating moment of 100 N·m. You are asked to evaluate the equation exactly as printed. What value replaces that product?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "160 N·m",
+          "feedback": "That follows a different equation using the fatigue factor. Read the specified symbol in this one."
+        },
+        {
+          "label": "180 N·m",
+          "feedback": "Use the requested theoretical factor once on the original moment."
+        },
+        {
+          "label": "288 N·m",
+          "feedback": "The equation already includes a concentration factor. Pre-correcting the moment with the fatigue factor counts the feature twice."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Underline the subscript printed on the factor multiplying the nominal moment."
+        ],
+        [
+          "Setup",
+          "The requested product is \\(K_t M_a\\) with \\(M_a\\) taken before any notch correction."
+        ]
+      ],
+      "solution": [
+        "Use the theoretical factor \\(1.80\\) once. Its product with \\(100\\,\\mathrm{N\\,m}\\) is \\(180\\,\\mathrm{N\\,m}\\).",
+        "The textbook fatigue convention would instead produce \\(K_fM_a=160\\,\\mathrm{N\\,m}\\). State which equation you are using."
+      ]
+    }
   ]
 });

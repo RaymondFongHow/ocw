@@ -1,0 +1,1011 @@
+WEBVTT
+
+00:00:00.340 --> 00:00:03.530
+Start with our thirty
+millimeter machined steel shaft.
+
+00:00:03.530 --> 00:00:07.030
+Its ultimate strength
+is six hundred megapascals.
+
+00:00:07.030 --> 00:00:09.600
+The smooth part has a corrected
+endurance limit near
+
+00:00:09.600 --> 00:00:12.570
+a hundred sixty megapascals
+in reversed bending.
+
+00:00:13.367 --> 00:00:16.187
+Now a mounted part needs
+a shoulder to locate it.
+
+00:00:16.187 --> 00:00:19.197
+The shaft steps up to a larger diameter.
+
+00:00:19.197 --> 00:00:22.687
+The red mark moves to the curved
+transition called the fillet.
+
+00:00:23.542 --> 00:00:25.722
+Compare the two shapes at the same new
+
+00:00:25.722 --> 00:00:28.512
+bending moment and
+the same small diameter.
+
+00:00:28.512 --> 00:00:31.322
+The fillet raises the elastic
+stress near the mark.
+
+00:00:32.227 --> 00:00:35.967
+Will the penalty in a long fatigue
+test match the full elastic peak?
+
+00:00:35.967 --> 00:00:39.167
+To answer that, we need
+two different comparisons.
+
+00:00:41.003 --> 00:00:43.423
+Read this new sketch from left to right.
+
+00:00:43.423 --> 00:00:47.333
+Capital D means the forty five
+millimeter shoulder diameter.
+
+00:00:47.333 --> 00:00:50.923
+Lowercase d means the thirty
+millimeter diameter on the right.
+
+00:00:51.660 --> 00:00:56.070
+The fillet radius is three millimeters.
+Form the two chart ratios.
+
+00:00:56.070 --> 00:00:59.340
+Forty five over thirty
+gives one point five.
+
+00:00:59.340 --> 00:01:01.870
+Three over thirty gives zero point one.
+
+00:01:02.748 --> 00:01:06.288
+Use the bending chart for a round
+shaft with a shoulder fillet.
+
+00:01:06.288 --> 00:01:10.058
+At those ratios, the theoretical
+stress concentration factor,
+
+00:01:10.058 --> 00:01:12.768
+K sub t, is about one point six eight.
+
+00:01:12.768 --> 00:01:16.138
+The chart uses the smaller
+section marked in blue.
+
+00:01:17.040 --> 00:01:19.250
+Bring forward the method
+from lesson twenty.
+
+00:01:19.250 --> 00:01:22.430
+Our shaft dimensions and
+loading have changed.
+
+00:01:22.430 --> 00:01:24.970
+Use the moment at this
+shoulder and the section
+
+00:01:24.970 --> 00:01:27.000
+properties of this thirty
+millimeter shaft.
+
+00:01:27.973 --> 00:01:31.243
+The rotating shaft sees
+a steady transverse load.
+
+00:01:31.243 --> 00:01:34.893
+A material point cycles through bending
+with a moment amplitude of about two
+
+00:01:34.893 --> 00:01:38.543
+hundred thirty eight thousand five
+hundred sixty five newton millimeters.
+
+00:01:39.337 --> 00:01:44.377
+At the small section, the nominal
+stress amplitude is sigma sub a zero.
+
+00:01:44.377 --> 00:01:47.067
+The zero means before concentration.
+
+00:01:47.067 --> 00:01:52.107
+Use thirty two times the moment
+amplitude over pi times diameter cubed.
+
+00:01:52.858 --> 00:01:57.148
+Insert the local moment and
+the thirty millimeter diameter.
+
+00:01:57.148 --> 00:02:01.878
+Newton millimeters divided by cubic
+millimeters leaves megapascals.
+
+00:02:01.878 --> 00:02:03.298
+The result is ninety.
+
+00:02:03.985 --> 00:02:06.315
+At the marked point, the nominal stress
+
+00:02:06.315 --> 00:02:08.575
+ranges from plus ninety to minus ninety.
+
+00:02:08.575 --> 00:02:12.475
+The mean is zero and the amplitude
+is ninety megapascals.
+
+00:02:13.163 --> 00:02:15.533
+Keep that ninety as
+a common starting point.
+
+00:02:15.533 --> 00:02:18.653
+We will use it first to ask
+about elastic stress,
+
+00:02:18.653 --> 00:02:20.393
+then again to ask about fatigue.
+
+00:02:21.350 --> 00:02:23.530
+The dashed curve is our ninety
+megapascal nominal history.
+
+00:02:23.530 --> 00:02:28.170
+For the elastic comparison
+take the local peak at the root
+
+00:02:28.170 --> 00:02:31.450
+and divide by the nominal
+stress at the same instant.
+
+00:02:32.392 --> 00:02:33.962
+Rearrange that ratio.
+
+00:02:33.962 --> 00:02:38.282
+At the tensile extreme multiply
+the nominal stress by K sub t.
+
+00:02:39.255 --> 00:02:42.215
+One point six eight times
+ninety gives a tensile
+
+00:02:42.215 --> 00:02:45.345
+peak of a hundred fifty
+one point two megapascals.
+
+00:02:45.345 --> 00:02:47.715
+Half a turn later the sign reverses.
+
+00:02:48.602 --> 00:02:51.062
+That is a local elastic stress prediction.
+
+00:02:51.062 --> 00:02:54.452
+A fatigue test asks how much
+nominal loading the part
+
+00:02:54.452 --> 00:02:57.002
+can sustain for a specified
+number of cycles.
+
+00:02:57.733 --> 00:03:00.333
+Imagine two sets of matched specimens.
+
+00:03:00.333 --> 00:03:04.073
+Test them in fully reversed
+bending to the same long life.
+
+00:03:04.073 --> 00:03:05.743
+Change only the shoulder.
+
+00:03:05.743 --> 00:03:09.223
+For this thought experiment,
+use some simple round test numbers.
+
+00:03:09.933 --> 00:03:12.813
+Suppose the smooth group
+supports a nominal amplitude
+
+00:03:12.813 --> 00:03:15.323
+of a hundred fifty
+megapascals at that life.
+
+00:03:16.217 --> 00:03:20.297
+The notched group reaches the same
+life at only a hundred megapascals.
+
+00:03:20.297 --> 00:03:23.217
+Both numbers are based on
+the small reference section.
+
+00:03:24.103 --> 00:03:27.983
+Divide the smooth fatigue strength
+by the notched fatigue strength.
+
+00:03:27.983 --> 00:03:32.853
+That ratio defines the fatigue
+stress concentration factor, K sub f.
+
+00:03:33.618 --> 00:03:36.078
+Here the ratio is one point five.
+
+00:03:36.078 --> 00:03:39.088
+A hundred megapascals on
+the notched group has the same
+
+00:03:39.088 --> 00:03:42.598
+fatigue consequence as a hundred
+fifty on the smooth group.
+
+00:03:42.598 --> 00:03:45.288
+We will estimate our
+own shaft factor next.
+
+00:03:46.145 --> 00:03:49.485
+Why can the fatigue factor be
+smaller than the elastic factor?
+
+00:03:49.485 --> 00:03:52.515
+Imagine measuring inward
+from the fillet surface.
+
+00:03:52.515 --> 00:03:55.135
+At the surface,
+the stress reaches its peak.
+
+00:03:56.040 --> 00:03:59.120
+The shallow shaded region
+represents nearby material.
+
+00:03:59.120 --> 00:04:03.490
+With a steep stress gradient, much
+of that material sees less stress.
+
+00:04:03.490 --> 00:04:06.340
+A growing crack can
+encounter lower stress too.
+
+00:04:07.177 --> 00:04:10.497
+Now keep the same peak but let
+the stress fall more gently.
+
+00:04:10.497 --> 00:04:13.537
+More material lies close
+to that high stress.
+
+00:04:13.537 --> 00:04:16.217
+This picture helps
+explain why a single peak
+
+00:04:16.217 --> 00:04:18.257
+can miss a difference in fatigue behavior.
+
+00:04:19.145 --> 00:04:21.695
+The sketch suggests
+one physical mechanism.
+
+00:04:21.695 --> 00:04:26.885
+We need fatigue data or an empirical
+material model to quantify the penalty.
+
+00:04:26.885 --> 00:04:28.975
+The shaded width is illustrative.
+
+00:04:29.833 --> 00:04:32.713
+Think of a factor of one as
+the smooth starting point.
+
+00:04:32.713 --> 00:04:36.283
+Our elastic factor adds
+zero point six eight.
+
+00:04:36.283 --> 00:04:39.253
+The fraction of that
+extra amount that appears
+
+00:04:39.253 --> 00:04:41.473
+in fatigue is called notch sensitivity, q.
+
+00:04:42.413 --> 00:04:45.583
+Multiply both sides by K sub t minus one.
+
+00:04:45.583 --> 00:04:47.763
+The extra fatigue concentration equals
+
+00:04:47.763 --> 00:04:50.723
+q times the extra elastic concentration.
+
+00:04:51.463 --> 00:04:54.063
+Add one to recover
+the whole fatigue factor.
+
+00:04:54.063 --> 00:04:57.953
+One plus q times the quantity
+K sub t minus one.
+
+00:04:57.953 --> 00:05:00.133
+Keep the initial one outside the product.
+
+00:05:00.970 --> 00:05:03.910
+At zero sensitivity, none
+of the extra concentration
+
+00:05:03.910 --> 00:05:07.230
+enters the fatigue factor.
+The factor stays at one.
+
+00:05:08.073 --> 00:05:11.463
+At full sensitivity,
+all the extra concentration enters.
+
+00:05:11.463 --> 00:05:13.863
+The fatigue factor equals
+the elastic factor.
+
+00:05:13.863 --> 00:05:16.413
+For the usual range in between,
+
+00:05:16.413 --> 00:05:19.773
+our answer should lie between
+one and one point six eight.
+
+00:05:20.495 --> 00:05:24.095
+Suppose the material responded
+to half of the extra concentration.
+
+00:05:24.095 --> 00:05:26.865
+Where would you place
+the fatigue factor on the scale?
+
+00:05:29.017 --> 00:05:33.387
+Half of zero point six eight
+is zero point three four. Add one.
+
+00:05:33.387 --> 00:05:36.837
+One point three four lands
+halfway between the two endpoints.
+
+00:05:37.657 --> 00:05:42.537
+Multiplying the entire elastic factor
+by a half gives zero point eight four.
+
+00:05:42.537 --> 00:05:45.617
+That falls below
+the smooth starting value.
+
+00:05:45.617 --> 00:05:47.997
+This is a useful way
+to catch a missing one.
+
+00:05:48.863 --> 00:05:51.203
+Now replace the trial
+half with an estimate
+
+00:05:51.203 --> 00:05:53.373
+for the steel and radius in our drawing.
+
+00:05:54.198 --> 00:05:59.178
+For reversed bending of steel,
+estimate q with the Neuber relation.
+
+00:05:59.178 --> 00:06:02.948
+One over one plus
+the material constant divided
+
+00:06:02.948 --> 00:06:05.718
+by the square root of the fillet radius.
+
+00:06:05.718 --> 00:06:09.428
+Read the symbol as the square
+root of the letter a.
+
+00:06:10.220 --> 00:06:11.490
+Use the metric fit.
+
+00:06:11.490 --> 00:06:15.540
+It takes the numerical value
+of ultimate strength in megapascals.
+
+00:06:15.540 --> 00:06:17.880
+For this steel, enter six hundred.
+
+00:06:17.880 --> 00:06:20.370
+Let the small letter s
+stand for that number.
+
+00:06:21.190 --> 00:06:23.730
+Choose the row for
+bending or axial loading.
+
+00:06:23.730 --> 00:06:26.420
+Six hundred lies in the stated range.
+
+00:06:26.420 --> 00:06:30.560
+The four terms use a constant,
+the strength, its square and its cube.
+
+00:06:31.287 --> 00:06:33.677
+The fit returns the square root directly.
+
+00:06:33.677 --> 00:06:36.377
+Its units are the square
+root of millimeters.
+
+00:06:36.377 --> 00:06:40.087
+Taking another square root would
+change both the number and the units.
+
+00:06:40.877 --> 00:06:42.697
+Start with one point two four.
+
+00:06:42.697 --> 00:06:45.757
+We will keep each contribution
+visible until we add them.
+
+00:06:46.555 --> 00:06:50.175
+The linear term subtracts
+two point two five times
+
+00:06:50.175 --> 00:06:52.755
+ten to the negative third,
+times six hundred.
+
+00:06:52.755 --> 00:06:55.215
+That subtracts one point three five.
+
+00:06:56.113 --> 00:07:00.333
+The square term adds one point six
+times ten to the negative sixth,
+
+00:07:00.333 --> 00:07:04.903
+times six hundred squared. That
+adds zero point five seven six.
+
+00:07:05.660 --> 00:07:09.280
+The cubic term subtracts
+four point one one times
+
+00:07:09.280 --> 00:07:12.450
+ten to the negative tenth,
+times six hundred cubed.
+
+00:07:12.450 --> 00:07:15.460
+That subtracts about zero
+point zero eight nine.
+
+00:07:16.312 --> 00:07:19.172
+Add the signed terms.
+The material constant is about zero
+
+00:07:19.172 --> 00:07:23.312
+point three seven seven two
+in square root millimeters.
+
+00:07:23.312 --> 00:07:25.562
+Keep a few extra digits for the next step.
+
+00:07:26.437 --> 00:07:30.197
+The curve shows the estimate for
+our steel as the radius changes.
+
+00:07:30.197 --> 00:07:33.457
+Start with the actual radius,
+three millimeters.
+
+00:07:33.457 --> 00:07:36.157
+Its square root is about one point seven
+
+00:07:36.157 --> 00:07:38.107
+three two in square root millimeters.
+
+00:07:38.857 --> 00:07:41.617
+Divide the material constant
+by that radius term.
+
+00:07:41.617 --> 00:07:43.937
+The two square root units cancel.
+
+00:07:43.937 --> 00:07:46.937
+The ratio is about zero
+point two one eight.
+
+00:07:47.672 --> 00:07:49.632
+Add one and take the reciprocal.
+
+00:07:49.632 --> 00:07:53.202
+The sensitivity q is about
+zero point eight two one.
+
+00:07:53.942 --> 00:07:58.652
+Check on the plot. Start at three
+millimeters along the bottom.
+
+00:07:58.652 --> 00:08:01.952
+Move up to the curve, then left.
+About eighty two percent
+
+00:08:01.952 --> 00:08:04.592
+of the extra elastic concentration
+carries over to fatigue.
+
+00:08:05.377 --> 00:08:10.007
+Bring back the scale. Our elastic
+factor is one point six eight.
+
+00:08:10.007 --> 00:08:13.047
+The sensitivity is about
+zero point eight two one.
+
+00:08:13.775 --> 00:08:16.515
+Subtract one from
+the elastic factor first.
+
+00:08:16.515 --> 00:08:19.395
+That leaves an excess
+of zero point six eight.
+
+00:08:20.298 --> 00:08:22.578
+Multiply that excess by the sensitivity.
+
+00:08:22.578 --> 00:08:26.618
+We retain about zero point five five
+eight above the smooth baseline.
+
+00:08:27.468 --> 00:08:28.638
+Add back the one.
+
+00:08:28.638 --> 00:08:32.458
+The fatigue factor is approximately
+one point five five eight.
+
+00:08:32.458 --> 00:08:36.748
+It sits between the two endpoints,
+closer to the full elastic value.
+
+00:08:37.503 --> 00:08:40.513
+Go back to our original
+ninety megapascals.
+
+00:08:40.513 --> 00:08:43.953
+Multiply the nominal amplitude
+by the fatigue factor to get
+
+00:08:43.953 --> 00:08:47.433
+the stress amplitude used
+in the fatigue calculation.
+
+00:08:48.272 --> 00:08:52.262
+The fatigue demand is about a hundred
+forty point three megapascals.
+
+00:08:52.262 --> 00:08:55.292
+That is an equivalent
+demand for comparing life.
+
+00:08:55.292 --> 00:08:58.892
+The physical elastic peak remains
+a hundred fifty one point two.
+
+00:08:59.700 --> 00:09:02.050
+At zero mean, divide the corrected smooth
+
+00:09:02.050 --> 00:09:04.340
+part endurance limit by this demand.
+
+00:09:04.340 --> 00:09:06.950
+A hundred sixty over
+a hundred forty point three
+
+00:09:06.950 --> 00:09:09.690
+gives a fatigue factor
+of about one point one four.
+
+00:09:10.532 --> 00:09:14.142
+For a smooth bar the same calculation
+gave one point seven eight.
+
+00:09:14.142 --> 00:09:17.492
+The shoulder consumes most of that margin.
+
+00:09:17.492 --> 00:09:19.982
+A predicted factor above one still needs
+
+00:09:19.982 --> 00:09:22.192
+comparison with
+the specified design target.
+
+00:09:23.042 --> 00:09:25.042
+In the convention we use,
+the fatigue factor
+
+00:09:25.042 --> 00:09:27.842
+raises the nominal stress
+in the denominator.
+
+00:09:27.842 --> 00:09:30.672
+Keep the corrected smooth
+limit at a hundred sixty.
+
+00:09:31.532 --> 00:09:34.772
+Algebra lets you put the same
+factor under the strength instead.
+
+00:09:34.772 --> 00:09:36.552
+The notched nominal strength then becomes
+
+00:09:36.552 --> 00:09:40.042
+about a hundred two
+point seven megapascals.
+
+00:09:40.042 --> 00:09:43.072
+Divide by the original ninety
+and you get the same answer.
+
+00:09:43.777 --> 00:09:45.927
+Doing both counts the shoulder twice.
+
+00:09:45.927 --> 00:09:48.927
+That error would turn a factor
+of one point one four into
+
+00:09:48.927 --> 00:09:52.407
+about zero point seven three
+and reverse the decision.
+
+00:09:53.260 --> 00:09:55.790
+The five Marin corrections
+are already in the smooth
+
+00:09:55.790 --> 00:09:58.520
+part endurance limit
+from our previous lesson.
+
+00:09:58.520 --> 00:10:01.840
+Apply the new fatigue factor
+once, to the nominal stress.
+
+00:10:02.767 --> 00:10:06.627
+What about the very first cycle?
+Give this example steel
+
+00:10:06.627 --> 00:10:09.917
+a tensile yield strength
+of four hundred megapascals.
+
+00:10:09.917 --> 00:10:12.337
+In pure bending we can compare a normal
+
+00:10:12.337 --> 00:10:14.657
+stress magnitude directly
+with that strength.
+
+00:10:15.450 --> 00:10:18.140
+To screen for the first local
+yielding with an elastic
+
+00:10:18.140 --> 00:10:20.500
+stress calculation,
+use the theoretical factor.
+
+00:10:20.500 --> 00:10:23.110
+Four hundred divided by a hundred fifty
+
+00:10:23.110 --> 00:10:26.080
+one point two gives two point six five.
+
+00:10:26.080 --> 00:10:28.688
+This is the tighter of our
+two yield estimates.
+
+00:10:29.280 --> 00:10:32.100
+There is a convention
+worth knowing in Shigley.
+
+00:10:32.100 --> 00:10:35.190
+Its shaft equation seven
+fifteen carries the fatigue
+
+00:10:35.190 --> 00:10:38.000
+factor into the first
+cycle calculation too.
+
+00:10:38.000 --> 00:10:41.800
+That convention gives a yield
+factor near two point eight five.
+
+00:10:42.717 --> 00:10:44.627
+The fatigue row uses the same effective
+
+00:10:44.627 --> 00:10:46.987
+demand here but a different strength.
+
+00:10:46.987 --> 00:10:50.437
+The numerator is the endurance
+limit of a hundred sixty.
+
+00:10:50.437 --> 00:10:53.097
+Its factor is just one point one four.
+
+00:10:53.928 --> 00:10:56.978
+Name the method when you report a factor.
+
+00:10:56.978 --> 00:10:59.208
+If the elastic peak suggests local
+yielding, investigate plastic
+
+00:10:59.208 --> 00:11:02.718
+strain before trusting an elastic
+stress life calculation.
+
+00:11:03.412 --> 00:11:04.872
+Now switch off bending.
+
+00:11:04.872 --> 00:11:08.862
+Apply a fully reversing torque
+to the same solid shaft.
+
+00:11:08.862 --> 00:11:12.402
+A torque amplitude close to two
+hundred twelve newton meters
+
+00:11:12.402 --> 00:11:16.502
+gives forty megapascals nominal
+shear amplitude at the small side.
+
+00:11:17.263 --> 00:11:18.643
+Use the torsion chart.
+
+00:11:18.643 --> 00:11:23.303
+The elastic shear concentration
+factor is K sub t s.
+
+00:11:23.303 --> 00:11:27.443
+For the same two geometry ratios
+it is about one point four two.
+
+00:11:28.313 --> 00:11:31.923
+Choose the steel torsion fit
+in equation six thirty six.
+
+00:11:31.923 --> 00:11:36.433
+At six hundred megapascals ultimate
+strength, the material constant
+
+00:11:36.433 --> 00:11:40.003
+is about zero point two eight
+six in square root millimeters.
+
+00:11:40.733 --> 00:11:44.303
+Divide by the square root
+of three, add one, and invert.
+
+00:11:44.303 --> 00:11:48.953
+The shear sensitivity, q sub s,
+is about zero point eight five eight.
+
+00:11:48.953 --> 00:11:52.783
+The steel stayed the same.
+The loading mode changed.
+
+00:11:53.595 --> 00:11:57.005
+Match each sensitivity with
+its own theoretical factor.
+
+00:11:57.005 --> 00:12:00.285
+The symbols with a final s
+belong to torsional shear.
+
+00:12:01.045 --> 00:12:03.765
+Use the same baseline of one.
+
+00:12:03.765 --> 00:12:06.035
+For shear, add zero point eight five eight
+
+00:12:06.035 --> 00:12:09.435
+times the quantity one
+point four two minus one.
+
+00:12:09.435 --> 00:12:12.505
+That gives K sub f s
+near one point three six.
+
+00:12:13.435 --> 00:12:17.405
+Multiply the nominal forty
+megapascals by that fatigue factor.
+
+00:12:17.405 --> 00:12:19.775
+The shear amplitude used for fatigue
+
+00:12:19.775 --> 00:12:22.555
+becomes fifty four point four megapascals.
+
+00:12:23.477 --> 00:12:27.327
+The elastic peak in shear is still
+one point four two times forty,
+
+00:12:27.327 --> 00:12:31.177
+or fifty six point eight.
+To judge fatigue in shear,
+
+00:12:31.177 --> 00:12:35.187
+use an appropriate shear strength
+or an equivalent stress model.
+
+00:12:35.187 --> 00:12:37.087
+We have kept these tests separate.
+
+00:12:37.948 --> 00:12:42.298
+Here are just the alternating terms
+from two shaft sizing formulas.
+
+00:12:42.298 --> 00:12:44.288
+Look inside each square root.
+
+00:12:44.288 --> 00:12:47.048
+Each expression already
+multiplies the bending
+
+00:12:47.048 --> 00:12:49.717
+moment and torque by
+concentration factors.
+
+00:12:50.482 --> 00:12:53.382
+The final formula sheet
+prints theoretical factors.
+
+00:12:53.382 --> 00:12:56.542
+The textbook uses fatigue
+factors in these terms.
+
+00:12:56.542 --> 00:13:00.052
+The distinction also applies
+to the corresponding mean terms.
+
+00:13:00.795 --> 00:13:04.885
+Back in pure reversed bending,
+using the full theoretical
+
+00:13:04.885 --> 00:13:08.845
+concentration gives a fatigue factor
+of safety near one point zero six.
+
+00:13:08.845 --> 00:13:12.955
+Using the estimated notch
+sensitivity gives one point one four.
+
+00:13:13.782 --> 00:13:16.192
+Follow the assigned
+convention and label it.
+
+00:13:16.192 --> 00:13:19.212
+If concentration factors
+already appear in the formula,
+
+00:13:19.212 --> 00:13:21.552
+feed in the original nominal moments.
+
+00:13:21.552 --> 00:13:24.572
+Applying a factor upstream
+would count the notch again.
+
+00:13:25.397 --> 00:13:30.287
+Return to bending. The mounted
+part now needs a tighter fillet.
+
+00:13:30.287 --> 00:13:32.987
+We cut the radius in
+half but hold the small
+
+00:13:32.987 --> 00:13:35.047
+diameter and nominal bending moment fixed.
+
+00:13:35.047 --> 00:13:38.307
+Sensitivity falls. Does fatigue improve?
+
+00:13:41.517 --> 00:13:43.467
+At one and a half millimeters the curve
+
+00:13:43.467 --> 00:13:46.137
+gives about zero point seven six five.
+
+00:13:46.137 --> 00:13:49.067
+But the radius ratio has also halved.
+
+00:13:49.067 --> 00:13:50.987
+A new reading on the bending chart gives
+
+00:13:50.987 --> 00:13:54.117
+a larger theoretical factor,
+about two point one.
+
+00:13:54.838 --> 00:13:57.148
+Calculate the whole fatigue factor again.
+
+00:13:57.148 --> 00:14:00.918
+One plus zero point
+seven six five times one
+
+00:14:00.918 --> 00:14:03.088
+point one gives about
+one point eight four.
+
+00:14:03.088 --> 00:14:06.958
+The larger elastic concentration
+outweighs the lower sensitivity.
+
+00:14:07.882 --> 00:14:10.812
+Multiplying by the original
+ninety gives a fatigue
+
+00:14:10.812 --> 00:14:13.702
+demand near a hundred
+sixty six megapascals.
+
+00:14:13.702 --> 00:14:16.902
+That exceeds our endurance
+estimate of a hundred sixty.
+
+00:14:17.738 --> 00:14:19.328
+Using the unrounded inputs,
+
+00:14:19.328 --> 00:14:22.528
+the predicted fatigue
+factor falls just below one.
+
+00:14:22.528 --> 00:14:26.598
+This is a close call
+with approximate data.
+
+00:14:26.598 --> 00:14:29.758
+Refine the chart readings
+before committing to a redesign.
+
+00:14:30.685 --> 00:14:33.135
+For one more change, go back to a smooth
+
+00:14:33.135 --> 00:14:36.325
+bar so that we can isolate the loading.
+
+00:14:36.325 --> 00:14:40.235
+Start with a fully reversed swing between
+plus and minus ninety megapascals.
+
+00:14:41.213 --> 00:14:43.933
+Now add a steady tensile
+stress of sixty megapascals.
+
+00:14:43.933 --> 00:14:47.953
+The whole curve shifts up.
+The high point becomes
+
+00:14:47.953 --> 00:14:51.103
+a hundred fifty and the low
+point becomes negative thirty.
+
+00:14:52.058 --> 00:14:55.228
+Average those two values.
+The mean is sixty.
+
+00:14:55.228 --> 00:14:58.958
+Take half their difference.
+The amplitude is still ninety.
+
+00:14:59.852 --> 00:15:04.372
+Would you permit the same alternating
+stress once the mean becomes tensile?
+
+00:15:04.372 --> 00:15:07.402
+That question takes us
+from a single endurance
+
+00:15:07.402 --> 00:15:09.772
+limit to a diagram with
+two stress coordinates.
+
