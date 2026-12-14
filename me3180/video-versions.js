@@ -214,5 +214,9 @@ window.ocwVideoVersions = {
   "Studio/31 Endurance limits and Marin factors.mp4": {
     "version": 1,
     "sha256": "b09e64c62d91b0bc27748e28ba4d156952a5ca2388eea9fa1f60f5abfdbed7b6"
+  },
+  "Studio/32 Notch sensitivity and fatigue stress concentration.mp4": {
+    "version": 1,
+    "sha256": "c56e34a5d139e263bb5ed648195c2454ed790e28c60b015e9cabb54e1d18d366"
   }
 };
