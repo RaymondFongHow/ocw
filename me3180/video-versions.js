@@ -159,6 +159,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "b2683db86fe4a65a392b11879fb7f22b7133116aad7828451044bb08d564d489"
   },
+  "Studio/18 Combined axial, bending and torsional stress.mp4": {
+    "version": 1,
+    "sha256": "c41f3ae0d21fd0e18c015e3b568a591b26886b6f51bbd0f9b42d00ceabd99139"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"

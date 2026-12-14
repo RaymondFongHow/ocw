@@ -1838,6 +1838,135 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "What does zero stress through the thickness do to the range? Order all three principal stresses and take half the largest gap."
     }
   ],
+  "studio-18": [
+    {
+      "prompt": "A T rail has 1000 mm² area, a horizontal second moment of 208333 mm⁴, and the top surface 15 mm above the centroid. Keep a sagging moment of 120000 N·mm. How large a centric pull makes just the top surface stress zero?",
+      "unit": "N",
+      "answer": 8640,
+      "tolerance": 1,
+      "hints": [
+        [
+          "Concept",
+          "Find the size of the bending compression at the top."
+        ],
+        [
+          "Setup",
+          "At the top set \\(N/A-My/I=0\\)."
+        ]
+      ],
+      "solution": [
+        "Bending compression is \\(120000(15)/208333\\approx8.64\\) MPa.",
+        "The necessary tension is \\(8.64(1000)=8640\\) N. Any further increase leaves the whole section in tension."
+      ],
+      "feedback": "The centric pull cancels the bending compression at the upper edge.",
+      "mistakes": [
+        {
+          "value": 8.64,
+          "feedback": "That is the stress in MPa. Multiply by the cross-sectional area."
+        },
+        {
+          "value": 20160,
+          "feedback": "Use the distance to the top surface."
+        }
+      ],
+      "tryAgain": "Find the size of the bending compression at the top. At the top set \\(N/A-My/I=0\\)."
+    },
+    {
+      "prompt": "Use the 20 mm solid shaft. The 2000 N pull has offsets y = −12 mm and z = +9 mm. At a point 6 mm above and 8 mm to the right of the center, what is the total normal stress? Use positive tension and I = 7853.98 mm⁴.",
+      "unit": "MPa",
+      "answer": 6.366197723675813,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "The two bending contributions can cancel at a point on the rim."
+        ],
+        [
+          "Setup",
+          "Use \\(\\sigma_x=N/A+(18000z-24000y)/I\\)."
+        ]
+      ],
+      "solution": [
+        "Here \\(18000(8)-24000(6)=0\\). The bending neutral line passes through this point.",
+        "The axial contribution remains \\(2000/(100\\pi)=6.37\\) MPa."
+      ],
+      "feedback": "This point lies on the bending neutral line. The axial stress is still present.",
+      "mistakes": [
+        {
+          "value": 0,
+          "feedback": "You stopped after adding the two bending contributions."
+        },
+        {
+          "value": 44.56,
+          "feedback": "That is the value at a different location on the rim."
+        }
+      ],
+      "tryAgain": "The two bending contributions can cancel at a point on the rim. Use \\(\\sigma_x=N/A+(18000z-24000y)/I\\)."
+    },
+    {
+      "prompt": "The link pulls in the opposite direction along the very same eccentric line. The independent torque stays fixed. Which of the loads change sign?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "The axial force only",
+          "feedback": "The position vector remains fixed and the entire force reverses."
+        },
+        {
+          "label": "Both bending moments and the independent torque",
+          "feedback": "The twisting couple has a separate source."
+        },
+        {
+          "label": "The axial force and both bending moments",
+          "feedback": "Reversing the eccentric force reverses its cross product with the unchanged offset."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Distinguish this experiment from adding a separate centric compression."
+        ],
+        [
+          "Setup",
+          "Compare \\(\\mathbf r\\times\\mathbf F\\) with \\(\\mathbf r\\times(-\\mathbf F)\\)."
+        ]
+      ],
+      "solution": [
+        "Both bending moments arise from the same eccentric link. Both change sign when its force reverses. The independently supplied torque remains as before."
+      ]
+    },
+    {
+      "prompt": "Another surface point has 60 MPa axial tension, no normal stress in the tangent direction, and 40 MPa shear. Find the largest principal stress at this point.",
+      "unit": "MPa",
+      "answer": 80,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Use a circle for this one point."
+        ],
+        [
+          "Setup",
+          "Find \\(C=\\sigma_x/2\\), then \\(R=\\sqrt{C^2+\\tau^2}\\)."
+        ]
+      ],
+      "solution": [
+        "\\(C=30\\) MPa and \\(R=50\\) MPa. The principal values in the plane are 80 and −20 MPa.",
+        "The free radial direction adds zero. The largest of the three is 80 MPa."
+      ],
+      "feedback": "Keeping the shear and normal entries separate gives the correct principal value.",
+      "mistakes": [
+        {
+          "value": 100,
+          "feedback": "Adding the normal stress and shear magnitude does not give a principal stress."
+        },
+        {
+          "value": 50,
+          "feedback": "That is the radius. Add the center coordinate."
+        }
+      ],
+      "tryAgain": "Use a circle for this one point. Find \\(C=\\sigma_x/2\\), then \\(R=\\sqrt{C^2+\\tau^2}\\)."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
