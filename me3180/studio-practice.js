@@ -3317,5 +3317,143 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "Make one sketch of the installed part and another of the purchased blank. The rail contains two cylindrical voids. In cubic millimeters, \\(V=540(30)(16)-2(\\pi/4)(10)^2(16)\\). Convert to cubic meters before multiplying by density."
     }
+  ],
+  "studio-29": [
+    {
+      "prompt": "A painted spot on a circular shaft passes through tension and compression under a stationary transverse pull. The motor also applies steady torque. In axes attached to the spot, which history would you draw?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Both stresses fully reversed",
+          "feedback": "Follow a little arrow tangent to the spot. The torque keeps twisting the material in the same sense."
+        },
+        {
+          "label": "Fully reversed axial stress and constant shear",
+          "feedback": "Bending changes sign at the material point. Torque has the same sign throughout the turn in these axes."
+        },
+        {
+          "label": "Both constant",
+          "feedback": "The external forces are steady, but a single material point travels from bottom to top."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Follow one spot through half a turn."
+        ],
+        [
+          "Setup",
+          "Compare the signed distance from the neutral axis with the direction of torque relative to that spot."
+        ]
+      ],
+      "solution": [
+        "In bending, \\(\\sigma=-My/I\\). After half a turn the sign of \\(y\\) has reversed.",
+        "In torsion \\(\\tau=Tc/J\\). The radius and torque are constant in the local axial and tangential directions."
+      ]
+    },
+    {
+      "prompt": "During a cycle the maximum normal stress is −20 MPa and the minimum is −100 MPa. Find the mean stress.",
+      "unit": "MPa",
+      "answer": -60,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Work on a signed stress axis. Both endpoints are compressive."
+        ],
+        [
+          "Setup",
+          "Put the mean at the midpoint of the two extremes."
+        ]
+      ],
+      "solution": [
+        "\\(\\sigma_m=(-20-100)/2=-60\\) MPa.",
+        "With amplitude \\(40\\) MPa the reconstructed extremes are \\(-60\\pm40\\) MPa."
+      ],
+      "feedback": "Correct. Even the upper extreme remains compressive.",
+      "mistakes": [
+        {
+          "value": 60,
+          "feedback": "Compression is negative here."
+        },
+        {
+          "value": 40,
+          "feedback": "That gives the amplitude."
+        },
+        {
+          "value": -40,
+          "feedback": "Use the sum of the signed limits to find the mean."
+        }
+      ],
+      "tryAgain": "Work on a signed stress axis. Both endpoints are compressive. Put the mean at the midpoint of the two extremes."
+    },
+    {
+      "prompt": "A tie cycles between −20 and +140 MPa. Assembly preload now adds +35 MPa at every instant. Find the new alternating stress.",
+      "unit": "MPa",
+      "answer": 80,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Slide the entire graph upward. Which vertical distances change?"
+        ],
+        [
+          "Setup",
+          "Compute the new limits, then take half of their difference."
+        ]
+      ],
+      "solution": [
+        "The new limits are \\(+15\\) and \\(+175\\) MPa.",
+        "\\(\\sigma_a=(175-15)/2=80\\) MPa. The mean rises to \\(95\\) MPa."
+      ],
+      "feedback": "The amplitude stayed fixed as the mean rose.",
+      "mistakes": [
+        {
+          "value": 160,
+          "feedback": "That is the range. Measure from the midpoint to the peak."
+        },
+        {
+          "value": 95,
+          "feedback": "That is the new mean."
+        },
+        {
+          "value": 115,
+          "feedback": "The preload moves both limits together."
+        }
+      ],
+      "tryAgain": "Slide the entire graph upward. Which vertical distances change? Compute the new limits, then take half of their difference."
+    },
+    {
+      "prompt": "A cam gives a follower two identical stress pulses per revolution. Between pulses the stress returns to its minimum. At 450 rpm, how many stress cycles does the follower see in 12 minutes?",
+      "unit": "cycles",
+      "answer": 10800,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "A complete return to the starting stress pattern counts once."
+        ],
+        [
+          "Setup",
+          "Find revolutions first and then apply the pulses per revolution."
+        ]
+      ],
+      "solution": [
+        "The cam makes \\(450(12)=5400\\) revolutions.",
+        "The follower sees \\(2(5400)=10{,}800\\) cycles. The earlier shaft had one cycle per turn."
+      ],
+      "feedback": "The speed and the number of pulses per revolution both matter.",
+      "mistakes": [
+        {
+          "value": 5400,
+          "feedback": "That counts revolutions. Each one includes two cycles."
+        },
+        {
+          "value": 180,
+          "feedback": "The time is already in minutes, just like the speed denominator."
+        }
+      ],
+      "tryAgain": "A complete return to the starting stress pattern counts once. Find revolutions first and then apply the pulses per revolution."
+    }
   ]
 });

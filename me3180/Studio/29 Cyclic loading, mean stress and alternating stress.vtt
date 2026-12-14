@@ -1,0 +1,734 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.480
+Come back to the winder.
+
+00:00:01.480 --> 00:00:06.050
+Suppose a belt pulls down with a force
+F that stays constant in the room.
+
+00:00:06.050 --> 00:00:08.320
+The bearings hold the shaft in place.
+
+00:00:08.955 --> 00:00:12.895
+Now the motor runs. The shaft
+turns inside its bearings,
+
+00:00:12.895 --> 00:00:15.415
+but the direction of that
+belt pull stays put.
+
+00:00:16.158 --> 00:00:18.238
+Put a blue paint mark
+on the bottom surface,
+
+00:00:18.238 --> 00:00:19.968
+a little to the right of the belt.
+
+00:00:19.968 --> 00:00:23.228
+Imagine a camera watching
+the lowest position at that section.
+
+00:00:23.932 --> 00:00:26.692
+Now glue a small strain
+gauge beside the paint mark.
+
+00:00:26.692 --> 00:00:29.982
+As the shaft turns, will
+the gauge report the same
+
+00:00:29.982 --> 00:00:32.162
+thing that we predict
+for the lowest position?
+
+00:00:35.298 --> 00:00:37.538
+Look along the shaft at that section.
+
+00:00:37.538 --> 00:00:40.978
+The steady load creates
+a positive sagging moment M.
+
+00:00:40.978 --> 00:00:43.488
+It compresses the top
+and stretches the bottom.
+
+00:00:44.132 --> 00:00:45.782
+Recall the bending formula.
+
+00:00:45.782 --> 00:00:50.402
+Sigma equals negative M times y
+over the second moment of area I.
+
+00:00:50.402 --> 00:00:54.012
+Here y measures vertical position,
+positive up from the center.
+
+00:00:54.823 --> 00:00:58.093
+Along the horizontal
+neutral axis, y is zero.
+
+00:00:58.093 --> 00:01:00.393
+There the bending stress is zero.
+
+00:01:00.393 --> 00:01:02.573
+This line stays fixed in our view.
+
+00:01:03.415 --> 00:01:06.065
+At the lowest position, y is negative.
+
+00:01:06.065 --> 00:01:10.515
+Its distance from the axis
+is the outer radius, c.
+
+00:01:10.515 --> 00:01:14.445
+That gives a positive tensile
+stress equal to M times c over I.
+
+00:01:15.220 --> 00:01:17.370
+Choose our loading so that this outer
+
+00:01:17.370 --> 00:01:19.090
+stress has magnitude sixty megapascals.
+
+00:01:19.090 --> 00:01:23.710
+At the bottom, the stress
+always reads positive sixty.
+
+00:01:23.710 --> 00:01:26.400
+But the material
+at the bottom keeps changing.
+
+00:01:27.268 --> 00:01:29.528
+Start the clock when
+the mark is at the bottom.
+
+00:01:29.528 --> 00:01:32.988
+On the graph, zero degrees
+means this initial position.
+
+00:01:32.988 --> 00:01:35.268
+Put the first dot at positive sixty.
+
+00:01:36.022 --> 00:01:38.432
+Turn a quarter revolution
+counterclockwise.
+
+00:01:38.432 --> 00:01:42.272
+The mark is on the right edge,
+level with the neutral axis.
+
+00:01:42.272 --> 00:01:45.362
+The stress at that bit
+of metal has fallen to zero.
+
+00:01:46.077 --> 00:01:49.867
+At half a revolution, the same
+bit of metal reaches the top.
+
+00:01:49.867 --> 00:01:55.027
+The gauge now reads sixty megapascals
+in compression. Plot negative sixty.
+
+00:01:55.693 --> 00:01:57.833
+Continue to three quarters of a turn.
+
+00:01:57.833 --> 00:02:01.893
+What value goes on the graph as
+the mark crosses the neutral axis again?
+
+00:02:04.742 --> 00:02:08.732
+Zero, then back up to positive sixty
+when the mark returns to the bottom.
+
+00:02:08.732 --> 00:02:11.692
+We have followed one material
+point all the way around.
+
+00:02:12.550 --> 00:02:16.320
+One complete turn gives one full
+cycle of bending stress here.
+
+00:02:16.320 --> 00:02:19.390
+Nothing about the outside
+load had to reverse.
+
+00:02:19.390 --> 00:02:21.410
+The metal moved through the stress field.
+
+00:02:22.178 --> 00:02:25.788
+Measure the turn angle, phi, from
+the starting radius at the bottom.
+
+00:02:25.788 --> 00:02:30.018
+The vertical coordinate is negative
+radius times cosine phi.
+
+00:02:30.018 --> 00:02:32.588
+At zero angle the mark
+is below the center.
+
+00:02:33.337 --> 00:02:36.137
+Substitute that coordinate
+in the bending formula.
+
+00:02:36.137 --> 00:02:40.307
+The minus sign in the formula and
+the minus sign in the coordinate cancel.
+
+00:02:41.203 --> 00:02:43.193
+The stress therefore equals sixty times
+
+00:02:43.193 --> 00:02:45.973
+the cosine of the angle, in megapascals.
+
+00:02:45.973 --> 00:02:49.313
+At constant speed the graph has
+the same shape against time.
+
+00:02:49.903 --> 00:02:51.583
+Check an intermediate position.
+
+00:02:51.583 --> 00:02:54.813
+After sixty degrees
+the cosine is one half.
+
+00:02:54.813 --> 00:02:57.153
+The mark still lies below the axis,
+
+00:02:57.153 --> 00:02:59.853
+so the stress is positive
+thirty megapascals.
+
+00:03:00.495 --> 00:03:04.915
+Why keep this history if the nominal
+stress stays below yield?
+
+00:03:04.915 --> 00:03:07.785
+A very small crack can
+start near the surface
+
+00:03:07.785 --> 00:03:09.725
+where the local deformation concentrates.
+
+00:03:10.340 --> 00:03:13.670
+Repeated loading can extend
+that crack a little at a time.
+
+00:03:13.670 --> 00:03:17.930
+This process of progressive damage
+under repeated stress is called fatigue.
+
+00:03:18.620 --> 00:03:20.970
+Trace the remaining uncracked material.
+
+00:03:20.970 --> 00:03:24.330
+As the crack grows,
+less metal carries the load.
+
+00:03:24.330 --> 00:03:27.450
+We call this connected material
+the remaining ligament.
+
+00:03:28.090 --> 00:03:30.590
+Eventually the remaining
+section may fracture.
+
+00:03:30.590 --> 00:03:34.110
+A successful static yield check
+alone tells us very little
+
+00:03:34.110 --> 00:03:36.980
+about how long the shaft
+can endure repeated cycles.
+
+00:03:37.812 --> 00:03:39.842
+Here is another stress history.
+
+00:03:39.842 --> 00:03:44.332
+For this example, suppose the shaft
+also carries a steady axial pull.
+
+00:03:44.332 --> 00:03:48.392
+Start by reading the highest and
+lowest signed values over one cycle.
+
+00:03:49.308 --> 00:03:54.238
+The highest value is positive ninety
+megapascals. We call it sigma max.
+
+00:03:55.092 --> 00:04:00.132
+The lowest value is negative thirty
+megapascals. Keep that minus sign.
+
+00:04:00.132 --> 00:04:03.642
+A compressive stress is a signed
+value in this calculation.
+
+00:04:04.398 --> 00:04:06.488
+Subtract the minimum from the maximum.
+
+00:04:06.488 --> 00:04:10.848
+Ninety minus negative thirty
+is one hundred twenty megapascals.
+
+00:04:10.848 --> 00:04:13.648
+The vertical arrow
+spans that entire range.
+
+00:04:14.428 --> 00:04:16.938
+This is the full change
+from valley to peak.
+
+00:04:16.938 --> 00:04:20.248
+What value would you place
+exactly halfway between the two?
+
+00:04:23.087 --> 00:04:25.897
+Add the two signed
+extremes and divide by two.
+
+00:04:25.897 --> 00:04:30.537
+This gives the midrange, called the mean
+stress in this cycle description.
+
+00:04:30.537 --> 00:04:32.397
+We write it as sigma sub m.
+
+00:04:33.298 --> 00:04:35.758
+Ninety plus negative thirty gives sixty.
+
+00:04:35.758 --> 00:04:39.638
+Divide by two to get
+positive thirty megapascals.
+
+00:04:39.638 --> 00:04:42.658
+The dashed line sits halfway
+between the extremes.
+
+00:04:43.368 --> 00:04:46.338
+Now measure from the midline to a peak.
+
+00:04:46.338 --> 00:04:50.518
+That distance is the alternating
+stress, or amplitude, sigma sub a.
+
+00:04:50.518 --> 00:04:52.401
+It is half the full range.
+
+00:04:53.047 --> 00:04:58.647
+Ninety minus negative thirty,
+divided by two, gives sixty megapascals.
+
+00:04:58.647 --> 00:05:02.877
+Compare that with our
+original rotating shaft.
+
+00:05:02.877 --> 00:05:04.617
+The amplitude stayed the same.
+
+00:05:05.477 --> 00:05:07.907
+The midline can be negative or positive.
+
+00:05:07.907 --> 00:05:12.007
+The amplitude measures a distance
+and is always nonnegative.
+
+00:05:12.007 --> 00:05:14.557
+This midrange definition need not equal
+
+00:05:14.557 --> 00:05:16.907
+a time average for an irregular cycle.
+
+00:05:17.668 --> 00:05:20.378
+Use the midline to check your work.
+
+00:05:20.378 --> 00:05:22.668
+Start at positive thirty megapascals.
+
+00:05:22.668 --> 00:05:25.518
+The amplitude tells us how
+far to move away from it.
+
+00:05:26.223 --> 00:05:27.833
+Go up by sixty.
+
+00:05:27.833 --> 00:05:31.473
+The mean plus the amplitude gives
+the maximum, positive ninety.
+
+00:05:32.182 --> 00:05:33.812
+Go down by sixty instead.
+
+00:05:33.812 --> 00:05:37.342
+The mean minus the amplitude gives
+the minimum, negative thirty.
+
+00:05:38.207 --> 00:05:40.327
+Both endpoints match our graph.
+
+00:05:40.327 --> 00:05:44.337
+Try this quick reconstruction whenever
+a minus sign looks suspicious.
+
+00:05:44.337 --> 00:05:46.927
+If you mistakenly used
+the full range as amplitude,
+
+00:05:46.927 --> 00:05:48.707
+the graph would be twice as tall.
+
+00:05:49.450 --> 00:05:53.030
+Take our original curve from
+negative thirty to positive ninety.
+
+00:05:53.030 --> 00:05:56.080
+Add twenty megapascals of steady tension.
+
+00:05:56.080 --> 00:05:59.450
+Predict which number will change,
+the mean or the amplitude.
+
+00:06:02.570 --> 00:06:06.690
+Each point moves up by twenty.
+The new minimum is negative ten.
+
+00:06:06.690 --> 00:06:09.300
+The new maximum is positive
+one hundred ten.
+
+00:06:10.045 --> 00:06:12.315
+Their midpoint is positive fifty.
+
+00:06:12.315 --> 00:06:16.225
+The mean moved upward by the same
+twenty megapascals we added.
+
+00:06:16.860 --> 00:06:20.580
+Subtract and halve.
+The amplitude is still sixty.
+
+00:06:20.580 --> 00:06:24.740
+Two histories can have exactly
+the same amplitude and different
+
+00:06:24.740 --> 00:06:27.720
+effects on fatigue life
+because their means differ.
+
+00:06:28.560 --> 00:06:32.710
+Another common label for a test
+is the stress ratio, capital R.
+
+00:06:32.710 --> 00:06:37.330
+Divide the signed minimum by
+the signed maximum. It has no units.
+
+00:06:38.065 --> 00:06:41.865
+For the first history, negative thirty
+over ninety gives negative one third.
+
+00:06:42.657 --> 00:06:44.977
+After the upward shift,
+negative ten divided
+
+00:06:44.977 --> 00:06:47.597
+by a hundred ten is negative one eleventh.
+
+00:06:47.597 --> 00:06:51.517
+Both cycles cross zero, but spend
+different parts of the cycle in tension.
+
+00:06:52.232 --> 00:06:54.212
+The ratio requires a nonzero maximum.
+
+00:06:54.212 --> 00:06:56.942
+And look at this different cycle,
+
+00:06:56.942 --> 00:06:59.532
+negative sixty to positive
+one hundred eighty.
+
+00:06:59.532 --> 00:07:02.212
+Its ratio is also negative one third.
+
+00:07:03.030 --> 00:07:05.900
+The amplitude of this last
+cycle is one hundred
+
+00:07:05.900 --> 00:07:09.330
+twenty megapascals,
+twice our original amplitude.
+
+00:07:09.330 --> 00:07:12.020
+A stress ratio tells
+you about the pattern.
+
+00:07:12.020 --> 00:07:13.660
+Keep a magnitude as well.
+
+00:07:14.478 --> 00:07:18.348
+Compare three histories that all
+reach positive sixty megapascals.
+
+00:07:18.348 --> 00:07:21.468
+First, the stress changes between
+equal compression and tension.
+
+00:07:21.468 --> 00:07:24.748
+That is fully reversed loading.
+
+00:07:24.748 --> 00:07:27.738
+The mean is zero and
+the ratio is negative one.
+
+00:07:28.382 --> 00:07:32.322
+In repeated tension, the stress
+runs from zero to positive sixty.
+
+00:07:32.322 --> 00:07:36.951
+Mean and amplitude are both thirty.
+The stress ratio is zero.
+
+00:07:37.610 --> 00:07:40.640
+For steady tension,
+both extremes equal sixty.
+
+00:07:40.640 --> 00:07:44.470
+The amplitude is zero and
+the ratio is positive one.
+
+00:07:44.470 --> 00:07:47.780
+This component is steady even
+if other components fluctuate.
+
+00:07:48.748 --> 00:07:51.408
+The maximum is the same in all three rows.
+
+00:07:51.408 --> 00:07:55.218
+If you knew only that maximum, could
+you distinguish any of these histories?
+
+00:07:57.732 --> 00:07:59.462
+The shaft also transmits torque.
+
+00:07:59.462 --> 00:08:03.602
+At the paint mark, choose one
+direction along the shaft, called x.
+
+00:08:03.602 --> 00:08:08.462
+The other direction, t, is tangent
+to the surface and turns with the mark.
+
+00:08:09.150 --> 00:08:11.460
+Apply a steady torque T.
+
+00:08:11.460 --> 00:08:15.340
+On the surface of a circular
+shaft, torsional shear equals
+
+00:08:15.340 --> 00:08:19.030
+torque times outer radius c,
+divided by the polar moment J.
+
+00:08:19.853 --> 00:08:22.273
+Choose a torque that gives positive twenty
+
+00:08:22.273 --> 00:08:24.853
+megapascals of local shear in this test.
+
+00:08:24.853 --> 00:08:29.003
+The torque, radius and polar moment
+do not change during a revolution.
+
+00:08:29.802 --> 00:08:32.042
+The tangent turns along with our gauge.
+
+00:08:32.042 --> 00:08:34.532
+In those local directions the shear stays
+
+00:08:34.532 --> 00:08:37.512
+positive twenty throughout the cycle.
+
+00:08:37.512 --> 00:08:39.932
+Following the same
+material axes is essential.
+
+00:08:40.600 --> 00:08:42.850
+Put the original bending history on top.
+
+00:08:42.850 --> 00:08:45.980
+Remove the added axial
+pull for this comparison.
+
+00:08:45.980 --> 00:08:49.690
+The normal stress swings
+between plus and minus sixty.
+
+00:08:49.690 --> 00:08:52.320
+Its mean is zero,
+and its amplitude is sixty.
+
+00:08:52.965 --> 00:08:56.025
+Below it, plot the shear
+caused by steady torque.
+
+00:08:56.025 --> 00:09:00.555
+The mean is twenty megapascals.
+Its alternating part is zero.
+
+00:09:01.275 --> 00:09:04.715
+Read the two graphs at half
+a turn. At that same instant,
+
+00:09:04.715 --> 00:09:08.835
+the normal stress is negative sixty
+and the shear is positive twenty.
+
+00:09:08.835 --> 00:09:10.985
+Both belong on one stress element.
+
+00:09:11.692 --> 00:09:14.472
+Keep separate mean and
+alternating components.
+
+00:09:14.472 --> 00:09:19.972
+Adding sixty to twenty would mix
+a normal amplitude with a steady shear.
+
+00:09:19.972 --> 00:09:23.332
+Later we will combine them using
+a multiaxial fatigue model.
+
+00:09:24.225 --> 00:09:27.555
+Here is a trap. Remove the torque as well.
+
+00:09:27.555 --> 00:09:31.305
+Compare the two extreme instants
+of the original bending history.
+
+00:09:31.305 --> 00:09:33.875
+The material goes from
+tension to compression.
+
+00:09:34.627 --> 00:09:36.037
+For this uniaxial stress,
+
+00:09:36.037 --> 00:09:39.767
+the von Mises equivalent
+stress is its absolute value.
+
+00:09:39.767 --> 00:09:43.707
+Look at the lower curve.
+Every negative lobe folds upward.
+
+00:09:44.540 --> 00:09:47.920
+At each of the two extremes
+the equivalent value is sixty.
+
+00:09:47.920 --> 00:09:52.160
+That unsigned number alone no longer
+tells us which end was compression.
+
+00:09:52.848 --> 00:09:56.938
+Extract mean and amplitude from
+the signed physical component first.
+
+00:09:56.938 --> 00:09:59.778
+Otherwise the true reversal disappears.
+
+00:09:59.778 --> 00:10:03.548
+The alternating normal stress
+here is sixty megapascals.
+
+00:10:04.235 --> 00:10:06.915
+Suppose this shaft turns at six hundred
+
+00:10:06.915 --> 00:10:08.605
+revolutions per minute for eight hours.
+
+00:10:08.605 --> 00:10:11.705
+Start by marking one repeating
+part of the stress history.
+
+00:10:12.290 --> 00:10:16.660
+Divide by sixty. The shaft makes
+ten revolutions each second.
+
+00:10:16.660 --> 00:10:18.800
+One turn takes a tenth of a second.
+
+00:10:19.613 --> 00:10:24.483
+Under the fixed bending load we have
+one stress cycle per revolution,
+
+00:10:24.483 --> 00:10:26.693
+so we count ten cycles per second.
+
+00:10:26.693 --> 00:10:28.813
+Count from peak to matching peak.
+
+00:10:29.515 --> 00:10:33.075
+Multiply by eight hours and thirty
+six hundred seconds per hour.
+
+00:10:33.075 --> 00:10:35.735
+Call the number of cycles N.
+
+00:10:35.735 --> 00:10:39.005
+This one shift gives two hundred
+eighty eight thousand cycles.
+
+00:10:39.893 --> 00:10:43.493
+Always check what repeats.
+A load that follows the shaft,
+
+00:10:43.493 --> 00:10:47.373
+or two identical load events per
+turn, can give a different count.
+
+00:10:47.373 --> 00:10:51.293
+What evidence would we need to say
+how many cycles the shaft can survive?
+
+00:10:54.455 --> 00:10:57.215
+We know how many cycles the shaft sees.
+
+00:10:57.215 --> 00:10:59.715
+To estimate life, we need material data.
+
+00:10:59.715 --> 00:11:02.175
+Imagine preparing a smooth
+specimen and applying
+
+00:11:02.175 --> 00:11:05.425
+a fully reversed stress
+at a chosen amplitude.
+
+00:11:06.138 --> 00:11:09.038
+Repeat the cycle and count
+how many cycles the specimen
+
+00:11:09.038 --> 00:11:12.568
+completes before it fails.
+That gives one test result.
+
+00:11:13.485 --> 00:11:15.585
+Use fresh specimens at other amplitudes,
+
+00:11:15.585 --> 00:11:17.725
+keeping the test conditions consistent.
+
+00:11:17.725 --> 00:11:21.115
+Now we have pairs of stress
+amplitude and cycles to failure.
+
+00:11:22.067 --> 00:11:23.767
+We’ll call the cycles to failure N sub f.
+
+00:11:23.767 --> 00:11:28.417
+In the next lesson we’ll build
+a graph from those test pairs,
+
+00:11:28.417 --> 00:11:31.127
+then learn to read it in both directions.
+
