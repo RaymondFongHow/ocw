@@ -1700,6 +1700,144 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "Keep the order x minus y throughout. The second normal stress is compressive. Use \\(\\tau=-[(\\sigma_x-\\sigma_y)/2]\\sin 2\\phi+\\tau_{xy}\\cos 2\\phi\\)."
     }
   ],
+  "studio-17": [
+    {
+      "prompt": "A cut with outward normal pointing right carries 70 MPa tension and 40 MPa shear pointing down. Using Shigley’s clockwise-up convention, where does this face plot?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "70 to the right and 40 down",
+          "feedback": "The arrow points down on the physical face. Think about its turning effect around the center."
+        },
+        {
+          "label": "70 to the right and 40 up",
+          "feedback": "A downward force on the right turns the square clockwise. Clockwise plots above the normal stress axis."
+        },
+        {
+          "label": "70 to the left and 40 up",
+          "feedback": "The face is in tension. Tensile stresses plot on the right."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Draw the shear arrow on the right side of a wheel."
+        ],
+        [
+          "Setup",
+          "Pick the horizontal coordinate from the normal stress and the vertical coordinate from the sense of rotation."
+        ]
+      ],
+      "solution": [
+        "The horizontal coordinate is +70 MPa. The arrow tends to spin the element clockwise, so the plotted vertical coordinate is +40 MPa in this convention.",
+        "The corresponding signed tensor shear is −40 MPa. The drawing convention specifies which way the vertical coordinate increases."
+      ]
+    },
+    {
+      "prompt": "For \\(\\sigma_x=70\\), \\(\\sigma_y=10\\), \\(\\tau_{xy}=-40\\) MPa, find the larger in-plane principal stress.",
+      "unit": "MPa",
+      "answer": 90.0,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "At a principal point the shear is zero."
+        ],
+        [
+          "Setup",
+          "The center is the average. The radius uses the half-difference and the shear magnitude."
+        ]
+      ],
+      "solution": [
+        "\\(C=(70+10)/2=40\\) MPa. \\(R=\\sqrt{30^2+40^2}=50\\) MPa.",
+        "\\(\\sigma_\\mathrm{high}=40+50=90\\) MPa. The other intercept is −10 MPa."
+      ],
+      "feedback": "The normal stress at the right edge exceeds either original tensile reading.",
+      "mistakes": [
+        {
+          "value": 40,
+          "feedback": "That is the center of the circle."
+        },
+        {
+          "value": 50,
+          "feedback": "That is the radius. Add the center coordinate."
+        },
+        {
+          "value": -10,
+          "feedback": "This is the left intercept."
+        }
+      ],
+      "tryAgain": "At a principal point the shear is zero. The center is the average. The radius uses the half-difference and the shear magnitude."
+    },
+    {
+      "prompt": "Use the same state \\((70,10,-40)\\) MPa. What signed angle from the positive x direction to a face normal gives the larger principal stress? Use the range −90° to +90°, with counterclockwise positive.",
+      "unit": "degrees",
+      "answer": -26.56505117707799,
+      "tolerance": 0.06,
+      "hints": [
+        [
+          "Concept",
+          "The original right face plots above the axis. Choose the shorter turn from there to the right intercept."
+        ],
+        [
+          "Setup",
+          "The radius from the center to the original point goes 30 right and 40 up. Turn it clockwise, then halve that angle."
+        ]
+      ],
+      "solution": [
+        "Moving to the right intercept requires a clockwise turn of \\(\\tan^{-1}(40/30)=53.13^\\circ\\) on the plot.",
+        "The actual normal turns \\(-53.13^\\circ/2=-26.565^\\circ\\). Substituting gives zero shear and 90 MPa tension."
+      ],
+      "feedback": "You turned the face normal clockwise and halved the plotted angle.",
+      "mistakes": [
+        {
+          "value": -53.13010235415598,
+          "feedback": "This is the turn on the circle. Halve it for the physical face."
+        },
+        {
+          "value": 26.56505117707799,
+          "feedback": "Check the clockwise direction from the starting point."
+        },
+        {
+          "value": 63.43494882292201,
+          "feedback": "That direction gives the smaller principal stress."
+        }
+      ],
+      "tryAgain": "The original right face plots above the axis. Choose the shorter turn from there to the right intercept. The radius from the center to the original point goes 30 right and 40 up. Turn it clockwise, then halve that angle."
+    },
+    {
+      "prompt": "A plane-stress element has in-plane principal stresses of −95 and −35 MPa. Find the absolute maximum shear magnitude in three dimensions.",
+      "unit": "MPa",
+      "answer": 47.5,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "What does zero stress through the thickness do to the range?"
+        ],
+        [
+          "Setup",
+          "Order all three principal stresses and take half the largest gap."
+        ]
+      ],
+      "solution": [
+        "In descending order the stresses are 0, −35 and −95 MPa.",
+        "The largest radius is \\([0-(-95)]/2=47.5\\) MPa. In-plane rotation alone would give 30 MPa."
+      ],
+      "feedback": "A free surface supplies the zero principal stress above both compressive values.",
+      "mistakes": [
+        {
+          "value": 30,
+          "feedback": "That is the in-plane result. Include the thickness direction."
+        },
+        {
+          "value": 95,
+          "feedback": "This is the diameter. The maximum shear magnitude is a radius."
+        }
+      ],
+      "tryAgain": "What does zero stress through the thickness do to the range? Order all three principal stresses and take half the largest gap."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",

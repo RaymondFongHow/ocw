@@ -1,0 +1,829 @@
+WEBVTT
+
+00:00:00.330 --> 00:00:03.290
+At the end of our last
+lesson, the little square
+
+00:00:03.290 --> 00:00:05.210
+had eighty megapascals
+of tension horizontally,
+
+00:00:05.210 --> 00:00:08.090
+twenty vertically,
+and forty of positive shear.
+
+00:00:08.090 --> 00:00:10.540
+Keep the loading fixed
+throughout this experiment.
+
+00:00:11.303 --> 00:00:13.623
+The diagonal is the plane we cut.
+
+00:00:13.623 --> 00:00:16.783
+The short blue arrow
+is perpendicular to it.
+
+00:00:16.783 --> 00:00:19.993
+We measure phi from the positive
+x direction to that arrow.
+
+00:00:20.922 --> 00:00:23.932
+At forty five degrees
+our equations gave ninety
+
+00:00:23.932 --> 00:00:26.912
+megapascals of tension and
+negative thirty of shear.
+
+00:00:26.912 --> 00:00:28.882
+That’s still a lot of sliding stress.
+
+00:00:29.657 --> 00:00:32.567
+Can we find an orientation
+where the shear disappears?
+
+00:00:32.567 --> 00:00:35.147
+And what normal stress
+would act on that face?
+
+00:00:38.047 --> 00:00:39.847
+We could keep trying angles.
+
+00:00:39.847 --> 00:00:44.277
+A faster method plots the normal
+stress and the shear stress together.
+
+00:00:44.277 --> 00:00:47.947
+The curve of every possible answer
+has a surprisingly simple shape.
+
+00:00:48.890 --> 00:00:52.490
+Here are the two equations from the last
+lesson with our numbers in place.
+
+00:00:52.490 --> 00:00:55.400
+Fifty is the average of eighty and twenty.
+
+00:00:55.400 --> 00:00:59.590
+Thirty is half their difference.
+Forty is the original shear.
+
+00:01:00.355 --> 00:01:04.175
+To make the algebra shorter, use
+little c for cosine of twice the angle,
+
+00:01:04.175 --> 00:01:08.535
+and little s for sine of twice
+the angle. Their squares add to one.
+
+00:01:09.403 --> 00:01:12.363
+Move the mean to the left in
+the normal stress equation.
+
+00:01:12.363 --> 00:01:16.923
+Square both sides. Keep the entire
+sum on the right inside the square.
+
+00:01:17.618 --> 00:01:19.978
+Now square the shear equation as well.
+
+00:01:19.978 --> 00:01:22.308
+Look at the signs in
+those two parentheses.
+
+00:01:23.103 --> 00:01:25.843
+When we expand and add,
+the first cross term
+
+00:01:25.843 --> 00:01:28.773
+is positive twenty four
+hundred times c times s.
+
+00:01:28.773 --> 00:01:31.823
+The other is its negative. They cancel.
+
+00:01:32.563 --> 00:01:34.583
+The remaining squares group together.
+
+00:01:34.583 --> 00:01:38.243
+Thirty squared plus forty
+squared multiplies the sum
+
+00:01:38.243 --> 00:01:42.433
+of the cosine squared and sine
+squared. That last factor is one.
+
+00:01:43.308 --> 00:01:46.068
+Thirty squared plus forty
+squared is fifty squared.
+
+00:01:46.068 --> 00:01:50.638
+The left side now measures squared
+distance from the point fifty, zero.
+
+00:01:50.638 --> 00:01:55.188
+Every possible face plots fifty units
+from that center. That’s a circle.
+
+00:01:55.888 --> 00:01:58.138
+This plot is called Mohr’s circle.
+
+00:01:58.138 --> 00:02:01.208
+We’ll use the same drawing
+convention as Shigley.
+
+00:02:01.208 --> 00:02:03.868
+Put tension to the right
+and compression to the left.
+
+00:02:04.555 --> 00:02:07.895
+Look at the right face alone.
+Its shear arrow points up.
+
+00:02:07.895 --> 00:02:10.445
+About the center of the little square that
+
+00:02:10.445 --> 00:02:12.255
+arrow tends to turn it counterclockwise.
+
+00:02:13.142 --> 00:02:16.842
+On our plot, counterclockwise shear
+goes below the horizontal axis.
+
+00:02:16.842 --> 00:02:19.912
+The positive forty in
+our equation therefore
+
+00:02:19.912 --> 00:02:22.002
+appears below the line for this face.
+
+00:02:22.692 --> 00:02:25.202
+On the top face the shear
+arrow points right.
+
+00:02:25.202 --> 00:02:29.582
+Imagine pushing a wheel to the right
+at its top. That’s clockwise.
+
+00:02:30.393 --> 00:02:32.623
+Clockwise shear goes above the line.
+
+00:02:32.623 --> 00:02:35.403
+Some references flip the vertical axis.
+
+00:02:35.403 --> 00:02:38.573
+Check the convention before you
+follow any angle around a circle.
+
+00:02:39.463 --> 00:02:42.193
+Start at the origin and
+move right by eighty.
+
+00:02:42.193 --> 00:02:45.063
+We’re placing the state
+of stress on the right face.
+
+00:02:45.733 --> 00:02:48.243
+Go down forty for
+its counterclockwise shear.
+
+00:02:48.243 --> 00:02:51.373
+Mark the red point A at this position.
+
+00:02:51.373 --> 00:02:54.983
+Both coordinates describe the same
+face at one material point.
+
+00:02:55.680 --> 00:02:57.830
+Now plot the top face, point B.
+
+00:02:57.830 --> 00:03:00.360
+Its tension takes us twenty to the right.
+
+00:03:00.360 --> 00:03:02.760
+Its clockwise shear takes us forty up.
+
+00:03:03.612 --> 00:03:05.572
+Join the two points.
+
+00:03:05.572 --> 00:03:09.112
+Their midpoint C falls on
+the horizontal axis at fifty.
+
+00:03:09.112 --> 00:03:12.232
+We just located the center
+from the two original faces.
+
+00:03:12.950 --> 00:03:16.110
+Measure the distance from
+the center to point A on the right.
+
+00:03:16.110 --> 00:03:19.980
+This is the radius, R.
+That’s a right triangle,
+
+00:03:19.980 --> 00:03:23.840
+thirty across and forty down.
+The hypotenuse is fifty.
+
+00:03:23.840 --> 00:03:26.780
+This is the same radius we
+obtained from the equations.
+
+00:03:27.522 --> 00:03:31.852
+Draw the circle through the two
+points that represent faces A and B.
+
+00:03:31.852 --> 00:03:35.792
+The horizontal coordinate gives
+normal stress and the distance
+
+00:03:35.792 --> 00:03:38.572
+above or below the axis
+gives shear magnitude.
+
+00:03:39.293 --> 00:03:41.623
+Find the two points where shear vanishes.
+
+00:03:41.623 --> 00:03:43.423
+Which one carries the most tension?
+
+00:03:46.390 --> 00:03:48.640
+Move horizontally to the right edge.
+
+00:03:48.640 --> 00:03:53.590
+The center plus the radius gives one
+hundred megapascals in pure tension.
+
+00:03:53.590 --> 00:03:54.860
+There’s no shear there.
+
+00:03:55.655 --> 00:03:59.115
+At the left edge, the center
+minus the radius gives zero.
+
+00:03:59.115 --> 00:04:02.349
+For this particular load,
+one face is completely unloaded.
+
+00:04:03.003 --> 00:04:05.733
+A plane with zero shear
+is a principal plane.
+
+00:04:05.733 --> 00:04:09.243
+The normal stress acting
+there is a principal stress.
+
+00:04:09.243 --> 00:04:10.913
+We’ve found the values.
+
+00:04:10.913 --> 00:04:14.493
+But how should we actually cut
+the material to see those values?
+
+00:04:15.380 --> 00:04:18.340
+Start at the red point
+A because the physical angle
+
+00:04:18.340 --> 00:04:21.210
+is measured from our
+original right face normal.
+
+00:04:21.210 --> 00:04:23.550
+Its radius points down and to the right.
+
+00:04:24.272 --> 00:04:27.292
+Follow the blue arc
+to the rightmost point.
+
+00:04:27.292 --> 00:04:30.602
+That turn is counterclockwise.
+With our shear convention,
+
+00:04:30.602 --> 00:04:32.952
+we turn the physical normal
+in the same direction.
+
+00:04:33.660 --> 00:04:37.640
+Read the right triangle. Forty
+vertically and thirty horizontally.
+
+00:04:37.640 --> 00:04:41.050
+The inverse tangent of forty
+over thirty gives fifty
+
+00:04:41.050 --> 00:04:43.100
+three point one three
+degrees around the circle.
+
+00:04:43.917 --> 00:04:48.347
+Why divide by two? Our stress
+equations contain twice the angle.
+
+00:04:48.347 --> 00:04:52.427
+The physical normal turns
+through half of the circle angle.
+
+00:04:52.427 --> 00:04:55.897
+That gives twenty six point five
+six five degrees counterclockwise.
+
+00:04:56.667 --> 00:05:00.017
+To reach the other principal value,
+go halfway around the circle.
+
+00:05:00.017 --> 00:05:03.007
+A hundred eighty degrees on the plot means
+
+00:05:03.007 --> 00:05:04.777
+ninety degrees between
+the physical normals.
+
+00:05:04.777 --> 00:05:07.237
+The two principal planes
+are perpendicular.
+
+00:05:07.890 --> 00:05:09.730
+Now we’re back in the material.
+
+00:05:09.730 --> 00:05:12.100
+Look at the normal to the blue edge.
+
+00:05:12.100 --> 00:05:14.730
+That’s the line we rotated through about
+
+00:05:14.730 --> 00:05:16.750
+twenty six point six
+degrees from horizontal.
+
+00:05:16.750 --> 00:05:19.380
+The edge itself
+is perpendicular to the normal.
+
+00:05:20.207 --> 00:05:23.287
+The new drawing has just
+one pair of tension arrows.
+
+00:05:23.287 --> 00:05:27.617
+It represents exactly the same stress
+state as the square with eight arrows.
+
+00:05:27.617 --> 00:05:30.297
+We merely changed
+the faces we’re looking at.
+
+00:05:30.963 --> 00:05:33.853
+Let’s verify the angle without
+relying on the drawing.
+
+00:05:33.853 --> 00:05:38.183
+The thirty, forty, fifty
+triangle gives cosine of twice
+
+00:05:38.183 --> 00:05:41.113
+the angle equal to point six
+and sine equal to point eight.
+
+00:05:41.845 --> 00:05:45.685
+The normal stress comes out to fifty
+plus eighteen plus thirty two.
+
+00:05:45.685 --> 00:05:48.685
+That makes one hundred
+megapascals as predicted.
+
+00:05:49.388 --> 00:05:53.238
+The two shear terms give negative
+twenty four and positive twenty four.
+
+00:05:53.238 --> 00:05:57.178
+They cancel. If you used the whole
+circle angle as your physical angle,
+
+00:05:57.178 --> 00:05:59.348
+this check would immediately
+reveal the mistake.
+
+00:06:00.035 --> 00:06:04.225
+This is still the same circle.
+Find the largest shear
+
+00:06:04.225 --> 00:06:06.555
+stress we can see by rotating
+the cut within the page.
+
+00:06:06.555 --> 00:06:09.655
+What normal stress acts
+on that very same cut?
+
+00:06:13.155 --> 00:06:17.105
+The top and bottom points lie
+farthest above and below the axis.
+
+00:06:17.105 --> 00:06:19.755
+Their vertical distance is the radius.
+
+00:06:19.755 --> 00:06:23.705
+So the largest in plane shear
+magnitude is fifty megapascals.
+
+00:06:24.370 --> 00:06:27.100
+Trace straight down from the top.
+
+00:06:27.100 --> 00:06:29.630
+The normal stress is also
+fifty megapascals.
+
+00:06:29.630 --> 00:06:33.610
+Maximum shear can occur alongside
+a substantial normal stress.
+
+00:06:34.447 --> 00:06:36.177
+Start at the high principal point.
+
+00:06:36.177 --> 00:06:39.987
+Go a quarter turn to the top.
+Ninety degrees on the circle
+
+00:06:39.987 --> 00:06:42.077
+corresponds to forty five
+degrees on the element.
+
+00:06:42.763 --> 00:06:45.423
+Add forty five degrees
+to our principal angle.
+
+00:06:45.423 --> 00:06:48.433
+The resulting normal
+points about seventy one
+
+00:06:48.433 --> 00:06:50.963
+point six degrees from
+the original x axis.
+
+00:06:50.963 --> 00:06:54.903
+The top of this plot
+means clockwise shear.
+
+00:06:54.903 --> 00:06:57.363
+The signed value is negative
+fifty megapascals.
+
+00:06:58.047 --> 00:06:59.847
+Go back to the original right face,
+
+00:06:59.847 --> 00:07:02.457
+then turn its normal forty
+five degrees counterclockwise.
+
+00:07:02.457 --> 00:07:05.757
+Mark the answer on the circle
+before we calculate it.
+
+00:07:09.870 --> 00:07:14.020
+Start at point A and sweep through
+ninety degrees counterclockwise.
+
+00:07:14.020 --> 00:07:18.050
+Watch where the blue radius ends.
+It stops short of the very top.
+
+00:07:18.923 --> 00:07:22.043
+Use ordinary page coordinates
+for just this rotation.
+
+00:07:22.043 --> 00:07:25.953
+Our radius originally went thirty
+to the right and forty down.
+
+00:07:25.953 --> 00:07:29.203
+After a quarter turn it goes
+forty to the right and thirty up.
+
+00:07:30.008 --> 00:07:32.628
+Add forty to the center
+coordinate of fifty.
+
+00:07:32.628 --> 00:07:35.538
+The normal stress is ninety megapascals.
+
+00:07:36.423 --> 00:07:38.473
+Thirty up means clockwise shear.
+
+00:07:38.473 --> 00:07:42.213
+So the shear in our transformation
+equation is negative thirty.
+
+00:07:42.213 --> 00:07:45.863
+We’ve recovered the answer for
+the original diagonal in Lesson sixteen.
+
+00:07:46.767 --> 00:07:49.597
+Remember the little square
+we drew on the round shaft?
+
+00:07:49.597 --> 00:07:53.657
+There was shear but no normal
+stress on its original faces.
+
+00:07:53.657 --> 00:07:56.277
+Both points now sit on the vertical axis.
+
+00:07:57.023 --> 00:07:58.923
+The center lies at zero.
+
+00:07:58.923 --> 00:08:02.803
+The radius is the shear magnitude
+we calculated for that shaft,
+
+00:08:02.803 --> 00:08:05.393
+twenty five point four six megapascals.
+
+00:08:06.307 --> 00:08:09.197
+At the right edge a slanted
+face carries twenty
+
+00:08:09.197 --> 00:08:11.087
+five point four six
+megapascals of tension.
+
+00:08:11.087 --> 00:08:14.377
+A flaw in that plane could be pulled open.
+
+00:08:15.187 --> 00:08:19.007
+The opposite end of the diameter gives
+the same magnitude in compression.
+
+00:08:19.007 --> 00:08:21.877
+That second face
+is perpendicular to the first.
+
+00:08:22.787 --> 00:08:25.297
+Start at the bottom of this circle.
+
+00:08:25.297 --> 00:08:27.777
+That point represents
+the original right face.
+
+00:08:27.777 --> 00:08:30.257
+Now move to the far right of the circle.
+
+00:08:30.257 --> 00:08:32.387
+We’ve turned ninety degrees here,
+
+00:08:32.387 --> 00:08:35.157
+so rotate the real normal
+by forty five degrees.
+
+00:08:35.157 --> 00:08:37.927
+That’s the diagonal cut we
+tried in the torsion lesson.
+
+00:08:38.798 --> 00:08:41.998
+Now pull a strip horizontally
+at one hundred megapascals
+
+00:08:41.998 --> 00:08:45.638
+with no other loads.
+The original faces have no shear,
+
+00:08:45.638 --> 00:08:48.668
+so place both dots directly
+on the horizontal axis.
+
+00:08:49.348 --> 00:08:52.218
+Predict the largest shear
+magnitude in this plane.
+
+00:08:52.218 --> 00:08:55.348
+What angle does the face normal
+make with the original pull?
+
+00:08:58.968 --> 00:09:02.028
+Half the distance from zero
+to a hundred gives fifty.
+
+00:09:02.028 --> 00:09:05.158
+A forty five degree
+rotation from a principal
+
+00:09:05.158 --> 00:09:07.328
+normal takes us to a maximum shear plane.
+
+00:09:08.265 --> 00:09:10.615
+That face carries both fifty megapascals
+
+00:09:10.615 --> 00:09:13.585
+of normal stress and
+fifty of shear magnitude.
+
+00:09:14.325 --> 00:09:15.755
+Recognize this circle?
+
+00:09:15.755 --> 00:09:19.155
+Our opening example had
+the same principal values.
+
+00:09:19.155 --> 00:09:23.015
+Rotating the original element changed
+where we started on the circle.
+
+00:09:23.015 --> 00:09:25.555
+It left the center and radius unchanged.
+
+00:09:26.402 --> 00:09:29.742
+Here’s an easy mistake
+to spot on a sketch.
+
+00:09:29.742 --> 00:09:33.652
+Pull a sheet with eighty megapascals
+along x and forty along y.
+
+00:09:33.652 --> 00:09:37.462
+There’s no shear on these faces,
+so these are already principal directions.
+
+00:09:38.178 --> 00:09:40.858
+First limit the question
+to the plane of the page.
+
+00:09:40.858 --> 00:09:44.138
+Imagine rotating the little square
+without tipping it toward you.
+
+00:09:45.007 --> 00:09:49.547
+The two endpoints are forty and
+eighty. Their separation is forty.
+
+00:09:49.547 --> 00:09:53.957
+Half that separation gives twenty
+megapascals of maximum in plane shear.
+
+00:09:54.620 --> 00:09:57.120
+Now let me tilt the cut out of the page.
+
+00:09:57.120 --> 00:09:59.500
+Can I get a larger shear on that cut?
+
+00:09:59.500 --> 00:10:02.020
+What other normal stress
+do I need to consider?
+
+00:10:05.763 --> 00:10:07.673
+The free surface has no traction.
+
+00:10:07.673 --> 00:10:10.053
+In plane stress that
+gives a third principal
+
+00:10:10.053 --> 00:10:13.573
+stress of zero in
+the thickness direction, z.
+
+00:10:13.573 --> 00:10:15.503
+Zero belongs in the comparison.
+
+00:10:16.312 --> 00:10:18.422
+Write all three principal
+stresses in order
+
+00:10:18.422 --> 00:10:20.662
+and mark them along the horizontal axis.
+
+00:10:20.662 --> 00:10:23.572
+Pick two of these stresses at a time.
+
+00:10:23.572 --> 00:10:26.852
+Each pair defines a circle for
+rotations between those two directions.
+
+00:10:27.745 --> 00:10:32.485
+The small circle on the right uses
+the two directions in the page.
+
+00:10:32.485 --> 00:10:33.875
+It reproduces our twenty megapascals.
+
+00:10:34.807 --> 00:10:38.127
+The small circle on the left
+pairs the forty with the zero
+
+00:10:38.127 --> 00:10:40.617
+through the thickness.
+Again, the radius is twenty.
+
+00:10:41.415 --> 00:10:45.895
+The big blue circle pairs eighty
+with zero. Its radius is forty.
+
+00:10:45.895 --> 00:10:49.785
+A plane with normal halfway between
+those two principal directions
+
+00:10:49.785 --> 00:10:52.655
+picks up twice the shear we
+could reach within the page.
+
+00:10:53.387 --> 00:10:56.327
+The largest possible shear magnitude
+in three dimensions is half
+
+00:10:56.327 --> 00:11:00.387
+the difference between the largest
+and smallest principal stresses.
+
+00:11:00.387 --> 00:11:04.877
+For absolute maximum shear, find
+that full range and divide it by two.
+
+00:11:05.647 --> 00:11:10.007
+One last test. A different thin sheet
+has fifty megapascals of tension
+
+00:11:10.007 --> 00:11:14.117
+in one principal direction and
+twenty of compression in the other.
+
+00:11:14.117 --> 00:11:18.017
+Find the maximum shear in the plane
+and then the absolute maximum.
+
+00:11:22.947 --> 00:11:25.917
+First use the distance between
+the in plane endpoints.
+
+00:11:25.917 --> 00:11:28.707
+Fifty minus negative twenty gives seventy.
+
+00:11:28.707 --> 00:11:31.737
+Divide by two for thirty five megapascals.
+
+00:11:32.442 --> 00:11:34.662
+Insert the zero through the thickness.
+
+00:11:34.662 --> 00:11:38.092
+This time it falls between
+the two original values.
+
+00:11:38.092 --> 00:11:40.722
+Both extra circles fit
+inside the first one.
+
+00:11:41.540 --> 00:11:44.290
+The largest and smallest
+values haven’t changed.
+
+00:11:44.290 --> 00:11:48.810
+So the absolute maximum shear
+is also thirty five megapascals.
+
+00:11:49.483 --> 00:11:53.363
+Include the zero every time you check
+plane stress in three dimensions.
+
+00:11:53.363 --> 00:11:57.263
+It changes the answer only when it
+extends the range of principal stresses.
+
+00:11:57.912 --> 00:12:00.372
+So far I gave you
+the stresses on a square.
+
+00:12:00.372 --> 00:12:04.422
+On a real shaft someone has
+to figure out which arrows to draw.
+
+00:12:04.422 --> 00:12:09.432
+Draw the cut. Mark two points on it,
+one at the top and one at the side.
+
+00:12:10.088 --> 00:12:14.198
+Under torque, the shear points
+left at the top and up at the side.
+
+00:12:14.198 --> 00:12:18.288
+We can’t treat those two arrows as if
+they acted on the same material point.
+
+00:12:19.073 --> 00:12:21.963
+Add bending about
+the dashed horizontal axis.
+
+00:12:21.963 --> 00:12:25.183
+The top point is now in
+compression while the side point,
+
+00:12:25.183 --> 00:12:28.133
+right on the neutral axis,
+has zero bending stress.
+
+00:12:28.867 --> 00:12:31.357
+Next we’ll combine loads on a shaft.
+
+00:12:31.357 --> 00:12:35.477
+Draw one stress element for each
+point, then make the comparison.
+
+00:12:35.477 --> 00:12:38.207
+One circle describes one point at a time.
+
