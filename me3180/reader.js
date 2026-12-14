@@ -1,4 +1,4 @@
-/* OCW self-paced reader 1.1 | Hao Fang
+/* OCW self-paced reader 1.2 | Hao Fang
    Shared controls, visual and note pairing, and step links. One reader per course page. */
 (() => {
   "use strict";
@@ -165,7 +165,19 @@
       wide.textContent=on ? "Restore" : "Expand";
       if(onExpand)onExpand(on);refresh();
     }
+    // Two distinct, completed taps must start on the same edge. An auto-repeat
+    // or the press that lands on the last slide never arms a transfer.
+    let edge=null;
+    const clearEdge=()=>{edge=null;};
+    window.addEventListener("blur",clearEdge);
+    document.addEventListener("visibilitychange",clearEdge);
+    document.addEventListener("pointerdown",clearEdge,true);
+    document.addEventListener("focusin",clearEdge);
+    document.addEventListener("keyup",e=>{
+      if(edge && e.key===edge.key)edge.released=true;
+    },true);
     function show(n){
+      clearEdge();
       if(!row)return;
       const all=row.notes.length;
       n=Math.max(1,Math.min(all,Math.floor(Number(n))||1));
@@ -204,6 +216,8 @@
         jump.textContent="Copy step link";
         get("step-hint").textContent=n<all ? "Use the ← and → keys to move between steps." : row.hint || "Try the practice questions below before moving on.";
         try { history.replaceState(history.state,"",path); } catch {}
+        if(n===1 && row.previous)get("step-hint").textContent="Double-tap ← to go back. Use → for the next step.";
+        if(n===all && row.next)get("step-hint").textContent="Double-tap → to continue to "+row.next+".";
         reader.setAttribute("aria-busy","false");
         setFocus(n,ok);
         if(onChange)onChange({key:row.key,step:n,section,ok});
@@ -237,6 +251,7 @@
       show(n);
     }
     function close(){
+      clearEdge();
       ticket++;row=null;showing=null;lastPos=null;step=visible=0;preload=[];
       reader.hidden=true;
       if(expanded)zoom(false);
@@ -267,15 +282,30 @@
       }
     });
     document.addEventListener("keydown",e=>{
+      const prior=edge;
+      clearEdge();
       if(!row || reader.hidden || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.isComposing)return;
       if(e.target.closest('input,textarea,select,video,audio,[contenteditable],form,#practice,.practice,[role="textbox"],[role="slider"],[role="dialog"]'))return;
       if(e.key==="Escape" && expanded){zoom(false);focusBoard();return;}
       if(e.key!=="ArrowLeft" && e.key!=="ArrowRight")return;
       if(window.getSelection()?.isCollapsed===false)return;
       e.preventDefault();
-      if(!e.repeat || (step>1 && step<row.notes.length))move(e.key==="ArrowRight"?1:-1);
+      const delta=e.key==="ArrowRight" ? 1 : -1;
+      const atEdge=delta<0 ? step===1 : step===row.notes.length;
+      if(!atEdge){
+        move(delta);
+        return;
+      }
+      if(e.repeat || visible!==step || (delta<0 && !row.previous))return;
+      const now=performance.now();
+      if(prior?.released && prior.key===e.key && prior.row===row &&
+          prior.step===step && now-prior.when<=400){
+        move(delta);
+      }else{
+        edge={key:e.key,row,step,when:now,released:false};
+      }
     });
     return Object.freeze({open,close,show,focus:focusBoard,get step(){return visible;}});
   }
-  window.OCWReader=Object.freeze({mount,anchor,version:"1.1"});
+  window.OCWReader=Object.freeze({mount,anchor,version:"1.2"});
 })();
