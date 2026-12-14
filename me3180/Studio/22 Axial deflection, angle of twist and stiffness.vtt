@@ -1,0 +1,717 @@
+WEBVTT
+
+00:00:00.290 --> 00:00:03.130
+Back at the winder,
+the drive motor is stopped.
+
+00:00:03.130 --> 00:00:05.300
+A small eye guides the fabric.
+
+00:00:05.300 --> 00:00:09.460
+The support can stay elastic under
+load and still let the fabric drift.
+
+00:00:10.260 --> 00:00:14.580
+Start at the wall. A straight tie
+connects it to a sliding carriage.
+
+00:00:14.580 --> 00:00:17.350
+Stretch the tie and the whole
+carriage moves right.
+
+00:00:18.287 --> 00:00:21.307
+The circle is the end
+of a shaft pointing toward us.
+
+00:00:21.307 --> 00:00:24.757
+Its far end is held against
+rotation on the carriage.
+
+00:00:24.757 --> 00:00:28.637
+The arm is rigid, so it follows
+the near end when the shaft twists.
+
+00:00:29.337 --> 00:00:33.507
+Watch point P at the eye. Call
+its horizontal movement u sub P.
+
+00:00:33.507 --> 00:00:37.397
+We’ll allow nine tenths
+of a millimeter either way.
+
+00:00:37.397 --> 00:00:38.987
+Can we hold that tolerance?
+
+00:00:39.760 --> 00:00:41.680
+Here is our test fixture.
+
+00:00:41.680 --> 00:00:45.490
+An actuator applies a horizontal
+force through the shaft center.
+
+00:00:45.490 --> 00:00:47.300
+That load stretches the tie.
+
+00:00:48.203 --> 00:00:51.833
+A separate actuator applies
+a clockwise torque about the shaft.
+
+00:00:51.833 --> 00:00:54.663
+We can change either load
+while keeping the other fixed.
+
+00:00:55.338 --> 00:00:57.808
+Hold the arm upright for a moment.
+
+00:00:57.808 --> 00:01:00.618
+Every point on it moves the same
+distance as the carriage.
+
+00:01:00.618 --> 00:01:02.288
+Call that distance delta.
+
+00:01:02.943 --> 00:01:06.333
+Now let the shaft twist.
+Call the angle theta.
+
+00:01:06.333 --> 00:01:10.053
+The center stays where the tie put it,
+while the eye moves farther right.
+
+00:01:10.938 --> 00:01:13.848
+We can measure delta in
+millimeters. Theta is an angle.
+
+00:01:13.848 --> 00:01:18.578
+What extra length do you need to turn
+that angle into a movement at the eye?
+
+00:01:21.643 --> 00:01:26.253
+Consider just the tie. We pull
+with force F across a cross
+
+00:01:26.253 --> 00:01:28.893
+section with its area marked
+by capital A on the sketch.
+
+00:01:28.893 --> 00:01:33.563
+Divide the force by that area to get
+the average normal stress, sigma.
+
+00:01:34.323 --> 00:01:36.543
+The blue end marks the new position.
+
+00:01:36.543 --> 00:01:39.813
+Extension delta divided by the original
+
+00:01:39.813 --> 00:01:43.323
+length L gives the normal strain, epsilon.
+
+00:01:44.045 --> 00:01:45.915
+Within the linear elastic range,
+
+00:01:45.915 --> 00:01:50.275
+normal stress equals Young’s
+modulus E times that strain.
+
+00:01:50.983 --> 00:01:54.093
+Substitute the two definitions
+into the elastic law.
+
+00:01:54.093 --> 00:01:56.683
+On the left we have force over area.
+
+00:01:56.683 --> 00:01:59.653
+On the right we have modulus
+times extension over length.
+
+00:02:00.408 --> 00:02:04.118
+Multiply both sides by length,
+then divide by Young’s modulus.
+
+00:02:04.118 --> 00:02:08.508
+The extension equals force times length,
+divided by area times modulus.
+
+00:02:09.132 --> 00:02:12.262
+The steel tie has a cross
+section of one hundred square
+
+00:02:12.262 --> 00:02:15.322
+millimeters and a length
+of four hundred millimeters.
+
+00:02:15.322 --> 00:02:17.692
+Convert eight kilonewtons
+to eight thousand newtons.
+
+00:02:18.600 --> 00:02:21.370
+Young’s modulus is two
+hundred gigapascals.
+
+00:02:21.370 --> 00:02:25.100
+We need newtons per square millimeter,
+so enter two hundred thousand.
+
+00:02:25.905 --> 00:02:28.435
+Multiply eight thousand
+by four hundred on top.
+
+00:02:28.435 --> 00:02:31.605
+Divide by the product of one
+hundred and two hundred thousand.
+
+00:02:31.605 --> 00:02:34.185
+The force units cancel,
+leaving millimeters.
+
+00:02:35.130 --> 00:02:38.070
+The carriage moves point one six
+zero millimeters to the right.
+
+00:02:38.070 --> 00:02:41.050
+It stays there as we apply
+the independent torque.
+
+00:02:42.005 --> 00:02:45.915
+Small? Compared with a four
+hundred millimeter tie, yes.
+
+00:02:45.915 --> 00:02:47.745
+Compared with our allowance,
+
+00:02:47.745 --> 00:02:50.585
+that one movement already
+uses about eighteen percent.
+
+00:02:51.255 --> 00:02:54.775
+Plot movement along the bottom
+and applied force up the side.
+
+00:02:54.775 --> 00:02:58.405
+The marked point is our
+eight kilonewton test.
+
+00:02:58.405 --> 00:03:01.385
+In the linear range this line
+passes through the origin.
+
+00:03:02.208 --> 00:03:03.838
+Take rise over run.
+
+00:03:03.838 --> 00:03:08.038
+Force divided by movement gives
+stiffness, written as lowercase k.
+
+00:03:08.038 --> 00:03:11.088
+A steeper slope means more
+force for the same movement.
+
+00:03:11.887 --> 00:03:14.477
+Divide eight thousand
+by point one six zero.
+
+00:03:14.477 --> 00:03:17.927
+Our tie has a stiffness of fifty
+thousand newtons per millimeter.
+
+00:03:18.630 --> 00:03:22.470
+Replace the extension in that fraction
+by the formula we just derived.
+
+00:03:22.470 --> 00:03:24.070
+Force cancels.
+
+00:03:24.070 --> 00:03:27.720
+The stiffness is area times
+Young’s modulus divided by length.
+
+00:03:28.362 --> 00:03:33.042
+Double the area, keeping material
+and length fixed. The slope doubles.
+
+00:03:33.042 --> 00:03:36.952
+Trace across at the original load
+and you find half as much extension.
+
+00:03:37.590 --> 00:03:40.770
+Check the axis labels before
+calling a slope stiffness.
+
+00:03:40.770 --> 00:03:43.860
+The plot on the left has
+units of force per length.
+
+00:03:44.637 --> 00:03:48.987
+Now plot exactly the same measurements
+with force on the horizontal axis.
+
+00:03:48.987 --> 00:03:51.137
+Movement is on the vertical axis.
+
+00:03:51.918 --> 00:03:55.868
+This new slope tells us how much
+movement one unit of force produces.
+
+00:03:55.868 --> 00:03:57.588
+We call it compliance.
+
+00:03:57.588 --> 00:04:01.158
+For this linear tie, compliance
+is the reciprocal of stiffness.
+
+00:04:01.818 --> 00:04:05.718
+If the original force curve bends,
+its slope can change with load.
+
+00:04:05.718 --> 00:04:07.928
+To predict a small additional movement,
+
+00:04:07.928 --> 00:04:10.678
+use the slope of the tangent
+at the operating point.
+
+00:04:11.590 --> 00:04:15.610
+What if we machine the right half
+of the tie down to half its original area?
+
+00:04:15.610 --> 00:04:18.280
+The material and the pull stay the same.
+
+00:04:18.280 --> 00:04:20.550
+No external force acts at the step.
+
+00:04:21.415 --> 00:04:24.465
+Cut each half in turn.
+Each carries the full pull,
+
+00:04:24.465 --> 00:04:29.095
+so the internal axial
+force N equals F in both.
+
+00:04:29.095 --> 00:04:31.815
+The left half stretches
+half the original amount,
+
+00:04:31.815 --> 00:04:33.565
+point zero eight millimeters.
+
+00:04:34.435 --> 00:04:37.955
+The right half has half the length
+and half the original area.
+
+00:04:37.955 --> 00:04:41.055
+Those changes cancel in
+the extension formula.
+
+00:04:41.055 --> 00:04:43.915
+This half stretches point
+one six millimeters.
+
+00:04:44.868 --> 00:04:46.598
+The right end moves with the step,
+
+00:04:46.598 --> 00:04:49.388
+then moves farther as
+its own half stretches.
+
+00:04:49.388 --> 00:04:52.778
+Add the two extensions to get
+point two four millimeters.
+
+00:04:53.523 --> 00:04:55.833
+Divide that addition by the common force.
+
+00:04:55.833 --> 00:05:00.243
+The compliances add.
+This is the rule for springs in series.
+
+00:05:00.243 --> 00:05:02.933
+We are neglecting local
+deformation at the step.
+
+00:05:03.668 --> 00:05:05.138
+Compare a different arrangement.
+
+00:05:05.138 --> 00:05:09.508
+Two ties pull on the same rigid plate.
+Its guides prevent rotation,
+
+00:05:09.508 --> 00:05:12.097
+so the ends of both ties
+move by the same amount.
+
+00:05:12.915 --> 00:05:16.455
+This time, the forces add.
+Draw the plate by itself.
+
+00:05:16.455 --> 00:05:20.385
+Its applied pull must balance
+the sum of the two resisting forces.
+
+00:05:21.127 --> 00:05:25.047
+Each tie supplies its own stiffness
+times the common displacement.
+
+00:05:25.047 --> 00:05:27.107
+Write both contributions on the right.
+
+00:05:27.937 --> 00:05:31.987
+Factor out the displacement.
+In parallel, the stiffnesses add.
+
+00:05:31.987 --> 00:05:36.017
+Ask what stays equal before choosing
+between this rule and the series rule.
+
+00:05:36.792 --> 00:05:39.432
+Two identical ties have
+identical stiffness.
+
+00:05:39.432 --> 00:05:41.212
+Each carries half the pull.
+
+00:05:41.212 --> 00:05:43.732
+Different stiffnesses
+would change that split.
+
+00:05:45.743 --> 00:05:49.303
+Return to one uniform tie and
+look at the shaft from the side.
+
+00:05:49.303 --> 00:05:51.203
+Its far end is held.
+
+00:05:51.203 --> 00:05:55.373
+Torque T at the near end causes
+a relative angle of twist, theta.
+
+00:05:55.967 --> 00:05:58.747
+Recall the circular shaft relation.
+
+00:05:58.747 --> 00:06:02.607
+Torque times shaft length,
+L sub s, divided by shear
+
+00:06:02.607 --> 00:06:06.207
+modulus G times polar moment J,
+gives twist in radians.
+
+00:06:06.900 --> 00:06:11.950
+Divide torque by twist to get rotational
+stiffness. Call it k sub theta.
+
+00:06:11.950 --> 00:06:16.390
+Substituting the expression above
+leaves G times J over shaft length.
+
+00:06:17.247 --> 00:06:19.907
+Our torque is in newton millimeters.
+
+00:06:19.907 --> 00:06:23.467
+Our angle is in radians.
+The stiffness therefore tells
+
+00:06:23.467 --> 00:06:26.147
+us how many newton millimeters
+are needed per radian.
+
+00:06:26.937 --> 00:06:31.067
+Use the solid twenty millimeter
+shaft from our earlier twist test.
+
+00:06:31.067 --> 00:06:34.307
+Five hundred millimeters long,
+with forty newton meters of torque.
+
+00:06:34.307 --> 00:06:37.987
+Convert that torque to forty
+thousand newton millimeters.
+
+00:06:38.672 --> 00:06:40.552
+For the solid circular cross section,
+
+00:06:40.552 --> 00:06:43.492
+pi times diameter to the fourth
+over thirty two gives a polar moment
+
+00:06:43.492 --> 00:06:47.102
+of fifteen thousand seven hundred
+eight millimeters to the fourth.
+
+00:06:47.917 --> 00:06:50.057
+Multiply by the shear modulus of eighty
+
+00:06:50.057 --> 00:06:53.127
+thousand megapascals and
+divide by five hundred.
+
+00:06:53.127 --> 00:06:55.207
+The rotational stiffness
+is about two point
+
+00:06:55.207 --> 00:06:58.297
+five one million newton
+millimeters per radian.
+
+00:06:59.053 --> 00:07:01.813
+Now divide the applied
+torque by that stiffness.
+
+00:07:01.813 --> 00:07:05.703
+The end turns through point
+zero one five nine two radians.
+
+00:07:06.530 --> 00:07:09.290
+That would read just under
+one degree on a dial.
+
+00:07:09.290 --> 00:07:12.150
+Keep the value in radians
+for the next step.
+
+00:07:12.150 --> 00:07:15.530
+A degree value here would make
+the movement much too large.
+
+00:07:16.163 --> 00:07:17.673
+Look along the shaft again.
+
+00:07:17.673 --> 00:07:21.003
+Hold the center, O,
+fixed for this picture.
+
+00:07:21.003 --> 00:07:25.393
+From the center to the eye, the rigid
+arm has length R, fifty millimeters.
+
+00:07:26.227 --> 00:07:29.677
+As the arm rotates,
+the eye follows a circular arc.
+
+00:07:29.677 --> 00:07:33.797
+The length of that arc equals the arm
+length times the angle in radians.
+
+00:07:34.513 --> 00:07:36.193
+We need the horizontal part.
+
+00:07:36.193 --> 00:07:39.573
+Trace left from the new eye
+position to the original arm.
+
+00:07:39.573 --> 00:07:43.973
+In this triangle, the horizontal
+side is opposite theta.
+
+00:07:43.973 --> 00:07:45.903
+Its exact length is R times sine theta.
+
+00:07:46.838 --> 00:07:50.668
+For our small angle in radians,
+sine theta is very nearly theta.
+
+00:07:50.668 --> 00:07:55.228
+The drawing exaggerates the angle
+so that we can see the triangle.
+
+00:07:55.960 --> 00:07:59.900
+Multiply fifty millimeters by
+point zero one five nine two.
+
+00:07:59.900 --> 00:08:02.170
+Rotation alone shifts the eye about point
+
+00:08:02.170 --> 00:08:04.500
+seven nine six millimeters to the right.
+
+00:08:05.082 --> 00:08:06.992
+Put the carriage back into the picture.
+
+00:08:06.992 --> 00:08:11.372
+Take right as positive.
+Stretching the tie shifts
+
+00:08:11.372 --> 00:08:13.962
+the entire arm by positive
+point one six zero millimeters.
+
+00:08:14.900 --> 00:08:17.840
+The arm now turns clockwise
+about its new center.
+
+00:08:17.840 --> 00:08:20.910
+Does the eye move farther right,
+or back toward the left?
+
+00:08:24.110 --> 00:08:27.790
+Farther right. Add the two
+signed horizontal movements.
+
+00:08:27.790 --> 00:08:31.120
+The eye moves about point
+nine five six millimeters.
+
+00:08:32.007 --> 00:08:34.597
+That exceeds the point
+nine zero millimeter limit.
+
+00:08:34.597 --> 00:08:38.237
+Either motion on its own
+would pass this test.
+
+00:08:38.237 --> 00:08:40.137
+Together they miss the requirement.
+
+00:08:41.007 --> 00:08:42.477
+Notice what we added.
+
+00:08:42.477 --> 00:08:45.687
+Both contributions describe
+movement of the same eye,
+
+00:08:45.687 --> 00:08:48.067
+in the same direction, in millimeters.
+
+00:08:48.067 --> 00:08:50.217
+That is why adding them made sense.
+
+00:08:50.850 --> 00:08:55.550
+Run the test again. Keep pulling right
+but turn the shaft the opposite way.
+
+00:08:55.550 --> 00:08:58.730
+Predict the sign of each term
+before touching the calculator.
+
+00:09:01.783 --> 00:09:03.513
+The carriage still moves right.
+
+00:09:03.513 --> 00:09:06.433
+Counterclockwise twist sends the eye left,
+
+00:09:06.433 --> 00:09:08.863
+so the rotational
+contribution changes sign.
+
+00:09:09.527 --> 00:09:12.537
+Point one six zero minus
+point seven nine six
+
+00:09:12.537 --> 00:09:15.697
+gives negative point six
+three six millimeters.
+
+00:09:15.697 --> 00:09:18.557
+The eye finishes to the left
+of its starting point.
+
+00:09:19.265 --> 00:09:21.315
+The limit applies in either direction.
+
+00:09:21.315 --> 00:09:26.245
+Compare the magnitude with point
+nine zero. This load case passes.
+
+00:09:26.245 --> 00:09:28.995
+The first load case still
+needs a design change.
+
+00:09:29.692 --> 00:09:33.322
+Return to the clockwise test.
+Leave the tie alone.
+
+00:09:33.322 --> 00:09:37.882
+Subtract its point one six millimeter
+extension from our allowance.
+
+00:09:37.882 --> 00:09:41.152
+That leaves point seven four
+millimeters for the rotation.
+
+00:09:42.028 --> 00:09:44.248
+How can we shrink
+the dark part of the bar?
+
+00:09:44.248 --> 00:09:47.238
+The movement varies
+inversely with polar moment.
+
+00:09:47.238 --> 00:09:50.908
+For a solid shaft that means
+one over diameter to the fourth.
+
+00:09:51.538 --> 00:09:54.168
+Try a twenty one millimeter shaft.
+
+00:09:54.168 --> 00:09:58.518
+Multiply the old rotational movement
+by twenty divided by twenty one,
+
+00:09:58.518 --> 00:10:03.628
+raised to the fourth power.
+The smaller diameter goes on top.
+
+00:10:04.608 --> 00:10:08.988
+That drops the rotation contribution
+to point six five five millimeters.
+
+00:10:08.988 --> 00:10:11.898
+Add back the unchanged tie extension.
+
+00:10:11.898 --> 00:10:16.138
+The new total is point eight one
+five millimeters, inside the limit.
+
+00:10:16.978 --> 00:10:19.738
+The larger shaft passes
+this alignment test.
+
+00:10:19.738 --> 00:10:22.928
+Before adopting it, we still
+need to check the mating parts,
+
+00:10:22.928 --> 00:10:25.088
+strength and the other operating loads.
+
+00:10:25.895 --> 00:10:27.225
+One last prediction.
+
+00:10:27.225 --> 00:10:31.305
+Take a uniform tie and double
+its length with the same load,
+
+00:10:31.305 --> 00:10:33.595
+material and section. Extension doubles.
+
+00:10:34.215 --> 00:10:37.185
+Do that to a round shaft
+under the same torque.
+
+00:10:37.185 --> 00:10:39.375
+The angle of twist also doubles.
+
+00:10:40.188 --> 00:10:42.858
+Now put the load across
+the member, at the tip.
+
+00:10:42.858 --> 00:10:46.208
+Would a cantilever twice
+as long move twice as far?
+
+00:10:46.208 --> 00:10:48.368
+Think about the bending
+moment at the wall.
+
+00:10:51.935 --> 00:10:55.155
+The longer beam also gives
+the load a longer moment arm.
+
+00:10:55.155 --> 00:10:58.285
+To find the actual movement
+we have to follow how
+
+00:10:58.285 --> 00:11:01.195
+the beam curves along
+its length. That’s next.
+

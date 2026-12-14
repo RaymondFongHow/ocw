@@ -2407,6 +2407,148 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "The compression magnitude exceeds the tension magnitude. The sloping part of the modified boundary controls. Use \\(u=30/150\\), \\(v=-(-150)/450\\), and \\(k=150/450\\). On the sloping segment, \\(1/n=(1-k)u+v\\)."
     }
   ],
+  "studio-22": [
+    {
+      "prompt": "A 300 mm steel link of area 60 mm² carries 6 kN of tension. Take E = 200 GPa. How much longer does the link get?",
+      "unit": "mm",
+      "answer": 0.15,
+      "tolerance": 0.001,
+      "hints": [
+        [
+          "Concept",
+          "Extension means change in length. The material stays in its linear range."
+        ],
+        [
+          "Setup",
+          "Use \\(\\delta=FL/(AE)\\) with newtons and millimeters."
+        ]
+      ],
+      "solution": [
+        "Convert 6 kN to 6,000 N and 200 GPa to 200,000 N/mm².",
+        "\\(\\delta=6000(300)/[60(200\\,000)]=0.150\\ \\mathrm{mm}\\)."
+      ],
+      "feedback": "Correct. As a check the strain is 0.150/300 = 0.0005.",
+      "mistakes": [
+        {
+          "value": 150,
+          "feedback": "Convert the modulus from gigapascals to megapascals."
+        },
+        {
+          "value": 0.0005,
+          "feedback": "That is the strain. Multiply by the length to get extension."
+        },
+        {
+          "value": 300.15,
+          "feedback": "Enter the change in length, excluding the original length."
+        }
+      ],
+      "tryAgain": "Extension means change in length. The material stays in its linear range. Use \\(\\delta=FL/(AE)\\) with newtons and millimeters."
+    },
+    {
+      "prompt": "A plate moves without rotating. Two ties connect it to a wall in parallel. The upper tie has three times the stiffness of the lower one. The pull on the plate is 12 kN. What does the upper tie carry?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "6 kN",
+          "feedback": "Equal displacement would give equal force if the stiffnesses were equal."
+        },
+        {
+          "label": "9 kN",
+          "feedback": "The stiffer tie carries three parts of a four-part total."
+        },
+        {
+          "label": "12 kN",
+          "feedback": "A full common force acts through elements connected in series. Here two ties share it."
+        },
+        {
+          "label": "3 kN",
+          "feedback": "That is the load in the less stiff tie."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "The guided plate gives both ties the same displacement."
+        ],
+        [
+          "Setup",
+          "Call the lower stiffness \\(k\\). Then \\(12=(3k+k)\\delta\\) in consistent units."
+        ]
+      ],
+      "solution": [
+        "At a common displacement the forces have ratio 3 to 1.",
+        "The upper share is \\(12(3/4)=9\\) kN. The remaining 3 kN restores force balance."
+      ]
+    },
+    {
+      "prompt": "A rigid vertical guide arm is 75 mm tall. Its base moves 0.20 mm right. The shaft turns counterclockwise through 0.008 radians in the end view. Use small-angle motion. Find the signed horizontal displacement of the top, taking right as positive.",
+      "unit": "mm",
+      "answer": -0.4,
+      "tolerance": 0.002,
+      "hints": [
+        [
+          "Concept",
+          "Track the eye, then assign a sign to each contribution."
+        ],
+        [
+          "Setup",
+          "Counterclockwise rotation sends an upright arm left. Use \\(u=+0.20-R|\\theta|\\)."
+        ]
+      ],
+      "solution": [
+        "The magnitude of the rotational movement is \\(75(0.008)=0.600\\) mm.",
+        "Add the two signed translations, \\(+0.200-0.600=-0.400\\) mm. The eye ends on the left."
+      ],
+      "feedback": "Correct. A negative sign locates the eye to the left of its original position.",
+      "mistakes": [
+        {
+          "value": 0.8,
+          "feedback": "The two motions point in opposite directions."
+        },
+        {
+          "value": 0.4,
+          "feedback": "Check which direction you chose as positive."
+        },
+        {
+          "value": -0.6,
+          "feedback": "Include the motion of the base too."
+        }
+      ],
+      "tryAgain": "Track the eye, then assign a sign to each contribution. Counterclockwise rotation sends an upright arm left. Use \\(u=+0.20-R|\\theta|\\)."
+    },
+    {
+      "prompt": "A stepped tie consists of two segments in series. Their axial stiffnesses are 30 and 60 kN/mm. Find the equivalent stiffness.",
+      "unit": "kN/mm",
+      "answer": 20,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "Both segments transmit the same force. The extensions add."
+        ],
+        [
+          "Setup",
+          "Apply a 1 kN test load. Find \\(1/k_1+1/k_2\\) millimeters of movement, then divide force by total movement."
+        ]
+      ],
+      "solution": [
+        "One segment extends \\(1/30\\) mm and the other \\(1/60\\) mm. Together they extend \\(1/20\\) mm.",
+        "The equivalent stiffness is \\(1/(1/20)=20\\) kN/mm. The series pair is more flexible than either segment alone."
+      ],
+      "feedback": "Correct. A common force makes the compliances additive.",
+      "mistakes": [
+        {
+          "value": 90,
+          "feedback": "Adding the two stiffnesses directly corresponds to the parallel arrangement."
+        },
+        {
+          "value": 0.05,
+          "feedback": "You have the compliance in mm/kN. Take its reciprocal."
+        }
+      ],
+      "tryAgain": "Both segments transmit the same force. The extensions add. Apply a 1 kN test load. Find \\(1/k_1+1/k_2\\) millimeters of movement, then divide force by total movement."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
