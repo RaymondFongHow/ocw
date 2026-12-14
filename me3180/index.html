@@ -93,7 +93,7 @@ const lessons = JSON.parse(document.getElementById("lessons").textContent);
 const get = id => document.getElementById(id);
 const player = get("video");
 let selected = -1;
-let captionsShowing = false;
+let captionsShowing = null;
 
 const groups = [
   [0,5,"Mechanics and static failure"], [6,10,"Deformation, contact and fatigue"],
@@ -200,11 +200,24 @@ function choose(index,autoplay=false) {
       track.kind = "captions";
       track.label = "English";
       track.srclang = "en";
-      track.default = captionsShowing;
+      track.default = captionsShowing === true;
       track.src = lesson.captions;
       player.append(track);
     }
     player.load();
+    // Reapply the viewer's preference after the new media selects its tracks.
+    // The default attribute alone can lose a manual selection on autoplay.
+    const nextTrack = player.querySelector("track");
+    const wanted = captionsShowing;
+    if (nextTrack && wanted !== null) {
+      const restore = () => {
+        if (nextTrack.parentNode === player) {
+          nextTrack.track.mode = wanted ? "showing" : "disabled";
+        }
+      };
+      restore();
+      player.addEventListener("loadedmetadata", restore, {once:true});
+    }
     if (autoplay) player.play().catch(() => {});
   } else {
     player.removeAttribute("src");
