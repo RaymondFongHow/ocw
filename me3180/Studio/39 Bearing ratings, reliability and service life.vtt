@@ -1,0 +1,1151 @@
+WEBVTT
+
+00:00:00.210 --> 00:00:02.490
+Return to the locating
+bearing on the right.
+
+00:00:02.490 --> 00:00:07.100
+Its bore is thirty millimeters,
+its outside diameter is sixty two,
+
+00:00:07.100 --> 00:00:10.720
+and its width is sixteen.
+It carries the shaft thrust.
+
+00:00:11.563 --> 00:00:14.683
+In our last lesson the radial
+reaction was about seven hundred
+
+00:00:14.683 --> 00:00:17.963
+twenty one newtons and the thrust
+was two hundred eighty.
+
+00:00:17.963 --> 00:00:20.393
+Together they gave an equivalent dynamic
+
+00:00:20.393 --> 00:00:22.613
+load of about nine
+hundred sixty one newtons.
+
+00:00:23.430 --> 00:00:26.610
+We need ten thousand hours at eighteen
+hundred revolutions per minute,
+
+00:00:26.610 --> 00:00:29.270
+with ninety percent
+survival for this bearing.
+
+00:00:29.270 --> 00:00:32.310
+How do we test that requirement
+against a catalog rating?
+
+00:00:33.185 --> 00:00:36.825
+The floating bearing on the left
+has its own load and its own life.
+
+00:00:36.825 --> 00:00:38.385
+We will check that one too.
+
+00:00:39.308 --> 00:00:41.938
+The shaft speed tells us
+how quickly the rotating
+
+00:00:41.938 --> 00:00:45.288
+bearing accumulates revolutions.
+Start with one hour.
+
+00:00:45.995 --> 00:00:49.205
+Eighteen hundred revolutions per
+minute times sixty minutes per
+
+00:00:49.205 --> 00:00:51.805
+hour gives a hundred eight
+thousand revolutions in one hour.
+
+00:00:52.587 --> 00:00:55.477
+Now multiply by ten
+thousand operating hours.
+
+00:00:55.477 --> 00:00:58.857
+The hours cancel and the answer
+comes out in revolutions.
+
+00:00:59.588 --> 00:01:03.438
+The desired life is one point
+zero eight billion revolutions.
+
+00:01:03.438 --> 00:01:06.328
+That number is what
+the life equation needs.
+
+00:01:06.987 --> 00:01:08.767
+Imagine a hundred nominally identical
+
+00:01:08.767 --> 00:01:11.247
+bearings running under
+the same conditions.
+
+00:01:11.247 --> 00:01:13.517
+Each circle stands for one bearing.
+
+00:01:13.517 --> 00:01:16.217
+We track failure by
+rolling contact fatigue.
+
+00:01:17.023 --> 00:01:20.733
+At the ten percent failure point,
+picture ten crossed circles.
+
+00:01:20.733 --> 00:01:24.873
+The remaining ninety have reached
+that life without this failure.
+
+00:01:25.608 --> 00:01:30.198
+Reliability, R, is the fraction
+expected to survive to the stated life.
+
+00:01:30.198 --> 00:01:33.458
+One minus zero point one
+gives zero point nine.
+
+00:01:34.302 --> 00:01:36.722
+That life is called L sub ten.
+
+00:01:36.722 --> 00:01:39.402
+The ten refers to the failure percentage.
+
+00:01:39.402 --> 00:01:42.892
+An individual bearing can
+fail earlier or later.
+
+00:01:42.892 --> 00:01:45.802
+The calculation predicts
+a population percentile.
+
+00:01:46.645 --> 00:01:50.535
+Find the dynamic rating, C sub
+ten, on the right bearing row.
+
+00:01:50.535 --> 00:01:54.115
+Nineteen point five kilonewtons
+is a reference radial load.
+
+00:01:55.078 --> 00:01:57.638
+For this table that load
+corresponds to ninety
+
+00:01:57.638 --> 00:02:00.198
+percent survival at one
+million revolutions.
+
+00:02:00.198 --> 00:02:02.808
+Call that reference life L sub R.
+
+00:02:02.808 --> 00:02:05.018
+Check the reference
+when changing catalogs.
+
+00:02:05.995 --> 00:02:10.775
+The same row gives a static rating,
+C sub zero, of ten kilonewtons.
+
+00:02:10.775 --> 00:02:12.505
+It concerns permanent deformation
+
+00:02:12.505 --> 00:02:14.985
+at the most heavily
+loaded rolling contact.
+
+00:02:15.773 --> 00:02:19.873
+Our equivalent operating load is only
+zero point nine six one kilonewtons.
+
+00:02:19.873 --> 00:02:23.153
+It is much smaller than
+the dynamic rating,
+
+00:02:23.153 --> 00:02:25.393
+but we need far more than a million turns.
+
+00:02:26.208 --> 00:02:30.348
+At this speed a million turns take
+only about nine and a quarter hours.
+
+00:02:30.348 --> 00:02:33.168
+That is the reference life
+at the catalog rating.
+
+00:02:34.040 --> 00:02:36.950
+The actual machine calls
+for ten thousand hours.
+
+00:02:36.950 --> 00:02:39.810
+Express both lives in
+revolutions before dividing.
+
+00:02:40.487 --> 00:02:43.607
+Desired life over
+reference life is one point
+
+00:02:43.607 --> 00:02:45.887
+zero eight billion divided by one million.
+
+00:02:45.887 --> 00:02:48.377
+The units cancel,
+leaving a thousand eighty.
+
+00:02:49.288 --> 00:02:52.468
+The machine needs a thousand
+eighty times the reference life.
+
+00:02:52.468 --> 00:02:55.148
+Our lower load helps, but by how much?
+
+00:02:56.080 --> 00:02:59.230
+Tests at different loads
+give a useful approximation.
+
+00:02:59.230 --> 00:03:01.980
+For a given bearing
+at ninety percent survival,
+
+00:03:01.980 --> 00:03:05.110
+the load times a power
+of the life stays constant.
+
+00:03:05.110 --> 00:03:07.870
+The power is one divided
+by the life exponent.
+
+00:03:08.628 --> 00:03:10.498
+The letter a gives the life exponent.
+
+00:03:10.498 --> 00:03:12.458
+It depends on the rolling element.
+
+00:03:12.458 --> 00:03:15.368
+Use three for balls and
+ten thirds for rollers.
+
+00:03:16.068 --> 00:03:18.278
+Write the relationship at two points.
+
+00:03:18.278 --> 00:03:22.398
+On the left, pair the required
+catalog rating with reference life.
+
+00:03:22.398 --> 00:03:25.528
+On the right, pair the design
+load with desired life.
+
+00:03:26.197 --> 00:03:29.087
+Divide by reference life
+raised to the same power.
+
+00:03:29.087 --> 00:03:31.467
+For the minimum required dynamic rating,
+
+00:03:31.467 --> 00:03:35.927
+multiply the design load by the life
+ratio raised to one over the exponent.
+
+00:03:36.762 --> 00:03:39.642
+This explains the two powers
+on the final formula sheet.
+
+00:03:39.642 --> 00:03:41.942
+For balls use one third.
+
+00:03:41.942 --> 00:03:45.562
+For rollers, the reciprocal
+of ten thirds is three tenths.
+
+00:03:46.495 --> 00:03:49.145
+Start with the operating
+load from the last lesson.
+
+00:03:49.145 --> 00:03:52.055
+The equivalent force
+combines the radial reaction
+
+00:03:52.055 --> 00:03:54.495
+and the thrust using
+the row for this bearing.
+
+00:03:55.483 --> 00:03:58.173
+For our sizing exercise,
+allow for light impact.
+
+00:03:58.173 --> 00:04:01.463
+Choose an application factor of one point
+
+00:04:01.463 --> 00:04:03.443
+two at the low end of the textbook range.
+
+00:04:04.322 --> 00:04:06.142
+Call the design load F.
+
+00:04:06.142 --> 00:04:09.722
+Multiply the equivalent operating
+load by the application factor.
+
+00:04:10.533 --> 00:04:13.363
+That gives eleven hundred
+fifty three point two newtons,
+
+00:04:13.363 --> 00:04:16.313
+or about one point one
+five three kilonewtons.
+
+00:04:17.027 --> 00:04:19.637
+Check the inputs before
+doing that multiplication.
+
+00:04:19.637 --> 00:04:23.007
+If a supplied design load already
+accounts for the same impact,
+
+00:04:23.007 --> 00:04:25.817
+applying the allowance
+again would count it twice.
+
+00:04:26.587 --> 00:04:29.117
+Use the ball bearing equation
+for the right support.
+
+00:04:29.117 --> 00:04:32.687
+Multiply the design load by
+the cube root of the life ratio.
+
+00:04:33.410 --> 00:04:37.540
+The design load is about one
+point one five three kilonewtons.
+
+00:04:37.540 --> 00:04:40.550
+The ratio inside the cube
+root is a thousand eighty.
+
+00:04:41.397 --> 00:04:46.227
+Take the cube root first.
+The multiplier is about ten point two six.
+
+00:04:46.227 --> 00:04:50.307
+The required dynamic rating is eleven
+point eight three kilonewtons.
+
+00:04:51.107 --> 00:04:53.217
+Compare ratings on the same basis.
+
+00:04:53.217 --> 00:04:56.857
+The catalog gives nineteen
+point five kilonewtons.
+
+00:04:56.857 --> 00:04:59.017
+The longer bar shows what is available.
+
+00:04:59.965 --> 00:05:02.675
+The right bearing clears
+this dynamic target.
+
+00:05:02.675 --> 00:05:04.965
+We still need a separate static check
+
+00:05:04.965 --> 00:05:06.855
+and a bearing that fits the installation.
+
+00:05:07.678 --> 00:05:10.018
+Now we know the actual dynamic rating.
+
+00:05:10.018 --> 00:05:13.338
+Instead of asking what to buy,
+ask how many turns
+
+00:05:13.338 --> 00:05:15.528
+this bearing supports
+at the chosen design load.
+
+00:05:16.275 --> 00:05:18.565
+Divide both sides by the design load.
+
+00:05:18.565 --> 00:05:21.505
+On the right we still have
+the cube root of a life ratio.
+
+00:05:22.253 --> 00:05:25.663
+Cube both sides. Multiply
+by the reference life.
+
+00:05:25.663 --> 00:05:28.613
+To predict life, the load ratio is cubed.
+
+00:05:28.613 --> 00:05:31.743
+To size a bearing,
+the life ratio was cube rooted.
+
+00:05:32.563 --> 00:05:36.043
+Divide nineteen point five
+by one point one five three,
+
+00:05:36.043 --> 00:05:38.903
+cube that ratio and multiply by a million.
+
+00:05:38.903 --> 00:05:41.223
+The predicted rating life is about four
+
+00:05:41.223 --> 00:05:43.663
+point eight three five
+billion revolutions.
+
+00:05:44.432 --> 00:05:48.162
+To recover hours, divide by a hundred
+eight thousand turns per hour.
+
+00:05:48.162 --> 00:05:51.192
+With the unrounded load
+the result is about forty
+
+00:05:51.192 --> 00:05:53.382
+four thousand seven
+hundred sixty five hours.
+
+00:05:54.078 --> 00:05:56.188
+Hold the bearing and speed fixed.
+
+00:05:56.188 --> 00:05:58.808
+Now double the entire equivalent load.
+
+00:05:58.808 --> 00:06:01.368
+What fraction of the
+original life remains?
+
+00:06:04.398 --> 00:06:07.178
+For balls the load ratio is one half.
+
+00:06:07.178 --> 00:06:09.508
+Cube one half to get one eighth.
+
+00:06:09.508 --> 00:06:12.268
+The rating life drops
+to twelve and a half percent.
+
+00:06:13.145 --> 00:06:16.885
+For rollers, raise one half
+to the ten thirds power.
+
+00:06:16.885 --> 00:06:18.415
+About ten percent remains.
+
+00:06:18.415 --> 00:06:22.085
+Each bar compares that type
+with its own starting life.
+
+00:06:22.978 --> 00:06:25.508
+What if we double only the thrust?
+
+00:06:25.508 --> 00:06:28.468
+That changes just one input
+to the equivalent load.
+
+00:06:28.468 --> 00:06:30.518
+We need to revisit the bearing table.
+
+00:06:31.395 --> 00:06:35.425
+Compare two separate duties, each
+lasting the whole ten thousand hours.
+
+00:06:35.425 --> 00:06:39.605
+Keep the radial load, rotating
+inner ring and bearing unchanged.
+
+00:06:39.605 --> 00:06:41.135
+Only the thrust doubles,
+
+00:06:41.135 --> 00:06:43.745
+from two hundred eighty
+to five hundred sixty newtons.
+
+00:06:44.563 --> 00:06:47.493
+Divide the new thrust by
+the static rating in newtons.
+
+00:06:47.493 --> 00:06:51.553
+Zero point zero five six takes us
+to the lower of these two rows.
+
+00:06:52.235 --> 00:06:54.615
+Check the branch using
+a different denominator.
+
+00:06:54.615 --> 00:06:59.625
+Divide the thrust by the rotation
+factor times radial load.
+
+00:06:59.625 --> 00:07:03.035
+The ratio is zero point seven seven seven,
+
+00:07:03.035 --> 00:07:05.615
+above the new threshold
+of zero point two six.
+
+00:07:06.338 --> 00:07:08.268
+Use the second pair of factors.
+
+00:07:08.268 --> 00:07:12.098
+The radial multiplier stays
+at zero point five six.
+
+00:07:12.098 --> 00:07:15.608
+The thrust multiplier falls
+to one point seven one.
+
+00:07:15.608 --> 00:07:18.868
+Multiply each load by
+its own factor, then add.
+
+00:07:19.748 --> 00:07:23.788
+We get about thirteen hundred sixty
+one newtons. The thrust doubled,
+
+00:07:23.788 --> 00:07:26.838
+while the equivalent load grew
+by about forty two percent.
+
+00:07:27.628 --> 00:07:30.258
+Apply the same light
+impact allowance once.
+
+00:07:30.258 --> 00:07:34.748
+Now the design load is about one
+point six three four kilonewtons.
+
+00:07:35.433 --> 00:07:39.273
+The life target and speed
+have stayed the same.
+
+00:07:39.273 --> 00:07:42.433
+Multiply the new load
+by the same cube root.
+
+00:07:42.433 --> 00:07:45.983
+The required dynamic rating
+rises to sixteen point
+
+00:07:45.983 --> 00:07:49.353
+seven six kilonewtons,
+still below nineteen point five.
+
+00:07:50.168 --> 00:07:53.238
+Divide the old equivalent
+load by the new one and cube.
+
+00:07:53.238 --> 00:07:55.678
+The common application factor cancels.
+
+00:07:55.678 --> 00:07:58.948
+About thirty five percent
+of the original rating life remains.
+
+00:07:59.892 --> 00:08:03.112
+The rating life drops from about
+forty four thousand seven hundred
+
+00:08:03.112 --> 00:08:06.082
+sixty five hours to fifteen
+thousand seven hundred forty six.
+
+00:08:06.082 --> 00:08:09.852
+Both bars still reach past
+the ten thousand hour target.
+
+00:08:10.620 --> 00:08:12.130
+Now check the left support.
+
+00:08:12.130 --> 00:08:15.170
+Combine its two perpendicular
+radial components,
+
+00:08:15.170 --> 00:08:17.170
+eight hundred and three hundred newtons.
+
+00:08:17.170 --> 00:08:20.400
+Their resultant is about eight
+hundred fifty four newtons.
+
+00:08:21.160 --> 00:08:23.040
+This support floats axially.
+
+00:08:23.040 --> 00:08:25.630
+The right bearing takes all the thrust.
+
+00:08:25.630 --> 00:08:28.290
+The inner ring rotates,
+so on the left the equivalent
+
+00:08:28.290 --> 00:08:31.260
+load equals the radial load in both cases.
+
+00:08:31.923 --> 00:08:36.693
+Apply one point two and multiply by
+the cube root of a thousand eighty.
+
+00:08:36.693 --> 00:08:40.403
+The left bearing needs a dynamic rating
+of ten point five two kilonewtons.
+
+00:08:41.130 --> 00:08:44.040
+Assume a forty five millimeter
+journal on this end.
+
+00:08:44.040 --> 00:08:46.220
+The matching bore in the same series
+
+00:08:46.220 --> 00:08:49.020
+gives thirty three point two kilonewtons.
+
+00:08:49.020 --> 00:08:51.710
+The smaller right bearing
+would have enough rating,
+
+00:08:51.710 --> 00:08:53.300
+but its bore would not fit.
+
+00:08:54.077 --> 00:08:58.237
+Stop the shaft and hold the same
+forces, with no extra shock.
+
+00:08:58.237 --> 00:09:00.457
+The contacts still carry load.
+
+00:09:00.457 --> 00:09:03.477
+Permanent dents can form
+even without another turn.
+
+00:09:04.333 --> 00:09:07.273
+Use the static equivalent
+load, P sub zero.
+
+00:09:07.273 --> 00:09:09.823
+For this example the supplier
+rule takes the larger
+
+00:09:09.823 --> 00:09:12.433
+of the radial load and
+a weighted combination.
+
+00:09:12.433 --> 00:09:15.043
+Confirm the rule for
+the exact bearing you buy.
+
+00:09:15.645 --> 00:09:17.445
+Try the larger thrust on the right.
+
+00:09:17.445 --> 00:09:20.645
+Point six times seven hundred
+twenty one point one one,
+
+00:09:20.645 --> 00:09:22.545
+plus half of five hundred sixty,
+
+00:09:22.545 --> 00:09:25.275
+gives seven hundred twelve
+point six seven newtons.
+
+00:09:26.117 --> 00:09:28.077
+The radial load alone is larger.
+
+00:09:28.077 --> 00:09:31.777
+Use seven hundred twenty
+one point one one newtons.
+
+00:09:31.777 --> 00:09:34.677
+Reducing the thrust would only
+lower the other candidate.
+
+00:09:35.360 --> 00:09:38.090
+Suppose we require a static
+safety factor of two.
+
+00:09:38.090 --> 00:09:42.860
+This is an example design choice.
+The factor is the catalog
+
+00:09:42.860 --> 00:09:44.848
+static rating divided by
+the equivalent static load.
+
+00:09:45.627 --> 00:09:47.737
+Multiply through by the stopped load.
+
+00:09:47.737 --> 00:09:50.907
+We need a static rating
+at least twice that load.
+
+00:09:50.907 --> 00:09:53.217
+Use the peak forces in the stopped case.
+
+00:09:54.023 --> 00:09:57.303
+On the right, twice
+zero point seven two one
+
+00:09:57.303 --> 00:09:59.393
+kilonewtons gives about
+one point four four.
+
+00:09:59.393 --> 00:10:01.512
+The available static rating is ten.
+
+00:10:02.373 --> 00:10:05.373
+On the left, the static
+load is entirely radial.
+
+00:10:05.373 --> 00:10:09.603
+Twice that load gives about one
+point seven one kilonewtons.
+
+00:10:09.603 --> 00:10:13.513
+Eighteen point six is available.
+Both supports clear this check.
+
+00:10:14.363 --> 00:10:17.723
+A jammed drive could put much
+higher forces on the shaft.
+
+00:10:17.723 --> 00:10:20.093
+Recalculate those forces if needed.
+
+00:10:20.093 --> 00:10:23.583
+The running impact allowance
+was for the fatigue calculation.
+
+00:10:24.288 --> 00:10:27.638
+Suppose the customer now wants
+ninety five percent survival.
+
+00:10:27.638 --> 00:10:29.258
+Look at this curve.
+
+00:10:29.258 --> 00:10:33.828
+Divide the requested life by
+the rating life at our design load.
+
+00:10:33.828 --> 00:10:35.858
+That gives the horizontal coordinate.
+
+00:10:35.858 --> 00:10:40.038
+The denominator changes from the catalog
+reference to the life at this load.
+
+00:10:41.025 --> 00:10:44.175
+At a life fraction of one we
+have reached the rating life.
+
+00:10:44.175 --> 00:10:47.265
+Ninety percent of the population
+is expected to survive.
+
+00:10:48.245 --> 00:10:51.065
+Find ninety five percent
+on the vertical axis.
+
+00:10:51.065 --> 00:10:54.395
+To get there, should we move
+left or right along the curve?
+
+00:10:57.793 --> 00:11:01.803
+Move left. Follow the line from
+ninety five percent over to the curve,
+
+00:11:01.803 --> 00:11:05.123
+then down. We can count
+on about sixty two percent
+
+00:11:05.123 --> 00:11:07.693
+of the rating life
+at this higher survival target.
+
+00:11:08.605 --> 00:11:12.595
+To read the curve more precisely,
+use the Weibull survival model.
+
+00:11:12.595 --> 00:11:16.735
+The textbook matches manufacturer
+two to our bearing table.
+
+00:11:16.735 --> 00:11:19.155
+A different family could
+have a different curve.
+
+00:11:19.970 --> 00:11:22.870
+Three fitted numbers set
+its position and shape.
+
+00:11:22.870 --> 00:11:26.000
+The lower endpoint is zero point zero two.
+
+00:11:26.000 --> 00:11:29.690
+The characteristic life
+is four point four five nine.
+
+00:11:29.690 --> 00:11:32.550
+The shape exponent is one
+point four eight three.
+
+00:11:33.295 --> 00:11:35.955
+Take the life fraction,
+subtract the lower endpoint
+
+00:11:35.955 --> 00:11:39.735
+and divide by the span between
+those two life parameters.
+
+00:11:39.735 --> 00:11:42.325
+Raise that ratio to the shape power.
+
+00:11:42.325 --> 00:11:45.025
+The exponential of its
+negative gives survival.
+
+00:11:45.765 --> 00:11:47.415
+We know the survival target.
+
+00:11:47.415 --> 00:11:49.845
+We need to work backwards
+for the life fraction.
+
+00:11:50.688 --> 00:11:54.158
+Keep the model on the left
+and the numbers on the right.
+
+00:11:54.158 --> 00:11:55.608
+First, what undoes an exponential?
+
+00:11:56.438 --> 00:11:58.008
+Take a natural logarithm.
+
+00:11:58.008 --> 00:12:04.098
+Move the minus sign by taking the log
+of one over the survival probability.
+
+00:12:04.098 --> 00:12:07.848
+The result is positive, about
+zero point zero five one three.
+
+00:12:08.627 --> 00:12:10.537
+Undo the power by raising both sides
+
+00:12:10.537 --> 00:12:12.817
+to the reciprocal of the shape exponent.
+
+00:12:12.817 --> 00:12:15.647
+Now we have the ratio
+of two life differences.
+
+00:12:15.647 --> 00:12:18.757
+Its value is about zero
+point one three five.
+
+00:12:19.533 --> 00:12:21.273
+Multiply by the difference between four
+
+00:12:21.273 --> 00:12:24.233
+point four five nine
+and zero point zero two.
+
+00:12:24.233 --> 00:12:27.923
+Add back zero point zero two
+to recover the life fraction.
+
+00:12:28.750 --> 00:12:32.090
+The usable life fraction
+is zero point six one nine.
+
+00:12:32.090 --> 00:12:34.260
+That agrees with our graphical estimate.
+
+00:12:35.137 --> 00:12:37.487
+At fixed speed, the ratio of two lives
+
+00:12:37.487 --> 00:12:40.357
+is the same in hours as
+it is in revolutions.
+
+00:12:40.357 --> 00:12:43.227
+Ten thousand hours must
+now fit into just sixty
+
+00:12:43.227 --> 00:12:45.857
+one point nine percent
+of the basic rating life.
+
+00:12:46.667 --> 00:12:48.317
+Solve for that basic life.
+
+00:12:48.317 --> 00:12:52.647
+Divide ten thousand by zero point six
+one nine, keeping a few extra digits.
+
+00:12:52.647 --> 00:12:55.667
+The bearing needs about
+sixteen thousand one
+
+00:12:55.667 --> 00:12:58.007
+hundred fifty four hours
+of basic rating life.
+
+00:12:58.763 --> 00:13:00.813
+Use that requirement as the upper bar.
+
+00:13:00.813 --> 00:13:03.853
+Look at the end of the bar when
+we add the high thrust case.
+
+00:13:04.608 --> 00:13:07.048
+We predicted fifteen thousand
+seven hundred forty six
+
+00:13:07.048 --> 00:13:10.298
+hours of basic rating life
+under the higher thrust.
+
+00:13:10.298 --> 00:13:12.278
+The lower bar comes up a little short.
+
+00:13:13.205 --> 00:13:16.565
+The original thrust still
+clears the new target easily.
+
+00:13:16.565 --> 00:13:19.905
+The increased thrust passed
+at ninety percent survival,
+
+00:13:19.905 --> 00:13:22.045
+but misses at ninety five percent.
+
+00:13:22.945 --> 00:13:24.185
+To size a replacement,
+
+00:13:24.185 --> 00:13:27.485
+put the required basic life
+into our original formula.
+
+00:13:27.485 --> 00:13:32.965
+Divide the desired life by the usable
+fraction before taking the cube root.
+
+00:13:33.692 --> 00:13:38.422
+On the right at high thrust,
+multiply the design load by the cube
+
+00:13:38.422 --> 00:13:42.122
+root of a thousand eighty divided
+by zero point six one nine.
+
+00:13:42.122 --> 00:13:45.412
+We need about nineteen
+point six seven kilonewtons.
+
+00:13:46.120 --> 00:13:47.700
+Read the other rows too.
+
+00:13:47.700 --> 00:13:51.830
+The left bearing clears twelve
+point three four kilonewtons.
+
+00:13:51.830 --> 00:13:56.210
+The right bearing clears thirteen
+point eight eight at the lower thrust.
+
+00:13:56.210 --> 00:13:58.040
+Only the shaded row misses.
+
+00:13:58.925 --> 00:14:02.075
+Nineteen point six seven
+is a starting point for shopping.
+
+00:14:02.075 --> 00:14:06.155
+A new static rating changes
+the thrust ratio used in the table.
+
+00:14:06.155 --> 00:14:10.135
+Recheck the factors and equivalent load
+for the candidate you actually pick.
+
+00:14:10.998 --> 00:14:13.698
+The original question asked
+about the right bearing.
+
+00:14:13.698 --> 00:14:18.318
+What if the customer asks for
+ninety percent survival of the pair?
+
+00:14:18.318 --> 00:14:21.018
+Both supports must survive.
+
+00:14:21.018 --> 00:14:23.978
+If their failures are independent,
+multiply the two survival probabilities.
+
+00:14:24.953 --> 00:14:26.873
+Two bearings at exactly
+ninety percent each
+
+00:14:26.873 --> 00:14:29.083
+give only eighty one percent for the pair.
+
+00:14:29.908 --> 00:14:32.528
+Try sharing the reliability
+requirement equally.
+
+00:14:32.528 --> 00:14:36.558
+Each bearing must then reach
+the square root of zero point nine.
+
+00:14:36.558 --> 00:14:39.608
+That is about ninety four
+point eight seven percent.
+
+00:14:40.598 --> 00:14:42.858
+Rounding each target up
+to ninety five percent
+
+00:14:42.858 --> 00:14:45.318
+gives ninety point two
+five percent for the pair.
+
+00:14:45.947 --> 00:14:48.037
+An equal split is convenient.
+
+00:14:48.037 --> 00:14:51.617
+We can also use the actual predictions
+for two different supports.
+
+00:14:51.617 --> 00:14:54.177
+First make sure independence is credible.
+
+00:14:54.177 --> 00:14:57.787
+Contamination in a common
+oil supply could affect both.
+
+00:14:58.525 --> 00:15:02.935
+Let us calculate survival at ten
+thousand hours under the higher thrust.
+
+00:15:02.935 --> 00:15:05.125
+This time we have both basic lives,
+
+00:15:05.125 --> 00:15:07.235
+so we can use the survival model directly.
+
+00:15:07.963 --> 00:15:10.833
+On the right, ten thousand
+divided by fifteen thousand
+
+00:15:10.833 --> 00:15:14.623
+seven hundred forty six is about
+zero point six three five.
+
+00:15:14.623 --> 00:15:17.043
+Substitute that fraction
+into the model to get
+
+00:15:17.043 --> 00:15:19.583
+ninety four point eight percent survival.
+
+00:15:20.317 --> 00:15:25.087
+For the left bearing, cube its own
+rating over its own design load.
+
+00:15:25.087 --> 00:15:28.937
+Convert the resulting turns to hours.
+
+00:15:28.937 --> 00:15:32.027
+Its basic fatigue life is very long,
+
+00:15:32.027 --> 00:15:35.947
+so our duty uses only about
+three percent of that life.
+
+00:15:36.602 --> 00:15:39.182
+Put the left life fraction
+into the same model.
+
+00:15:39.182 --> 00:15:42.232
+The predicted fatigue
+survival is close to one.
+
+00:15:42.232 --> 00:15:43.722
+That estimate assumes proper installation
+
+00:15:43.722 --> 00:15:46.242
+and lubrication throughout the duty.
+
+00:15:47.123 --> 00:15:49.643
+Multiply the two survival probabilities.
+
+00:15:49.643 --> 00:15:52.773
+The independent pair reaches about
+ninety four point eight percent.
+
+00:15:52.773 --> 00:15:57.083
+That clears a ninety percent
+pair goal, even though the right
+
+00:15:57.083 --> 00:16:00.163
+bearing misses a separate ninety
+five percent individual goal.
+
+00:16:01.020 --> 00:16:04.690
+For the original thrust and
+ninety percent individual targets,
+
+00:16:04.690 --> 00:16:09.090
+both proposed bearing sizes clear
+the dynamic and static calculations.
+
+00:16:09.777 --> 00:16:12.847
+Before ordering, check the fits
+and shoulder clearances.
+
+00:16:12.847 --> 00:16:15.547
+Make sure the floating support can move.
+
+00:16:15.547 --> 00:16:20.077
+Verify speed limits, lubrication and
+sealing for the actual environment.
+
+00:16:20.807 --> 00:16:25.137
+Now imagine a small gear on the motor
+driving a larger gear on our shaft.
+
+00:16:25.137 --> 00:16:27.417
+The two circles touch at the pitch point.
+
+00:16:27.417 --> 00:16:30.737
+How will that affect
+the bearing work we just did?
+
+00:16:31.533 --> 00:16:33.633
+For a spur gear, one force component acts
+
+00:16:33.633 --> 00:16:36.243
+along the tangent to transmit torque.
+
+00:16:36.243 --> 00:16:39.203
+A radial component pushes the gears apart.
+
+00:16:39.203 --> 00:16:41.693
+Those forces enter the shaft reactions.
+
+00:16:42.492 --> 00:16:45.942
+A change in gear size can
+also change the shaft speed.
+
+00:16:45.942 --> 00:16:47.542
+To check the bearings again we need both
+
+00:16:47.542 --> 00:16:50.362
+the reactions and the turns per minute.
+
+00:16:50.362 --> 00:16:52.662
+Next we get them from the gear geometry.
+
