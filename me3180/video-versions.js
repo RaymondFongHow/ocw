@@ -198,5 +198,9 @@ window.ocwVideoVersions = {
   "Studio/27 Buckling planes, restraints and design margins.mp4": {
     "version": 1,
     "sha256": "8ff7f88c9e84fd40a1d68c2ab28a902de0e8b61f9c8a021a2870fa618679afc1"
+  },
+  "Studio/28 Structural design, tolerances and material selection.mp4": {
+    "version": 1,
+    "sha256": "93448e034df2092e6635683906c07f283c24e5f726cad4403da5302bb93aea83"
   }
 };

@@ -1,0 +1,1594 @@
+WEBVTT
+
+00:00:00.360 --> 00:00:03.290
+The shaft runs in a drive
+housing on a steel rail.
+
+00:00:03.290 --> 00:00:06.440
+That rail stands on
+a fixed base at the left
+
+00:00:06.440 --> 00:00:08.370
+and a slender brace at the right.
+
+00:00:08.370 --> 00:00:11.630
+We seat the pins under
+the weight of the hardware.
+
+00:00:12.308 --> 00:00:15.148
+Zero a gauge under
+the housing at the red mark.
+
+00:00:15.148 --> 00:00:19.198
+Now add a steady downward force of twelve
+hundred newtons through that mark.
+
+00:00:20.043 --> 00:00:22.183
+Our alignment limit allows
+the mark to drop just zero
+
+00:00:22.183 --> 00:00:25.863
+point three five millimeters
+from the seated position.
+
+00:00:25.863 --> 00:00:28.833
+We will measure the change
+caused by the added force.
+
+00:00:29.508 --> 00:00:30.738
+Which would help more?
+
+00:00:30.738 --> 00:00:35.198
+A wider rail, or moving the supports
+closer together? Make a prediction.
+
+00:00:37.852 --> 00:00:42.132
+Our first option uses a steel bar
+thirty millimeters wide and forty high.
+
+00:00:42.132 --> 00:00:46.442
+Look at the small end view.
+The thirty runs into the screen.
+
+00:00:46.442 --> 00:00:50.342
+The span, L, runs eight hundred
+millimeters from pin to pin.
+
+00:00:51.277 --> 00:00:54.727
+We can shift both mounts inward
+by a hundred millimeters apiece.
+
+00:00:54.727 --> 00:00:57.117
+That gives a six hundred millimeter span,
+
+00:00:57.117 --> 00:01:01.067
+and frees up space for a lighter
+bar just twenty millimeters wide.
+
+00:01:01.067 --> 00:01:02.437
+Keep the height at forty.
+
+00:01:03.412 --> 00:01:06.672
+In either layout the drive
+sits halfway between the pins.
+
+00:01:06.672 --> 00:01:10.132
+The same vertical force acts
+on the same kind of brace.
+
+00:01:10.132 --> 00:01:12.252
+Our supplier stocks both sizes.
+
+00:01:12.983 --> 00:01:16.193
+Before committing to either rail,
+look at one connection.
+
+00:01:16.193 --> 00:01:18.203
+Can we actually push the pin through it?
+
+00:01:18.982 --> 00:01:21.332
+Here is one plate viewed along the pin.
+
+00:01:21.332 --> 00:01:24.762
+We will try the stocked
+ten millimeter solid pin.
+
+00:01:24.762 --> 00:01:27.532
+Its catalog name tells
+you which drawer to open.
+
+00:01:28.385 --> 00:01:32.375
+The machinist needs limits.
+The finished hole diameter, H,
+
+00:01:32.375 --> 00:01:37.175
+may lie anywhere from ten point zero
+five to ten point one zero millimeters.
+
+00:01:38.182 --> 00:01:42.242
+The actual pin diameter,
+d, runs from nine point
+
+00:01:42.242 --> 00:01:44.272
+nine eight to ten point
+zero zero millimeters.
+
+00:01:45.133 --> 00:01:48.743
+The tolerance on a feature
+measures its permitted size range.
+
+00:01:48.743 --> 00:01:51.933
+For the hole, subtract
+the lower limit from the upper.
+
+00:01:51.933 --> 00:01:55.003
+That range is five
+hundredths of a millimeter.
+
+00:01:55.875 --> 00:01:58.015
+Clearance compares two different features.
+
+00:01:58.015 --> 00:02:02.485
+Subtract the actual pin diameter
+from the actual hole diameter.
+
+00:02:02.485 --> 00:02:05.405
+Call that difference C,
+the diametral clearance.
+
+00:02:06.100 --> 00:02:09.280
+Which pair comes closest
+to jamming? On the scale,
+
+00:02:09.280 --> 00:02:13.270
+find the closest two ends of the dark
+pin range and the brown hole range.
+
+00:02:15.522 --> 00:02:17.932
+The largest pin meets the smallest hole.
+
+00:02:17.932 --> 00:02:22.822
+Ten point zero five minus ten leaves
+zero point zero five millimeters.
+
+00:02:22.822 --> 00:02:27.252
+Even this pair has positive
+clearance if the axes line up.
+
+00:02:28.093 --> 00:02:30.663
+Now pair the largest hole
+with the smallest pin.
+
+00:02:30.663 --> 00:02:33.773
+Ten point one zero minus
+nine point nine eight gives
+
+00:02:33.773 --> 00:02:37.223
+a maximum clearance of zero
+point one two millimeters.
+
+00:02:38.013 --> 00:02:40.233
+The diameter includes both sides.
+
+00:02:40.233 --> 00:02:44.003
+With the pin centered, the gap
+on one side is half that amount,
+
+00:02:44.003 --> 00:02:46.613
+at most zero point zero six millimeters.
+
+00:02:47.398 --> 00:02:50.278
+If the force reverses,
+a pin seated against
+
+00:02:50.278 --> 00:02:52.178
+one wall can cross the whole clearance.
+
+00:02:52.178 --> 00:02:55.548
+Our test starts seated and
+pushes in the same direction.
+
+00:02:55.548 --> 00:02:56.978
+That assumption matters.
+
+00:02:57.753 --> 00:02:59.313
+Turn the joint sideways.
+
+00:02:59.313 --> 00:03:02.643
+Two outer plates, called
+ears, straddle the rail.
+
+00:03:02.643 --> 00:03:06.333
+These make a fork. Even
+three correct hole sizes can
+
+00:03:06.333 --> 00:03:09.543
+jam a straight pin if their
+centers fail to line up.
+
+00:03:10.245 --> 00:03:12.345
+Now check the space between the ears.
+
+00:03:12.345 --> 00:03:15.325
+The short rail has
+a width tolerance of plus
+
+00:03:15.325 --> 00:03:17.775
+or minus zero point zero five millimeters.
+
+00:03:17.775 --> 00:03:20.995
+The opening has the same tolerance
+around twenty point four.
+
+00:03:21.733 --> 00:03:24.633
+Take the smallest opening
+minus the widest bar.
+
+00:03:24.633 --> 00:03:28.523
+The remaining side play totals
+zero point three millimeters.
+
+00:03:28.523 --> 00:03:30.443
+The rail can enter the fork.
+
+00:03:31.172 --> 00:03:34.542
+Each ear adds six millimeters.
+The nominal distance
+
+00:03:34.542 --> 00:03:38.232
+across the assembly is thirty
+two point four millimeters.
+
+00:03:38.232 --> 00:03:41.352
+This dimension sets the length
+needed under the pin head.
+
+00:03:42.107 --> 00:03:45.207
+Our matched pin leaves thirty
+four millimeters to the clip.
+
+00:03:45.207 --> 00:03:47.197
+Check the clip side, then leave fifty
+
+00:03:47.197 --> 00:03:49.827
+millimeters for withdrawal
+on the head side.
+
+00:03:49.827 --> 00:03:52.517
+A wall there would make
+the pin inaccessible.
+
+00:03:53.365 --> 00:03:55.545
+Here is the short rail drawing.
+
+00:03:55.545 --> 00:03:59.075
+The end view on the right shows
+the hidden edges of the bore.
+
+00:03:59.075 --> 00:04:01.395
+Through holes run across the width.
+
+00:04:01.395 --> 00:04:03.895
+All drawing dimensions are in millimeters.
+
+00:04:04.540 --> 00:04:08.010
+Dimension the outside first.
+Cut to six hundred sixty,
+
+00:04:08.010 --> 00:04:11.090
+keep the height at forty,
+and finish the width at twenty.
+
+00:04:11.090 --> 00:04:13.710
+Each size has its own allowed variation.
+
+00:04:14.562 --> 00:04:17.502
+Start both horizontal
+measurements at the left face.
+
+00:04:17.502 --> 00:04:23.102
+One center lies thirty millimeters in,
+the other six hundred thirty.
+
+00:04:23.102 --> 00:04:27.432
+Both centers sit twenty
+millimeters above the lower face.
+
+00:04:28.302 --> 00:04:31.192
+The diameter symbol
+identifies the hole size.
+
+00:04:31.192 --> 00:04:34.472
+Two times means the callout
+applies to both holes.
+
+00:04:34.472 --> 00:04:37.172
+Through tells the shop
+to bore all the way across.
+
+00:04:38.012 --> 00:04:40.992
+Use those same two surfaces
+when inspecting the part.
+
+00:04:40.992 --> 00:04:44.182
+Subtract the two horizontal
+center locations.
+
+00:04:44.182 --> 00:04:46.572
+The nominal span is six hundred.
+
+00:04:46.572 --> 00:04:50.162
+Opposite errors of five hundredths
+can change it by a tenth.
+
+00:04:50.952 --> 00:04:54.692
+Try fixing both pin axes exactly
+six hundred millimeters apart.
+
+00:04:54.692 --> 00:04:59.292
+At the tightest fit the center
+of each pin has just twenty
+
+00:04:59.292 --> 00:05:02.092
+five thousandths of a millimeter
+of room in any direction.
+
+00:05:02.907 --> 00:05:06.337
+Even if we slide both pins
+to opposite edges inside their bores,
+
+00:05:06.337 --> 00:05:09.667
+we can absorb a spacing error
+of only five hundredths.
+
+00:05:09.667 --> 00:05:11.997
+The red dots mark the pin centers.
+
+00:05:12.813 --> 00:05:16.323
+Our two drilled centers can be
+a tenth of a millimeter too far apart.
+
+00:05:16.323 --> 00:05:20.683
+We can meet every diameter limit
+and still fail to assemble.
+
+00:05:21.430 --> 00:05:23.850
+Give the right base
+a horizontal adjustment.
+
+00:05:23.850 --> 00:05:28.090
+Set its position to match the measured
+span and lock it for service.
+
+00:05:28.090 --> 00:05:31.510
+A tenth of a millimeter each
+way covers this one error.
+
+00:05:31.510 --> 00:05:33.710
+Allow separately for the fixture itself.
+
+00:05:34.623 --> 00:05:38.043
+A pin pushing upward can tear
+material out of the rail.
+
+00:05:38.043 --> 00:05:40.843
+Let us adopt a shop rule for this example.
+
+00:05:40.843 --> 00:05:44.773
+Keep each hole center at least
+eighteen millimeters from every edge.
+
+00:05:45.625 --> 00:05:48.785
+The shortest possible
+distance to the top comes from
+
+00:05:48.785 --> 00:05:51.865
+the smallest bar height and
+the highest bore center.
+
+00:05:51.865 --> 00:05:54.115
+Thirty nine point nine
+minus twenty point zero
+
+00:05:54.115 --> 00:05:56.615
+five leaves nineteen point
+eight five millimeters.
+
+00:05:57.580 --> 00:06:01.810
+At the right end, try the shortest
+bar and the farthest hole.
+
+00:06:01.810 --> 00:06:05.480
+That leaves twenty nine
+point seven five millimeters.
+
+00:06:05.480 --> 00:06:07.990
+Both distances clear our layout rule.
+
+00:06:08.813 --> 00:06:12.763
+The remaining strip of metal
+above the bore is the ligament.
+
+00:06:12.763 --> 00:06:15.433
+Subtract the largest hole
+radius from the center distance.
+
+00:06:15.433 --> 00:06:18.213
+At least fourteen point
+eight millimeters remain.
+
+00:06:19.133 --> 00:06:21.963
+The dashed lines show
+potential tear paths.
+
+00:06:21.963 --> 00:06:23.383
+An edge rule screens the layout.
+
+00:06:23.383 --> 00:06:27.453
+A released design still
+needs a strength check there,
+
+00:06:27.453 --> 00:06:30.823
+a local contact check, and a check
+that the mating bores align.
+
+00:06:31.637 --> 00:06:35.547
+We know where the pins can go.
+Now specify the performance.
+
+00:06:35.547 --> 00:06:38.567
+Our gauge limit applies
+to the added load at the mark.
+
+00:06:39.457 --> 00:06:42.207
+For an initial sizing pass,
+require a factor of two
+
+00:06:42.207 --> 00:06:44.767
+against each modeled
+yield and buckling mode.
+
+00:06:44.767 --> 00:06:48.737
+Compare like with like.
+A critical load goes over a load.
+
+00:06:48.737 --> 00:06:50.897
+A yield stress goes over a stress.
+
+00:06:51.730 --> 00:06:55.190
+The support can weigh in at nine
+kilograms of installed mass,
+
+00:06:55.190 --> 00:06:57.380
+with a parts budget
+of a hundred twenty dollars.
+
+00:06:58.208 --> 00:07:00.128
+We need stocked parts that fit.
+
+00:07:00.128 --> 00:07:05.708
+For the calculations here, the twelve
+hundred newtons is our screening load.
+
+00:07:05.708 --> 00:07:07.528
+A release check also
+needs the full dead loads,
+
+00:07:07.528 --> 00:07:09.708
+installation errors and service loads.
+
+00:07:10.482 --> 00:07:16.142
+Isolate the rail. Start x at the left
+pin, labeled A, and measure right.
+
+00:07:16.142 --> 00:07:20.652
+The vertical brace under pin B
+can only push along its own axis.
+
+00:07:20.652 --> 00:07:23.352
+Label the upward
+reactions at the two pins.
+
+00:07:24.088 --> 00:07:25.968
+Take moments about the left pin.
+
+00:07:25.968 --> 00:07:30.248
+The right reaction turns the rail
+counterclockwise through a full span.
+
+00:07:30.248 --> 00:07:33.418
+The applied force turns it
+clockwise through half a span.
+
+00:07:34.190 --> 00:07:35.580
+Divide through by L.
+
+00:07:35.580 --> 00:07:39.320
+The right reaction becomes half of twelve
+hundred, or six hundred newtons.
+
+00:07:40.017 --> 00:07:41.717
+Balance the vertical forces.
+
+00:07:41.717 --> 00:07:44.837
+The left pin supplies
+the remaining six hundred newtons.
+
+00:07:45.737 --> 00:07:50.187
+The span canceled because
+the load stayed halfway along it.
+
+00:07:50.187 --> 00:07:53.157
+Each pin carries six hundred
+newtons in either layout.
+
+00:07:53.157 --> 00:07:55.677
+There is no horizontal
+force in this model.
+
+00:07:56.552 --> 00:07:59.612
+The table lists actions on
+the rail, with up positive.
+
+00:07:59.612 --> 00:08:03.872
+Change bodies. At the left,
+the rail pushes down on
+
+00:08:03.872 --> 00:08:06.512
+a bracket that sticks fifty
+millimeters out from a wall.
+
+00:08:06.512 --> 00:08:08.392
+That distance is the offset.
+
+00:08:09.190 --> 00:08:11.450
+Move the downward force back to the wall.
+
+00:08:11.450 --> 00:08:15.270
+Keep its turning effect by
+adding a clockwise couple.
+
+00:08:15.270 --> 00:08:16.810
+With counterclockwise positive,
+
+00:08:16.810 --> 00:08:19.420
+the applied moment is negative
+reaction times offset.
+
+00:08:20.292 --> 00:08:23.882
+Convert fifty millimeters
+to zero point zero five meters.
+
+00:08:23.882 --> 00:08:27.712
+Six hundred times that distance
+gives thirty newton meters clockwise.
+
+00:08:28.552 --> 00:08:31.752
+The wall returns thirty newton
+meters counterclockwise.
+
+00:08:31.752 --> 00:08:34.002
+The rail still has zero couple at its pin.
+
+00:08:34.002 --> 00:08:38.392
+Putting the base moment back onto
+the rail would count a different body.
+
+00:08:39.070 --> 00:08:41.080
+Cut the short rail at the drive.
+
+00:08:41.080 --> 00:08:45.030
+The bending moment there equals
+the left reaction times half the span.
+
+00:08:45.835 --> 00:08:48.335
+Six hundred newtons times
+three hundred millimeters
+
+00:08:48.335 --> 00:08:51.075
+gives a hundred eighty
+thousand newton millimeters.
+
+00:08:51.075 --> 00:08:55.805
+The moment grows linearly from each
+pin to the center. That is the peak.
+
+00:08:56.735 --> 00:08:59.505
+Use b for the width and
+h for vertical height.
+
+00:08:59.505 --> 00:09:03.075
+For this bending direction,
+cube the forty millimeter height.
+
+00:09:03.075 --> 00:09:06.455
+The second moment of area
+is about a hundred six thousand
+
+00:09:06.455 --> 00:09:08.795
+six hundred sixty seven
+millimeters to the fourth.
+
+00:09:09.667 --> 00:09:12.697
+Evaluate the bending stress
+at the outside surface.
+
+00:09:12.697 --> 00:09:17.267
+Its distance to the neutral axis is half
+the height, or twenty millimeters.
+
+00:09:17.267 --> 00:09:20.717
+Multiply the moment by twenty and
+divide by that section property.
+
+00:09:21.653 --> 00:09:24.223
+The nominal surface stress magnitude
+
+00:09:24.223 --> 00:09:26.633
+is thirty three point
+seven five megapascals.
+
+00:09:26.633 --> 00:09:29.383
+The top is in compression,
+the bottom in tension.
+
+00:09:30.088 --> 00:09:31.618
+Compare with the wider bar.
+
+00:09:31.618 --> 00:09:35.638
+Keep the force at the center,
+and use the same steel
+
+00:09:35.638 --> 00:09:37.458
+with a yield strength of two
+hundred fifty megapascals.
+
+00:09:38.302 --> 00:09:40.452
+The longer span takes
+the maximum moment up to two
+
+00:09:40.452 --> 00:09:43.902
+hundred forty newton meters.
+But the extra width takes
+
+00:09:43.902 --> 00:09:47.262
+the second moment of area up
+to a hundred sixty thousand.
+
+00:09:48.103 --> 00:09:51.263
+Those changes compete. The wide
+rail gives thirty megapascals
+
+00:09:51.263 --> 00:09:55.243
+at the outer surface,
+a little less than the short rail.
+
+00:09:55.943 --> 00:09:58.673
+Divide yield strength by
+the stress in each bar.
+
+00:09:58.673 --> 00:10:00.903
+The nominal bending factors are eight
+
+00:10:00.903 --> 00:10:03.493
+point three three and
+seven point four one.
+
+00:10:04.113 --> 00:10:05.933
+Both easily exceed two in this check.
+
+00:10:05.933 --> 00:10:10.203
+Does the lower stress mean
+the wide bar also moves less?
+
+00:10:10.203 --> 00:10:13.133
+Hold that prediction while we
+look at what the supports do.
+
+00:10:15.018 --> 00:10:18.098
+The rail presses down on the brace
+with six hundred newtons.
+
+00:10:18.098 --> 00:10:22.588
+Spherical ends let it rotate.
+The top guide prevents sideways
+
+00:10:22.588 --> 00:10:25.658
+drift in both directions but
+allows vertical settlement.
+
+00:10:25.658 --> 00:10:27.688
+The bottom joint stays in place.
+
+00:10:28.520 --> 00:10:31.520
+The brace is a solid sixteen
+millimeter steel rod,
+
+00:10:31.520 --> 00:10:33.490
+eight hundred between joints.
+
+00:10:33.490 --> 00:10:37.180
+Divide diameter by four
+to get the radius of gyration.
+
+00:10:37.180 --> 00:10:40.110
+Eight hundred over four gives
+a slenderness of two hundred.
+
+00:10:40.768 --> 00:10:42.788
+Check the transition for pinned ends.
+
+00:10:42.788 --> 00:10:46.108
+Use a steel modulus of two
+hundred thousand megapascals
+
+00:10:46.108 --> 00:10:48.828
+and a yield strength of two
+hundred fifty in the same units.
+
+00:10:49.587 --> 00:10:51.937
+The transition is about
+a hundred twenty six.
+
+00:10:51.937 --> 00:10:54.497
+Two hundred is higher, so use Euler.
+
+00:10:54.497 --> 00:10:57.747
+With a round section and the same
+restraints in both planes,
+
+00:10:57.747 --> 00:11:00.274
+either bow direction
+gives the same capacity.
+
+00:11:00.963 --> 00:11:04.423
+For buckling, start with the second
+moment of the circular section.
+
+00:11:04.423 --> 00:11:08.133
+Pi times the diameter to the fourth,
+divided by sixty four,
+
+00:11:08.133 --> 00:11:11.643
+gives about thirty two hundred
+seventeen millimeters to the fourth.
+
+00:11:12.630 --> 00:11:15.320
+Multiply by pi squared
+and the elastic modulus,
+
+00:11:15.320 --> 00:11:17.800
+then divide by the pin spacing squared.
+
+00:11:17.800 --> 00:11:20.480
+The ideal critical load comes to about
+
+00:11:20.480 --> 00:11:22.570
+ninety nine hundred twenty two newtons.
+
+00:11:23.277 --> 00:11:26.307
+Divide by the six hundred
+newtons carried by this brace.
+
+00:11:26.307 --> 00:11:29.767
+The factor against ideal
+buckling is sixteen point five.
+
+00:11:30.495 --> 00:11:32.505
+Now check ordinary compression.
+
+00:11:32.505 --> 00:11:36.055
+The area is about two hundred
+one square millimeters.
+
+00:11:36.055 --> 00:11:40.055
+The axial stress magnitude
+is just under three megapascals.
+
+00:11:40.997 --> 00:11:43.947
+A small stress still
+produces a small strain.
+
+00:11:43.947 --> 00:11:46.297
+Multiply the force by
+the brace length and divide
+
+00:11:46.297 --> 00:11:49.267
+by modulus times area
+to get the shortening.
+
+00:11:50.065 --> 00:11:51.765
+The brace has a large yield margin,
+
+00:11:51.765 --> 00:11:55.575
+yet its top drops almost twelve
+thousandths of a millimeter.
+
+00:11:55.575 --> 00:11:58.485
+We need to include part
+of that movement at the drive.
+
+00:11:59.375 --> 00:12:03.455
+Draw a straight line from the left pin
+to the new position of the right pin.
+
+00:12:03.455 --> 00:12:04.735
+A perfectly straight rail could rotate
+
+00:12:04.735 --> 00:12:07.365
+through this small angle without bending.
+
+00:12:08.218 --> 00:12:10.418
+The line drops uniformly
+from left to right.
+
+00:12:10.418 --> 00:12:14.138
+Halfway along it, the movement
+is half the brace shortening,
+
+00:12:14.138 --> 00:12:16.148
+about six thousandths of a millimeter.
+
+00:12:16.950 --> 00:12:19.490
+Bending adds a second
+drop below that line.
+
+00:12:19.490 --> 00:12:21.990
+Use the simply supported
+center load result.
+
+00:12:21.990 --> 00:12:25.870
+In the numerator,
+multiply force by span cubed.
+
+00:12:25.870 --> 00:12:28.280
+In the denominator, multiply forty eight
+
+00:12:28.280 --> 00:12:30.480
+by the modulus and
+the second moment of area.
+
+00:12:31.272 --> 00:12:35.042
+Add both distances.
+This gives the downward movement
+
+00:12:35.042 --> 00:12:36.972
+of the marked point from
+its starting height.
+
+00:12:36.972 --> 00:12:39.872
+A gauge attached to the floor
+sees both effects.
+
+00:12:40.578 --> 00:12:44.308
+Divide the bending drops.
+Force and modulus cancel.
+
+00:12:44.308 --> 00:12:47.278
+Span enters cubed, while
+the second moments enter
+
+00:12:47.278 --> 00:12:49.958
+upside down because they
+were in the denominators.
+
+00:12:50.772 --> 00:12:54.182
+The shorter span gives a factor
+of zero point four two two.
+
+00:12:54.182 --> 00:12:57.362
+Losing width costs
+a factor of one point five.
+
+00:12:57.362 --> 00:13:00.362
+The product is about zero point six three.
+
+00:13:00.362 --> 00:13:03.612
+The shorter layout bends about
+thirty seven percent less.
+
+00:13:04.328 --> 00:13:07.028
+For the wide rail,
+substitute twelve hundred
+
+00:13:07.028 --> 00:13:09.838
+newtons and eight hundred millimeters.
+
+00:13:09.838 --> 00:13:13.128
+The bending drop is zero
+point four millimeters.
+
+00:13:13.128 --> 00:13:17.908
+Add six thousandths for the brace.
+The bar crosses our limit.
+
+00:13:18.790 --> 00:13:23.940
+The short layout bends about zero
+point two five three millimeters.
+
+00:13:23.940 --> 00:13:26.260
+Add the same six thousandths.
+
+00:13:26.260 --> 00:13:29.100
+Its total reaches zero
+point two five nine.
+
+00:13:29.978 --> 00:13:32.248
+The short rail passes the movement check.
+
+00:13:32.248 --> 00:13:37.238
+The wide rail won on bending stress,
+yet missed the alignment target.
+
+00:13:37.238 --> 00:13:39.308
+Span has more leverage
+over deflection here.
+
+00:13:40.127 --> 00:13:42.677
+Try changing only the short rail material.
+
+00:13:42.677 --> 00:13:45.417
+Keep the steel brace and both supports.
+
+00:13:45.417 --> 00:13:48.607
+The steel rail modulus
+is two hundred gigapascals.
+
+00:13:49.538 --> 00:13:53.228
+Our aluminum alternative has
+a modulus of seventy gigapascals.
+
+00:13:53.228 --> 00:13:57.488
+At the same volume, its density would
+cut the rail mass to about a third.
+
+00:13:58.133 --> 00:14:01.703
+But bending drop varies
+inversely with elastic modulus.
+
+00:14:01.703 --> 00:14:04.993
+Multiply the steel drop by
+two hundred over seventy.
+
+00:14:04.993 --> 00:14:08.113
+The aluminum rail bends
+almost three times as much.
+
+00:14:08.968 --> 00:14:12.298
+The total reaches zero point
+seven two nine millimeters.
+
+00:14:12.298 --> 00:14:15.978
+This section needs stiffness.
+Keep the steel for now.
+
+00:14:15.978 --> 00:14:18.888
+A deeper aluminum section
+could earn a new comparison.
+
+00:14:19.740 --> 00:14:22.960
+One supplier gives a minimum
+breaking load of twelve
+
+00:14:22.960 --> 00:14:26.220
+kilonewtons for a quick pin in
+a matching double shear fixture.
+
+00:14:26.220 --> 00:14:29.100
+Divide by our six hundred newton reaction.
+
+00:14:29.100 --> 00:14:31.146
+That gives a rupture factor of twenty.
+
+00:14:32.108 --> 00:14:35.068
+Could we put twenty in
+a box labeled yield factor?
+
+00:14:35.068 --> 00:14:37.588
+When did permanent deformation begin?
+
+00:14:37.588 --> 00:14:39.858
+A breaking load alone leaves that open.
+
+00:14:41.513 --> 00:14:43.113
+Choose the second listing.
+
+00:14:43.113 --> 00:14:46.433
+This solid pin has a specified
+tensile yield strength of five
+
+00:14:46.433 --> 00:14:50.293
+hundred megapascals and a full
+diameter across the grip.
+
+00:14:50.293 --> 00:14:53.243
+That gives us evidence for a yield model.
+
+00:14:54.053 --> 00:14:56.903
+Now test how the joint
+actually loads the pin.
+
+00:14:56.903 --> 00:14:59.303
+Direct shear, bending and contact each ask
+
+00:14:59.303 --> 00:15:01.903
+for a different area or section property.
+
+00:15:02.840 --> 00:15:05.280
+The rail pushes down
+with six hundred newtons.
+
+00:15:05.280 --> 00:15:09.900
+With the load centered and both ears
+alike, each ear returns three hundred.
+
+00:15:10.730 --> 00:15:13.020
+Slice across the pin beside either ear.
+
+00:15:13.020 --> 00:15:15.380
+The cut carries three hundred newtons.
+
+00:15:15.380 --> 00:15:17.600
+Use the smallest permitted diameter,
+
+00:15:17.600 --> 00:15:20.888
+nine point nine eight millimeters,
+when computing its area.
+
+00:15:21.668 --> 00:15:26.098
+Three hundred newtons over seventy
+eight point two three square millimeters
+
+00:15:26.098 --> 00:15:30.468
+gives an average shear stress
+of three point eight four megapascals.
+
+00:15:31.232 --> 00:15:34.712
+The specified five hundred
+megapascals came from tension.
+
+00:15:34.712 --> 00:15:37.242
+For a ductile pin under pure shear,
+
+00:15:37.242 --> 00:15:40.742
+the distortion energy model divides
+that by the square root of three.
+
+00:15:41.563 --> 00:15:45.223
+Divide the shear yield estimate
+by the average shear stress.
+
+00:15:45.223 --> 00:15:48.383
+We get a factor near
+seventy five on that model.
+
+00:15:48.383 --> 00:15:51.053
+The distance between
+the ears has yet to enter.
+
+00:15:51.917 --> 00:15:54.357
+Model the solid pin as a tiny beam.
+
+00:15:54.357 --> 00:15:58.157
+Put the ear reactions through
+the middle of each six millimeter ear.
+
+00:15:58.157 --> 00:16:01.177
+Three millimeters plus
+the opening plus another
+
+00:16:01.177 --> 00:16:03.117
+three gives a span
+of twenty six point four.
+
+00:16:04.088 --> 00:16:08.558
+Each reaction acts thirteen point
+two millimeters from the middle.
+
+00:16:08.558 --> 00:16:11.788
+Three hundred times thirteen
+point two gives a maximum
+
+00:16:11.788 --> 00:16:14.678
+moment of thirty nine hundred
+sixty newton millimeters.
+
+00:16:15.402 --> 00:16:18.492
+For a round section,
+bending stress equals thirty two
+
+00:16:18.492 --> 00:16:23.142
+times the moment divided
+by pi times diameter cubed.
+
+00:16:23.142 --> 00:16:25.242
+Again use the minimum diameter.
+
+00:16:26.043 --> 00:16:28.023
+The result is forty point six megapascals.
+
+00:16:28.023 --> 00:16:31.023
+Five hundred divided by that stress gives
+
+00:16:31.023 --> 00:16:34.013
+a nominal bending factor
+of twelve point three.
+
+00:16:34.013 --> 00:16:36.763
+That is considerably
+smaller than seventy five.
+
+00:16:37.553 --> 00:16:41.403
+This simple beam replaces distributed
+contacts with point forces.
+
+00:16:41.403 --> 00:16:44.163
+For a released joint,
+check actual pressure,
+
+00:16:44.163 --> 00:16:47.683
+load sharing and stresses acting
+together at each critical point.
+
+00:16:48.432 --> 00:16:50.932
+For bearing pressure, flatten
+the contact onto a rectangle.
+
+00:16:50.932 --> 00:16:53.682
+Its height is the pin diameter,
+
+00:16:53.682 --> 00:16:56.052
+and its width is the thickness
+that touches the pin.
+
+00:16:56.887 --> 00:16:59.607
+The center rail carries
+all six hundred newtons.
+
+00:16:59.607 --> 00:17:03.847
+Use its smallest permitted width
+of nineteen point nine five.
+
+00:17:03.847 --> 00:17:07.327
+The average pressure is just
+over three megapascals.
+
+00:17:08.317 --> 00:17:11.127
+One ear carries half
+the force but offers just
+
+00:17:11.127 --> 00:17:14.497
+six millimeters of width
+in this nominal model.
+
+00:17:14.497 --> 00:17:17.147
+That gives five point
+zero one megapascals.
+
+00:17:17.930 --> 00:17:20.270
+The thinner ear governs this comparison.
+
+00:17:20.270 --> 00:17:23.210
+Both are below our assumed
+working limit of eighty
+
+00:17:23.210 --> 00:17:25.930
+megapascals for average bearing pressure.
+
+00:17:25.930 --> 00:17:28.280
+This limit is an input to the example.
+
+00:17:29.085 --> 00:17:31.625
+For mass, start with
+the finished rail length,
+
+00:17:31.625 --> 00:17:33.205
+six hundred sixty millimeters.
+
+00:17:33.205 --> 00:17:36.355
+Include the thirty
+millimeters beyond each pin.
+
+00:17:36.355 --> 00:17:40.025
+Multiply by height and width
+to get the solid bar volume.
+
+00:17:40.845 --> 00:17:42.235
+Remove two cylinders.
+
+00:17:42.235 --> 00:17:45.875
+Use the midpoint of the hole size
+range for this mass estimate.
+
+00:17:45.875 --> 00:17:48.895
+Each cylinder runs through
+twenty millimeters of material.
+
+00:17:49.710 --> 00:17:53.450
+Subtract about thirty one hundred
+eighty nine cubic millimeters.
+
+00:17:53.450 --> 00:17:56.170
+The remaining steel occupies
+about five hundred twenty
+
+00:17:56.170 --> 00:17:58.720
+four thousand eight hundred
+eleven cubic millimeters.
+
+00:17:59.523 --> 00:18:01.733
+Density is quoted per cubic meter.
+
+00:18:01.733 --> 00:18:03.963
+A meter contains a thousand millimeters,
+
+00:18:03.963 --> 00:18:06.753
+so a cubic meter contains
+a billion cubic millimeters.
+
+00:18:07.383 --> 00:18:11.733
+Divide by a billion. The net
+volume is about five point two
+
+00:18:11.733 --> 00:18:14.503
+four eight times ten to the
+negative fourth cubic meters.
+
+00:18:15.365 --> 00:18:18.285
+Multiply net volume by
+the assumed steel density,
+
+00:18:18.285 --> 00:18:21.785
+seventy eight hundred fifty
+kilograms per cubic meter.
+
+00:18:21.785 --> 00:18:26.205
+That gives a finished rail mass
+of about four point one two kilograms.
+
+00:18:27.102 --> 00:18:30.482
+The matched support kit adds
+two point six kilograms.
+
+00:18:30.482 --> 00:18:34.322
+It includes the brace, forks,
+pins and base hardware.
+
+00:18:34.322 --> 00:18:38.522
+The support totals six point seven
+two kilograms, excluding the drive.
+
+00:18:39.325 --> 00:18:40.715
+For the gravitational force,
+
+00:18:40.715 --> 00:18:44.265
+multiply by nine point eight
+one meters per second squared.
+
+00:18:44.265 --> 00:18:47.305
+The support weighs
+about sixty six newtons.
+
+00:18:47.305 --> 00:18:51.965
+In a full analysis apply each component
+weight at its own center of mass.
+
+00:18:52.793 --> 00:18:57.993
+Keep that weight separate from the added
+twelve hundred newton test force.
+
+00:18:57.993 --> 00:19:02.253
+The gauge was zeroed after the support
+and drive had already seated.
+
+00:19:03.135 --> 00:19:06.995
+The supplier offers a six hundred
+millimeter piece for twenty eight dollars.
+
+00:19:06.995 --> 00:19:09.485
+It reaches only to the nominal span.
+
+00:19:09.485 --> 00:19:12.295
+The finished rail needs
+another sixty millimeters.
+
+00:19:12.995 --> 00:19:15.255
+Buy the eight hundred millimeter piece.
+
+00:19:15.255 --> 00:19:18.465
+The excess covers the saw
+cut and the leftover stock.
+
+00:19:18.465 --> 00:19:22.235
+The supplier charges thirty eight
+dollars for the whole blank.
+
+00:19:23.063 --> 00:19:25.493
+Write the order. One steel blank,
+
+00:19:25.493 --> 00:19:29.113
+plus one matching short support
+kit for sixty eight dollars.
+
+00:19:29.113 --> 00:19:31.623
+Specify the sixteen millimeter brace
+
+00:19:31.623 --> 00:19:34.113
+and the two yield rated
+ten millimeter pins.
+
+00:19:34.838 --> 00:19:37.728
+Together those purchases
+cost a hundred six dollars.
+
+00:19:37.728 --> 00:19:41.238
+The offcut reduces
+installed mass once removed.
+
+00:19:41.238 --> 00:19:45.498
+It earns no refund here.
+This parts budget excludes machining.
+
+00:19:46.335 --> 00:19:49.315
+The wide bar has the larger
+nominal bending factor.
+
+00:19:49.315 --> 00:19:52.325
+Both use the same pin ended brace,
+
+00:19:52.325 --> 00:19:56.265
+carrying six hundred newtons,
+so the buckling factors tie.
+
+00:19:57.105 --> 00:19:58.785
+Movement breaks that tie.
+
+00:19:58.785 --> 00:20:02.715
+The short layout clears the alignment
+target and the wide one misses.
+
+00:20:03.582 --> 00:20:07.052
+The wide rail weighs in at eight
+point zero six kilograms.
+
+00:20:07.052 --> 00:20:09.352
+Its wider kit adds three.
+
+00:20:09.352 --> 00:20:13.102
+The short option stays under
+the nine kilogram mass limit.
+
+00:20:14.028 --> 00:20:17.758
+The wide rail would need a full
+meter of stock plus its matching kit.
+
+00:20:17.758 --> 00:20:21.188
+Fifty two plus seventy two gives
+a hundred twenty four dollars,
+
+00:20:21.188 --> 00:20:24.048
+four over budget. Both are available.
+
+00:20:24.715 --> 00:20:26.865
+Carry the short steel option forward.
+
+00:20:26.865 --> 00:20:31.365
+Before release, verify total loads,
+actual fixture flexibility,
+
+00:20:31.365 --> 00:20:34.165
+local stresses, and the assembly
+at its tolerance limits.
+
+00:20:34.165 --> 00:20:37.185
+Those checks go beyond
+this screening model.
+
+00:20:37.950 --> 00:20:40.690
+Move the drive a hundred fifty
+millimeters to the right.
+
+00:20:40.690 --> 00:20:44.340
+The supports stay put.
+Which results must change,
+
+00:20:44.340 --> 00:20:46.790
+and which pieces could we
+order exactly as before?
+
+00:20:46.790 --> 00:20:48.910
+Pause and trace the load path.
+
+00:20:52.837 --> 00:20:55.447
+The old equal split relied on symmetry.
+
+00:20:55.447 --> 00:20:59.297
+Call the left distance u
+and the right distance v.
+
+00:20:59.297 --> 00:21:04.217
+The right reaction times the whole
+span must balance the force times u.
+
+00:21:04.962 --> 00:21:08.082
+Multiply twelve hundred by four
+hundred fifty over six hundred.
+
+00:21:08.082 --> 00:21:10.662
+Now the right pin carries
+nine hundred newtons.
+
+00:21:11.360 --> 00:21:13.480
+Subtract nine hundred from the total.
+
+00:21:13.480 --> 00:21:16.180
+The left pin carries only
+three hundred newtons.
+
+00:21:16.960 --> 00:21:19.420
+The brace load rises by fifty percent.
+
+00:21:19.420 --> 00:21:21.700
+Its critical load stays the same.
+
+00:21:21.700 --> 00:21:25.430
+Divide by nine hundred to get a smaller
+buckling factor of about eleven.
+
+00:21:26.092 --> 00:21:27.382
+Draw the moment again.
+
+00:21:27.382 --> 00:21:31.052
+To the left of the drive,
+the slope equals the left reaction.
+
+00:21:31.052 --> 00:21:33.632
+That slope has dropped
+to three hundred newtons.
+
+00:21:34.518 --> 00:21:37.028
+Multiply by four hundred
+fifty millimeters.
+
+00:21:37.028 --> 00:21:40.068
+The new peak is a hundred
+thirty five newton meters,
+
+00:21:40.068 --> 00:21:41.688
+below the old dashed peak.
+
+00:21:42.442 --> 00:21:46.402
+The rail section is unchanged,
+so bending stress scales with moment.
+
+00:21:46.402 --> 00:21:48.932
+Multiply thirty three point seven five
+
+00:21:48.932 --> 00:21:51.632
+by a hundred thirty five
+over a hundred eighty.
+
+00:21:51.632 --> 00:21:55.332
+The rail stress falls to about
+twenty five megapascals.
+
+00:21:56.257 --> 00:21:58.577
+The right pin follows its own force.
+
+00:21:58.577 --> 00:22:03.917
+Its nominal bending stress rises by
+half to about sixty one megapascals.
+
+00:22:03.917 --> 00:22:06.387
+Recheck shear and bearing there as well.
+
+00:22:07.260 --> 00:22:11.190
+The demand on the wall bracket halves
+to fifteen newton meters clockwise.
+
+00:22:11.190 --> 00:22:14.090
+Neither the cut length nor
+the stock cost changes.
+
+00:22:14.828 --> 00:22:16.978
+Measure under the relocated drive.
+
+00:22:16.978 --> 00:22:20.248
+The mark now sits three
+quarters of the way across.
+
+00:22:20.248 --> 00:22:22.708
+Take three quarters
+of the new brace shortening
+
+00:22:22.708 --> 00:22:25.158
+to get about thirteen
+thousandths of a millimeter.
+
+00:22:25.860 --> 00:22:28.640
+For bending,
+use the table entry for simple
+
+00:22:28.640 --> 00:22:31.530
+supports and an off center point force.
+
+00:22:31.530 --> 00:22:36.880
+Directly under that force, multiply
+by the square of each distance,
+
+00:22:36.880 --> 00:22:40.920
+then divide by three times modulus,
+second moment of area, and span.
+
+00:22:41.832 --> 00:22:43.872
+Use four hundred fifty millimeters from
+
+00:22:43.872 --> 00:22:47.362
+the left and a hundred
+fifty from the right.
+
+00:22:47.362 --> 00:22:51.112
+The denominator still uses the full
+six hundred millimeter span.
+
+00:22:51.858 --> 00:22:55.528
+The bending term is about zero
+point one four two millimeters.
+
+00:22:55.528 --> 00:22:58.908
+Add the support movement to get
+about zero point one five six.
+
+00:22:58.908 --> 00:23:02.648
+The mark drops less even
+though the brace shortens more.
+
+00:23:03.388 --> 00:23:06.618
+Keep the short rail for
+the next design pass.
+
+00:23:06.618 --> 00:23:08.968
+Recheck the attachment
+location and clearance.
+
+00:23:08.968 --> 00:23:13.448
+Pin diameter limits, rail dimensions
+and the stock order can stay the same.
+
+00:23:14.232 --> 00:23:17.122
+The frame has stayed still
+throughout our calculations.
+
+00:23:17.122 --> 00:23:20.842
+Now mark one material point
+on the shaft inside the drive.
+
+00:23:20.842 --> 00:23:22.892
+Keep the transverse loading steady.
+
+00:23:23.680 --> 00:23:26.180
+Look along a shaft section
+carrying a bending moment.
+
+00:23:26.180 --> 00:23:30.030
+Follow the red point near the top,
+above the neutral axis.
+
+00:23:31.005 --> 00:23:35.285
+Half a revolution later the very same
+material point lies below that axis.
+
+00:23:35.285 --> 00:23:37.615
+It has crossed to the other
+side of the bend.
+
+00:23:38.428 --> 00:23:39.778
+Can the bending stress at that moving
+
+00:23:39.778 --> 00:23:43.198
+point stay constant under a steady load?
+
+00:23:43.198 --> 00:23:46.108
+Follow that point through
+a whole turn as we begin fatigue.
+

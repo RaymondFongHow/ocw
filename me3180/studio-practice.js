@@ -3164,5 +3164,158 @@ Object.assign(window.me3180PracticeQuestions, {
         "The revised transition is about 137.7, so the new model uses Euler. Recalculate this mode and compare it with the other mode."
       ]
     }
+  ],
+  "studio-28": [
+    {
+      "prompt": "Two pins have fixed parallel axes exactly 400.00 mm apart. Two holes in the mating rail have parallel axes 400.09 mm apart. Each pin is 11.98 mm in diameter and each hole is 12.06 mm. Ignore elastic distortion. Can both pins enter at once?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Yes. Any positive diameter clearance guarantees assembly.",
+          "feedback": "Test the spacing between the two centerlines as well as each individual hole."
+        },
+        {
+          "label": "Yes. Together the holes can absorb a 0.16 mm spacing error.",
+          "feedback": "That adds two full diameter clearances. A pin center can move only half its diameter clearance from the hole center."
+        },
+        {
+          "label": "No. At best the two holes can absorb a 0.08 mm spacing error.",
+          "feedback": "Each pin center can be displaced 0.04 mm toward the other. The allowed total falls 0.01 mm short."
+        },
+        {
+          "label": "No. Together the centers can move only 0.04 mm.",
+          "feedback": "That counts the radial movement at one pin. Both pins can sit off center in opposite directions."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Imagine the pins sliding toward the inner edges of both holes. How far can each pin center move from its hole center?"
+        ],
+        [
+          "Setup",
+          "Compare the spacing mismatch to twice the radial gap, \\(2(H-d)/2\\)."
+        ]
+      ],
+      "solution": [
+        "Each radial gap equals \\((12.06-11.98)/2=0.04\\,\\mathrm{mm}\\). The two ends can absorb \\(2(0.04)=0.08\\,\\mathrm{mm}\\) together.",
+        "The spacing mismatch is \\(400.09-400.00=0.09\\,\\mathrm{mm}\\). Even the best placement is short by \\(0.01\\,\\mathrm{mm}\\). Adjust a base or revise the tolerances."
+      ]
+    },
+    {
+      "prompt": "A 500 mm simply supported rail has \\(EI=1.20\\times10^{10}\\,\\mathrm{N\\,mm^2}\\). A 900 N downward force acts 200 mm from the fixed-height left pin. The right pin rests on an axial brace of stiffness 15,000 N/mm. Both contacts are seated. Find the downward movement under the force, measured from the floor.",
+      "unit": "mm",
+      "answer": 0.1896,
+      "tolerance": 0.00055,
+      "hints": [
+        [
+          "Concept",
+          "Add the bending drop below the line between the supports to the drop of that line at the load."
+        ],
+        [
+          "Setup",
+          "For left distance \\(u\\), right distance \\(v\\) and span \\(L\\), use \\(R_B=Fu/L\\), \\(\\delta_{\\rm bend}=Fu^2v^2/(3EIL)\\), and \\(\\delta_{\\rm support}=(u/L)R_B/k\\)."
+        ]
+      ],
+      "solution": [
+        "The right distance is \\(v=500-200=300\\,\\mathrm{mm}\\). The brace carries \\(900(200/500)=360\\,\\mathrm N\\).",
+        "The right pin settles \\(360/15\\,000=0.024\\,\\mathrm{mm}\\). The line between the supports drops \\(0.024(200/500)=0.0096\\,\\mathrm{mm}\\) under the force.",
+        "Bending adds \\(900(200)^2(300)^2/[3(1.20\\times10^{10})(500)]=0.180\\,\\mathrm{mm}\\).",
+        "The gauge reads \\(0.180+0.0096=0.1896\\,\\mathrm{mm}\\) downward."
+      ],
+      "feedback": "A floor-mounted gauge sees the movement of the support line as well as the bending below it.",
+      "mistakes": [
+        {
+          "value": 0.18,
+          "feedback": "That is the bending term alone. Include the motion of the support line at the gauge."
+        },
+        {
+          "value": 0.204,
+          "feedback": "That adds the entire movement of the right pin. The gauge lies only two fifths of the way across."
+        },
+        {
+          "value": 0.192,
+          "feedback": "Half the right support movement applies at midspan. Your gauge is 200 mm along a 500 mm span."
+        },
+        {
+          "value": 0.0096,
+          "feedback": "That is the movement of the support line. Include the bending drop below the line."
+        }
+      ],
+      "tryAgain": "Add the bending drop below the line between the supports to the drop of that line at the load. For left distance \\(u\\), right distance \\(v\\) and span \\(L\\), use \\(R_B=Fu/L\\), \\(\\delta_{\\rm bend}=Fu^2v^2/(3EIL)\\), and \\(\\delta_{\\rm support}=(u/L)R_B/k\\)."
+    },
+    {
+      "prompt": "A supplier lists a guaranteed minimum double-shear breaking load of 16 kN for a pin. A matching fixture applies a static joint force of 2 kN in symmetric double shear. Which statement can you defend from that listing alone?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "The yield factor is at least 8.",
+          "feedback": "The listing establishes a breaking load. Permanent deformation can begin earlier."
+        },
+        {
+          "label": "The rupture factor is at least 8. A yield check needs more evidence.",
+          "feedback": "The load case matches and the rating covers the whole joint. No yield load is given."
+        },
+        {
+          "label": "The rupture factor is at least 16 because each cut takes only 1 kN.",
+          "feedback": "The catalog rating already covers both cuts. Use the whole applied force for this comparison."
+        },
+        {
+          "label": "The rating proves that the fork ears cannot yield in bearing.",
+          "feedback": "Ear pressure also depends on ear thickness, projected contact area and the material limit."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "First name the failure mode associated with the catalog test."
+        ],
+        [
+          "Setup",
+          "Use the same load definition in the numerator and denominator. The rating already includes both shear planes."
+        ]
+      ],
+      "solution": [
+        "The listed lower bound gives \\(n_{\\rm rupture}\\geq16/2=8\\).",
+        "For a permanent-set check, ask for a suitable yield rating or verified pin material, geometry and an applicable stress model."
+      ]
+    },
+    {
+      "prompt": "A steel rail is cut to 540 mm from the only available 700 mm blank, priced at $32. The finished width is 16 mm and height is 30 mm. Two 10 mm diameter holes pass through the width. Use density \\(7\\,850\\,\\mathrm{kg/m^3}\\). Find the installed mass of the rail alone.",
+      "unit": "kg",
+      "answer": 2.01499,
+      "tolerance": 0.002,
+      "hints": [
+        [
+          "Concept",
+          "Make one sketch of the installed part and another of the purchased blank. The rail contains two cylindrical voids."
+        ],
+        [
+          "Setup",
+          "In cubic millimeters, \\(V=540(30)(16)-2(\\pi/4)(10)^2(16)\\). Convert to cubic meters before multiplying by density."
+        ]
+      ],
+      "solution": [
+        "The gross cut volume is \\(259\\,200\\,\\mathrm{mm^3}\\). The holes remove \\(800\\pi\\approx2\\,513\\,\\mathrm{mm^3}\\).",
+        "The net volume is \\(2.56687\\times10^{-4}\\,\\mathrm{m^3}\\). The installed rail mass is approximately \\(2.015\\,\\mathrm{kg}\\).",
+        "The purchaser still pays $32 for the entire 700 mm blank."
+      ],
+      "feedback": "Finished material sets mass. The stock quotation sets the purchase cost.",
+      "mistakes": [
+        {
+          "value": 2.035,
+          "feedback": "That is the mass of the cut bar before drilling both holes."
+        },
+        {
+          "value": 2.638,
+          "feedback": "That is near the mass of the original blank. Use the length after cutting and remove the holes."
+        },
+        {
+          "value": 19.77,
+          "feedback": "That is close to the weight in newtons. The question asks for mass in kilograms."
+        }
+      ],
+      "tryAgain": "Make one sketch of the installed part and another of the purchased blank. The rail contains two cylindrical voids. In cubic millimeters, \\(V=540(30)(16)-2(\\pi/4)(10)^2(16)\\). Convert to cubic meters before multiplying by density."
+    }
   ]
 });
