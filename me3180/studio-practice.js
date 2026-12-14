@@ -5541,5 +5541,1714 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "One margin grows with width. The other grows with its square root. Take the larger of \\(24(1.75/2.40)\\) and \\(24(1.75/1.40)^2\\)."
     }
+  ],
+  "studio-45": [
+    {
+      "prompt": "A supplier describes the teeth as hobbed. At the operating speed your process estimate gives a dynamic factor of 1.28. The legacy quality equation predicts 1.33 for Q = 4, 1.29 for Q = 5 and 1.24 for Q = 6. Which conclusion follows?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Hobbing guarantees Q = 5.",
+          "feedback": "A cutting process alone cannot certify the actual tooth errors."
+        },
+        {
+          "label": "Multiply 1.28 by 1.29 for a conservative calculation.",
+          "feedback": "Both estimates model dynamics. Their product would double count that effect."
+        },
+        {
+          "label": "Use Q = 5 as the closest estimate at this speed and verify the supplier specification.",
+          "feedback": "The gap is 0.01. Treat the match as an estimate until accuracy is verified."
+        },
+        {
+          "label": "Select Q = 6 because it gives the smallest stress.",
+          "feedback": "The desired result cannot establish the tooth accuracy."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Hold the pitch speed fixed and compare how closely each prediction matches the process estimate."
+        ],
+        [
+          "Setup",
+          "Find the smallest absolute difference. Separate the engineering estimate from what the supplier certifies."
+        ]
+      ],
+      "solution": [
+        "The three gaps are 0.05, 0.01 and 0.04, respectively. Select the quality number five estimate here.",
+        "Use one dynamic multiplier. Verify the accuracy system and the measured quality before purchasing."
+      ]
+    },
+    {
+      "prompt": "Match a supplier that gives 200 MPa in bending and 720 MPa in contact with reliability already included. The reliability divisor is 1.25. For through-hardened Grade 1 use \\(S_t=0.533 HB+88.3\\) and \\(S_c=2.22 HB+200\\) in MPa before that correction. What minimum whole Brinell number meets both?",
+      "unit": "HB",
+      "answer": 316,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Restore the two base strengths first. Solve both lines for hardness and round the larger lower bound upward."
+        ],
+        [
+          "Setup",
+          "Compare \\([1.25(200)-88.3]/0.533\\) and \\([1.25(720)-200]/2.22\\)."
+        ]
+      ],
+      "solution": [
+        "The base requirements are 250 MPa in bending and 900 MPa in contact.",
+        "The two lower bounds are \\(303.38\\) and \\(315.32\\). Contact controls. Specify at least 316 HB within the applicable grade and material range."
+      ],
+      "feedback": "A minimum of 316 HB satisfies both base-strength inequalities.",
+      "mistakes": [
+        {
+          "value": 304,
+          "feedback": "That is the rounded bending-only lower bound."
+        },
+        {
+          "value": 315,
+          "feedback": "Rounding down misses the required contact strength."
+        },
+        {
+          "value": 235,
+          "feedback": "Recover the base strengths by multiplying by 1.25 before inverting the lines."
+        }
+      ],
+      "tryAgain": "Restore the two base strengths first. Solve both lines for hardness and round the larger lower bound upward. Compare \\([1.25(200)-88.3]/0.533\\) and \\([1.25(720)-200]/2.22\\)."
+    },
+    {
+      "prompt": "Two flat working faces of widths 24 and 22 mm have their midplanes offset axially by 3 mm. Ignore edge relief and assume uniform contact on the common strip. How much effective face width is available?",
+      "unit": "mm",
+      "answer": 20,
+      "tolerance": 0.04,
+      "hints": [
+        [
+          "Concept",
+          "Give the center of the wider face coordinate zero. Mark both ends of each face."
+        ],
+        [
+          "Setup",
+          "The first face spans \\([-12,12]\\) mm. The other has half-width 11 mm centered at +3 mm. Find their intersection."
+        ]
+      ],
+      "solution": [
+        "The second face spans \\([3-11,3+11]=[-8,14]\\) mm.",
+        "The common strip is \\([-8,12]\\) mm, so the working width is \\(12-(-8)=20\\) mm.",
+        "Update the distribution and check edge loading if the offset is important to the real installation."
+      ],
+      "feedback": "The effective overlapping strip is 20 mm wide.",
+      "mistakes": [
+        {
+          "value": 22,
+          "feedback": "Using the narrower face assumes it lies entirely inside the other face."
+        },
+        {
+          "value": 19,
+          "feedback": "Subtracting the full offset from the narrower width misses the initial 1 mm overhang on each side."
+        },
+        {
+          "value": 24,
+          "feedback": "The narrower gear cannot carry contact over 24 mm."
+        }
+      ],
+      "tryAgain": "Give the center of the wider face coordinate zero. Mark both ends of each face. The first face spans \\([-12,12]\\) mm. The other has half-width 11 mm centered at +3 mm. Find their intersection."
+    },
+    {
+      "prompt": "A steady-load gear set has contact factor \\(S_H=1.80\\) at \\(K_o=1\\). A torque survey leads you to use \\(K_o=1.21\\). With all other factors and strengths unchanged, what is the revised contact stress safety factor?",
+      "unit": "",
+      "answer": 1.6363636363636362,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "The overload factor multiplies load inside the square root for contact stress."
+        ],
+        [
+          "Setup",
+          "Use \\(S_{H,\\rm new}=S_{H,\\rm old}\\sqrt{K_{o,\\rm old}/K_{o,\\rm new}}\\)."
+        ]
+      ],
+      "solution": [
+        "The contact stress increases by \\(\\sqrt{1.21}=1.10\\).",
+        "Strength is unchanged, so \\(S_{H,\\rm new}=1.80/1.10\\approx1.636\\). It would miss a target of 1.70."
+      ],
+      "feedback": "The updated contact factor is about 1.636.",
+      "mistakes": [
+        {
+          "value": 1.488,
+          "feedback": "A linear reduction applies to the root factor. Contact uses a square root."
+        },
+        {
+          "value": 1.98,
+          "feedback": "Greater load increases stress. The available strength divided by stress must decrease."
+        },
+        {
+          "value": 1.8,
+          "feedback": "The torque survey changed the local load estimate."
+        }
+      ],
+      "tryAgain": "The overload factor multiplies load inside the square root for contact stress. Use \\(S_{H,\\rm new}=S_{H,\\rm old}\\sqrt{K_{o,\\rm old}/K_{o,\\rm new}}\\)."
+    }
+  ],
+  "studio-46": [
+    {
+      "prompt": "Two bearing bores have maximum diameters 52.030 and 47.025 mm. The smallest possible distance between their centers is 55.98 mm. How much material remains between them in the tightest case?",
+      "unit": "mm",
+      "answer": 6.4525,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Walk straight from center to center and identify the metal between the two holes."
+        ],
+        [
+          "Setup",
+          "Subtract one radius of each bore from the center spacing."
+        ]
+      ],
+      "solution": [
+        "\\(w=55.98-52.030/2-47.025/2=6.4525\\) mm.",
+        "This checks geometry. The ligament still needs a stress and stiffness check."
+      ],
+      "feedback": "You used the two largest permitted holes and the smallest separation.",
+      "mistakes": [
+        {
+          "value": 6.5,
+          "feedback": "That would use nominal dimensions."
+        },
+        {
+          "value": -43.075,
+          "feedback": "Use one radius per hole."
+        }
+      ],
+      "tryAgain": "Walk straight from center to center and identify the metal between the two holes. Subtract one radius of each bore from the center spacing."
+    },
+    {
+      "prompt": "A bearing plate is ordered at 18.0 ± 0.10 mm thickness. The deepest permitted bearing seat is 15.07 mm. What is the minimum remaining axial shoulder thickness?",
+      "unit": "mm",
+      "answer": 2.83,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Start with the thinnest acceptable blank."
+        ],
+        [
+          "Setup",
+          "Subtract the deepest permitted recess from that thickness."
+        ]
+      ],
+      "solution": [
+        "\\(T_{\\min}=18.00-0.10=17.90\\) mm.",
+        "\\(t_{\\min}=17.90-15.07=2.83\\) mm. Compare with the structural and machining requirements."
+      ],
+      "feedback": "These two limits leave the smallest residual.",
+      "mistakes": [
+        {
+          "value": 2.93,
+          "feedback": "Include the plate thickness tolerance."
+        },
+        {
+          "value": 3.03,
+          "feedback": "Use the thin limit on the plate."
+        }
+      ],
+      "tryAgain": "Start with the thinnest acceptable blank. Subtract the deepest permitted recess from that thickness."
+    },
+    {
+      "prompt": "A bearing outside diameter ranges from 39.989 to 40.000 mm. The housing bore ranges from 40.000 to 40.025 mm. What can be concluded about free sliding?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "A 0.011 mm minimum clearance guarantees sliding.",
+          "feedback": "That uses the smallest bearing. Use the largest ring for minimum gap."
+        },
+        {
+          "label": "Minimum diametral clearance is zero. Verify the running fit before depending on sliding.",
+          "feedback": "The smallest hole and largest ring meet at 40.000 mm."
+        },
+        {
+          "label": "Every assembly has interference.",
+          "feedback": "Even the largest ring is no larger than the smallest cold bore."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Compare the closest limits first."
+        ],
+        [
+          "Setup",
+          "Free movement can also be affected by temperature and housing distortion."
+        ]
+      ],
+      "solution": [
+        "\\(C_{\\min}=40.000-40.000=0\\) mm and \\(C_{\\max}=40.025-39.989=0.036\\) mm.",
+        "Select a controlled floating interface and provide travel."
+      ]
+    },
+    {
+      "prompt": "A ball bearing must run twice as fast for the same hours and reliability. Its equivalent load, shock factor and operating conditions stay fixed. What factor multiplies the required dynamic load rating?",
+      "unit": "",
+      "answer": 1.2599210498948732,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Doubling speed doubles the number of revolutions."
+        ],
+        [
+          "Setup",
+          "Use the cube root in the ball bearing rating equation."
+        ]
+      ],
+      "solution": [
+        "\\(C_{10,2}/C_{10,1}=(L_2/L_1)^{1/3}=2^{1/3}=1.260\\).",
+        "Verify the actual operating speed against the supplier limit separately."
+      ],
+      "feedback": "The required rating rises about 26%.",
+      "mistakes": [
+        {
+          "value": 2,
+          "feedback": "That is the life ratio."
+        },
+        {
+          "value": 1,
+          "feedback": "The duration stayed fixed but the bearing now makes more turns."
+        }
+      ],
+      "tryAgain": "Doubling speed doubles the number of revolutions. Use the cube root in the ball bearing rating equation."
+    }
+  ],
+  "studio-47": [
+    {
+      "prompt": "An M8 × 1.00 screw replaces an M8 × 1.25 screw. The fine row lists a tensile area of 39.2 mm² and a minor area of 36.0 mm². Which area converts the proof stress to a proof load?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "36.0 mm²",
+          "feedback": "That circle fits the minor diameter. Use the specified tensile area."
+        },
+        {
+          "label": "36.6 mm²",
+          "feedback": "That value belongs to the coarse pitch."
+        },
+        {
+          "label": "39.2 mm²",
+          "feedback": "Both the pitch and the area column match the new screw."
+        },
+        {
+          "label": "50.27 mm²",
+          "feedback": "That is the smooth shank area."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Read the pitch as well as the diameter."
+        ],
+        [
+          "Setup",
+          "Use \\(F_p=A_t S_p\\)."
+        ]
+      ],
+      "solution": [
+        "Choose the M8 row with 1.00 mm pitch. Read the tensile area, 39.2 mm².",
+        "Changing pitch also requires checking the mating threads."
+      ]
+    },
+    {
+      "prompt": "A through bolt clamps 8 mm and 13 mm plates. Two washers each measure 2 mm. The bolt is 35 mm long with 22 mm threaded from the tip. How much of the grip is threaded?",
+      "unit": "mm",
+      "answer": 12,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "The head and nut sit outside the grip."
+        ],
+        [
+          "Setup",
+          "Calculate the grip and subtract the smooth length \\(L-L_T\\)."
+        ]
+      ],
+      "solution": [
+        "\\(\\ell=8+13+2(2)=25\\) mm. The smooth part measures \\(35-22=13\\) mm.",
+        "\\(\\ell_t=25-13=12\\) mm. The remaining 10 mm of thread lies beyond the clamped stack."
+      ],
+      "feedback": "Only twelve millimeters of thread lie between the bearing faces.",
+      "mistakes": [
+        {
+          "value": 22,
+          "feedback": "This includes thread outside the grip."
+        },
+        {
+          "value": 8,
+          "feedback": "Include both washers."
+        },
+        {
+          "value": 13,
+          "feedback": "That is the smooth length."
+        }
+      ],
+      "tryAgain": "The head and nut sit outside the grip. Calculate the grip and subtract the smooth length \\(L-L_T\\)."
+    },
+    {
+      "prompt": "A tapped M8 screw passes through a 9 mm cover and a 2 mm washer into a 6 mm thick threaded part. For the stretch model, what effective grip should you use?",
+      "unit": "mm",
+      "answer": 14,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "Use half the smaller of the nominal diameter and the tapped member thickness."
+        ],
+        [
+          "Setup",
+          "\\(\\ell=h+\\tfrac12\\min(d,t_2)\\)."
+        ]
+      ],
+      "solution": [
+        "\\(h=9+2=11\\) mm. The threaded part is thinner than the 8 mm screw diameter.",
+        "The effective grip is \\(11+6/2=14\\) mm. Check thread engagement separately."
+      ],
+      "feedback": "Only 3 mm of the tapped part enters this grip estimate.",
+      "mistakes": [
+        {
+          "value": 15,
+          "feedback": "Six is smaller than eight."
+        },
+        {
+          "value": 17,
+          "feedback": "Only half the thinner dimension enters the model."
+        },
+        {
+          "value": 11,
+          "feedback": "Add the modeled depth of load transfer."
+        }
+      ],
+      "tryAgain": "Use half the smaller of the nominal diameter and the tapped member thickness. \\(\\ell=h+\\tfrac12\\min(d,t_2)\\)."
+    },
+    {
+      "prompt": "A fine-thread bolt has a tensile area of 39.2 mm² and minimum proof stress of 380 MPa. What is its proof load in kilonewtons?",
+      "unit": "kN",
+      "answer": 14.896000000000003,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Stress times area gives a force."
+        ],
+        [
+          "Setup",
+          "One MPa equals one N/mm². Convert the resulting newtons to kilonewtons."
+        ]
+      ],
+      "solution": [
+        "\\(F_p=39.2(380)=14{,}896\\) N.",
+        "\\(F_p=14.896\\) kN. A preload choice is a separate decision."
+      ],
+      "feedback": "The proof load increases in proportion to tensile area at fixed proof stress.",
+      "mistakes": [
+        {
+          "value": 14896,
+          "feedback": "Convert newtons to kilonewtons."
+        },
+        {
+          "value": 13.908,
+          "feedback": "That uses the coarse thread area of 36.6 mm²."
+        }
+      ],
+      "tryAgain": "Stress times area gives a force. One MPa equals one N/mm². Convert the resulting newtons to kilonewtons."
+    }
+  ],
+  "studio-48": [
+    {
+      "prompt": "A bolt has a 400 kN/mm smooth section and a 600 kN/mm threaded section inside the grip. What is the bolt rate?",
+      "unit": "kN/mm",
+      "answer": 240.0,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "The same force passes through both sections."
+        ],
+        [
+          "Setup",
+          "Add the two compliances and invert their sum."
+        ]
+      ],
+      "solution": [
+        "\\(k_b=(1/400+1/600)^{-1}=240\\) kN/mm.",
+        "The bolt is more flexible than either part alone."
+      ],
+      "feedback": "The same force produces both extensions, which add.",
+      "mistakes": [
+        {
+          "value": 1000,
+          "feedback": "Rates add when both springs span the same displacement."
+        },
+        {
+          "value": 500,
+          "feedback": "An arithmetic average overlooks one of the two extensions."
+        },
+        {
+          "value": 400,
+          "feedback": "The threaded region also stretches."
+        }
+      ],
+      "tryAgain": "The same force passes through both sections. Add the two compliances and invert their sum."
+    },
+    {
+      "prompt": "A steel washer and plate have a combined thickness of 4.5 mm. A pressure cone begins at 12 mm diameter and spreads at a 30° half angle. Aluminum begins before the grip midpoint. What diameter starts its cone segment?",
+      "unit": "mm",
+      "answer": 17.196152422706632,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "The cone continues across the change in material."
+        ],
+        [
+          "Setup",
+          "Add twice the radial spread \\(t\\tan\\alpha\\) to the starting diameter."
+        ]
+      ],
+      "solution": [
+        "\\(D_{\\rm Al}=12+2(4.5)\\tan30^\\circ=17.196\\) mm.",
+        "Start the next calculation at this diameter and switch to the aluminum modulus."
+      ],
+      "feedback": "The interface has one diameter shared by the two segments.",
+      "mistakes": [
+        {
+          "value": 12,
+          "feedback": "Retain the spread through the steel."
+        },
+        {
+          "value": 14.598,
+          "feedback": "That accounts for growth on only one side of the bore."
+        }
+      ],
+      "tryAgain": "The cone continues across the change in material. Add twice the radial spread \\(t\\tan\\alpha\\) to the starting diameter."
+    },
+    {
+      "prompt": "The three compression regions of another joint have individual rates of 3250, 1600 and 2900 kN/mm. Calculate the stiffness of the compressed members together.",
+      "unit": "kN/mm",
+      "answer": 782.7666753179341,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "Do the three regions carry the same force or the same deformation?"
+        ],
+        [
+          "Setup",
+          "Use \\(1/k_m=\\sum 1/k_i\\)."
+        ]
+      ],
+      "solution": [
+        "\\(1/k_m=1/3250+1/1600+1/2900\\) mm/kN.",
+        "Take the reciprocal to get \\(782.77\\) kN/mm. The complete rate is smaller than 1600 kN/mm."
+      ],
+      "feedback": "The softest piece contributes the largest share of the shortening.",
+      "mistakes": [
+        {
+          "value": 7750,
+          "feedback": "Those springs would all need to span the same motion."
+        },
+        {
+          "value": 1600,
+          "feedback": "Each of the other two pieces also shortens."
+        }
+      ],
+      "tryAgain": "Do the three regions carry the same force or the same deformation? Use \\(1/k_m=\\sum 1/k_i\\)."
+    },
+    {
+      "prompt": "The plates stay the same. A fully threaded replacement of the same material and pitch removes the smooth part inside the grip. How does the joint constant change?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "It rises.",
+          "feedback": "Reducing the area in the former shank region makes the bolt more compliant."
+        },
+        {
+          "label": "It falls.",
+          "feedback": "The numerator shrinks proportionally more than the denominator."
+        },
+        {
+          "label": "It stays the same.",
+          "feedback": "The unchanged plates keep the member rate fixed. The bolt rate changes."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Follow the change in bolt area, then the change in bolt rate."
+        ],
+        [
+          "Setup",
+          "For a fixed \\(k_m\\), write \\(C=1/(1+k_m/k_b)\\)."
+        ]
+      ],
+      "solution": [
+        "More of the grip uses the smaller tensile area. The bolt stiffness falls.",
+        "That raises \\(k_m/k_b\\) and lowers \\(C\\). The proof load stays fixed for the same thread and proof strength."
+      ]
+    }
+  ],
+  "studio-49": [
+    {
+      "prompt": "A service cover uses a reusable fastener with 58 mm² tensile area and 600 MPa proof strength. Take 75% of proof. Find the initial tension.",
+      "unit": "kN",
+      "answer": 26.1,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Convert proof stress to proof force first."
+        ],
+        [
+          "Setup",
+          "\\(F_i=0.75 A_t S_p\\)."
+        ]
+      ],
+      "solution": [
+        "\\(F_p=58(600)=34{,}800\\) N.",
+        "\\(F_i=0.75(34{,}800)=26{,}100\\) N, or 26.1 kN."
+      ],
+      "feedback": "The stack also carries 26.1 kN in compression before an external pull.",
+      "mistakes": [
+        {
+          "value": 34.8,
+          "feedback": "That is the full proof load."
+        },
+        {
+          "value": 26100,
+          "feedback": "The answer box uses kilonewtons."
+        },
+        {
+          "value": 31.32,
+          "feedback": "That fraction belongs to the permanent example."
+        }
+      ],
+      "tryAgain": "Convert proof stress to proof force first. \\(F_i=0.75 A_t S_p\\)."
+    },
+    {
+      "prompt": "A 10 mm nominal diameter fastener needs 26.1 kN of initial tension. The supplier gives a torque coefficient of 0.18. Estimate the tightening torque.",
+      "unit": "N·m",
+      "answer": 46.980000000000004,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "Use the specified coefficient and the nominal diameter."
+        ],
+        [
+          "Setup",
+          "\\(T=K F_i d\\). Convert diameter to meters for N·m."
+        ]
+      ],
+      "solution": [
+        "\\(T=0.18(26{,}100)(0.010)=46.98\\) N·m.",
+        "This is an estimate for the stated condition."
+      ],
+      "feedback": "At the same target tension a lower torque coefficient needs a smaller torque.",
+      "mistakes": [
+        {
+          "value": 52.2,
+          "feedback": "Use the supplied 0.18 instead of the sheet default."
+        },
+        {
+          "value": 46980,
+          "feedback": "The raw product is in N·mm when you use 10 mm. Divide by 1000."
+        }
+      ],
+      "tryAgain": "Use the specified coefficient and the nominal diameter. \\(T=K F_i d\\). Convert diameter to meters for N·m."
+    },
+    {
+      "prompt": "For a 10 mm bolt, every preload must lie between 20 and 24 kN. The coefficient can vary from 0.16 to 0.22. Which torque works for every allowed coefficient?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "40 N·m",
+          "feedback": "With the high coefficient this yields just 18.18 kN."
+        },
+        {
+          "label": "44 N·m",
+          "feedback": "With the low coefficient this yields 27.5 kN."
+        },
+        {
+          "label": "No single setting",
+          "feedback": "The minimum torque to reach the lower force exceeds the largest torque allowed by the upper force."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "The largest friction factor gives the least tension at fixed torque."
+        ],
+        [
+          "Setup",
+          "Compare \\(K_{\\max}F_{\\min}d\\) and \\(K_{\\min}F_{\\max}d\\)."
+        ]
+      ],
+      "solution": [
+        "The lower torque bound is \\(0.22(20{,}000)(0.010)=44\\) N·m.",
+        "The upper bound is \\(0.16(24{,}000)(0.010)=38.4\\) N·m. The intervals do not overlap."
+      ]
+    },
+    {
+      "prompt": "A bolt has stiffness 300 kN/mm. The members have stiffness 1200 kN/mm. An ideal nut advances 0.05 mm relative to the bolt after seating. What preload does the model predict?",
+      "unit": "kN",
+      "answer": 12.0,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Nut advance takes up both stretch and shortening."
+        ],
+        [
+          "Setup",
+          "\\(u=F_i(1/k_b+1/k_m)\\)."
+        ]
+      ],
+      "solution": [
+        "\\(F_i=0.05/(1/300+1/1200)=12\\) kN.",
+        "The bolt gains 0.04 mm and the stack loses 0.01 mm, accounting for the full 0.05 mm."
+      ],
+      "feedback": "Here the same force produces both deformations.",
+      "mistakes": [
+        {
+          "value": 15,
+          "feedback": "The members also shorten."
+        },
+        {
+          "value": 60,
+          "feedback": "Include bolt stretch."
+        },
+        {
+          "value": 75,
+          "feedback": "Adding the rates assumes equal displacement of both parts."
+        }
+      ],
+      "tryAgain": "Nut advance takes up both stretch and shortening. \\(u=F_i(1/k_b+1/k_m)\\)."
+    }
+  ],
+  "studio-50": [
+    {
+      "prompt": "A central pull of 48 kN acts on a rigid cover held by six identical symmetrically placed bolts. Each has 12 kN initial tension and a joint constant of 0.20. Find the highest bolt tension under this steady pull.",
+      "unit": "kN",
+      "answer": 13.6,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Divide the outside pull among the bolt locations first."
+        ],
+        [
+          "Setup",
+          "\\(P=48/6\\) kN. Check contact before using \\(F_b=F_i+CP\\)."
+        ]
+      ],
+      "solution": [
+        "Each share is 8 kN. The first opening load is \\(12/(1-0.2)=15\\) kN per bolt.",
+        "Contact remains. Each bolt carries \\(12+0.2(8)=13.6\\) kN."
+      ],
+      "feedback": "The bolt gains only its share of the outside load increment.",
+      "mistakes": [
+        {
+          "value": 20,
+          "feedback": "The stack recovers some of its original compression."
+        },
+        {
+          "value": 21.6,
+          "feedback": "The 48 kN pull is shared across six locations."
+        },
+        {
+          "value": 1.6,
+          "feedback": "Add the initial tension."
+        }
+      ],
+      "tryAgain": "Divide the outside pull among the bolt locations first. \\(P=48/6\\) kN. Check contact before using \\(F_b=F_i+CP\\)."
+    },
+    {
+      "prompt": "One bolt starts at 12 kN preload and receives an outside pull of 8 kN. With C = 0.20, what signed force acts in the members if tension is positive?",
+      "unit": "kN",
+      "answer": -5.6,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "A compressed member has negative force."
+        ],
+        [
+          "Setup",
+          "\\(F_m=-F_i+(1-C)P\\)."
+        ]
+      ],
+      "solution": [
+        "\\(F_m=-12+0.80(8)=-5.6\\) kN.",
+        "Check with the bolt tension. \\(13.6-5.6=8\\) kN."
+      ],
+      "feedback": "The contact magnitude is 5.6 kN and the signed force is negative.",
+      "mistakes": [
+        {
+          "value": 5.6,
+          "feedback": "The question asks for the signed member force."
+        },
+        {
+          "value": -10.4,
+          "feedback": "The member increment uses the complement of C."
+        },
+        {
+          "value": 6.4,
+          "feedback": "That is the change in member force."
+        }
+      ],
+      "tryAgain": "A compressed member has negative force. \\(F_m=-F_i+(1-C)P\\)."
+    },
+    {
+      "prompt": "A centered joint has 9 kN initial preload. The bolt rate is 150 kN/mm and the stack rate is 450 kN/mm. What outside pull just removes all compression?",
+      "unit": "kN",
+      "answer": 12.0,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Find the rate fraction carried by the stack."
+        ],
+        [
+          "Setup",
+          "\\(P_{\\rm sep}=F_i/(1-C)\\)."
+        ]
+      ],
+      "solution": [
+        "\\(C=150/(150+450)=0.25\\).",
+        "Each additional kilonewton of applied pull removes 0.75 kN of compression. Nine divided by 0.75 gives 12 kN."
+      ],
+      "feedback": "At this point tension equals the entire applied pull.",
+      "mistakes": [
+        {
+          "value": 36,
+          "feedback": "Use the share that unloads the plates."
+        },
+        {
+          "value": 9,
+          "feedback": "The bolt stretches as the clamp unloads."
+        }
+      ],
+      "tryAgain": "Find the rate fraction carried by the stack. \\(P_{\\rm sep}=F_i/(1-C)\\)."
+    },
+    {
+      "prompt": "At a pull of 12 kN a simple axial joint just opens. Raise the pull to 14 kN with the bolt still elastic and the faces clear. Which pair gives bolt tension and contact magnitude?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "12.5 kN and −1.5 kN",
+          "feedback": "Negative contact would require adhesion."
+        },
+        {
+          "label": "14 kN and zero",
+          "feedback": "Only the bolt can carry force across the open interface."
+        },
+        {
+          "label": "14 kN and 2 kN",
+          "feedback": "The force difference here is only 12 kN."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Determine whether contact is still available."
+        ],
+        [
+          "Setup",
+          "Use \\(F_b-Q=P\\) with the physical constraint \\(Q\\ge0\\)."
+        ]
+      ],
+      "solution": [
+        "Above the separation pull the pressure vanishes.",
+        "The contact magnitude is zero, leaving \\(F_b=P=14\\) kN."
+      ]
+    }
+  ],
+  "studio-51": [
+    {
+      "prompt": "A bolt starts at 8 kN tension. Its joint constant is 0.20. A 5 kN outside pull acts per bolt. Proof load is 12 kN. Find the proof factor using present total tension.",
+      "unit": "",
+      "answer": 1.3333333333333333,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Use the full tension including preload."
+        ],
+        [
+          "Setup",
+          "Check opening, then use \\(n_p=F_p/(F_i+CP)\\)."
+        ]
+      ],
+      "solution": [
+        "Opening starts at \\(8/0.8=10\\) kN per bolt. The 5 kN service pull stays below this.",
+        "The tension is \\(8+0.20(5)=9\\) kN. The proof factor is \\(12/9=1.333\\)."
+      ],
+      "feedback": "This compares proof with total tension at the stated service condition.",
+      "mistakes": [
+        {
+          "value": 4,
+          "feedback": "That is the multiplier from extending the closed force law."
+        },
+        {
+          "value": 2,
+          "feedback": "This is the separation multiplier."
+        },
+        {
+          "value": 2.4,
+          "feedback": "This compares proof directly with outside pull."
+        }
+      ],
+      "tryAgain": "Use the full tension including preload. Check opening, then use \\(n_p=F_p/(F_i+CP)\\)."
+    },
+    {
+      "prompt": "Keep the same 8 kN preload, 0.20 joint constant and 12 kN proof load. At what outside pull does tension actually reach proof if the faces can open?",
+      "unit": "kN",
+      "answer": 12,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Check the order of opening and proof along the applied-load axis."
+        ],
+        [
+          "Setup",
+          "Compare \\(P_{\\rm sep}=F_i/(1-C)\\) with \\((F_p-F_i)/C\\)."
+        ]
+      ],
+      "solution": [
+        "The closed law would predict proof at 20 kN, but the joint opens at 10 kN.",
+        "Once open, \\(F_b=P\\). The bolt reaches proof at 12 kN."
+      ],
+      "feedback": "An open contact has zero remaining compression.",
+      "mistakes": [
+        {
+          "value": 20,
+          "feedback": "The joint has opened earlier."
+        },
+        {
+          "value": 10,
+          "feedback": "This is the first loss of compression."
+        },
+        {
+          "value": 4,
+          "feedback": "This is how much bolt tension can be added."
+        }
+      ],
+      "tryAgain": "Check the order of opening and proof along the applied-load axis. Compare \\(P_{\\rm sep}=F_i/(1-C)\\) with \\((F_p-F_i)/C\\)."
+    },
+    {
+      "prompt": "A closed connection sees 2 to 10 kN outside pull per bolt. The joint constant is 0.25, preload is 12 kN and tensile area is 50 mm². What is the nominal alternating bolt stress?",
+      "unit": "MPa",
+      "answer": 20.0,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Take half the range of actual bolt force and divide by the tensile area."
+        ],
+        [
+          "Setup",
+          "\\(\\sigma_a=C(P_{\\max}-P_{\\min})/(2A_t)\\)."
+        ]
+      ],
+      "solution": [
+        "The bolt force varies from \\(12.5\\) to \\(14.5\\) kN. The force amplitude is 1 kN.",
+        "\\(1000/50=20\\) MPa. The mean is 270 MPa."
+      ],
+      "feedback": "The preload cancels out of the range while the joint stays closed.",
+      "mistakes": [
+        {
+          "value": 40,
+          "feedback": "That is the full stress range."
+        },
+        {
+          "value": 25,
+          "feedback": "The minimum outside pull exceeds zero."
+        },
+        {
+          "value": 80,
+          "feedback": "Only a quarter of the range reaches the bolt."
+        }
+      ],
+      "tryAgain": "Take half the range of actual bolt force and divide by the tensile area. \\(\\sigma_a=C(P_{\\max}-P_{\\min})/(2A_t)\\)."
+    },
+    {
+      "prompt": "A gasket makes the member stack more compliant while the retained preload and bolt stiffness stay fixed. The cover stays closed over the cycle. What happens at a fixed peak pull?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Both bolt tension and clamp fall.",
+          "feedback": "The bolt takes a larger fraction of the added pull."
+        },
+        {
+          "label": "Both bolt tension and remaining clamp rise.",
+          "feedback": "The bolt sees more extra tension and the stack gives up less compression."
+        },
+        {
+          "label": "The bolt force stays fixed because preload stays fixed.",
+          "feedback": "Initial force and service force differ."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Follow the change in the stiffness ratio first."
+        ],
+        [
+          "Setup",
+          "\\(C=k_b/(k_b+k_m)\\), \\(F_b=F_i+CP\\), and \\(Q=F_b-P\\)."
+        ]
+      ],
+      "solution": [
+        "Lower stack stiffness raises C. The present tension and the remaining clamp both increase.",
+        "With the same pull range, the bolt sees a larger stress amplitude. Recheck the fatigue margin."
+      ]
+    }
+  ],
+  "studio-52": [
+    {
+      "prompt": "A three-start power screw has 1.5 mm pitch. A guided nut must move 18 mm. How many complete revolutions are needed?",
+      "unit": "turns",
+      "answer": 4,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Track a single thread for an entire turn."
+        ],
+        [
+          "Setup",
+          "The lead per revolution is the number of starts times the pitch. Divide the required motion by that lead."
+        ]
+      ],
+      "solution": [
+        "One turn advances \\(3(1.5)=4.5\\) mm.",
+        "The travel requires \\(18/4.5=4\\) turns."
+      ],
+      "feedback": "Four turns give the required travel.",
+      "mistakes": [
+        {
+          "value": 12,
+          "feedback": "That uses the pitch alone. There are three starts."
+        },
+        {
+          "value": 4.5,
+          "feedback": "This is the distance per turn. Divide the travel by that distance."
+        },
+        {
+          "value": 6,
+          "feedback": "The number of starts multiplies the pitch to obtain travel per turn."
+        }
+      ],
+      "tryAgain": "Track a single thread for an entire turn. The lead per revolution is the number of starts times the pitch. Divide the required motion by that lead."
+    },
+    {
+      "prompt": "A square screw of mean diameter 12 mm and lead 3 mm raises 60 N. Sliding friction is 0.10 at the thread and 0.05 at a mean collar diameter of 18 mm. What positive input torque maintains a steady lift?",
+      "unit": "N·mm",
+      "answer": 92.16646803209859,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "Unwrap one turn, then add the torque at the collar."
+        ],
+        [
+          "Setup",
+          "Use \\(t=\\ell/(\\pi d_m)\\) and \\(T_{\\mathrm{in}}=(Fd_m/2)(f+t)/(1-ft)+f_c Fd_c/2\\)."
+        ]
+      ],
+      "solution": [
+        "The slope is \\(3/(12\\pi)=0.07958\\). The thread requires \\(60(6)(0.10+0.07958)/(1-0.10(0.07958))=65.17\\) N·mm.",
+        "The collar adds \\(0.05(60)(9)=27\\) N·mm. Total input torque is \\(92.17\\) N·mm."
+      ],
+      "feedback": "Both sliding contacts are included.",
+      "mistakes": [
+        {
+          "value": 65.16646803209859,
+          "feedback": "Include the resisting collar."
+        },
+        {
+          "value": 119.16646803209859,
+          "feedback": "The collar arm is half its diameter."
+        },
+        {
+          "value": 34.2940659112085,
+          "feedback": "That fraction describes lowering."
+        },
+        {
+          "value": 0.092,
+          "feedback": "Convert the result to newton millimeters."
+        }
+      ],
+      "tryAgain": "Unwrap one turn, then add the torque at the collar. Use \\(t=\\ell/(\\pi d_m)\\) and \\(T_{\\mathrm{in}}=(Fd_m/2)(f+t)/(1-ft)+f_c Fd_c/2\\)."
+    },
+    {
+      "prompt": "Double the lead to 6 mm on a 12 mm mean-diameter square screw under 60 N. Use sliding coefficients 0.10 at the thread and 0.05 at the 18 mm mean-diameter collar. What is the signed input torque for steady descent? Positive acts toward lowering.",
+      "unit": "N·mm",
+      "answer": 6.037843568314511,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "The load may overpower the thread alone. Include every resisting interface before interpreting the sign."
+        ],
+        [
+          "Setup",
+          "Form \\(t=6/(12\\pi)\\) and use \\(T_{L,\\mathrm{in}}=(60)(6)(0.10-t)/(1+0.10t)+(0.05)(60)(9)\\)."
+        ]
+      ],
+      "solution": [
+        "The slope rises to 0.15915. The thread contribution is \\(-20.96\\) N·mm.",
+        "The collar adds \\(27\\) N·mm. The result \\(+6.04\\) N·mm means a small push toward lowering is required."
+      ],
+      "feedback": "The resisting collar more than offsets the negative thread torque.",
+      "mistakes": [
+        {
+          "value": -20.96215643168549,
+          "feedback": "That is the signed thread contribution. Add the collar."
+        },
+        {
+          "value": 47.962156431685486,
+          "feedback": "Retain the negative sign when adding the thread torque."
+        },
+        {
+          "value": -6.037843568314511,
+          "feedback": "Positive along lowering was specified."
+        }
+      ],
+      "tryAgain": "The load may overpower the thread alone. Include every resisting interface before interpreting the sign. Form \\(t=6/(12\\pi)\\) and use \\(T_{L,\\mathrm{in}}=(60)(6)(0.10-t)/(1+0.10t)+(0.05)(60)(9)\\)."
+    },
+    {
+      "prompt": "A square thread has slope 0.090, estimated sliding coefficient 0.080 and measured static coefficient 0.11 under clean test conditions. Ignore collar drag. Which prediction fits this model?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "The load immediately drives the screw at rest.",
+          "feedback": "Check the available static grip at rest."
+        },
+        {
+          "label": "It can hold at rest under the test conditions and need braking during steady descent.",
+          "feedback": "Static grip exceeds the slope. During sliding, the slope exceeds friction."
+        },
+        {
+          "label": "It needs a positive lowering push all the way down.",
+          "feedback": "Once sliding, the smaller coefficient controls."
+        },
+        {
+          "label": "It is guaranteed to hold under vibration.",
+          "feedback": "A static test under one surface condition gives no such guarantee."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Separate the onset of motion from sliding at constant speed."
+        ],
+        [
+          "Setup",
+          "Compare both coefficients with 0.090. Which belongs in each test?"
+        ]
+      ],
+      "solution": [
+        "At rest \\(0.11>0.090\\), so the available static grip suffices in the test.",
+        "While sliding, \\(0.080-0.090<0\\). The signed lowering torque is negative. A brake would control slow descent."
+      ]
+    }
+  ],
+  "studio-53": [
+    {
+      "prompt": "An unloaded linear compression spring starts at zero force. The installed position compresses it by 5 mm and service adds 3 mm. The permitted force range is 18 to 27 N. Which rate works over the whole stroke?",
+      "answer": 3,
+      "options": [
+        {
+          "label": "3.0 N/mm",
+          "feedback": "Connecting the force limits over the extra motion misses the required starting force."
+        },
+        {
+          "label": "3.375 N/mm",
+          "feedback": "This gives 27 N at 8 mm but less than 18 N at 5 mm."
+        },
+        {
+          "label": "3.6 N/mm",
+          "feedback": "The first point reaches 18 N, but the last exceeds 27 N."
+        },
+        {
+          "label": "None at this fixed setting",
+          "feedback": "The lower bound exceeds the upper bound. Change the setting, travel or permissible force window."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Check the absolute compression at the two endpoints."
+        ],
+        [
+          "Setup",
+          "Require both \\(5k\\ge18\\) and \\(8k\\le27\\)."
+        ]
+      ],
+      "solution": [
+        "The first bound gives \\(k\\ge3.60\\) N/mm. The second gives \\(k\\le3.375\\) N/mm.",
+        "There is no acceptable rate at this setting. A change to the installed compression could restore feasibility."
+      ]
+    },
+    {
+      "prompt": "A spring has squared and ground ends, 12 total turns, 2 mm wire, 20 mm outside diameter and shear modulus 81,000 MPa. Estimate the linear rate.",
+      "unit": "N/mm",
+      "answer": 2.7777777777777777,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "Use mean coil diameter and active turns."
+        ],
+        [
+          "Setup",
+          "Find \\(D=D_{\\rm out}-d\\), \\(N_a=N_t-2\\), then \\(k=Gd^4/(8D^3N_a)\\)."
+        ]
+      ],
+      "solution": [
+        "Use \\(D=20-2=18\\) mm and \\(N_a=12-2=10\\).",
+        "The result is \\(81000(2)^4/[8(18)^3(10)]=2.778\\) N/mm."
+      ],
+      "feedback": "Both the coil diameter and the active turn count refer to the twisting wire.",
+      "mistakes": [
+        {
+          "value": 2.025,
+          "feedback": "That uses the outside diameter instead of the mean."
+        },
+        {
+          "value": 2.314814814814815,
+          "feedback": "The two closed ends contribute to solid height but are inactive for rate."
+        },
+        {
+          "value": 1.6875,
+          "feedback": "Check both the diameter and the number of active coils."
+        }
+      ],
+      "tryAgain": "Use mean coil diameter and active turns. Find \\(D=D_{\\rm out}-d\\), \\(N_a=N_t-2\\), then \\(k=Gd^4/(8D^3N_a)\\)."
+    },
+    {
+      "prompt": "A 40 N spring force acts through a coil of mean diameter 18 mm made of 2 mm wire. Use the combined shear factor \\(K_B=(4C+2)/(4C-3)\\). Find the corrected inside shear stress.",
+      "unit": "MPa",
+      "answer": 263.9078329087428,
+      "tolerance": 0.25,
+      "hints": [
+        [
+          "Concept",
+          "Start with torsion at the wire surface and apply the combined correction once."
+        ],
+        [
+          "Setup",
+          "Calculate \\(C=D/d\\) and \\(\\tau=K_B\\,8FD/(\\pi d^3)\\)."
+        ]
+      ],
+      "solution": [
+        "The index is 9. The combined factor is \\(38/33=1.1515\\).",
+        "Torsion contributes \\(8(40)(18)/[\\pi(2)^3]=229.18\\) MPa. Apply \\(38/33\\) once to obtain \\(263.91\\) MPa."
+      ],
+      "feedback": "This includes the direct shear and curvature corrections.",
+      "mistakes": [
+        {
+          "value": 229.1831180523293,
+          "feedback": "This is straight-wire torsion alone."
+        },
+        {
+          "value": 278.56937918145076,
+          "feedback": "The combined correction already accounts for direct shear."
+        },
+        {
+          "value": 527.8156658174856,
+          "feedback": "The torque arm is half the mean diameter."
+        }
+      ],
+      "tryAgain": "Start with torsion at the wire surface and apply the combined correction once. Calculate \\(C=D/d\\) and \\(\\tau=K_B\\,8FD/(\\pi d^3)\\)."
+    },
+    {
+      "prompt": "A screw imposes 9 mm total motion across a 3 N/mm spring and a flexible frame in series. Assuming no other compliance, what minimum linear frame stiffness gives at least 24 N?",
+      "unit": "N/mm",
+      "answer": 24,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "Both elements carry the same force and their displacements add."
+        ],
+        [
+          "Setup",
+          "At \\(F=24\\) N subtract \\(F/k\\) from the 9 mm motion. That remainder is the allowed frame movement."
+        ]
+      ],
+      "solution": [
+        "The spring takes \\(24/3=8\\) mm. The frame can take at most \\(9-8=1\\) mm.",
+        "The lower bound is \\(k_f=24/1=24\\) N/mm. Check \\(9/(1/3+1/24)=24\\) N."
+      ],
+      "feedback": "The frame consumes one millimeter at the minimum acceptable load.",
+      "mistakes": [
+        {
+          "value": 2.6666666666666665,
+          "feedback": "That is the required stiffness of the whole series combination."
+        },
+        {
+          "value": 3,
+          "feedback": "That is the spring rate alone."
+        },
+        {
+          "value": 1,
+          "feedback": "That is the allowable frame deflection in millimeters."
+        }
+      ],
+      "tryAgain": "Both elements carry the same force and their displacements add. At \\(F=24\\) N subtract \\(F/k\\) from the 9 mm motion. That remainder is the allowed frame movement."
+    }
+  ],
+  "studio-54": [
+    {
+      "prompt": "A 500 mm test rail has a pin at the left and a roller at the right. A downward 960 N load acts 200 mm from the pin. A solver gives 480 N upward at each end. What should the right reaction be?",
+      "unit": "N",
+      "answer": 384.0,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "The two reported forces add correctly. Test the moments too."
+        ],
+        [
+          "Setup",
+          "Take moments about the pin. Only the 960 N load and the right reaction \\(R_2\\) have nonzero arms."
+        ]
+      ],
+      "solution": [
+        "\\(500R_2=960(200)\\) in N·mm, so \\(R_2=384\\) N.",
+        "The left reaction must be 576 N. Equal reactions would leave a net moment of 48,000 N·mm. Check where the force was applied."
+      ],
+      "feedback": "Only the smaller share belongs to the more distant support.",
+      "mistakes": [
+        {
+          "value": 480,
+          "feedback": "Equal reactions would put the load at the center."
+        },
+        {
+          "value": 576,
+          "feedback": "That is the force at the pin."
+        },
+        {
+          "value": 960,
+          "feedback": "The two supports together supply this much."
+        }
+      ],
+      "tryAgain": "The two reported forces add correctly. Test the moments too. Take moments about the pin. Only the 960 N load and the right reaction \\(R_2\\) have nonzero arms."
+    },
+    {
+      "prompt": "A model of a simply supported rail has correct force balance. Its end slopes are both zero and the solver reports nonzero end moments. What should you inspect first?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Increase the number of beam elements.",
+          "feedback": "Refining preserves any mistaken constraints."
+        },
+        {
+          "label": "Increase the modulus to reduce the end moments.",
+          "feedback": "A free turn at a simple support requires zero reaction moment independently of the modulus."
+        },
+        {
+          "label": "Check which end rotations were locked.",
+          "feedback": "The specified pin and roller both allow turning."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Think about the motion each physical support permits."
+        ],
+        [
+          "Setup",
+          "Ask what must be present to keep the ends horizontal while the middle bends."
+        ]
+      ],
+      "solution": [
+        "A locked turn produces a support moment. A pin or roller has no such moment reaction in this model.",
+        "Free both turns. Retain the pin translations and the roller height. Recheck the deformed shape and both balances."
+      ]
+    },
+    {
+      "prompt": "A team refines a mesh without changing the physical model. The positive drop at the same gauge changes from 0.1220 mm to 0.1250 mm. What is the absolute percentage change relative to the finer result?",
+      "unit": "%",
+      "answer": 2.4,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Keep the output, location and sign convention fixed."
+        ],
+        [
+          "Setup",
+          "Use \\(100|d_{\\rm fine}-d_{\\rm coarse}|/|d_{\\rm fine}|\\)."
+        ]
+      ],
+      "solution": [
+        "The absolute change is \\(0.0030\\) mm. Divide by \\(0.1250\\) mm and multiply by 100 to obtain 2.40%.",
+        "This is a difference between two approximations. A tighter tolerance calls for another refinement."
+      ],
+      "feedback": "The finer result supplies the denominator. This test alone does not measure physical accuracy.",
+      "mistakes": [
+        {
+          "value": 2.459,
+          "feedback": "That uses the coarser result as the reference."
+        },
+        {
+          "value": 0.024,
+          "feedback": "Convert the ratio to percent."
+        },
+        {
+          "value": 0.003,
+          "feedback": "That is the change in millimeters."
+        }
+      ],
+      "tryAgain": "Keep the output, location and sign convention fixed. Use \\(100|d_{\\rm fine}-d_{\\rm coarse}|/|d_{\\rm fine}|\\)."
+    },
+    {
+      "prompt": "A 2D model routes a 400 N support force through one node. Successive refinements give 8, 16 and 32 MPa at the nearest cell center. A real pad measures 10 by 8 mm. Which conclusion is supported?",
+      "answer": 0,
+      "options": [
+        {
+          "label": "With full contact, the pad averages 5 MPa. Model its footprint before using a peak.",
+          "feedback": "A finite area gives a mean pressure. The growing point result has no demonstrated limit."
+        },
+        {
+          "label": "Use 32 MPa as the converged peak.",
+          "feedback": "The nearest reading still doubles each time."
+        },
+        {
+          "label": "Average all three peaks for a design pressure.",
+          "feedback": "The mesh changes the sampling distance from the restraint. A mean of those samples has no fixed physical meaning."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Separate load divided by real area from a point stress."
+        ],
+        [
+          "Setup",
+          "Use \\(\\bar p=F/A\\) for the average. Track a physically defined local quantity separately."
+        ]
+      ],
+      "solution": [
+        "\\(400/(10\\times8)=5\\) N/mm², or 5 MPa, with full contact.",
+        "Include the real pad shape, load transfer and edge geometry before interpreting a local stress."
+      ]
+    },
+    {
+      "prompt": "A guide has 8 mm total travel at its light setting and a 2.53125 N/mm spring. Another load already opens the seat by 0.030 mm. What minimum linear support stiffness still gives 20 N?",
+      "unit": "N/mm",
+      "answer": 290.8438061041285,
+      "tolerance": 0.05,
+      "hints": [
+        [
+          "Concept",
+          "The separate opening uses some of the available travel before the guide force flexes the support."
+        ],
+        [
+          "Setup",
+          "At the limit use \\(8=0.030+20/2.53125+20/k_b\\) in millimeters."
+        ]
+      ],
+      "solution": [
+        "Guide spring compression is \\(20/2.53125=7.901235\\) mm. The support may open another \\(8-0.030-7.901235=0.068765\\) mm.",
+        "The limiting support rate is \\(20/0.068765\\approx290.84\\) N/mm. A 250 N/mm support fails this revised requirement."
+      ],
+      "feedback": "The independent opening raises the required stiffness. There is still no tolerance margin at equality.",
+      "mistakes": [
+        {
+          "value": 202.5,
+          "feedback": "That threshold assumed zero independent opening."
+        },
+        {
+          "value": 666.667,
+          "feedback": "The 0.030 mm is travel already lost. Find what remains for the support."
+        },
+        {
+          "value": 2.5,
+          "feedback": "That calculation allocates the full travel to a single spring."
+        }
+      ],
+      "tryAgain": "The separate opening uses some of the available travel before the guide force flexes the support. At the limit use \\(8=0.030+20/2.53125+20/k_b\\) in millimeters."
+    }
+  ],
+  "studio-55": [
+    {
+      "prompt": "A strip runs at 1.2 m/s under 25 N tension. The finished radius increases to 0.36 m. What angular speed maintains line speed at the finish?",
+      "unit": "rad/s",
+      "answer": 3.3333333333333335,
+      "tolerance": 0.005,
+      "hints": [
+        [
+          "Concept",
+          "The surface speed should match the strip speed."
+        ],
+        [
+          "Setup",
+          "\\(\\omega=v/R\\)."
+        ]
+      ],
+      "solution": [
+        "\\(\\omega=1.2/0.36=3.333\\) rad/s.",
+        "Check power with \\(T=25(0.36)=9\\) N·m. The product is 30 W, also \\(25(1.2)\\)."
+      ],
+      "feedback": "A larger radius needs a lower angular speed at the same strip speed.",
+      "mistakes": [
+        {
+          "value": 0.432,
+          "feedback": "Divide line speed by the radius."
+        },
+        {
+          "value": 9,
+          "feedback": "That is the torque in N·m."
+        }
+      ],
+      "tryAgain": "The surface speed should match the strip speed. \\(\\omega=v/R\\)."
+    },
+    {
+      "prompt": "A second motor has an absolute torque limit of 4 N·m and no useful torque at 22 rad/s or higher. A drum needs 9 N·m at the finish and 10 rad/s at the core. A fixed reducer has efficiency 0.90. Which ratio can work over the range?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "2.0",
+          "feedback": "The maximum geared torque is 7.2 N·m."
+        },
+        {
+          "label": "2.5",
+          "feedback": "The motor would need 25 rad/s at the core."
+        },
+        {
+          "label": "No fixed ratio",
+          "feedback": "The lower torque bound exceeds the speed upper bound."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Use a favorable bound on output torque at the finish and a hard speed bound at the core."
+        ],
+        [
+          "Setup",
+          "Use \\(\\eta iT_m\\ge9\\) and \\(10i<22\\)."
+        ]
+      ],
+      "solution": [
+        "Required torque forces \\(i\\ge9/(0.9\\cdot4)=2.50\\).",
+        "The motor speed requires \\(i<2.20\\). The intervals have no shared value."
+      ]
+    },
+    {
+      "prompt": "A roll has 0.10 m inner radius, 0.30 m outer radius and 0.25 m width. Its packed bulk density is 300 kg/m³. Find the cloth mass, excluding the core.",
+      "unit": "kg",
+      "answer": 18.849555921538755,
+      "tolerance": 0.02,
+      "hints": [
+        [
+          "Concept",
+          "Use the volume between the inner and outer cylindrical surfaces."
+        ],
+        [
+          "Setup",
+          "\\(m=\\rho\\pi b(R^2-r^2)\\)."
+        ]
+      ],
+      "solution": [
+        "The volume is \\(\\pi(0.25)(0.09-0.01)=0.06283\\) m³.",
+        "The material mass is 18.85 kg."
+      ],
+      "feedback": "The supplied density already accounts for packing.",
+      "mistakes": [
+        {
+          "value": 21.21,
+          "feedback": "Remove the core volume."
+        },
+        {
+          "value": 9.42,
+          "feedback": "Subtract squared radii. Squaring the difference gives a different result."
+        }
+      ],
+      "tryAgain": "Use the volume between the inner and outer cylindrical surfaces. \\(m=\\rho\\pi b(R^2-r^2)\\)."
+    },
+    {
+      "prompt": "A shaft drops 0.11 mm relative to the bearings. The left support drops 0.02 mm, and the right support drops 0.04 mm. Find the downward movement at the midpoint relative to the bench.",
+      "unit": "mm",
+      "answer": 0.14,
+      "tolerance": 0.0005,
+      "hints": [
+        [
+          "Concept",
+          "At the midpoint interpolate the straight line between the two support positions."
+        ],
+        [
+          "Setup",
+          "\\(\\delta=\\delta_{\\rm bend}+(\\delta_L+\\delta_R)/2\\)."
+        ]
+      ],
+      "solution": [
+        "The support line descends 0.03 mm at the center.",
+        "Add the 0.11 mm of bending to get 0.14 mm total."
+      ],
+      "feedback": "The tilt of the support line is accounted for by interpolation.",
+      "mistakes": [
+        {
+          "value": 0.17,
+          "feedback": "The drops at the two supports occur side by side."
+        },
+        {
+          "value": 0.11,
+          "feedback": "Include the support motion."
+        }
+      ],
+      "tryAgain": "At the midpoint interpolate the straight line between the two support positions. \\(\\delta=\\delta_{\\rm bend}+(\\delta_L+\\delta_R)/2\\)."
+    }
+  ],
+  "studio-56": [
+    {
+      "prompt": "A simply supported shaft carries a central force. The bearing span and body diameter have independent tolerances. The centered roll width and bearing widths are fixed. Which combination should be checked?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Use maximum span for both sag and axial room.",
+          "feedback": "Longer span gives the roll more space."
+        },
+        {
+          "label": "Use maximum span and minimum diameter for sag, then minimum span for axial room.",
+          "feedback": "The two checks have different worst cases."
+        },
+        {
+          "label": "Use minimum span and maximum diameter for both.",
+          "feedback": "That combination makes bending unusually small."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Write one relationship per requirement."
+        ],
+        [
+          "Setup",
+          "Bending varies as \\(L^3/d^4\\) and centered axial room grows with span."
+        ]
+      ],
+      "solution": [
+        "For sag, use the most flexible permitted geometry.",
+        "For axial room, bring the supports together. Include face width tolerances and centering error in a detailed stack."
+      ]
+    },
+    {
+      "prompt": "A 320 mm wide centered roll fits between identical 18 mm bearings. Their center distance is 390 ± 2 mm. Find minimum room on one side between the roll and bearing faces. Ignore housing projections.",
+      "unit": "mm",
+      "answer": 25.0,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Use the shortest span for minimum space."
+        ],
+        [
+          "Setup",
+          "Two half bearing widths together use 18 mm."
+        ]
+      ],
+      "solution": [
+        "\\(g=(388-320-18)/2=25\\) mm.",
+        "Allocate housing projections and service access before accepting the arrangement."
+      ],
+      "feedback": "The two sides share one total available gap.",
+      "mistakes": [
+        {
+          "value": 50,
+          "feedback": "Divide the total room equally."
+        },
+        {
+          "value": 26,
+          "feedback": "Use the lower span limit."
+        },
+        {
+          "value": 16,
+          "feedback": "Only half of each bearing width lies between the two centers."
+        }
+      ],
+      "tryAgain": "Use the shortest span for minimum space. Two half bearing widths together use 18 mm."
+    },
+    {
+      "prompt": "In a stationary test the shaft center drops 0.145 mm. Its supports move down 0.030 and 0.050 mm. What part of the center movement comes from bending?",
+      "unit": "mm",
+      "answer": 0.105,
+      "tolerance": 0.0005,
+      "hints": [
+        [
+          "Concept",
+          "Subtract movement of the support line at the midpoint."
+        ],
+        [
+          "Setup",
+          "\\(\\delta_b=y_C-(y_L+y_R)/2\\)."
+        ]
+      ],
+      "solution": [
+        "The support line moves \\(0.040\\) mm.",
+        "The shaft bends 0.105 mm relative to that line. Use the full 0.145 mm to check alignment to the bench."
+      ],
+      "feedback": "Measurement reference determines the useful comparison.",
+      "mistakes": [
+        {
+          "value": 0.145,
+          "feedback": "This includes both support motion and bending."
+        },
+        {
+          "value": 0.065,
+          "feedback": "Interpolate the support movements before subtracting."
+        }
+      ],
+      "tryAgain": "Subtract movement of the support line at the midpoint. \\(\\delta_b=y_C-(y_L+y_R)/2\\)."
+    },
+    {
+      "prompt": "A direct motor costs $45 more than a geared drive. It saves 5 W for 12,000 steady hours at $0.20/kWh. What extra service cost on the geared drive would make the two totals equal?",
+      "unit": "USD",
+      "answer": 33,
+      "tolerance": 0.01,
+      "hints": [
+        [
+          "Concept",
+          "Subtract the energy savings from the up-front premium."
+        ],
+        [
+          "Setup",
+          "Convert watt hours to kilowatt hours before multiplying by the tariff."
+        ]
+      ],
+      "solution": [
+        "The saving is 60 kWh or $12.",
+        "After energy, the geared drive remains $33 cheaper. Exactly $33 in extra service makes them equal."
+      ],
+      "feedback": "A larger service difference would favor the direct motor if it meets the technical requirements.",
+      "mistakes": [
+        {
+          "value": 12,
+          "feedback": "That is only the saving on electricity."
+        },
+        {
+          "value": 45,
+          "feedback": "Include electricity in both totals."
+        },
+        {
+          "value": 57,
+          "feedback": "Energy savings offset some of the initial premium."
+        }
+      ],
+      "tryAgain": "Subtract the energy savings from the up-front premium. Convert watt hours to kilowatt hours before multiplying by the tariff."
+    }
   ]
 });
