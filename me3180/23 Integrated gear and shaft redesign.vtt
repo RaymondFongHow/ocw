@@ -1,193 +1,470 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:06.003
-Set up a simply supported shaft with a spur
-pinion at midspan. The two bearings are 500
+00:00:00.250 --> 00:00:04.772
+Suppose a gear keeps moving out of
+alignment even though the shaft has
 
 2
-00:00:06.003 --> 00:00:11.227
-millimetres apart. The pinion has a
-60-millimetre pitch diameter and carries 40
+00:00:04.772 --> 00:00:09.617
+never cracked. Which check could explain
+that? Start with the central gear.
 
 3
-00:00:11.227 --> 00:00:12.814
-newton metres of torque.
+00:00:09.617 --> 00:00:14.333
+Its pitch diameter, d sub p, is sixty
+millimetres. The support spacing is
 
 4
-00:00:13.208 --> 00:00:18.676
-Divide torque by the pitch radius to get
-1,333 newtons tangentially. The tooth
+00:00:14.333 --> 00:00:18.467
+five hundred millimetres. We’ll
+neglect shaft weight and thrust.
 
 5
-00:00:18.676 --> 00:00:24.846
-pressure angle makes a perpendicular radial
-component. Multiply by tangent of 20 degrees
+00:00:18.875 --> 00:00:24.451
+Read the little end view. The horizontal
+red arrow is tooth force along the tangent.
 
 6
-00:00:24.846 --> 00:00:26.668
-to find about 485 newtons.
+00:00:24.451 --> 00:00:29.695
+Divide forty thousand newton millimetres
+by the thirty millimetre pitch radius.
 
 7
-00:00:27.083 --> 00:00:33.165
-The tangential and radial tooth loads form a
-right triangle in the plane across the
+00:00:29.695 --> 00:00:33.015
+That gives 1,333 newtons.
+The pressure angle, phi,
 
 8
-00:00:33.165 --> 00:00:39.540
-shaft. Their combined magnitude is 1,418.9
-newtons. Because the load is at midspan, the
+00:00:33.015 --> 00:00:37.263
+sets the radial component through
+the tangent of twenty degrees.
 
 9
-00:00:39.540 --> 00:00:43.423
-bearings share it equally, about 709.45
-newtons each.
+00:00:37.667 --> 00:00:41.952
+Combine the two perpendicular
+loads with the Pythagorean theorem.
 
 10
-00:00:43.833 --> 00:00:49.682
-The bending moment grows linearly from each
-simple support toward the load. At the
+00:00:41.952 --> 00:00:47.292
+That gives 1,418.9 newtons. Look at the
+side view in the plane of that resultant.
 
 11
-00:00:49.682 --> 00:00:55.744
-centre, multiply one bearing reaction by
-half the span. The maximum resultant bending
+00:00:47.292 --> 00:00:51.511
+The gear sits at midspan, so each
+bearing carries half the load.
 
 12
-00:00:55.744 --> 00:00:57.955
-moment is 177.36 newton metres.
+00:00:51.917 --> 00:00:56.824
+The triangle below the shaft shows
+bending moment along its length.
 
 13
-00:00:59.000 --> 00:01:04.643
-Follow a material point on the shaft as it
-rotates under the fixed transverse load. The
+00:00:56.824 --> 00:01:00.047
+The largest value is right beneath the gear.
 
 14
-00:01:04.643 --> 00:01:10.351
-bending stress reverses each revolution and
-the torque remains steady. We want a fatigue
+00:01:00.047 --> 00:01:05.320
+Multiply one reaction by half the
+span. That gives 177.36 newton metres.
 
 15
-00:01:10.351 --> 00:01:14.892
-factor of at least two and centre deflection
-at most 0.15 millimetres.
+00:01:05.320 --> 00:01:08.982
+The load direction stays
+fixed as the shaft turns.
 
 16
-00:01:15.292 --> 00:01:21.892
-Try a 35-millimetre diameter for the fatigue
-check. The equivalent alternating component
+00:01:10.042 --> 00:01:13.991
+Imagine a tiny paint dot on the
+top of our shaft at midspan.
 
 17
-00:01:21.892 --> 00:01:28.342
-is 67.42 megapascals and the mean component
-is 10.70. The displayed Goodman expression
+00:01:13.991 --> 00:01:16.756
+The shaft sags under the steady gear load.
 
 18
-00:01:28.342 --> 00:01:34.192
-gives 2.82, above the fatigue target. Peak
-yielding requires a separate check.
+00:01:16.756 --> 00:01:20.705
+Fibres at the top shorten, so
+the dot starts in compression.
 
 19
-00:01:34.583 --> 00:01:40.200
-Use the simply supported, centre-loaded beam
-relation. Force times span cubed is divided
+00:01:20.705 --> 00:01:25.379
+Half a turn later, where is that same
+dot and what stress does it feel?
 
 20
-00:01:40.200 --> 00:01:45.433
-by forty-eight times Young's modulus times
-the section moment of inertia. With the
+00:01:28.792 --> 00:01:31.782
+The same piece of metal
+has rotated to the bottom.
 
 21
-00:01:45.433 --> 00:01:50.347
-trial diameter, the centre deflection is
-0.2447 millimetres, above the limit.
+00:01:31.782 --> 00:01:34.294
+The beam still sags in the same direction.
 
 22
-00:01:50.750 --> 00:01:55.905
-At fixed span, load, and material,
-deflection varies with the inverse fourth
+00:01:34.294 --> 00:01:37.643
+The bottom fibres stretch,
+so the dot now feels tension.
 
 23
-00:01:55.905 --> 00:02:01.739
-power of diameter. Scale the trial diameter
-by the fourth root of measured demand over
+00:01:37.643 --> 00:01:41.889
+Follow the plot from its negative
+starting point to the positive crest.
 
 24
-00:02:01.739 --> 00:02:06.962
-allowable demand. Meeting the deflection
-limit takes about 39.56 millimetres.
+00:01:42.292 --> 00:01:45.076
+One full turn completes one bending cycle.
 
 25
-00:02:07.375 --> 00:02:13.015
-Try a 40-millimetre shaft. The predicted
-deflection drops to 0.1434 millimetres,
+00:01:45.076 --> 00:01:48.787
+The mean bending moment is
+zero for that material point.
 
 26
-00:02:13.015 --> 00:02:19.079
-below 0.15 for the stated assumptions. This
-example illustrates why the dimension that
+00:01:48.787 --> 00:01:52.566
+The bending amplitude equals
+the maximum moment we found.
 
 27
-00:02:19.079 --> 00:02:22.392
-passes fatigue first can still be too
-flexible.
+00:01:52.566 --> 00:01:54.952
+The transmitted torque stays steady.
 
 28
-00:02:23.458 --> 00:02:28.244
-Carry the changed shaft size into the part
-design. Locate both bearing seats, the
+00:01:54.952 --> 00:01:59.592
+Its entire value goes into the mean,
+and its alternating part is zero.
 
 29
-00:02:28.244 --> 00:02:33.444
-shoulders that position components, the gear
-seat, and the keyway. Those details control
+00:02:00.667 --> 00:02:03.833
+Try a solid shaft thirty
+five millimetres in diameter.
 
 30
-00:02:33.444 --> 00:02:36.812
-how the assembly mounts and where stress can
-concentrate.
+00:02:03.833 --> 00:02:07.117
+On the left are two given
+fatigue concentration factors.
 
 31
-00:02:37.208 --> 00:02:42.729
-At 1,200 revolutions per minute and 10,000
-operating hours, the bearing sees 720
+00:02:07.117 --> 00:02:09.873
+Use the bending factor
+for the rotating stress,
 
 32
-00:02:42.729 --> 00:02:48.113
-million revolutions. Using the one-third
-power for the ideal ball bearing, the
+00:02:09.873 --> 00:02:13.392
+and the torsion factor for the
+steady shear in this example.
 
 33
-00:02:48.113 --> 00:02:53.634
-required dynamic load rating is 6.36
-kilonewtons on the 90 percent rating basis.
+00:02:13.392 --> 00:02:15.855
+Below them are the two material strengths.
 
 34
-00:02:54.042 --> 00:03:00.612
-At the 35-millimetre trial size the key
-transfers torque with about 2,286 newtons of
+00:02:16.250 --> 00:02:19.809
+Read the first expression
+from the fraction outward.
 
 35
-00:03:00.612 --> 00:03:06.791
-tangential force. Shear across the key
-section is 9.14 megapascals, and bearing
+00:02:19.809 --> 00:02:24.464
+Thirty two times bending moment,
+divided by pi times diameter cubed,
 
 36
-00:03:06.791 --> 00:03:13.048
-stress on the engaged face is 22.86. Recheck
-both after changing the final size.
+00:02:24.464 --> 00:02:29.803
+gives nominal surface stress. Multiply
+by the bending factor of one point six.
 
 37
-00:03:13.458 --> 00:03:18.823
-Use the drawing to specify seats, datums,
-fits, fillets, and retention. The bill of
+00:02:29.803 --> 00:02:33.294
+That gives 67.42 megapascals
+of alternating stress.
 
 38
-00:03:18.823 --> 00:03:23.800
-materials identifies each part, its
-quantity, and its cost. Compare cost once
+00:02:33.708 --> 00:02:36.881
+The torque fraction gives
+nominal shear stress.
 
 39
-00:03:23.800 --> 00:03:28.582
-the final geometry satisfies each required
-performance and assembly check.
+00:02:36.881 --> 00:02:41.269
+Multiply by the torsion factor,
+then by the square root of three.
+
+40
+00:02:41.269 --> 00:02:46.872
+That last step converts pure shear to a
+distortion energy equivalent normal stress.
+
+41
+00:02:46.872 --> 00:02:50.112
+The mean equivalent stress
+is 10.70 megapascals.
+
+42
+00:02:50.500 --> 00:02:53.454
+Pair alternating stress
+with the endurance limit.
+
+43
+00:02:53.454 --> 00:02:57.794
+Pair mean stress with ultimate tensile
+strength. In the modified Goodman
+
+44
+00:02:57.794 --> 00:03:02.375
+relation their sum, after division, is
+the reciprocal of the fatigue factor.
+
+45
+00:03:02.375 --> 00:03:05.389
+Take one last reciprocal
+to get the factor itself.
+
+46
+00:03:06.458 --> 00:03:09.150
+Check the two targets above the equations.
+
+47
+00:03:09.150 --> 00:03:13.443
+We need a fatigue factor of at
+least two and a centre deflection no
+
+48
+00:03:13.443 --> 00:03:17.737
+larger than 0.15 millimetres. Find
+the horizontal line on the plot.
+
+49
+00:03:17.737 --> 00:03:21.902
+A deflection above that line could
+put the gear out of alignment.
+
+50
+00:03:22.292 --> 00:03:24.885
+Insert the stresses
+we just calculated.
+
+51
+00:03:24.885 --> 00:03:29.141
+We get a fatigue factor of 2.82.
+That clears the fatigue target.
+
+52
+00:03:29.141 --> 00:03:33.064
+Does that give us a reason to
+stop increasing the diameter?
+
+53
+00:03:35.958 --> 00:03:40.303
+Find the first dot. The deflection
+is about a quarter of a millimetre,
+
+54
+00:03:40.303 --> 00:03:45.330
+well above the limit. Here we use the
+simply supported beam with one centre load.
+
+55
+00:03:45.330 --> 00:03:48.123
+Divide force times span
+cubed by forty eight,
+
+56
+00:03:48.123 --> 00:03:51.722
+by the elastic modulus, and
+by the area moment of inertia.
+
+57
+00:03:52.125 --> 00:03:56.980
+For a solid round section, the area
+moment of inertia contains the fourth
+
+58
+00:03:56.980 --> 00:04:02.100
+power of diameter. Divide the predicted
+deflection by the allowed deflection.
+
+59
+00:04:02.100 --> 00:04:05.359
+Take the fourth root and
+multiply by thirty five.
+
+60
+00:04:05.359 --> 00:04:09.681
+We need about 39.56 millimetres.
+Should we round that up or down?
+
+61
+00:04:12.583 --> 00:04:16.353
+Round up for this lower bound.
+At forty millimetres the second
+
+62
+00:04:16.353 --> 00:04:20.365
+dot sits just below the line. We
+have about seven thousandths of a
+
+63
+00:04:20.365 --> 00:04:24.134
+millimetre of spare travel under
+the uniform shaft assumption.
+
+64
+00:04:24.134 --> 00:04:27.174
+A stepped shaft will need
+another stiffness check.
+
+65
+00:04:28.250 --> 00:04:33.644
+Keep the gear, span and torque fixed. Draw
+the same illustrative key on both shafts.
+
+66
+00:04:33.644 --> 00:04:38.652
+If the radius increases, what happens
+to the force that the key must transmit?
+
+67
+00:04:38.652 --> 00:04:40.963
+And do the bearing reactions change?
+
+68
+00:04:44.875 --> 00:04:49.261
+A longer arm needs less force for the
+same torque. At forty millimetres,
+
+69
+00:04:49.261 --> 00:04:54.256
+the key load drops to two thousand newtons.
+The gear pitch radius stayed the same,
+
+70
+00:04:54.256 --> 00:04:57.546
+so the gear force and bearing
+reactions stay the same.
+
+71
+00:04:57.958 --> 00:05:01.865
+For shear, use the full key
+width times the engaged length.
+
+72
+00:05:01.865 --> 00:05:05.242
+That gives eight megapascals.
+For bearing pressure,
+
+73
+00:05:05.242 --> 00:05:10.010
+only half the key height bears against
+each part. Four times twenty five
+
+74
+00:05:10.010 --> 00:05:15.109
+gives a hundred square millimetres of
+contact. That gives twenty megapascals.
+
+75
+00:05:15.500 --> 00:05:19.715
+Both shaft stresses fall with
+diameter cubed in this model.
+
+76
+00:05:19.715 --> 00:05:24.217
+Hold material strengths and stress
+concentration factors fixed.
+
+77
+00:05:24.217 --> 00:05:28.218
+The fatigue safety factor
+rises from 2.82 to about 4.21.
+
+78
+00:05:28.218 --> 00:05:32.147
+Real shoulder geometry and
+keyway dimensions can change
+
+79
+00:05:32.147 --> 00:05:36.363
+the stress concentrations.
+Check them again on the drawing.
+
+80
+00:05:37.417 --> 00:05:39.839
+We now have a candidate shaft diameter.
+
+81
+00:05:39.839 --> 00:05:44.869
+Find the step on each side of this drawing.
+The narrower ends carry the bearings.
+
+82
+00:05:44.869 --> 00:05:48.719
+The middle supports the gear.
+The small slot receives the key.
+
+83
+00:05:48.719 --> 00:05:53.501
+Each feature needs dimensions that work
+with the component that mounts there.
+
+84
+00:05:53.917 --> 00:05:58.346
+Speed times running time gives seven
+hundred twenty million revolutions.
+
+85
+00:05:58.346 --> 00:06:03.082
+At ninety percent reliability, multiply
+radial load by the cube root of seven
+
+86
+00:06:03.082 --> 00:06:07.327
+hundred twenty. The required ball
+bearing rating is 6.36 kilonewtons.
+
+87
+00:06:07.327 --> 00:06:09.787
+Check the bore against the bearing seat.
+
+88
+00:06:10.167 --> 00:06:13.680
+At the forty millimetre gear
+seat, carry forward the eight
+
+89
+00:06:13.680 --> 00:06:17.375
+megapascal shear stress and
+twenty megapascal bearing stress.
+
+90
+00:06:17.375 --> 00:06:22.039
+Verify key dimensions against the shaft
+standard. Check both stresses against
+
+91
+00:06:22.039 --> 00:06:26.400
+the appropriate material limits and
+check the keyway for local yielding.
+
+92
+00:06:26.792 --> 00:06:29.281
+What controlled the diameter? Stiffness.
+
+93
+00:06:29.281 --> 00:06:32.829
+The smaller shaft cleared
+fatigue and still bent too far.
+
+94
+00:06:32.829 --> 00:06:36.750
+Before releasing the design,
+check the actual stepped geometry,
+
+95
+00:06:36.750 --> 00:06:40.672
+stress concentrations, fits and
+assembly. Put the tolerances on
+
+96
+00:06:40.672 --> 00:06:44.966
+the drawing and the selected parts
+and cost in the bill of materials.
