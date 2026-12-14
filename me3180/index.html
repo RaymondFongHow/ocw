@@ -53,6 +53,7 @@ runtime_seconds: 34590
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a>
 <h1>ME 3180 Machine Design</h1>
 <p>Lectures by Hao Fang <span id="course-runtime"></span></p>
+<p id="worked-jump"><a href="Worked/">Exam &amp; homework walkthroughs</a> · 205 questions</p>
 </header>
 <div class="layout">
 <main class="viewer">
@@ -93,21 +94,31 @@ runtime_seconds: 34590
 <div id="list"></div>
 
 <section class="me-exam" id="exam-prep" aria-labelledby="exam-heading">
-<h2 id="exam-heading">Final exam prep</h2>
-<p>Start with the formula sheet. Review earlier mechanics before you time a full design problem.</p>
-<h3>Original study materials</h3>
+<h2 id="exam-heading">Exam prep &amp; resources</h2>
+<a href="Worked/">Find a worked question →</a>
+<span class="detail">Search 205 walkthroughs by topic or number. Sketch the setup, then reveal one step at a time.</span>
+<h3>Review an exam</h3>
+<a href="Worked/#final-1/1">Sample final · Spring 2022</a>
+<span class="detail">Four problems · Joint separation, bearings, gears and shaft fatigue.</span>
+<a href="Worked/#midterm-1/1">Sample midterm · Fall 2023</a>
+<span class="detail">Four problems · Contact, combined loading, stability and deflection.</span>
+<h3>Practice one skill</h3>
+<a href="Worked/#hw1a-1/1">HW1–8 · 182 worked cases</a>
+<span class="detail">Pick an assignment or search for a topic. Your numerical values may vary.</span>
 <a href="Exam/formula-guide.pdf?v=a81b9a21f3f2">Formula sheet walkthrough <small>PDF</small></a>
-<span class="detail">12 pages · Find all 32 rows, jump to a lecture and try seven timed lookups.</span>
-<a href="Exam/cumulative-drill.pdf">Cumulative mechanics drill <small>PDF</small></a>
-<span class="detail">60 min · Seven problems with writing space and worked solutions.</span>
-<a href="Exam/transfer.pdf?v=296586a4491c">The rejected gearbox <small>PDF</small></a>
-<span class="detail">45 min · Choose the checks for a shaft, bearings and a leaking cover. Four problems and worked solutions.</span>
-<a href="Exam/practice-final.pdf">Practice final <small>PDF</small></a>
-<span class="detail">170 min · Bolts, bearings, a gear train and a rotating shaft.</span>
-<a href="Exam/solutions.pdf">Worked solutions <small>PDF</small></a>
-<span class="detail">Check your setups and units for all four problems.</span>
+<span class="detail">Find 32 entries and try seven timed lookups.</span>
+<h3>Try a timed set</h3>
+<a href="Exam/cumulative-drill.pdf">Mechanics drill · 60 min <small>PDF</small></a>
+<a href="Worked/#drill-1/1">Walk through seven problems</a>
+<a href="Exam/transfer.pdf?v=296586a4491c">The rejected gearbox · 45 min <small>PDF</small></a>
+<a href="Worked/#transfer-1/1">Diagnose the gearbox in four problems</a>
+<a href="Exam/practice-final.pdf">Original practice final · 170 min <small>PDF</small></a>
+<a href="Worked/#mock-1/1">Walk through the four design problems</a>
+<a href="Exam/solutions.pdf">Practice final solutions <small>PDF</small></a>
 <h3>Section B · Fall 2026</h3>
 <p class="detail">Georgia Tech Canvas sign-in required. The final exam goals include earlier mechanics on pages 11–14. The sample illustrates one possible mix.</p>
+<a href="https://gatech.instructure.com/courses/535456/files/75919537">Instructor’s sample midterm</a>
+<a href="https://gatech.instructure.com/courses/535456/files/75919539">Midterm formula sheet</a>
 <a href="https://gatech.instructure.com/courses/535456/files/75919545?module_item_id=6689110">Final exam goals</a>
 <a href="https://gatech.instructure.com/courses/535456/files/75919549?module_item_id=6689108">Instructor’s formula sheet</a>
 <a href="https://gatech.instructure.com/courses/535456/files/75919547?module_item_id=6689112">Instructor’s sample final</a>
@@ -216,7 +227,7 @@ function readBoard(lesson, start){
     ...callouts[lesson.key],notes:explanations[lesson.key],chapters:lesson.chapters,pdf:lesson.pdf,
     image:n=>"Steps/"+lesson.number+"/"+String(n).padStart(3,"0")+".webp?v="+lesson.edition,
     previous:labelFor(lessons[selected-1]),next:labelFor(lessons[selected+1]),
-    hint:lesson.number==="56" ? "Finish the practice below, then open Final exam prep." : "Try the practice below before the next lesson."
+    hint:lesson.number==="56" ? "Finish the practice below, then open Exam prep & resources." : "Try the practice below before the next lesson."
   },start);
 }
 function routeLesson(){
