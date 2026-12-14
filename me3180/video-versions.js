@@ -32,16 +32,16 @@ window.ocwVideoVersions = {
     "sha256": "59b8ed74c9faa1252fe87fbac0000d0d48d0b7989b959781c75f73efe6ad10b3"
   },
   "09 Column buckling and combined design checks.mp4": {
-    "version": 2,
-    "sha256": "ef06ef4da1c2c27e7ee829b1a7a1ae00228d7da195d111d421097c317bff6250"
+    "version": 3,
+    "sha256": "9e1c62b4ed861b99111d4e605694a74d4b5f2de8c8216b2db12fc84a5b47d1b5"
   },
   "10 Fatigue cycles and material endurance.mp4": {
-    "version": 1,
-    "sha256": "a83cdcbb7621df66b2d73908514c6033a16d3bf496823edf1cd3911c82f87673"
+    "version": 2,
+    "sha256": "ccb0ac1eb7e2b89138eeafe09c00379a00753cc2c5211a8d12e49df5f1f2c41f"
   },
   "11 Mean stress, shaft fatigue and cumulative damage.mp4": {
-    "version": 1,
-    "sha256": "3c7c8cc1feef59b76008958599dfbbcaff49d15aad4f489f8efc6034e51b9a07"
+    "version": 2,
+    "sha256": "975753e6bb57f4913221bc4477befac776c5c0fed3143fce587765bbd7fcb47d"
   },
   "12 Shaft reactions, bending and section stress.mp4": {
     "version": 4,
@@ -88,7 +88,7 @@ window.ocwVideoVersions = {
     "sha256": "2c71e1966870ff2de8b955224dbf0f251751ceab653d8a2d74cd0e7a86085ff0"
   },
   "23 Integrated gear and shaft redesign.mp4": {
-    "version": 1,
-    "sha256": "ba0998b141a427f4e91c0102a2d1d5598959065718725103107c59730dac25eb"
+    "version": 2,
+    "sha256": "95453c35e32f40375382bdf36b3f9b2f8383e4eeada33c933b59bdf200f277b1"
   }
 };
