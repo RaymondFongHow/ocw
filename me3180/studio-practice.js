@@ -965,6 +965,117 @@ Object.assign(window.me3180PracticeQuestions, {
       ]
     }
   ],
+  "studio-12": [
+    {
+      "prompt": "A solid section 40 mm wide and 20 mm tall is replaced by one 20 mm wide and 40 mm tall. How does its second moment about the horizontal centroidal axis change?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "It doubles.",
+          "feedback": "Depth enters three times. Width enters once."
+        },
+        {
+          "label": "It quadruples.",
+          "feedback": "The depth contributes a factor of eight and the width a factor of one half."
+        },
+        {
+          "label": "It increases eightfold.",
+          "feedback": "That would keep the original width."
+        },
+        {
+          "label": "It stays fixed.",
+          "feedback": "The area stays fixed, but the area farther from the axis now has more influence."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Trace the dimension perpendicular to the horizontal axis."
+        ],
+        [
+          "Setup",
+          "Compare \\(bh^3/12\\) for the two sections."
+        ]
+      ],
+      "solution": [
+        "The ratio is \\((20/40)(40/20)^3=4\\).",
+        "For the same material in elastic bending, the new section needs four times the moment to reach the same curvature."
+      ]
+    },
+    {
+      "prompt": "A flange 40 mm wide and 10 mm deep has its center 25 mm BELOW the neutral axis of the rail. What does this flange contribute to the second moment about that axis?",
+      "unit": "mm⁴",
+      "answer": 253333.33333333334,
+      "tolerance": 1,
+      "hints": [
+        [
+          "Concept",
+          "Square the signed offset from the flange centroid."
+        ],
+        [
+          "Setup",
+          "Use \\(I_f=bh^3/12+bh\\,d^2\\)."
+        ]
+      ],
+      "solution": [
+        "About the flange center, \\(\\bar I=40(10)^3/12=3333.33\\,\\mathrm{mm}^4\\).",
+        "The shift contributes \\(400(-25)^2=250000\\,\\mathrm{mm}^4\\). Add the terms to get \\(253333.33\\,\\mathrm{mm}^4\\)."
+      ],
+      "feedback": "Both terms are positive for this solid flange.",
+      "mistakes": [
+        {
+          "value": 250000,
+          "feedback": "You found the shift. Include the flange’s own contribution."
+        },
+        {
+          "value": 3333.33,
+          "feedback": "Your axis goes through the flange. Move it to the rail’s neutral axis."
+        },
+        {
+          "value": -246666.67,
+          "feedback": "The negative offset belongs inside the square."
+        }
+      ],
+      "tryAgain": "Square the signed offset from the flange centroid. Use \\(I_f=bh^3/12+bh\\,d^2\\)."
+    },
+    {
+      "prompt": "An ideal rectangular tube has sharp corners. Its outside measures 50 mm wide by 40 mm tall. Its centered opening measures 30 mm wide by 20 mm tall. Find the second moment about the horizontal centroidal axis.",
+      "unit": "mm⁴",
+      "answer": 246666.66666666666,
+      "tolerance": 1,
+      "hints": [
+        [
+          "Concept",
+          "The opening and outside have a common centerline."
+        ],
+        [
+          "Setup",
+          "Use \\(I=(b_o h_o^3-b_i h_i^3)/12\\)."
+        ]
+      ],
+      "solution": [
+        "The complete rectangle contributes \\(50(40)^3/12=266666.67\\,\\mathrm{mm}^4\\).",
+        "Subtract \\(30(20)^3/12=20000\\,\\mathrm{mm}^4\\) for the opening. The result is \\(246666.67\\,\\mathrm{mm}^4\\).",
+        "Check by splitting the tube into two full-width flanges and two short side walls without corner overlap."
+      ],
+      "feedback": "The result is smaller than the solid rectangle’s second moment.",
+      "mistakes": [
+        {
+          "value": 266666.67,
+          "feedback": "Account for the missing material."
+        },
+        {
+          "value": 286666.67,
+          "feedback": "An opening removes the contribution of that area."
+        },
+        {
+          "value": 371666.67,
+          "feedback": "You found the moment about the vertical centerline. Cube the height here."
+        }
+      ],
+      "tryAgain": "The opening and outside have a common centerline. Use \\(I=(b_o h_o^3-b_i h_i^3)/12\\)."
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",

@@ -1,0 +1,775 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.740
+We found the neutral axis of our rail.
+
+00:00:02.740 --> 00:00:06.600
+Now we need to know how strongly
+the section resists bending.
+
+00:00:06.600 --> 00:00:08.450
+First simplify the shape.
+
+00:00:08.450 --> 00:00:12.280
+Take a rectangular steel bar,
+sixty millimeters by twenty.
+
+00:00:12.280 --> 00:00:16.100
+Turn it on edge. The area
+stays exactly the same.
+
+00:00:16.735 --> 00:00:18.785
+Support the bar at both ends.
+
+00:00:18.785 --> 00:00:22.425
+Apply the same downward load
+at the center in each test.
+
+00:00:22.425 --> 00:00:25.575
+Imagine trying this with
+a ruler supported on two books.
+
+00:00:26.255 --> 00:00:29.265
+Which way would you place the ruler
+to make it harder to bend?
+
+00:00:29.265 --> 00:00:31.365
+Use the two end views to decide.
+
+00:00:34.785 --> 00:00:37.245
+On edge. The upright section puts more
+
+00:00:37.245 --> 00:00:40.635
+of the steel far from
+the dashed horizontal axis.
+
+00:00:40.635 --> 00:00:44.445
+To see why that matters, we’ll follow
+two narrow strips of that steel.
+
+00:00:45.218 --> 00:00:47.678
+Look at the cut end of a bar that sags.
+
+00:00:47.678 --> 00:00:50.588
+The horizontal line is the neutral axis.
+
+00:00:50.588 --> 00:00:54.808
+The strip below it stretches.
+Call its distance from the axis y.
+
+00:00:55.475 --> 00:01:00.535
+Mark a second strip of exactly the same
+area, twice as far below the axis.
+
+00:01:00.535 --> 00:01:04.585
+Both strips bend with the same
+bar, through the same angle.
+
+00:01:05.353 --> 00:01:08.443
+At the neutral axis
+the length stays unchanged.
+
+00:01:08.443 --> 00:01:12.313
+As we move away, the strain
+grows in proportion to distance.
+
+00:01:12.313 --> 00:01:15.613
+So the lower strip stretches
+twice as much per unit length.
+
+00:01:16.457 --> 00:01:18.977
+We’re still in the linear elastic range.
+
+00:01:18.977 --> 00:01:22.367
+Stress equals the elastic
+modulus times strain.
+
+00:01:22.367 --> 00:01:24.847
+Twice the strain means twice the stress.
+
+00:01:25.605 --> 00:01:27.445
+Stress is force per area.
+
+00:01:27.445 --> 00:01:30.525
+Multiply each stress
+by the same small area.
+
+00:01:30.525 --> 00:01:35.215
+The lower strip now carries twice
+the pulling force of the upper one.
+
+00:01:35.790 --> 00:01:37.380
+Switch to a side view.
+
+00:01:37.380 --> 00:01:41.460
+The two strips end
+at the right edge of this cut.
+
+00:01:41.460 --> 00:01:44.980
+The first strip pulls to the right
+with a force we’ll call F.
+
+00:01:44.980 --> 00:01:48.790
+Its moment about the neutral axis
+is that force times its arm, y.
+
+00:01:49.473 --> 00:01:51.643
+The lower strip pulls twice as hard.
+
+00:01:51.643 --> 00:01:54.003
+Its arm is also twice as long.
+
+00:01:54.003 --> 00:01:57.783
+By what factor does its contribution
+to the bending moment increase?
+
+00:02:01.013 --> 00:02:04.263
+Four. One factor of two
+comes from the force.
+
+00:02:04.263 --> 00:02:06.273
+The other comes from its arm.
+
+00:02:06.273 --> 00:02:08.503
+That’s the whole reason
+distance will be squared.
+
+00:02:09.172 --> 00:02:12.872
+Look above the axis. The steel
+is compressed, so the arrow points left.
+
+00:02:12.872 --> 00:02:16.312
+A push to the left above
+the axis turns the section
+
+00:02:16.312 --> 00:02:19.302
+the same way as a pull
+to the right below it.
+
+00:02:20.223 --> 00:02:24.123
+The axial forces from tension and
+compression cancel on the whole cut.
+
+00:02:24.123 --> 00:02:27.833
+Their moments add. Both
+halves resist the bend.
+
+00:02:28.623 --> 00:02:33.063
+Let’s keep only the geometry.
+Delta A is a small area.
+
+00:02:33.063 --> 00:02:35.723
+Multiply it by its distance squared.
+
+00:02:35.723 --> 00:02:38.123
+That describes the strip’s
+contribution once we
+
+00:02:38.123 --> 00:02:41.263
+factor out the common
+material and curvature terms.
+
+00:02:41.902 --> 00:02:45.322
+Cover the whole section with
+strips and add their contributions.
+
+00:02:45.322 --> 00:02:47.312
+The symbol capital I names this sum
+
+00:02:47.312 --> 00:02:49.832
+in the limit as the strips get very thin.
+
+00:02:49.832 --> 00:02:51.862
+We call it the second moment of area.
+
+00:02:52.465 --> 00:02:54.535
+Read the integral as an instruction.
+
+00:02:54.535 --> 00:02:59.365
+At every tiny area, take the perpendicular
+distance to our chosen axis.
+
+00:02:59.365 --> 00:03:03.385
+Square it, multiply by that tiny
+area, and add over the section.
+
+00:03:04.067 --> 00:03:06.627
+Distance squared gives square millimeters.
+
+00:03:06.627 --> 00:03:09.157
+Area gives another pair of millimeters.
+
+00:03:09.157 --> 00:03:12.217
+The resulting unit is millimeters
+to the fourth power.
+
+00:03:12.990 --> 00:03:16.380
+The same piece of steel has different
+values about different axes.
+
+00:03:16.380 --> 00:03:19.150
+Always show which axis
+you’re measuring from.
+
+00:03:19.150 --> 00:03:23.150
+For these bending tests, we need
+the horizontal axis through the centroid.
+
+00:03:23.867 --> 00:03:26.457
+Take a rectangle of width b and height h.
+
+00:03:26.457 --> 00:03:29.377
+The dashed axis passes through its center.
+
+00:03:29.377 --> 00:03:32.877
+Each thin strip has the full
+width of the rectangle.
+
+00:03:32.877 --> 00:03:36.967
+Multiply that width by the strip
+thickness, d y, to get its area.
+
+00:03:37.628 --> 00:03:39.528
+Measure y upward from the center.
+
+00:03:39.528 --> 00:03:44.768
+Start at negative half the height,
+and stop at positive half the height.
+
+00:03:44.768 --> 00:03:47.158
+The strip area replaces
+d A in the integral.
+
+00:03:47.957 --> 00:03:50.467
+The width is constant, so move it outside.
+
+00:03:50.467 --> 00:03:53.657
+Integrating y squared
+gives y cubed over three.
+
+00:03:54.327 --> 00:03:58.097
+At the top, half the height cubed
+gives one eighth of the height cubed.
+
+00:03:58.097 --> 00:04:01.277
+The bottom gives the negative of that.
+
+00:04:01.277 --> 00:04:04.147
+Subtract the negative value and
+we get two equal contributions.
+
+00:04:04.927 --> 00:04:06.417
+Two eighths makes a quarter.
+
+00:04:06.417 --> 00:04:09.647
+Divide by three and we have one twelfth.
+
+00:04:09.647 --> 00:04:12.157
+Width times height cubed,
+divided by twelve.
+
+00:04:12.157 --> 00:04:15.937
+The dimension we cube is the one
+perpendicular to our axis.
+
+00:04:16.628 --> 00:04:20.178
+Come back to the ruler test.
+Look at the dashed axes.
+
+00:04:20.178 --> 00:04:23.268
+Trace the vertical
+dimension on each end view.
+
+00:04:23.268 --> 00:04:24.968
+That tells you what to cube.
+
+00:04:25.550 --> 00:04:27.470
+With the bar flat, cube twenty.
+
+00:04:27.470 --> 00:04:30.380
+Multiply by sixty and divide by twelve.
+
+00:04:30.380 --> 00:04:32.820
+We get forty thousand
+millimeters to the fourth.
+
+00:04:33.655 --> 00:04:37.205
+When we turn the bar on edge,
+the vertical dimension becomes sixty.
+
+00:04:37.205 --> 00:04:40.035
+Now cube sixty and multiply by twenty.
+
+00:04:40.035 --> 00:04:43.065
+Dividing by twelve gives
+three hundred sixty thousand.
+
+00:04:43.863 --> 00:04:45.343
+Why a factor of nine?
+
+00:04:45.343 --> 00:04:48.513
+Tripling the depth gives
+twenty seven from the cube.
+
+00:04:48.513 --> 00:04:51.503
+Reducing the width to a third
+brings that back to nine.
+
+00:04:52.280 --> 00:04:55.580
+The steel has the same
+elastic modulus in both tests.
+
+00:04:55.580 --> 00:04:57.640
+So the upright section can
+carry nine times as much
+
+00:04:57.640 --> 00:05:01.000
+bending moment for
+the same small curvature.
+
+00:05:01.000 --> 00:05:03.880
+We’ll put that connection
+into an equation next lesson.
+
+00:05:04.725 --> 00:05:08.765
+For our T rail, one rectangle
+forms the wide top flange.
+
+00:05:08.765 --> 00:05:12.025
+The thin vertical rectangle
+below it is the web.
+
+00:05:12.025 --> 00:05:15.865
+Their centers are forty five and
+twenty millimeters above the bottom.
+
+00:05:16.555 --> 00:05:19.955
+If we used width times height
+cubed over twelve on each piece,
+
+00:05:19.955 --> 00:05:22.755
+we’d be using the two dashed
+lines through those centers.
+
+00:05:23.332 --> 00:05:25.122
+But the pieces bend together.
+
+00:05:25.122 --> 00:05:27.782
+Our measurements must refer to one line.
+
+00:05:27.782 --> 00:05:30.232
+That’s the neutral axis of the whole rail,
+
+00:05:30.232 --> 00:05:32.132
+thirty five millimeters from the bottom.
+
+00:05:32.685 --> 00:05:36.265
+So the flange center is ten
+millimeters above the common axis.
+
+00:05:36.265 --> 00:05:38.815
+The web center is fifteen below.
+
+00:05:38.815 --> 00:05:42.125
+What contribution do we miss
+if we ignore those distances?
+
+00:05:45.025 --> 00:05:48.295
+Isolate the flange. The solid
+line below is our target.
+
+00:05:48.295 --> 00:05:53.225
+Call the signed height of the flange
+center above that line d.
+
+00:05:53.225 --> 00:05:56.455
+For any strip in the flange
+this offset stays the same.
+
+00:05:57.098 --> 00:05:59.018
+Pick a thin strip above the center.
+
+00:05:59.018 --> 00:06:03.648
+Use a new coordinate z to measure
+its height relative to the flange center.
+
+00:06:03.648 --> 00:06:06.428
+A strip below the center
+would have a negative z.
+
+00:06:07.118 --> 00:06:09.048
+Trace the full blue distance.
+
+00:06:09.048 --> 00:06:13.208
+To reach the strip from the target,
+travel up by d, then by z.
+
+00:06:13.208 --> 00:06:15.238
+So y equals z plus d.
+
+00:06:16.110 --> 00:06:19.460
+Use that distance inside
+the definition of the second moment.
+
+00:06:19.460 --> 00:06:22.540
+Square the entire sum before
+adding the contributions.
+
+00:06:23.273 --> 00:06:24.563
+Expand the square.
+
+00:06:24.563 --> 00:06:28.423
+There’s z squared, the cross term
+twice d times z, and d squared.
+
+00:06:28.423 --> 00:06:33.073
+The offset is constant so we can
+pull it outside each integral.
+
+00:06:33.915 --> 00:06:37.695
+The first integral measures the part
+about its own centroidal axis.
+
+00:06:37.695 --> 00:06:40.135
+We’ll put a bar over
+the letter I to remind us.
+
+00:06:40.977 --> 00:06:44.797
+The cross term contains the first
+moment of area from our last lesson.
+
+00:06:44.797 --> 00:06:47.227
+Area times the height of the centroid.
+
+00:06:47.227 --> 00:06:50.777
+Where did we put zero?
+Right at that centroid.
+
+00:06:50.777 --> 00:06:53.247
+So the entire cross term vanishes.
+
+00:06:54.020 --> 00:06:56.920
+The last integral just
+adds up all the area.
+
+00:06:56.920 --> 00:06:59.520
+Multiply it by the square
+of the shift distance.
+
+00:07:00.342 --> 00:07:03.402
+That leaves two pieces.
+Take the second moment through
+
+00:07:03.402 --> 00:07:07.032
+the part’s own centroid and add
+area times the offset squared.
+
+00:07:07.032 --> 00:07:09.322
+That’s the parallel axis theorem.
+
+00:07:09.322 --> 00:07:11.432
+The two axes have to be parallel.
+
+00:07:12.217 --> 00:07:16.507
+Moving the part below the target
+changes the sign of its offset.
+
+00:07:16.507 --> 00:07:19.447
+Squaring removes that sign.
+For a solid piece,
+
+00:07:19.447 --> 00:07:23.667
+moving away from its centroidal axis
+always increases the second moment.
+
+00:07:24.307 --> 00:07:26.917
+Let’s build the calculation
+one part at a time.
+
+00:07:26.917 --> 00:07:29.557
+Start with the flange outlined in blue.
+
+00:07:29.557 --> 00:07:32.607
+Its area is six hundred
+square millimeters.
+
+00:07:32.607 --> 00:07:35.227
+The subscript f refers to this piece.
+
+00:07:36.030 --> 00:07:38.430
+First use the axis through its own center.
+
+00:07:38.430 --> 00:07:41.240
+The flange is only ten millimeters deep.
+
+00:07:41.240 --> 00:07:43.880
+Sixty times ten cubed over twelve gives
+
+00:07:43.880 --> 00:07:46.040
+five thousand millimeters to the fourth.
+
+00:07:46.743 --> 00:07:50.813
+Next subtract the common axis height
+from the flange center height.
+
+00:07:50.813 --> 00:07:54.483
+Forty five minus thirty five
+gives a shift of ten millimeters.
+
+00:07:55.130 --> 00:07:57.630
+Square the ten and multiply by the area.
+
+00:07:57.630 --> 00:08:00.780
+Six hundred times one
+hundred gives sixty thousand.
+
+00:08:00.780 --> 00:08:04.310
+The shift contributes twelve
+times as much as the first term.
+
+00:08:05.043 --> 00:08:06.923
+Combine the two marked results.
+
+00:08:06.923 --> 00:08:09.103
+The flange contributes sixty five thousand
+
+00:08:09.103 --> 00:08:12.043
+millimeters to the fourth
+about the axis of the rail.
+
+00:08:12.743 --> 00:08:16.643
+Now try the web. It’s ten
+millimeters wide and forty deep.
+
+00:08:16.643 --> 00:08:19.863
+Its center sits twenty
+millimeters above the bottom.
+
+00:08:19.863 --> 00:08:21.723
+Write both terms before I do.
+
+00:08:26.420 --> 00:08:30.840
+Cube forty this time.
+The deep web gives just over fifty
+
+00:08:30.840 --> 00:08:33.130
+three thousand about its own
+horizontal centerline.
+
+00:08:33.130 --> 00:08:35.360
+It beats the wide flange on that measure.
+
+00:08:35.945 --> 00:08:38.695
+Twenty minus thirty five
+is negative fifteen.
+
+00:08:38.695 --> 00:08:42.605
+The negative sign tells us the web
+center lies below our target.
+
+00:08:43.415 --> 00:08:44.885
+Keep those parentheses.
+
+00:08:44.885 --> 00:08:48.895
+Squaring negative fifteen gives
+positive two hundred twenty five.
+
+00:08:48.895 --> 00:08:52.585
+Multiply by four hundred square
+millimeters to get ninety thousand.
+
+00:08:53.505 --> 00:08:55.485
+The web contributes about a hundred forty
+
+00:08:55.485 --> 00:08:58.115
+three thousand millimeters to the fourth.
+
+00:08:58.115 --> 00:09:01.505
+A rectangle on either side of the axis
+adds a positive contribution.
+
+00:09:02.252 --> 00:09:05.112
+Both answers now describe
+the same line in space.
+
+00:09:05.112 --> 00:09:07.832
+The two rectangles meet at their edges.
+
+00:09:07.832 --> 00:09:10.372
+They cover the whole
+shape once, so we can add.
+
+00:09:11.095 --> 00:09:14.825
+Write the flange contribution first
+and the web contribution second.
+
+00:09:14.825 --> 00:09:17.225
+Keep the extra figures
+until the last step.
+
+00:09:18.160 --> 00:09:20.460
+That gives about two
+hundred eight thousand three
+
+00:09:20.460 --> 00:09:22.400
+hundred thirty three
+millimeters to the fourth.
+
+00:09:22.400 --> 00:09:25.230
+Save that number for
+the strain gauge calculation.
+
+00:09:26.130 --> 00:09:27.940
+Look at what we would have missed.
+
+00:09:27.940 --> 00:09:31.810
+Adding just the two rectangle
+formulas gives the short bar.
+
+00:09:31.810 --> 00:09:34.510
+The two shifts account for
+a hundred fifty thousand,
+
+00:09:34.510 --> 00:09:36.170
+almost three quarters of the answer.
+
+00:09:36.858 --> 00:09:38.438
+Turn the rail upside down.
+
+00:09:38.438 --> 00:09:41.528
+Each distance from
+the neutral axis changes sign.
+
+00:09:41.528 --> 00:09:45.348
+Since each one gets squared,
+the second moment stays the same.
+
+00:09:45.348 --> 00:09:48.278
+Would the strain at the very
+top stay the same too?
+
+00:09:51.223 --> 00:09:54.473
+Here’s a different member.
+Start with a solid rectangle,
+
+00:09:54.473 --> 00:09:57.543
+then cut a centered rectangular
+opening through its length.
+
+00:09:57.543 --> 00:10:00.023
+What operation accounts
+for that missing steel?
+
+00:10:03.803 --> 00:10:05.813
+Start with the complete outer shape.
+
+00:10:05.813 --> 00:10:07.503
+Cube the forty millimeter height.
+
+00:10:07.503 --> 00:10:10.703
+We get three hundred twenty
+thousand millimeters to the fourth.
+
+00:10:11.510 --> 00:10:14.080
+For the opening,
+the vertical dimension is twenty.
+
+00:10:14.080 --> 00:10:18.730
+The opening has the same centerline
+as the outside, so the offset is zero.
+
+00:10:18.730 --> 00:10:22.210
+Its contribution would be about
+twenty six thousand seven hundred.
+
+00:10:22.798 --> 00:10:25.978
+Subtract the entire contribution
+of the missing material.
+
+00:10:25.978 --> 00:10:28.698
+That leaves about two
+hundred ninety three thousand
+
+00:10:28.698 --> 00:10:31.928
+millimeters to the fourth.
+For an off center hole,
+
+00:10:31.928 --> 00:10:35.438
+first find the new centroid and subtract
+the hole’s shifted contribution.
+
+00:10:36.208 --> 00:10:37.448
+Compare the areas.
+
+00:10:37.448 --> 00:10:41.148
+Eight hundred out of twenty four
+hundred square millimeters is gone.
+
+00:10:41.148 --> 00:10:45.128
+Yet we kept about ninety two percent
+of the original second moment.
+
+00:10:45.128 --> 00:10:47.748
+We took material mainly
+from near the axis.
+
+00:10:48.410 --> 00:10:52.140
+Now look at an I beam.
+The name comes from this end view.
+
+00:10:52.140 --> 00:10:55.400
+The wide top and bottom
+pieces are the flanges.
+
+00:10:55.400 --> 00:10:58.530
+Look again at the shift
+term for just one flange.
+
+00:10:59.262 --> 00:11:01.862
+Follow the dimension on the right.
+
+00:11:01.862 --> 00:11:04.142
+Separating the two flanges
+places their centers
+
+00:11:04.142 --> 00:11:06.122
+farther from the horizontal neutral axis.
+
+00:11:06.775 --> 00:11:09.745
+Double the distance while
+keeping the same flange area.
+
+00:11:09.745 --> 00:11:14.875
+The shift term quadruples.
+Only that term has to quadruple.
+
+00:11:14.875 --> 00:11:17.215
+The rest depends on how we change the web.
+
+00:11:17.898 --> 00:11:22.178
+The web holds the flanges apart
+and transfers shear between them.
+
+00:11:22.178 --> 00:11:25.278
+Later we’ll see why it
+can carry substantial
+
+00:11:25.278 --> 00:11:26.938
+shear even near the neutral axis.
+
+00:11:27.848 --> 00:11:31.238
+Back on the T rail,
+turning it over kept the second
+
+00:11:31.238 --> 00:11:33.928
+moment the same but changed
+which face lies farther away.
+
+00:11:33.928 --> 00:11:36.428
+Next we’ll combine the section
+geometry with the actual
+
+00:11:36.428 --> 00:11:39.588
+bending moment to predict
+both gauge readings.
+
