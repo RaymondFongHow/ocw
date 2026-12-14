@@ -1,0 +1,768 @@
+WEBVTT
+
+00:00:00.150 --> 00:00:02.120
+Follow the shaft away from the bearing.
+
+00:00:02.120 --> 00:00:05.390
+Two supports carry a round
+shaft, and a narrow collar
+
+00:00:05.390 --> 00:00:07.910
+pushes down at its middle
+with a thousand newtons.
+
+00:00:08.618 --> 00:00:11.978
+Imagine putting a tiny strain
+gauge on the bottom surface.
+
+00:00:11.978 --> 00:00:14.178
+You have two candidate sites.
+
+00:00:14.178 --> 00:00:18.208
+The shoulder, labeled S,
+and the middle, labeled C, for center.
+
+00:00:19.102 --> 00:00:21.172
+The moment is largest at the center.
+
+00:00:21.172 --> 00:00:23.822
+The shape changes
+abruptly at the shoulder.
+
+00:00:23.822 --> 00:00:25.762
+Which site do you expect to stretch more?
+
+00:00:29.390 --> 00:00:32.150
+We’ll compare elastic
+bending under a steady load.
+
+00:00:32.150 --> 00:00:34.220
+Leave the pressure right under the collar
+
+00:00:34.220 --> 00:00:35.860
+and supports out of this comparison.
+
+00:00:36.607 --> 00:00:38.177
+Measure from the left support.
+
+00:00:38.177 --> 00:00:42.377
+The shoulder’s tangent point
+is sixty millimeters along the shaft.
+
+00:00:42.377 --> 00:00:46.467
+The center is at one hundred.
+The entire span is two hundred.
+
+00:00:47.192 --> 00:00:48.882
+Take moments about either support.
+
+00:00:48.882 --> 00:00:51.832
+The central force acts at half the span.
+
+00:00:51.832 --> 00:00:54.732
+Each vertical reaction
+carries five hundred newtons,
+
+00:00:54.732 --> 00:00:56.692
+even though the shaft changes diameter.
+
+00:00:57.400 --> 00:00:59.820
+Cut at the shoulder and
+keep the left piece.
+
+00:00:59.820 --> 00:01:02.750
+The left reaction times
+sixty millimeters gives
+
+00:01:02.750 --> 00:01:05.150
+thirty thousand newton
+millimeters of bending moment.
+
+00:01:05.908 --> 00:01:08.498
+Move that cut to the middle,
+just under the load.
+
+00:01:08.498 --> 00:01:12.028
+Five hundred times one hundred gives
+fifty thousand newton millimeters.
+
+00:01:12.723 --> 00:01:15.083
+Divide the smaller
+result by the larger one.
+
+00:01:15.083 --> 00:01:18.523
+The shoulder sees only sixty
+percent of the center moment.
+
+00:01:18.523 --> 00:01:22.783
+Keep that fraction. It will decide
+how large a stress increase matters.
+
+00:01:23.495 --> 00:01:26.725
+Zoom in on the shoulder.
+The curved transition between
+
+00:01:26.725 --> 00:01:29.215
+the face and the smaller
+shaft is called a fillet.
+
+00:01:29.880 --> 00:01:32.660
+In positive bending,
+the bottom fibers stretch.
+
+00:01:32.660 --> 00:01:35.150
+Far enough to the right,
+the surface is straight,
+
+00:01:35.150 --> 00:01:37.880
+and the ordinary beam
+calculation works well.
+
+00:01:38.618 --> 00:01:42.688
+Trace that surface toward the larger
+diameter. It turns sharply.
+
+00:01:42.688 --> 00:01:45.778
+At a free surface,
+the stress acting perpendicular
+
+00:01:45.778 --> 00:01:49.188
+to the surface must vanish,
+so the stress directions must adjust.
+
+00:01:50.072 --> 00:01:53.452
+Neighboring parts of the metal still
+have to fit together as they deform.
+
+00:01:53.452 --> 00:01:54.842
+Near the root of the fillet,
+
+00:01:54.842 --> 00:01:57.992
+the local strain can change
+over a very short distance.
+
+00:01:58.823 --> 00:02:01.473
+The beam formula captures
+the overall bending.
+
+00:02:01.473 --> 00:02:04.363
+It cannot resolve that rapid local change.
+
+00:02:04.363 --> 00:02:07.473
+We need to know how much the local stress
+
+00:02:07.473 --> 00:02:08.843
+rises above a specified reference value.
+
+00:02:09.577 --> 00:02:12.197
+Imagine a short specimen in pure bending.
+
+00:02:12.197 --> 00:02:14.837
+The dashed line shows the reference stress
+
+00:02:14.837 --> 00:02:16.817
+you would compute from
+the bending formula.
+
+00:02:16.817 --> 00:02:19.397
+Call it sigma zero, the nominal stress.
+
+00:02:20.268 --> 00:02:22.958
+The solid curve stands
+for the surface stress.
+
+00:02:22.958 --> 00:02:26.928
+Its largest value near the root
+is the local elastic peak.
+
+00:02:26.928 --> 00:02:29.348
+We’re comparing tensile magnitudes here.
+
+00:02:30.087 --> 00:02:32.897
+Divide the peak by the nominal value.
+
+00:02:32.897 --> 00:02:36.737
+This dimensionless ratio is the
+theoretical stress concentration factor,
+
+00:02:36.737 --> 00:02:40.157
+K sub t. The two stresses
+have the same units.
+
+00:02:40.818 --> 00:02:43.128
+For design, turn the ratio around.
+
+00:02:43.128 --> 00:02:47.198
+Multiply the nominal value by
+the chart factor to estimate the peak.
+
+00:02:48.002 --> 00:02:50.862
+Both stresses refer to the same
+load at the same site.
+
+00:02:50.862 --> 00:02:54.602
+Using the moment from the middle
+and the factor from the shoulder
+
+00:02:54.602 --> 00:02:57.422
+would invent a stress that
+belongs to neither location.
+
+00:02:58.360 --> 00:03:02.760
+Measure two diameters. Capital D
+is thirty millimeters on the left.
+
+00:03:02.760 --> 00:03:05.040
+Lowercase d is twenty on the right.
+
+00:03:05.040 --> 00:03:07.710
+Say which one you mean before
+reaching for the formula.
+
+00:03:08.450 --> 00:03:09.980
+Look at the rounded corner.
+
+00:03:09.980 --> 00:03:13.890
+The radius of the fillet,
+lowercase r, is one millimeter.
+
+00:03:13.890 --> 00:03:16.640
+It measures the rounding,
+not the size of the shaft.
+
+00:03:17.408 --> 00:03:21.368
+Look at the reference section specified
+by the round shoulder bending chart.
+
+00:03:21.368 --> 00:03:24.238
+The cut in blue uses the smaller diameter,
+
+00:03:24.238 --> 00:03:27.208
+right where the blend becomes
+tangent to the straight surface.
+
+00:03:28.090 --> 00:03:31.200
+That smaller diameter sets
+both the outer fiber distance,
+
+00:03:31.200 --> 00:03:34.390
+c, and the second moment of area, I.
+
+00:03:34.390 --> 00:03:36.750
+Both belong to the same circular section.
+
+00:03:37.433 --> 00:03:41.073
+For the same moment, stress varies
+inversely with diameter cubed.
+
+00:03:41.073 --> 00:03:43.453
+Using thirty in place of twenty
+would make our reference
+
+00:03:43.453 --> 00:03:47.493
+stress too small by a factor
+of three point three seven five.
+
+00:03:48.293 --> 00:03:50.463
+Even on the very same shaft, pulling,
+
+00:03:50.463 --> 00:03:53.203
+bending and twisting
+require different charts.
+
+00:03:53.203 --> 00:03:57.483
+With a straight pull, the nominal
+normal stress is force divided by area.
+
+00:03:58.242 --> 00:04:00.362
+Bending also makes normal stress.
+
+00:04:00.362 --> 00:04:02.682
+Here the nominal value
+is moment times outer
+
+00:04:02.682 --> 00:04:05.822
+distance divided by
+the second moment of area.
+
+00:04:05.822 --> 00:04:08.202
+Choose the bending chart
+for that distribution.
+
+00:04:08.932 --> 00:04:10.732
+Twisting produces shear.
+
+00:04:10.732 --> 00:04:14.572
+Use torque times outer distance
+divided by the polar moment.
+
+00:04:14.572 --> 00:04:18.572
+The chart factor for shear carries
+an extra letter, K sub t s.
+
+00:04:19.415 --> 00:04:21.435
+For the transverse loading in our example,
+
+00:04:21.435 --> 00:04:24.115
+we’re comparing bending
+at the lower surface.
+
+00:04:24.115 --> 00:04:27.395
+Follow the middle row
+to the bending figure in Shigley.
+
+00:04:27.395 --> 00:04:29.365
+The twisting chart can wait.
+
+00:04:30.067 --> 00:04:33.677
+Before we touch a chart,
+calculate the nominal stress twice.
+
+00:04:33.677 --> 00:04:36.947
+Start with the magnitude
+of the outer fiber bending stress,
+
+00:04:36.947 --> 00:04:39.597
+sigma zero equals M times c over I.
+
+00:04:40.487 --> 00:04:43.787
+For a solid circle, put half
+the diameter in the numerator.
+
+00:04:43.787 --> 00:04:46.337
+Put pi times the fourth power of diameter,
+
+00:04:46.337 --> 00:04:48.637
+divided by sixty four, in the denominator.
+
+00:04:49.408 --> 00:04:52.418
+Dividing by a fraction
+brings sixty four to the top.
+
+00:04:52.418 --> 00:04:55.578
+Cancel the two and one power of diameter.
+
+00:04:55.578 --> 00:04:59.328
+That leaves thirty two times M,
+over pi times d cubed.
+
+00:05:00.127 --> 00:05:04.227
+At center, use fifty thousand newton
+millimeters and twenty millimeters.
+
+00:05:04.227 --> 00:05:09.057
+The smooth shaft calculation gives
+sixty three point seven megapascals.
+
+00:05:09.817 --> 00:05:13.047
+At the shoulder,
+use thirty thousand instead.
+
+00:05:13.047 --> 00:05:17.697
+That gives thirty eight point two
+newtons per square millimeter,
+
+00:05:17.697 --> 00:05:19.307
+or thirty eight point two megapascals.
+
+00:05:20.125 --> 00:05:23.035
+The ratio is still point
+six, as we expected.
+
+00:05:23.035 --> 00:05:25.515
+These two ordinary bending calculations
+
+00:05:25.515 --> 00:05:27.655
+have not yet accounted for the corner.
+
+00:05:28.360 --> 00:05:33.730
+Read the two bars. The smooth center
+carries about sixty four megapascals.
+
+00:05:33.730 --> 00:05:36.620
+Its concentration factor is about one.
+
+00:05:36.620 --> 00:05:39.770
+The shoulder bar still shows
+only its nominal value.
+
+00:05:40.493 --> 00:05:42.203
+How much would we have to multiply
+
+00:05:42.203 --> 00:05:44.613
+the shorter bar by
+to reach the dashed line?
+
+00:05:44.613 --> 00:05:47.023
+Set the two stresses equal and try it.
+
+00:05:50.492 --> 00:05:53.812
+Divide sixty three point seven
+by thirty eight point two.
+
+00:05:53.812 --> 00:05:57.522
+The break even factor
+is about one point six seven.
+
+00:05:57.522 --> 00:05:59.982
+You could also find it
+from the two moments alone.
+
+00:06:00.652 --> 00:06:04.512
+Above that threshold, the shoulder has
+the greater tensile bending stress.
+
+00:06:04.512 --> 00:06:06.612
+Below it, the center does.
+
+00:06:06.612 --> 00:06:09.082
+Now we have a reason
+to read the chart carefully.
+
+00:06:09.847 --> 00:06:12.687
+The chart describes
+shape using two ratios.
+
+00:06:12.687 --> 00:06:15.977
+First divide the large
+diameter by the small one.
+
+00:06:15.977 --> 00:06:20.147
+Thirty over twenty is one point
+five. That selects a curve.
+
+00:06:20.910 --> 00:06:24.470
+Next divide the fillet radius
+by the same small diameter.
+
+00:06:24.470 --> 00:06:27.260
+One over twenty is point zero five.
+
+00:06:27.260 --> 00:06:29.450
+That selects the horizontal position.
+
+00:06:30.132 --> 00:06:32.882
+If every dimension doubled,
+both ratios would stay put.
+
+00:06:32.882 --> 00:06:35.762
+The chart factor would stay put too.
+
+00:06:35.762 --> 00:06:39.652
+Actual stress would still depend on
+the load and the new section size.
+
+00:06:40.328 --> 00:06:42.318
+Here is a simplified reading guide,
+
+00:06:42.318 --> 00:06:44.988
+with a few rounded points
+from the bending chart.
+
+00:06:44.988 --> 00:06:48.708
+The horizontal axis is radius
+over small diameter.
+
+00:06:48.708 --> 00:06:51.988
+The vertical axis gives
+the stress concentration factor.
+
+00:06:52.772 --> 00:06:54.702
+Start with the diameter ratio.
+
+00:06:54.702 --> 00:06:58.112
+Follow the dark curve
+labeled one point five.
+
+00:06:58.112 --> 00:07:01.062
+A different curve describes
+a different step in diameter.
+
+00:07:01.925 --> 00:07:05.175
+At point zero five on the bottom
+axis, move straight up.
+
+00:07:05.175 --> 00:07:07.685
+Stop where that vertical
+line hits our curve.
+
+00:07:08.420 --> 00:07:10.050
+Go left from that intersection.
+
+00:07:10.050 --> 00:07:13.440
+The height is a little
+below two point two.
+
+00:07:13.440 --> 00:07:15.620
+Read about two point one.
+
+00:07:15.620 --> 00:07:17.912
+A printed chart cannot
+justify many decimal places.
+
+00:07:18.828 --> 00:07:21.958
+That exceeds our threshold
+of one point six seven.
+
+00:07:21.958 --> 00:07:25.308
+Which of the two sites should now
+have the higher bending stress?
+
+00:07:28.527 --> 00:07:31.417
+At the smooth center, the stress stays
+
+00:07:31.417 --> 00:07:33.136
+at sixty three point seven megapascals.
+
+00:07:33.977 --> 00:07:35.817
+At the shoulder, start with its own
+
+00:07:35.817 --> 00:07:38.137
+nominal stress of thirty eight point two.
+
+00:07:38.137 --> 00:07:40.957
+The light portion of this bar
+represents that value.
+
+00:07:41.772 --> 00:07:43.592
+Multiply by two point one.
+
+00:07:43.592 --> 00:07:47.312
+The dark extension takes us
+to about eighty megapascals.
+
+00:07:47.312 --> 00:07:50.172
+Watch where that endpoint lands
+relative to the center line.
+
+00:07:50.898 --> 00:07:52.868
+The shoulder wins this comparison.
+
+00:07:52.868 --> 00:07:55.178
+A lower bending moment produced the higher
+
+00:07:55.178 --> 00:07:57.678
+local stress because
+of the change in geometry.
+
+00:07:58.510 --> 00:08:01.670
+Now try a change you
+could make in a drawing.
+
+00:08:01.670 --> 00:08:04.280
+Here is the original
+one millimeter radius.
+
+00:08:04.280 --> 00:08:06.160
+Keep both diameters fixed.
+
+00:08:06.850 --> 00:08:09.270
+Increase the radius to four millimeters.
+
+00:08:09.270 --> 00:08:11.940
+The dotted corner shows
+where the old face sat.
+
+00:08:11.940 --> 00:08:15.490
+We moved that face left to keep
+the tangent point in place.
+
+00:08:16.383 --> 00:08:20.363
+This matters. The diameter ratio stays
+at one point five, and the moment
+
+00:08:20.363 --> 00:08:24.183
+at the reference section is still
+thirty thousand newton millimeters.
+
+00:08:24.830 --> 00:08:27.470
+Four divided by twenty gives point two.
+
+00:08:27.470 --> 00:08:29.990
+Which direction will that
+move us on the chart?
+
+00:08:29.990 --> 00:08:32.100
+Also notice the larger blend.
+
+00:08:32.100 --> 00:08:34.110
+A mating collar would need room for it.
+
+00:08:36.858 --> 00:08:39.358
+Start from our old
+point on the same curve.
+
+00:08:39.358 --> 00:08:42.068
+Increasing radius moves us to the right.
+
+00:08:42.068 --> 00:08:45.278
+The curve slopes downward,
+so the stress factor drops.
+
+00:08:46.213 --> 00:08:49.693
+At point two on the bottom
+axis, go up and then left.
+
+00:08:49.693 --> 00:08:52.183
+The new factor is about one point four.
+
+00:08:53.160 --> 00:08:56.940
+That falls below our break even
+value of one point six seven.
+
+00:08:56.940 --> 00:08:58.800
+We already know which site will govern.
+
+00:08:59.665 --> 00:09:03.335
+Multiply one point four by
+the unchanged nominal stress.
+
+00:09:03.335 --> 00:09:07.565
+The shoulder now carries about
+fifty three and a half megapascals.
+
+00:09:07.565 --> 00:09:10.405
+The center still carries
+sixty three point seven.
+
+00:09:11.108 --> 00:09:15.448
+Compare the two designs.
+The horizontal line is the center stress.
+
+00:09:15.448 --> 00:09:18.938
+With the original corner,
+the shoulder sits above that line.
+
+00:09:18.938 --> 00:09:21.198
+The higher of the two stresses is eighty.
+
+00:09:22.010 --> 00:09:26.180
+With the larger radius,
+the shoulder has dropped below the line.
+
+00:09:26.180 --> 00:09:29.480
+The maximum is now sixty three
+point seven at the center.
+
+00:09:30.192 --> 00:09:33.882
+Subtract that new maximum from
+eighty, then divide by eighty.
+
+00:09:33.882 --> 00:09:38.012
+The largest stress across the two
+sites dropped about twenty percent.
+
+00:09:38.012 --> 00:09:40.562
+The local improvement
+at the shoulder was greater.
+
+00:09:41.175 --> 00:09:43.775
+Suppose you could make
+the corner even smoother.
+
+00:09:43.775 --> 00:09:47.515
+Would that lower the center stress?
+To make further progress,
+
+00:09:47.515 --> 00:09:49.955
+you’d have to change what
+happens at the center too.
+
+00:09:52.822 --> 00:09:54.522
+Go back to the original shoulder.
+
+00:09:54.522 --> 00:09:57.032
+Replace the bending by a pure torque.
+
+00:09:57.032 --> 00:10:00.572
+Which chart do you need now?
+Find the row labeled torsion.
+
+00:10:02.828 --> 00:10:05.168
+Start from the nominal shear stress.
+
+00:10:05.168 --> 00:10:09.398
+For a solid round shaft, torque
+times radius over the polar moment
+
+00:10:09.398 --> 00:10:13.828
+becomes sixteen times torque over
+pi times the small diameter cubed.
+
+00:10:14.607 --> 00:10:17.297
+Multiply by the torsional
+factor from that chart.
+
+00:10:17.297 --> 00:10:21.667
+Reusing the bending value of two
+point one would assume that
+
+00:10:21.667 --> 00:10:24.217
+normal stress and shear respond
+identically to the shoulder.
+
+00:10:24.870 --> 00:10:29.490
+Check what you were given.
+A local stress measured at the peak,
+
+00:10:29.490 --> 00:10:32.970
+or resolved in a detailed elastic model,
+already includes the geometry.
+
+00:10:32.970 --> 00:10:36.310
+Multiplying that peak again
+would count the corner twice.
+
+00:10:37.085 --> 00:10:39.175
+Return to the original bending case.
+
+00:10:39.175 --> 00:10:43.465
+Isolate a tiny element
+at the tensile hot spot.
+
+00:10:43.465 --> 00:10:46.765
+Round its local normal stress
+to positive eighty megapascals.
+
+00:10:47.483 --> 00:10:51.183
+Restrain rotation in a bench
+fixture and add a steady torque.
+
+00:10:51.183 --> 00:10:53.823
+Suppose a local analysis gives a positive
+
+00:10:53.823 --> 00:10:56.753
+shear stress of thirty
+megapascals right there.
+
+00:10:56.753 --> 00:10:59.883
+The arrows on adjacent
+faces balance the element.
+
+00:11:00.798 --> 00:11:03.538
+These are two components
+at one material point.
+
+00:11:03.538 --> 00:11:06.448
+The local x direction follows the shaft.
+
+00:11:06.448 --> 00:11:09.838
+The local y direction follows
+the tangent to its circumference.
+
+00:11:10.737 --> 00:11:12.537
+Now imagine the material
+data sheet gives only
+
+00:11:12.537 --> 00:11:16.197
+a yield strength from
+a simple tensile test.
+
+00:11:16.197 --> 00:11:20.747
+How can we compare that one number
+to this entire stress state?
+
+00:11:20.747 --> 00:11:23.177
+That question takes us
+to static failure theories.
+

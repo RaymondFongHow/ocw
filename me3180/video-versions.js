@@ -167,6 +167,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "4036a09fb92bccccdbee1e21489820718f6b3d8a076fda2b82e3cb9287c3c3c4"
   },
+  "Studio/20 Stress concentrations and reference sections.mp4": {
+    "version": 1,
+    "sha256": "0bec1163e5f9ea2adbf5d7a7b3b37ef1885bf0cf4ec326dfde9c0577786747ea"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
