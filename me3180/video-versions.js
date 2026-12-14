@@ -64,28 +64,28 @@ window.ocwVideoVersions = {
     "sha256": "47e7f13972e94dacaddd8049d564f8a4171f085255fcdfda1e36be8ae7171efd"
   },
   "17 Thread geometry and power screws.mp4": {
-    "version": 1,
-    "sha256": "0f60eef858d207c0e71621fedb8e8493e869e4b5ed3305093b5cc1970ccf3aaa"
+    "version": 2,
+    "sha256": "5287dc74edf42b5b0f43ba460e6ab8b4891d37f4790fbfa173f83287460e652b"
   },
   "18 Bolt preload, separation and fatigue.mp4": {
-    "version": 1,
-    "sha256": "3819f511c03646988995d3ef4391cb56e0aacaded7220fc68ee9b4c402ad17e8"
+    "version": 2,
+    "sha256": "74d6d7dac7ce73ed3ed5ec8f33137228dff2169e53470d82c0b3b340e6e3f1f3"
   },
   "19 Bolt groups, welds and adhesive joints.mp4": {
-    "version": 1,
-    "sha256": "1f75d8f71a5c116a596219f832635b85ace4d36651bf64e8e53ae84f569df932"
+    "version": 2,
+    "sha256": "8a9bc1d3cde638d7ef3f2a5bc83d8510029f9b81f760cbd6c47f52052ef791e2"
   },
   "20 Spring stress, travel and sizing.mp4": {
-    "version": 1,
-    "sha256": "378793aef44fe1ba2ed6ac4d1c92b296784c15830d2f3292cad5e363cfe7f683"
+    "version": 2,
+    "sha256": "f7e01b93487d6d3dea06117855fe43e2a5e2d29be5756b431400a498afdaee91"
   },
   "21 Belt drives, brakes and journal bearings.mp4": {
-    "version": 1,
-    "sha256": "1b28bf8c8fa1c1593483acbaea09b75a2494b64c3270b586d1856036da9a6893"
+    "version": 2,
+    "sha256": "5d47ae64adf5e4cd4e8cf0257fcd724f7ef5319c723ae86e75cb025e40c10582"
   },
   "22 Finite element models and assembly.mp4": {
-    "version": 1,
-    "sha256": "e46d44e0d40d9618eef82f56398f3cc374aacdcf1f308b7d5b762299081c5bec"
+    "version": 2,
+    "sha256": "2c71e1966870ff2de8b955224dbf0f251751ceab653d8a2d74cd0e7a86085ff0"
   },
   "23 Integrated gear and shaft redesign.mp4": {
     "version": 1,
