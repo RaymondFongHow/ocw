@@ -155,6 +155,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "4a8a96ace705412d9f80ed7678037c8aaa68d63c351d34a6fe4a2770ec336e82"
   },
+  "Studio/17 Principal stresses, maximum shear and Mohr's circle.mp4": {
+    "version": 1,
+    "sha256": "b2683db86fe4a65a392b11879fb7f22b7133116aad7828451044bb08d564d489"
+  },
   "Studio/26 Column buckling and the Euler–Johnson transition.mp4": {
     "version": 1,
     "sha256": "a1d22e6faa9d8dba6f1f8e22689ed00677d4bfab21feac625996d032bff9f073"
