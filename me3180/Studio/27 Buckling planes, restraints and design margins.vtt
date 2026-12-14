@@ -1,0 +1,852 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.180
+Return to the long steel
+rod from the last lesson.
+
+00:00:03.180 --> 00:00:06.180
+Two pinned ends, eight
+hundred millimeters apart,
+
+00:00:06.180 --> 00:00:08.638
+must carry twelve
+kilonewtons in compression.
+
+00:00:09.338 --> 00:00:11.788
+The original sixteen
+millimeter rod had a predicted
+
+00:00:11.788 --> 00:00:14.508
+critical load of nine
+point nine two kilonewtons.
+
+00:00:14.508 --> 00:00:17.118
+It fell short of even the working load.
+
+00:00:18.038 --> 00:00:20.378
+The supplier offers
+seventeen millimeter stock.
+
+00:00:20.378 --> 00:00:23.148
+Before accepting it, set a requirement.
+
+00:00:23.148 --> 00:00:27.018
+For this example we want a buckling
+safety factor of at least two.
+
+00:00:27.805 --> 00:00:29.735
+Multiply the working load by two.
+
+00:00:29.735 --> 00:00:33.245
+Our critical load must reach
+twenty four kilonewtons.
+
+00:00:33.245 --> 00:00:35.625
+Does one extra millimeter
+sound like enough?
+
+00:00:38.257 --> 00:00:39.797
+Check the model first.
+
+00:00:39.797 --> 00:00:43.707
+For a solid circle the area
+uses diameter squared.
+
+00:00:43.707 --> 00:00:46.517
+The second moment uses
+diameter to the fourth.
+
+00:00:47.335 --> 00:00:48.775
+The radius of gyration, k,
+
+00:00:48.775 --> 00:00:52.575
+is the square root of second
+moment divided by area.
+
+00:00:52.575 --> 00:00:55.435
+Cancel pi and two powers of diameter.
+
+00:00:55.435 --> 00:00:57.765
+The result is one fourth of the diameter.
+
+00:00:58.503 --> 00:01:02.363
+Seventeen divided by four is four
+point two five millimeters.
+
+00:01:02.363 --> 00:01:05.883
+Divide the eight hundred
+millimeter length by that radius.
+
+00:01:05.883 --> 00:01:09.193
+The slenderness ratio is a hundred
+eighty eight point two.
+
+00:01:10.002 --> 00:01:14.542
+The material is unchanged,
+and the pin end factor C is still one.
+
+00:01:14.542 --> 00:01:16.662
+The transition from the last lesson stays
+
+00:01:16.662 --> 00:01:18.672
+at a hundred twenty five point seven.
+
+00:01:19.420 --> 00:01:21.890
+Our new slenderness is above that value.
+
+00:01:21.890 --> 00:01:24.950
+We can still use Euler’s
+formula for this trial.
+
+00:01:24.950 --> 00:01:28.990
+That check matters because changing
+the diameter changes the slenderness.
+
+00:01:29.793 --> 00:01:32.233
+Compare the two critical loads.
+
+00:01:32.233 --> 00:01:35.113
+The end factor, modulus
+and length are identical.
+
+00:01:35.113 --> 00:01:37.043
+Only the second moment changes.
+
+00:01:37.725 --> 00:01:39.875
+Divide the new expression by the old one.
+
+00:01:39.875 --> 00:01:44.215
+The ratio of second moments is the fourth
+power of seventeen over sixteen.
+
+00:01:45.103 --> 00:01:49.143
+Use the unrounded original result
+and multiply by that ratio.
+
+00:01:49.143 --> 00:01:52.253
+The new critical load
+is about twelve point six
+
+00:01:52.253 --> 00:01:55.563
+four kilonewtons, barely
+past the working load.
+
+00:01:56.235 --> 00:01:58.135
+The predicted buckling safety factor
+
+00:01:58.135 --> 00:02:00.855
+is critical load divided by working load.
+
+00:02:00.855 --> 00:02:03.325
+That gives about one point zero five.
+
+00:02:04.088 --> 00:02:05.878
+Look at the two dashed lines.
+
+00:02:05.878 --> 00:02:09.048
+We passed the first one but we
+are well short of the second.
+
+00:02:09.048 --> 00:02:11.968
+Our factor of two requires
+twice the working load.
+
+00:02:12.602 --> 00:02:16.822
+Try sizing directly. Use the elastic
+expression as a trial model.
+
+00:02:16.822 --> 00:02:19.882
+Set the critical load
+to twenty four thousand
+
+00:02:19.882 --> 00:02:22.132
+newtons and substitute
+the circle’s second moment.
+
+00:02:22.878 --> 00:02:24.838
+Isolate diameter to the fourth.
+
+00:02:24.838 --> 00:02:27.828
+Multiply by sixty four and length squared.
+
+00:02:27.828 --> 00:02:30.488
+Divide by pi cubed and Young’s modulus.
+
+00:02:31.222 --> 00:02:34.912
+Take the fourth root.
+The minimum diameter under this
+
+00:02:34.912 --> 00:02:37.802
+model is about nineteen point
+nine five four millimeters.
+
+00:02:38.445 --> 00:02:40.815
+Try a nominal twenty millimeter bar.
+
+00:02:40.815 --> 00:02:43.875
+Its radius of gyration
+is five millimeters.
+
+00:02:43.875 --> 00:02:47.655
+Eight hundred divided by five gives
+a slenderness of one hundred sixty.
+
+00:02:48.410 --> 00:02:52.160
+One hundred sixty still exceeds one
+hundred twenty five point seven.
+
+00:02:52.160 --> 00:02:55.850
+The elastic formula used for sizing
+is consistent with the result.
+
+00:02:56.557 --> 00:03:00.207
+The critical load is twenty
+four point two two kilonewtons.
+
+00:03:00.207 --> 00:03:02.887
+The factor is two point zero two.
+
+00:03:02.887 --> 00:03:06.227
+Our stock choice works
+at exactly twenty millimeters,
+
+00:03:06.227 --> 00:03:08.807
+with little room for
+a smaller actual diameter.
+
+00:03:09.455 --> 00:03:11.955
+Suppose a seller offers
+twenty millimeter stock with
+
+00:03:11.955 --> 00:03:15.365
+a tolerance of plus or minus
+one tenth of a millimeter.
+
+00:03:15.365 --> 00:03:18.195
+The shaded line shows
+the possible diameters.
+
+00:03:19.122 --> 00:03:22.792
+At the low end, nineteen point
+nine is below our minimum.
+
+00:03:22.792 --> 00:03:26.072
+A piece in the red interval
+can meet the purchase
+
+00:03:26.072 --> 00:03:27.992
+description and still
+miss our design target.
+
+00:03:28.847 --> 00:03:33.137
+Less diameter gives higher slenderness,
+so we stay in the elastic range.
+
+00:03:33.137 --> 00:03:35.257
+Scale the critical load by the fourth
+
+00:03:35.257 --> 00:03:37.577
+power of nineteen point nine over twenty.
+
+00:03:38.277 --> 00:03:40.427
+The predicted critical load falls to about
+
+00:03:40.427 --> 00:03:43.167
+twenty three point seven four kilonewtons.
+
+00:03:43.167 --> 00:03:45.337
+That misses the required twenty four.
+
+00:03:46.237 --> 00:03:48.927
+Specify a lower limit on
+the finished diameter,
+
+00:03:48.927 --> 00:03:51.467
+or choose a larger size and recheck it.
+
+00:03:51.467 --> 00:03:54.567
+The number in a catalog heading
+is only a starting point.
+
+00:03:55.325 --> 00:03:57.055
+Now consider a rectangular brace between
+
+00:03:57.055 --> 00:03:59.255
+supports eight hundred millimeters apart.
+
+00:03:59.255 --> 00:04:03.185
+We are looking along its length,
+which we call the z direction.
+
+00:04:03.860 --> 00:04:07.300
+In this end view, x runs across
+the twelve millimeter width.
+
+00:04:07.300 --> 00:04:10.740
+The vertical y direction follows
+the twenty millimeter height.
+
+00:04:11.553 --> 00:04:13.113
+Multiply the dimensions.
+
+00:04:13.113 --> 00:04:16.353
+The area is two hundred
+forty square millimeters.
+
+00:04:16.353 --> 00:04:18.953
+Both bending directions use the same area.
+
+00:04:19.692 --> 00:04:22.292
+But the brace could bow toward the right,
+
+00:04:22.292 --> 00:04:25.472
+along x, or upward in
+this end view, along y.
+
+00:04:25.472 --> 00:04:27.682
+Those are different buckling planes.
+
+00:04:28.502 --> 00:04:29.942
+If the brace bows to the right,
+
+00:04:29.942 --> 00:04:33.172
+do we use the second
+moment about x or about y?
+
+00:04:33.172 --> 00:04:35.572
+Picture a ruler bending before you choose.
+
+00:04:38.885 --> 00:04:41.115
+The vertical line is the bending axis.
+
+00:04:41.115 --> 00:04:45.835
+Fibers to its right and left change
+length as the brace bows along x.
+
+00:04:45.835 --> 00:04:47.595
+The bending axis is y.
+
+00:04:48.358 --> 00:04:50.698
+Measure a fiber’s distance to that axis.
+
+00:04:50.698 --> 00:04:55.108
+The distance runs horizontally.
+The second moment about y
+
+00:04:55.108 --> 00:04:58.198
+weights each small area by
+the square of its x coordinate.
+
+00:04:58.862 --> 00:05:01.382
+For the rectangle,
+cube the horizontal width.
+
+00:05:01.382 --> 00:05:03.942
+Multiply by the height
+and divide by twelve.
+
+00:05:04.632 --> 00:05:06.732
+Twenty times twelve cubed
+over twelve gives two
+
+00:05:06.732 --> 00:05:09.462
+thousand eight hundred eighty
+millimeters to the fourth.
+
+00:05:10.372 --> 00:05:13.032
+Use the dimension
+perpendicular to the axis.
+
+00:05:13.032 --> 00:05:16.182
+The letter written under
+the second moment names the axis,
+
+00:05:16.182 --> 00:05:17.882
+not the direction the center moves.
+
+00:05:18.718 --> 00:05:21.538
+Turn the direction of the bow
+through a right angle.
+
+00:05:21.538 --> 00:05:23.618
+The center moves along y.
+
+00:05:23.618 --> 00:05:27.078
+Now the horizontal x
+axis is the bending axis.
+
+00:05:27.847 --> 00:05:31.697
+Measure perpendicular to that axis.
+The distance runs vertically,
+
+00:05:31.697 --> 00:05:34.847
+so the integrand uses
+the square of the y coordinate.
+
+00:05:35.557 --> 00:05:37.807
+Cube the twenty millimeter
+height this time.
+
+00:05:37.807 --> 00:05:40.197
+Twelve times twenty
+cubed over twelve gives
+
+00:05:40.197 --> 00:05:42.297
+eight thousand millimeters to the fourth.
+
+00:05:43.135 --> 00:05:45.065
+That is the larger second moment.
+
+00:05:45.065 --> 00:05:46.695
+With identical restraints we could judge
+
+00:05:46.695 --> 00:05:49.945
+which direction is weaker
+from geometry alone.
+
+00:05:49.945 --> 00:05:51.525
+Let’s make the supports different.
+
+00:05:52.213 --> 00:05:55.843
+Here is one way a brace can
+behave differently in two views.
+
+00:05:55.843 --> 00:05:58.663
+At each end a hinge pin runs along x.
+
+00:05:58.663 --> 00:06:02.783
+The fixture blocks both lateral
+translations and permits axial shortening.
+
+00:06:03.575 --> 00:06:04.895
+Look at the left view.
+
+00:06:04.895 --> 00:06:08.655
+A bow along x would require
+end rotation about y.
+
+00:06:08.655 --> 00:06:11.015
+The fixture blocks that rotation.
+
+00:06:11.015 --> 00:06:14.895
+For an ideal pair of clamps in
+that plane, the end factor is four.
+
+00:06:15.698 --> 00:06:17.008
+Look at the right view.
+
+00:06:17.008 --> 00:06:20.568
+The bearings allow rotation
+about the hinge pin itself.
+
+00:06:20.568 --> 00:06:24.208
+A bow along y therefore
+sees two pinned ends.
+
+00:06:24.208 --> 00:06:26.348
+The end factor in this plane is one.
+
+00:06:27.108 --> 00:06:30.048
+Keep those factors attached
+to their bending axes.
+
+00:06:30.048 --> 00:06:32.948
+We are testing ideal restraints first.
+
+00:06:32.948 --> 00:06:35.658
+We will repeat the calculation with a less
+
+00:06:35.658 --> 00:06:37.748
+rigid connection before
+making a recommendation.
+
+00:06:38.533 --> 00:06:40.333
+Make two rows on your page.
+
+00:06:40.333 --> 00:06:44.633
+In the first, the motion is along
+x and the bending axis is y.
+
+00:06:44.633 --> 00:06:48.473
+Pair the clamped end factor of four
+with the smaller second moment.
+
+00:06:49.162 --> 00:06:53.352
+In the second, the motion is along y.
+The bending axis is x,
+
+00:06:53.352 --> 00:06:57.002
+so the larger second moment belongs
+with the pinned factor of one.
+
+00:06:57.723 --> 00:07:00.383
+Divide two thousand eight hundred eighty
+
+00:07:00.383 --> 00:07:03.083
+by two hundred forty and
+take the square root.
+
+00:07:03.083 --> 00:07:06.683
+The radius of gyration about y is three
+point four six four millimeters.
+
+00:07:07.402 --> 00:07:09.612
+Repeat with eight
+thousand in the numerator.
+
+00:07:09.612 --> 00:07:14.202
+The radius of gyration about x is five
+point seven seven four millimeters.
+
+00:07:14.902 --> 00:07:16.722
+Never borrow the smaller second moment
+
+00:07:16.722 --> 00:07:19.462
+and the smaller end factor
+from different rows.
+
+00:07:19.462 --> 00:07:22.972
+That combination describes neither
+physical mode of this brace.
+
+00:07:23.703 --> 00:07:26.093
+Now put the two rows side by side.
+
+00:07:26.093 --> 00:07:30.133
+Read straight down each side,
+keeping its own radius and end factor.
+
+00:07:30.928 --> 00:07:33.888
+Divide the same length by
+each radius of gyration.
+
+00:07:33.888 --> 00:07:37.488
+The slenderness ratios are about
+two hundred thirty one on the left,
+
+00:07:37.488 --> 00:07:39.138
+and a hundred thirty nine on the right.
+
+00:07:39.978 --> 00:07:42.538
+The transition also
+depends on the end factor.
+
+00:07:42.538 --> 00:07:46.858
+For this steel, multiply the pinned
+transition by the square root of C.
+
+00:07:46.858 --> 00:07:48.918
+With clamped ends the transition doubles
+
+00:07:48.918 --> 00:07:50.768
+to two hundred fifty one point three.
+
+00:07:51.463 --> 00:07:54.493
+On the right, both pins give
+the same transition as before,
+
+00:07:54.493 --> 00:07:56.293
+a hundred twenty five point seven.
+
+00:07:57.085 --> 00:07:59.885
+Compare each slenderness
+to its own threshold.
+
+00:07:59.885 --> 00:08:04.475
+The left side calls for Johnson.
+The right side calls for Euler.
+
+00:08:04.475 --> 00:08:06.845
+Which direction do you
+expect will buckle first?
+
+00:08:09.650 --> 00:08:14.000
+Start with Johnson. This equation
+gives critical load per unit area.
+
+00:08:14.000 --> 00:08:17.510
+Begin with yield strength and
+subtract a correction for slenderness.
+
+00:08:18.313 --> 00:08:21.163
+Square both the yield
+strength and the slenderness.
+
+00:08:21.163 --> 00:08:24.443
+The first four in the denominator
+comes from the formula.
+
+00:08:24.443 --> 00:08:27.463
+The second four is our clamped end factor.
+
+00:08:28.293 --> 00:08:31.653
+The subtraction gives
+a critical unit load of about
+
+00:08:31.653 --> 00:08:33.583
+a hundred forty four point
+four six megapascals.
+
+00:08:34.417 --> 00:08:36.797
+Multiply that stress
+by the cross sectional
+
+00:08:36.797 --> 00:08:39.137
+area of two hundred
+forty square millimeters.
+
+00:08:39.137 --> 00:08:41.597
+Convert newtons to kilonewtons.
+
+00:08:41.597 --> 00:08:45.247
+The first mode gives thirty four
+point six seven kilonewtons.
+
+00:08:46.013 --> 00:08:49.653
+For the other direction,
+the slenderness exceeds its transition.
+
+00:08:49.653 --> 00:08:52.723
+Use the elastic formula
+that gives force directly.
+
+00:08:53.442 --> 00:08:55.222
+The pinned factor is one.
+
+00:08:55.222 --> 00:08:58.132
+Use the second moment
+of eight thousand about x,
+
+00:08:58.132 --> 00:09:00.612
+the same modulus,
+and the full length squared.
+
+00:09:01.328 --> 00:09:04.668
+The result is twenty four thousand
+six hundred seventy four newtons,
+
+00:09:04.668 --> 00:09:07.198
+or twenty four point
+six seven kilonewtons.
+
+00:09:07.840 --> 00:09:11.940
+Check the units before comparing.
+This result is already a force.
+
+00:09:11.940 --> 00:09:15.390
+Multiplying it by area again
+would give the wrong dimensions.
+
+00:09:16.080 --> 00:09:17.680
+The first mode bows along x.
+
+00:09:17.680 --> 00:09:21.780
+That smaller second moment came
+with a great deal of restraint.
+
+00:09:21.780 --> 00:09:25.580
+Its critical load is thirty four
+point six seven kilonewtons.
+
+00:09:26.307 --> 00:09:28.447
+The second mode bows along y.
+
+00:09:28.447 --> 00:09:31.017
+Although the section
+is stiffer in that direction,
+
+00:09:31.017 --> 00:09:34.527
+the pins let it turn freely.
+Its critical load is lower.
+
+00:09:35.175 --> 00:09:37.295
+Increase the applied force gradually.
+
+00:09:37.295 --> 00:09:40.245
+The lower of these
+thresholds is reached first.
+
+00:09:40.245 --> 00:09:43.965
+The brace is predicted to bow
+along y in our ideal fixture.
+
+00:09:44.732 --> 00:09:47.972
+Divide that lower load by
+the working twelve kilonewtons.
+
+00:09:47.972 --> 00:09:51.062
+The factor is about two point zero six.
+
+00:09:51.062 --> 00:09:54.982
+Look how close the lower bar sits
+to the twenty four kilonewton target.
+
+00:09:56.037 --> 00:09:58.377
+Before buying this section,
+what evidence do we
+
+00:09:58.377 --> 00:10:00.767
+have that the clamps
+actually prevent rotation?
+
+00:10:03.742 --> 00:10:05.472
+Open the end condition table.
+
+00:10:05.472 --> 00:10:08.652
+The theoretical column
+is the model we just used.
+
+00:10:08.652 --> 00:10:11.372
+In particular,
+two perfect clamps give four.
+
+00:10:12.208 --> 00:10:15.758
+The conservative column gives
+no extra benefit for rotational
+
+00:10:15.758 --> 00:10:19.253
+restraint in these three configurations.
+It assigns one to each.
+
+00:10:20.163 --> 00:10:22.073
+The recommended column makes a different
+
+00:10:22.073 --> 00:10:24.463
+allowance for rotation
+at the real connections.
+
+00:10:24.463 --> 00:10:27.643
+The two cases involving
+clamps use one point two.
+
+00:10:28.490 --> 00:10:30.350
+That column has a qualification.
+
+00:10:30.350 --> 00:10:32.570
+The load has to be known accurately,
+
+00:10:32.570 --> 00:10:35.140
+and the design needs
+a generous safety margin.
+
+00:10:35.140 --> 00:10:39.220
+We cannot assume our example factor
+automatically meets that qualification.
+
+00:10:40.063 --> 00:10:42.603
+When a problem specifies
+a convention, use it.
+
+00:10:42.603 --> 00:10:45.753
+For an actual design without
+evidence of clamp rigidity,
+
+00:10:45.753 --> 00:10:48.313
+also check what happens if
+you take no credit for it.
+
+00:10:49.057 --> 00:10:51.017
+Test the sensitivity to end restraint.
+
+00:10:51.017 --> 00:10:54.767
+Replace four by one point
+two in the clamped direction.
+
+00:10:54.767 --> 00:10:56.927
+Length and section are untouched,
+
+00:10:56.927 --> 00:11:00.467
+so the actual slenderness stays
+at two hundred thirty point nine.
+
+00:11:01.152 --> 00:11:02.872
+The transition does change.
+
+00:11:02.872 --> 00:11:06.512
+Multiply the pinned value
+by the square root of one
+
+00:11:06.512 --> 00:11:08.792
+point two to obtain a hundred
+thirty seven point seven.
+
+00:11:09.725 --> 00:11:12.715
+The actual slenderness
+is now above the transition.
+
+00:11:12.715 --> 00:11:15.645
+We have switched from Johnson
+to Euler in this direction.
+
+00:11:16.370 --> 00:11:19.310
+Put the revised end factor
+and the smaller second moment
+
+00:11:19.310 --> 00:11:23.830
+into Euler’s formula. We get
+ten point six six kilonewtons.
+
+00:11:23.830 --> 00:11:27.480
+The other direction is unchanged
+at twenty four point six seven.
+
+00:11:28.253 --> 00:11:31.053
+The predicted bow has
+switched to the x direction.
+
+00:11:31.053 --> 00:11:33.713
+Our buckling factor falls below one.
+
+00:11:33.713 --> 00:11:37.493
+This model predicts loss of stability
+before we reach the working load.
+
+00:11:38.403 --> 00:11:41.793
+Taking no credit at all for
+clamping reduces the critical
+
+00:11:41.793 --> 00:11:44.403
+load to eight point
+eight eight kilonewtons.
+
+00:11:44.403 --> 00:11:48.283
+This section needs a better justification
+for the restraint, or a redesign.
+
+00:11:49.145 --> 00:11:51.595
+Take two things to the drawing.
+
+00:11:51.595 --> 00:11:54.545
+First, give the finished dimensions
+and their allowed limits.
+
+00:11:54.545 --> 00:11:57.915
+We saw why nominal diameter
+alone can mislead us.
+
+00:11:58.632 --> 00:12:02.762
+Second, show how the brace is located
+and restrained in both planes.
+
+00:12:02.762 --> 00:12:05.722
+A restraint assumption has
+to come from a physical feature.
+
+00:12:06.562 --> 00:12:10.562
+For a pin connection, check the hole,
+the fit and what can rotate.
+
+00:12:10.562 --> 00:12:13.582
+A local hole also needs
+its own strength check.
+
+00:12:14.427 --> 00:12:16.517
+Now we can return to the full support.
+
+00:12:16.517 --> 00:12:19.947
+Which layout can we buy,
+assemble and keep aligned?
+
+00:12:19.947 --> 00:12:22.137
+That is our next design decision.
+
