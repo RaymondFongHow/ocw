@@ -119,6 +119,10 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "019ea39b7a11a3d1c45cfcb40ba07200be3254f34a497ba446f45299719f7328"
   },
+  "Studio/08 Axial stress, strain and material behavior.mp4": {
+    "version": 1,
+    "sha256": "62cf2feb23b327769af173fbfadb43f57a742831e5fbea49ffd7562f9e48f953"
+  },
   "Studio/11 Centroids and neutral axes.mp4": {
     "version": 1,
     "sha256": "3dcf48b930a223a470a133ab2591d369aa93197e48927088ac5db7472fe5d14a"
