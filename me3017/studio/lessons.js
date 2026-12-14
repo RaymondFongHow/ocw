@@ -9,6 +9,7 @@
   const rows=all.map((l,i)=>({
     key:key(l.id),label:'Lesson '+l.id,title:l.title,
     notes:l.steps.map(s=>s[1]),
+    focus:window.focus3017[l.id].focus, anchors:window.focus3017[l.id].anchors,
     chapters:l.sections.map(([step,label])=>({step,label})),
     image:n=>'studio/'+l.id+'/'+pad(n)+'.webp?v='+l.v,
     pdf:'studio/'+l.id+'/boards.pdf?v='+l.v,
