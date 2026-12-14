@@ -222,5 +222,9 @@ window.ocwVideoVersions = {
   "Studio/33 Mean stress correction and fatigue failure criteria.mp4": {
     "version": 1,
     "sha256": "4777778df063023aebdbf1c70b60e60ff1c9cafe7b87e68c97e66e1f35f18fd7"
+  },
+  "Studio/34 Multiaxial fatigue and first-cycle yielding.mp4": {
+    "version": 1,
+    "sha256": "7fcdba465a4de6ad0a9b762b88c8f36db8f092ddb6f55d154a0a7558f252f421"
   }
 };
