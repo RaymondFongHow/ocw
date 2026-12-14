@@ -1,188 +1,377 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:05.788
-Reduce the structure to a single elastic bar
-between two nodes. The model carries axial
+00:00:00.250 --> 00:00:05.566
+A finite element is one small piece of a
+model. Here the piece is an elastic bar.
 
 2
-00:00:05.788 --> 00:00:10.817
-load only. Each node has one displacement
-along the bar axis, and their initial
+00:00:05.566 --> 00:00:09.766
+The dots at its ends are nodes.
+Each dot can move along the bar.
 
 3
-00:00:10.817 --> 00:00:12.409
-separation is the length.
+00:00:09.766 --> 00:00:13.113
+We measure both movements
+to the right as positive.
 
 4
-00:00:12.792 --> 00:00:18.173
-Subtract node one's displacement from node
-two's displacement to get extension. Divide
+00:00:13.500 --> 00:00:17.734
+Call the left displacement u one
+and the right displacement u two.
 
 5
-00:00:18.173 --> 00:00:23.616
-by the original length for strain. Multiply
-by Young's modulus and cross-sectional area
+00:00:17.734 --> 00:00:22.354
+Subtract left motion from right motion.
+That difference gives extension.
 
 6
-00:00:23.616 --> 00:00:24.993
-to obtain axial force.
+00:00:22.354 --> 00:00:27.294
+Divide by length for strain, then multiply
+by the elastic modulus for stress.
 
 7
-00:00:25.375 --> 00:00:30.750
-At the two ends, the nodal forces are equal
-in magnitude and opposite in direction. Each
+00:00:27.294 --> 00:00:30.181
+Multiplying stress by
+area gives axial force.
 
 8
-00:00:30.750 --> 00:00:35.819
-matrix row computes one nodal force from the
-two displacements. Notice the positive
+00:00:30.583 --> 00:00:35.792
+Read only the first row. Left
+displacement minus right displacement,
 
 9
-00:00:35.819 --> 00:00:38.323
-diagonal and negative off-diagonal terms.
+00:00:35.792 --> 00:00:40.387
+times E A over L. That is the
+negative of our tensile force.
 
 10
-00:00:38.708 --> 00:00:44.283
-Move both ends the same distance in the same
-direction. The extension is zero even though
+00:00:40.387 --> 00:00:43.834
+The left arrow points
+left, so the sign fits.
 
 11
-00:00:44.283 --> 00:00:49.294
-both node displacements are nonzero. The
-equal matrix contributions cancel, so a
+00:00:43.834 --> 00:00:50.038
+The second row reverses both signs. What
+if both ends move right by a millimetre?
 
 12
-00:00:49.294 --> 00:00:52.488
-rigid translation produces no strain or end
-forces.
+00:00:53.417 --> 00:00:56.877
+Move both ends the same
+distance in the same direction.
 
 13
-00:00:53.542 --> 00:00:58.988
-Connect two axial bars in series and fix
-node one. Here the left element is 2,000
+00:00:56.877 --> 00:01:01.282
+The extension is zero even though
+both node displacements are nonzero.
 
 14
-00:00:58.988 --> 00:01:04.300
-newtons per millimetre and the right is
-1,000. A one-kilonewton force pulls the
+00:01:01.282 --> 00:01:03.673
+The equal matrix contributions cancel,
 
 15
-00:01:04.300 --> 00:01:05.914
-third node to the right.
+00:01:03.673 --> 00:01:07.197
+so a rigid translation produces
+no strain or end forces.
 
 16
-00:01:06.292 --> 00:01:11.542
-Assemble the global stiffness matrix by
-matching each local row and column to its
+00:01:08.250 --> 00:01:12.026
+Here’s a temporary experiment.
+Hold both outside nodes still.
 
 17
-00:01:11.542 --> 00:01:16.792
-node number. Both elements touch node two
-and both resist its displacement. Their
+00:01:12.026 --> 00:01:15.617
+Push the middle node a tenth
+of a millimetre to the right,
 
 18
-00:01:16.792 --> 00:01:19.709
-stiffnesses add in the middle diagonal
-entry.
+00:01:15.617 --> 00:01:18.712
+away from the dashed line.
+The left bar stretches.
 
 19
-00:01:20.125 --> 00:01:25.648
-Set node one's displacement to zero. Solve
-only the two free displacement equations,
+00:01:18.712 --> 00:01:22.798
+The right bar shortens. Do their
+forces on the middle node cancel?
 
 20
-00:01:25.648 --> 00:01:31.302
-with no applied force at node two and 1,000
-newtons at node three. The shared diagonal
+00:01:26.208 --> 00:01:30.095
+Both resist that rightward motion.
+The stretched bar pulls left with
 
 21
-00:01:31.302 --> 00:01:33.734
-becomes 3,000 newtons per millimetre.
+00:01:30.095 --> 00:01:34.268
+two hundred newtons. The compressed
+bar pushes left with another hundred.
 
 22
-00:01:34.125 --> 00:01:40.531
-The second row says node three moves one
-millimetre farther than node two. Substitute
+00:01:34.268 --> 00:01:37.983
+The two red arrows have different
+lengths and the same direction.
 
 23
-00:01:40.531 --> 00:01:47.012
-that relation into the first row. Node two
-moves 0.50 millimetres and node three moves
+00:01:38.375 --> 00:01:42.110
+To hold the node there, apply
+three hundred newtons to the right.
 
 24
-00:01:47.012 --> 00:01:48.972
-1.50 millimetres in total.
+00:01:42.110 --> 00:01:45.557
+Read that as the external force
+needed for this test motion.
 
 25
-00:01:49.375 --> 00:01:54.765
-Return to the first row of the full matrix
-to recover the support reaction. It is minus
+00:01:45.557 --> 00:01:49.062
+This explains why one matrix
+entry contains both stiffnesses.
 
 26
-00:01:54.765 --> 00:02:00.031
-the left-element stiffness times node two's
-displacement, giving minus 1,000 newtons.
+00:01:49.458 --> 00:01:52.581
+Divide the holding force by
+the imposed displacement.
 
 27
-00:02:00.031 --> 00:02:02.323
-The result balances the applied load.
+00:01:52.581 --> 00:01:56.647
+We get three thousand newtons per
+millimetre for row two, column two.
 
 28
-00:02:03.375 --> 00:02:08.631
-Start with the response the design needs to
-predict. A bar element represents force and
+00:01:56.647 --> 00:02:01.066
+Now release the right end and put the
+actual load there. The test explained
 
 29
-00:02:08.631 --> 00:02:13.706
-deformation along its length. It suits an
-axial load path where flexure and twisting
+00:02:01.066 --> 00:02:05.073
+one coefficient. The next problem
+has different boundary conditions.
 
 30
-00:02:13.706 --> 00:02:14.552
-do not govern.
+00:02:06.125 --> 00:02:09.487
+Connect two axial bars in
+series and fix node one.
 
 31
-00:02:14.958 --> 00:02:20.081
-A beam also captures bending and torsion. A
-shell resolves a thin wall, while a solid
+00:02:09.487 --> 00:02:14.664
+Here the left element is 2,000 newtons
+per millimetre and the right is 1,000.
 
 32
-00:02:20.081 --> 00:02:24.963
-can represent a fully three-dimensional
-local stress state. Choose the model that
+00:02:14.664 --> 00:02:18.497
+A one-kilonewton force pulls
+the third node to the right.
 
 33
-00:02:24.963 --> 00:02:27.736
-retains the mechanisms involved in your
-check.
+00:02:18.875 --> 00:02:22.651
+Start at row two, the force
+balance at the shared node.
 
 34
-00:02:28.125 --> 00:02:33.160
-Match the supports and loaded area to the
-real assembly. Sum reactions and applied
+00:02:22.651 --> 00:02:25.946
+Its own motion gets the
+sum of both stiffnesses.
 
 35
-00:02:33.160 --> 00:02:38.195
-loads as a first global check. A model can
-balance forces and still have the wrong
+00:02:25.946 --> 00:02:29.859
+Motion at node one reduces
+the extension of the left bar.
 
 36
-00:02:38.195 --> 00:02:41.756
-stiffness or local stress, so inspect its
-deformation too.
+00:02:29.859 --> 00:02:34.596
+That gives minus k one. Motion at
+node three enters with minus k two.
 
 37
-00:02:42.167 --> 00:02:46.802
-Follow a meaningful quantity, such as
-displacement or stress away from a sharp
+00:02:35.000 --> 00:02:38.295
+Node one cannot move. Its
+known displacement is zero,
 
 38
-00:02:46.802 --> 00:02:51.912
-corner, as the mesh is refined. A singular
-peak from an ideal point load or corner may
+00:02:38.295 --> 00:02:43.143
+so column one contributes nothing. Save
+row one to recover the reaction later.
 
 39
-00:02:51.912 --> 00:02:55.477
-keep increasing. Interpret the result in
-light of the model.
+00:02:43.143 --> 00:02:47.246
+The two remaining rows have zero
+applied force at the middle node,
+
+40
+00:02:47.246 --> 00:02:49.484
+and a thousand newtons on the right.
+
+41
+00:02:49.875 --> 00:02:54.876
+Read the bottom row first. Divide by
+a thousand and you get u three minus
+
+42
+00:02:54.876 --> 00:02:59.808
+u two equals one millimetre. Now add
+both rows. The last column cancels.
+
+43
+00:02:59.808 --> 00:03:03.987
+Two thousand times the middle
+displacement equals a thousand.
+
+44
+00:03:03.987 --> 00:03:08.028
+The middle moves half a
+millimetre. The end moves one more.
+
+45
+00:03:08.417 --> 00:03:12.501
+Return to the first row we saved.
+The reaction equals minus two
+
+46
+00:03:12.501 --> 00:03:16.780
+thousand times one half. That puts
+a thousand newtons to the left,
+
+47
+00:03:16.780 --> 00:03:20.411
+balancing the applied load.
+Check the displacements too.
+
+48
+00:03:20.411 --> 00:03:24.885
+The softer right bar stretches twice
+as much as the stiffer left bar.
+
+49
+00:03:25.958 --> 00:03:29.704
+Try reading a mesh study before
+looking at a stress contour.
+
+50
+00:03:29.704 --> 00:03:31.951
+We halve the element size each time.
+
+51
+00:03:31.951 --> 00:03:35.821
+The middle column follows one
+displacement away from the load.
+
+52
+00:03:35.821 --> 00:03:40.378
+The last column tracks the largest
+stress. Which column is settling down?
+
+53
+00:03:43.792 --> 00:03:48.772
+Compare just the last two displacements.
+The change is one thousandth of a
+
+54
+00:03:48.772 --> 00:03:53.013
+millimetre. Divide by the finer
+result. That gives 0.2 percent.
+
+55
+00:03:53.013 --> 00:03:57.657
+A small change suggests convergence
+for this particular displacement.
+
+56
+00:03:58.042 --> 00:04:02.647
+Now the peak stress. It jumps from two
+hundred sixty seven to three hundred
+
+57
+00:04:02.647 --> 00:04:07.804
+ninety megapascals. The ideal point load
+concentrates force into a shrinking region.
+
+58
+00:04:07.804 --> 00:04:11.672
+That peak may keep growing even
+after the displacement settles.
+
+59
+00:04:12.083 --> 00:04:15.217
+If a real pad applies the
+load, model its footprint.
+
+60
+00:04:15.217 --> 00:04:19.918
+Spread the same total force over that
+area, then repeat the study. Decide what
+
+61
+00:04:19.918 --> 00:04:24.861
+quantity matters and where you need it
+before deciding that a mesh is fine enough.
+
+62
+00:04:25.917 --> 00:04:29.058
+Start with the response the
+design needs to predict.
+
+63
+00:04:29.058 --> 00:04:32.925
+A bar element represents force
+and deformation along its length.
+
+64
+00:04:32.925 --> 00:04:37.094
+It suits an axial load path where
+flexure and twisting do not govern.
+
+65
+00:04:37.500 --> 00:04:41.779
+A beam also captures bending and
+torsion. A shell resolves a thin wall,
+
+66
+00:04:41.779 --> 00:04:46.179
+while a solid can represent a fully
+three-dimensional local stress state.
+
+67
+00:04:46.179 --> 00:04:50.277
+Choose the model that retains the
+mechanisms involved in your check.
+
+68
+00:04:50.667 --> 00:04:54.121
+Match the supports and loaded
+area to the real assembly.
+
+69
+00:04:54.121 --> 00:04:57.575
+Sum reactions and applied
+loads as a first global check.
+
+70
+00:04:57.575 --> 00:05:00.720
+A model can balance forces
+and still have the wrong
+
+71
+00:05:00.720 --> 00:05:04.297
+stiffness or local stress, so
+inspect its deformation too.
+
+72
+00:05:04.708 --> 00:05:08.493
+The solid line settles, like
+the displacement in our table.
+
+73
+00:05:08.493 --> 00:05:12.727
+The dashed line keeps climbing,
+like the peak near the point load.
+
+74
+00:05:12.727 --> 00:05:16.192
+Before trusting a colourful
+plot, ask three questions.
+
+75
+00:05:16.192 --> 00:05:18.373
+Does the model bend the right way?
+
+76
+00:05:18.373 --> 00:05:22.030
+Do the reactions balance? Does
+my chosen output converge?

@@ -1,192 +1,367 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:05.061
-The four bolts form a rectangular group. For
-this equal-bolt model, the centre lies at
+00:00:00.250 --> 00:00:03.426
+Imagine a bracket hanging
+from four identical bolts.
 
 2
-00:00:05.061 --> 00:00:09.257
-the middle of the pattern. Measure
-eccentricity as the perpendicular offset
+00:00:03.426 --> 00:00:06.847
+The force on the right pulls
+down with four kilonewtons.
 
 3
-00:00:09.257 --> 00:00:11.662
-from that centre to the vertical load line.
+00:00:06.847 --> 00:00:11.367
+Follow the lower dimension from the
+centre of the bolt pattern to the line
 
 4
-00:00:12.042 --> 00:00:17.357
-Separate the applied load into a direct
-force and a moment about the group centre.
+00:00:11.367 --> 00:00:15.459
+of that force. This perpendicular
+distance, e, is the eccentricity.
 
 5
-00:00:17.357 --> 00:00:22.543
-The 4-kilonewton direct load shares equally,
-giving one kilonewton per bolt. Its
+00:00:15.875 --> 00:00:19.863
+Slide the load to the centre and
+keep its clockwise turning effect.
 
 6
-00:00:22.543 --> 00:00:27.016
-100-millimetre offset creates a moment of
-400,000 newton millimetres.
+00:00:19.863 --> 00:00:24.505
+Divide the force equally. That gives a
+thousand newtons downward on each bolt.
 
 7
-00:00:27.417 --> 00:00:31.956
-At the upper-right bolt, the moment
-contribution points tangent to the circle
+00:00:24.505 --> 00:00:29.267
+For the turning effect, multiply four
+thousand newtons by a hundred millimetres.
 
 8
-00:00:31.956 --> 00:00:36.671
-through that bolt. Its downward component
-reinforces direct shear. The governing
+00:00:29.267 --> 00:00:31.767
+Which side of the pattern takes more load?
 
 9
-00:00:36.671 --> 00:00:41.269
-expression allocates moment-induced force in
-proportion to the radius for this
+00:00:35.167 --> 00:00:39.223
+Look at the upper right bolt. We
+are drawing loads on the bolts.
 
 10
-00:00:41.269 --> 00:00:42.861
-equal-stiffness bolt group.
+00:00:39.223 --> 00:00:42.709
+Follow an imaginary clockwise
+circle through that bolt.
 
 11
-00:00:43.250 --> 00:00:48.642
-The bolt is 40 millimetres across and 40
-millimetres up from the centre. These equal
+00:00:42.709 --> 00:00:48.034
+The tangent points down and to the right.
+Its vertical part adds to the direct load.
 
 12
-00:00:48.642 --> 00:00:53.264
-offsets give equal secondary force
-components. Using the sum of all four
+00:00:48.034 --> 00:00:52.851
+The longer the radius, the bigger this
+tangential force for identical bolts.
 
 13
-00:00:53.264 --> 00:00:57.179
-squared radii gives 1,250 newtons per
-component at this bolt.
+00:00:53.250 --> 00:00:57.488
+Sum the four squared radii. Each
+bolt contributes forty squared
 
 14
-00:00:57.583 --> 00:01:03.692
-Add the 1,000-newton direct shear to the
-downward component, making 2,250 newtons.
+00:00:57.488 --> 00:01:01.792
+plus forty squared, giving
+12,800 square millimetres altogether.
 
 15
-00:01:03.692 --> 00:01:09.428
-The horizontal component stays at 1,250
-newtons. The right triangle gives the
+00:01:01.792 --> 00:01:05.357
+Multiply moment by the
+perpendicular offset of forty,
 
 16
-00:01:09.428 --> 00:01:11.961
-resultant, about 2.57 kilonewtons.
+00:01:05.357 --> 00:01:09.931
+then divide by that sum. Each
+component has magnitude 1,250 newtons.
 
 17
-00:01:13.042 --> 00:01:17.958
-Look at the triangular cross section of the
-equal-leg fillet weld. The leg length is
+00:01:10.333 --> 00:01:13.868
+Add the downward components
+for 2,250 newtons.
 
 18
-00:01:17.958 --> 00:01:22.932
-measured along the plates. The effective
-throat crosses the weld on the shortest path
+00:01:13.868 --> 00:01:16.941
+The horizontal component stays at 1,250.
 
 19
-00:01:22.932 --> 00:01:24.454
-from the root to the face.
+00:01:16.941 --> 00:01:21.552
+The long black arrow is the
+diagonal of that right triangle.
 
 20
-00:01:24.833 --> 00:01:30.324
-For this ideal forty-five-degree fillet, the
-throat equals the leg divided by the square
+00:01:21.552 --> 00:01:25.009
+Its length represents
+about 2.57 kilonewtons.
 
 21
-00:01:30.324 --> 00:01:35.627
-root of two. A six-millimetre leg therefore
-gives a throat of about 4.24 millimetres.
+00:01:26.083 --> 00:01:29.176
+All four bolts are the same
+distance from the centre.
 
 22
-00:01:36.042 --> 00:01:42.259
-Now look at the two weld runs in plan. Their
-lengths add to 100 millimetres. Multiply the
+00:01:29.176 --> 00:01:33.261
+Does that mean all four carry the
+same resultant? Place your finger on
 
 23
-00:01:42.259 --> 00:01:48.407
-throat thickness by that total length to get
-about 424.2 square millimetres of effective
+00:01:33.261 --> 00:01:37.346
+the upper left bolt and predict the
+direction of its tangential arrow.
 
 24
-00:01:48.407 --> 00:01:49.246
-throat area.
+00:01:40.750 --> 00:01:43.660
+On the left, the clockwise
+tangent points up.
 
 25
-00:01:49.625 --> 00:01:56.163
-Spread the applied ten kilonewtons uniformly
-across the throat area for the direct-shear
+00:01:43.660 --> 00:01:48.381
+Both left bolts have an upward component
+of twelve hundred fifty newtons.
 
 26
-00:01:56.163 --> 00:02:01.959
-estimate. Ten thousand newtons divided by
-424.2 square millimetres gives 23.57
+00:01:48.381 --> 00:01:52.714
+Subtract a thousand downward. Only
+two hundred fifty remain upward.
 
 27
-00:02:01.959 --> 00:02:02.850
-megapascals.
+00:01:52.714 --> 00:01:57.047
+Combine that with the horizontal
+component for about 1,275 newtons.
 
 28
-00:02:03.250 --> 00:02:07.589
-With an eccentric load, add the
-moment-induced component. It is tangential
+00:01:57.458 --> 00:02:00.653
+On the right, both vertical
+components point down.
 
 29
-00:02:07.589 --> 00:02:12.691
-about the weld-group centroid and grows with
-radius. Integrate radius squared along the
+00:02:00.653 --> 00:02:03.592
+The two right bolts tie
+for the highest force.
 
 30
-00:02:12.691 --> 00:02:17.676
-weld lines, weighted by throat thickness,
-and combine the resulting shear vector with
+00:02:03.592 --> 00:02:07.041
+One horizontal arrow points
+left and one points right.
 
 31
-00:02:17.676 --> 00:02:18.438
-direct shear.
+00:02:07.041 --> 00:02:10.300
+Squaring those components
+gives the same magnitude.
 
 32
-00:02:19.500 --> 00:02:24.730
-Trace the two opposing forces through the
-single lap joint. They enter on separate
+00:02:10.708 --> 00:02:14.993
+Compare the black arrows. Their
+lengths show the actual vector sums.
 
 33
-00:02:24.730 --> 00:02:30.151
-plate centre lines and transfer across the
-bonded overlap. That offset can rotate the
+00:02:14.993 --> 00:02:19.278
+If you move the load to the other
+side, the turning effect reverses.
 
 34
-00:02:30.151 --> 00:02:32.128
-joint locally and open an edge.
+00:02:19.278 --> 00:02:24.382
+Then the left pair governs. That quick
+direction check works for weld groups too.
 
 35
-00:02:32.542 --> 00:02:37.573
-For a first average estimate, divide the
-transferred force by the bonded area. The
+00:02:25.458 --> 00:02:29.314
+Look at the triangular cross section
+of the equal-leg fillet weld.
 
 36
-00:02:37.573 --> 00:02:42.666
-length is the overlap drawn here. Multiply
-it by the width into the page to get the
+00:02:29.314 --> 00:02:33.111
+The leg length is measured along
+the plates. The effective throat
 
 37
-00:02:42.666 --> 00:02:42.972
-area.
+00:02:33.111 --> 00:02:36.849
+crosses the weld on the shortest
+path from the root to the face.
 
 38
-00:02:43.375 --> 00:02:48.358
-Compare the schematic distribution with its
-average line. Stress can build near each
+00:02:37.250 --> 00:02:41.940
+The throat is the diagonal we have
+just drawn from the root to the face.
 
 39
-00:02:48.358 --> 00:02:53.519
-end, and peeling adds normal stress to the
-bond. A qualified joint model should account
+00:02:41.940 --> 00:02:45.652
+For an equal leg fillet, divide
+the six millimetre leg by
 
 40
-00:02:53.519 --> 00:02:57.731
-for those peaks when fatigue, temperature,
-or adhesive strength govern.
+00:02:45.652 --> 00:02:49.430
+the square root of two. That
+gives about 4.24 millimetres.
+
+41
+00:02:49.833 --> 00:02:52.703
+The view below shows two separate weld runs.
+
+42
+00:02:52.703 --> 00:02:57.269
+They each extend fifty millimetres
+along the plate. Multiply the total
+
+43
+00:02:57.269 --> 00:03:02.162
+length by the throat thickness, keeping
+the square root in your calculator.
+
+44
+00:03:02.162 --> 00:03:05.619
+The effective area is about
+424.3 square millimetres.
+
+45
+00:03:06.000 --> 00:03:10.452
+Divide ten thousand newtons by the
+effective area. That gives 23.57
+
+46
+00:03:10.452 --> 00:03:14.971
+megapascals of direct shear. Look
+at the force on the lower diagram.
+
+47
+00:03:14.971 --> 00:03:18.692
+If you extend its line of
+action back through the welds,
+
+48
+00:03:18.692 --> 00:03:22.148
+does it create a twisting
+moment about their centre?
+
+49
+00:03:25.542 --> 00:03:29.890
+No. The dashed line goes through
+the dot. The eccentricity is zero,
+
+50
+00:03:29.890 --> 00:03:33.590
+so this loading produces direct
+shear alone in our model.
+
+51
+00:03:33.590 --> 00:03:37.679
+Move the force up by twenty
+millimetres and the answer changes.
+
+52
+00:03:38.750 --> 00:03:41.523
+The upper dashed line is
+the new line of action.
+
+53
+00:03:41.523 --> 00:03:45.279
+Measure vertically to the dot,
+since the force acts horizontally.
+
+54
+00:03:45.279 --> 00:03:49.439
+That gives a twenty millimetre arm
+and a clockwise moment of two hundred
+
+55
+00:03:49.439 --> 00:03:53.426
+thousand newton millimetres. We
+still have the original direct shear.
+
+56
+00:03:53.833 --> 00:03:56.874
+Trace the sloping radius
+to the upper right end.
+
+57
+00:03:56.874 --> 00:04:01.371
+The gold shear arrow is perpendicular
+to it. Read the formula as moment
+
+58
+00:04:01.371 --> 00:04:05.679
+times radius divided by the polar
+second moment of the weld throats.
+
+59
+00:04:05.679 --> 00:04:10.429
+The two right ends share the same
+radius. Which one has higher total shear?
+
+60
+00:04:13.833 --> 00:04:18.638
+At the top the gold arrow points partly
+right, along the red direct shear.
+
+61
+00:04:18.638 --> 00:04:21.950
+At the bottom its horizontal
+component points left.
+
+62
+00:04:21.950 --> 00:04:26.754
+Compare the black resultant arrows.
+The upper end governs this comparison.
+
+63
+00:04:26.754 --> 00:04:30.131
+Always add the components
+before taking a magnitude.
+
+64
+00:04:31.208 --> 00:04:34.971
+Trace the two opposing forces
+through the single lap joint.
+
+65
+00:04:34.971 --> 00:04:40.137
+They enter on separate plate centre lines
+and transfer across the bonded overlap.
+
+66
+00:04:40.137 --> 00:04:43.836
+That offset can rotate the
+joint locally and open an edge.
+
+67
+00:04:44.250 --> 00:04:47.621
+Multiply the twenty millimetre
+width into the page by the
+
+68
+00:04:47.621 --> 00:04:51.405
+twenty five millimetre overlap.
+Four thousand newtons divided by
+
+69
+00:04:51.405 --> 00:04:54.717
+five hundred square millimetres
+gives eight megapascals.
+
+70
+00:04:54.717 --> 00:04:59.566
+Would you expect the adhesive to feel
+exactly eight at every point along the bond?
+
+71
+00:05:02.458 --> 00:05:05.158
+The dashed line represents that average.
+
+72
+00:05:05.158 --> 00:05:10.152
+Look at the two high ends of the curve.
+The plates transfer load unevenly.
+
+73
+00:05:10.152 --> 00:05:15.619
+Their offset also tends to pry the bond
+open. That opening stress is called peel.
+
+74
+00:05:15.619 --> 00:05:18.926
+A single average shear
+value misses both effects.

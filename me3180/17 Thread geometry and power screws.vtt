@@ -1,127 +1,234 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:05.149
-Look at the thread crests in the cross
-section. Pitch is the axial distance between
+00:00:00.250 --> 00:00:03.705
+Suppose you need to move a
+table by a precise distance.
 
 2
-00:00:05.149 --> 00:00:09.635
-neighbouring crests. The dimension marked p
-stays the same along the thread.
+00:00:03.705 --> 00:00:06.783
+How far does a screw carry
+the table in one turn?
 
 3
-00:00:10.042 --> 00:00:14.536
-Now follow one highlighted helix. A
-two-start thread has two interleaved
+00:00:06.783 --> 00:00:09.295
+Start at the dimension above the crests.
 
 4
-00:00:14.536 --> 00:00:19.966
-helices, so one complete revolution advances
-the screw by two pitches. In general, lead
+00:00:09.295 --> 00:00:12.750
+That spacing, measured along
+the axis, is the pitch, p.
 
 5
-00:00:19.966 --> 00:00:22.712
-equals the number of starts times the pitch.
+00:00:13.125 --> 00:00:16.264
+Read the labels from the left. A, B, A.
 
 6
-00:00:23.125 --> 00:00:28.719
-Imagine peeling one turn away at the mean
-diameter and laying it flat. The horizontal
+00:00:16.264 --> 00:00:19.967
+The two ridges wind
+around the screw together.
 
 7
-00:00:28.719 --> 00:00:33.918
-leg is pi times the mean diameter and the
-rise is one lead. Rise over run gives
+00:00:19.967 --> 00:00:26.004
+To come back to the same ridge after
+one turn, you pass over the other one.
 
 8
-00:00:33.918 --> 00:00:37.012
-tangent lambda, where lambda is the lead
-angle.
+00:00:26.004 --> 00:00:30.190
+That advance is the lead,
+l. Count two pitches here.
 
 9
-00:00:37.417 --> 00:00:42.585
-The threaded section carries tension over a
-smaller effective area than the plain shank.
+00:00:30.583 --> 00:00:35.190
+Imagine peeling one turn away at the
+mean diameter and laying it flat.
 
 10
-00:00:42.585 --> 00:00:47.636
-Use the specified thread-series tensile area
-for the stress calculation. The displayed
+00:00:35.190 --> 00:00:40.060
+The horizontal leg is pi times the
+mean diameter and the rise is one lead.
 
 11
-00:00:47.636 --> 00:00:51.218
-approximation takes the nominal diameter and
-pitch as inputs.
+00:00:40.060 --> 00:00:44.470
+Rise over run gives tangent lambda,
+where lambda is the lead angle.
 
 12
-00:00:52.292 --> 00:00:57.530
-Take a square-thread power screw carrying
-five kilonewtons. Unwrap one turn at its
+00:00:44.875 --> 00:00:48.554
+One more dimension matters
+if the screw carries tension.
 
 13
-00:00:57.530 --> 00:01:02.960
-mean diameter and the helix becomes a ramp.
-Each revolution moves the load axially by
+00:00:48.554 --> 00:00:52.956
+Cutting threads removes metal. The
+effective tensile area, A sub t,
 
 14
-00:01:02.960 --> 00:01:04.557
-the four-millimetre lead.
+00:00:52.956 --> 00:00:57.489
+depends on the nominal diameter and
+the pitch. For a metric fastener,
 
 15
-00:01:04.958 --> 00:01:10.472
-Find the ramp slope by dividing four
-millimetres by pi times sixteen millimetres.
+00:00:57.489 --> 00:01:02.154
+use the tabulated area when available.
+We’ll use this again for a bolt.
 
 16
-00:01:10.472 --> 00:01:16.122
-The tangent of the lead angle is about
-0.0796. The raising-torque equation combines
+00:01:03.208 --> 00:01:07.133
+Imagine cutting the threaded
+cylinder open and laying it flat.
 
 17
-00:01:16.122 --> 00:01:21.704
-this slope with thread friction and uses
-half the mean diameter as its torque arm.
+00:01:07.133 --> 00:01:11.311
+One trip across the strip is a
+whole turn. Start at the lower dot.
 
 18
-00:01:22.083 --> 00:01:27.869
-Use the 0.15 friction coefficient and the
-five-kilonewton load. Keep the radius in
+00:01:11.311 --> 00:01:14.287
+With two starts and a
+pitch of two millimetres,
 
 19
-00:01:27.869 --> 00:01:33.372
-metres if the desired answer is newton
-metres. The thread requires 9.29 newton
+00:01:14.287 --> 00:01:16.946
+how far will the nut travel in five turns?
 
 20
-00:01:33.372 --> 00:01:35.842
-metres of torque to raise the load.
+00:01:21.333 --> 00:01:25.390
+Follow the solid diagonal to the
+right edge. Its rise covers two
 
 21
-00:01:36.250 --> 00:01:40.962
-When we lower the load, friction opposes the
-other direction of travel. Look at the
+00:01:25.390 --> 00:01:30.081
+spaces between the horizontal guides.
+Each space measures two millimetres.
 
 22
-00:01:40.962 --> 00:01:45.560
-numerator of the lowering expression.
-Friction exceeds the ramp slope, so we must
+00:01:30.081 --> 00:01:34.708
+Read the bracket as four millimetres
+of axial travel for each revolution.
 
 23
-00:01:45.560 --> 00:01:50.158
-apply a positive lowering torque. The screw
-is self-locking in this static model.
+00:01:35.083 --> 00:01:38.224
+Multiply five turns by
+four millimetres per turn.
 
 24
-00:01:50.542 --> 00:01:57.243
-The useful work over one revolution is load
-times lead. The input work is raising torque
+00:01:38.224 --> 00:01:41.429
+The turn units cancel,
+leaving twenty millimetres.
 
 25
-00:01:57.243 --> 00:02:03.716
-times two pi radians. Their ratio is 0.343,
-or about 34 percent thread efficiency for
+00:01:41.429 --> 00:01:45.596
+Suppose I keep the pitch exactly
+the same and cut just one start.
 
 26
-00:02:03.716 --> 00:02:04.706
-this example.
+00:01:45.596 --> 00:01:47.711
+What travel would you expect now?
+
+27
+00:01:51.125 --> 00:01:54.914
+Trace the dotted line. The
+rise now spans just one space.
+
+28
+00:01:54.914 --> 00:01:57.639
+That gives ten millimetres in five turns.
+
+29
+00:01:57.639 --> 00:02:01.361
+With the same circumference,
+the ramp slope also halves.
+
+30
+00:02:01.361 --> 00:02:06.612
+The slope matters when you try to keep
+a load from driving the screw backwards.
+
+31
+00:02:07.667 --> 00:02:11.436
+Take a square-thread power
+screw carrying five kilonewtons.
+
+32
+00:02:11.436 --> 00:02:15.652
+Unwrap one turn at its mean diameter
+and the helix becomes a ramp.
+
+33
+00:02:15.652 --> 00:02:19.932
+Each revolution moves the load
+axially by the four-millimetre lead.
+
+34
+00:02:20.333 --> 00:02:22.958
+Read the first line as rise over run.
+
+35
+00:02:22.958 --> 00:02:27.144
+Four divided by the circumference
+gives a slope of 0.07958.
+
+36
+00:02:27.144 --> 00:02:32.962
+In the next line, group the factors. Load
+times mean radius sets the torque scale.
+
+37
+00:02:32.962 --> 00:02:36.439
+The fraction accounts for
+the slope and friction.
+
+38
+00:02:36.833 --> 00:02:40.558
+The radius is eight millimetres.
+Five thousand newtons times
+
+39
+00:02:40.558 --> 00:02:43.971
+eight thousandths of a metre
+gives forty newton metres.
+
+40
+00:02:43.971 --> 00:02:48.689
+Multiply by the fraction and the raising
+torque drops to 9.29 newton metres.
+
+41
+00:02:48.689 --> 00:02:53.344
+Now take your hand off the handle. Will
+the load drive the screw backwards?
+
+42
+00:02:56.750 --> 00:03:00.285
+Look at the lowering torque.
+Friction exceeds slope,
+
+43
+00:03:00.285 --> 00:03:05.384
+so you must drive the screw to lower
+the load. Now reduce friction to 0.05.
+
+44
+00:03:05.384 --> 00:03:08.647
+The subtraction in the
+numerator turns negative.
+
+45
+00:03:08.647 --> 00:03:11.298
+The load can drive the screw backwards.
+
+46
+00:03:11.708 --> 00:03:15.070
+Useful work in one turn
+equals load times lead.
+
+47
+00:03:15.070 --> 00:03:20.791
+Input work equals torque times two pi
+radians. Divide useful work by input work.
+
+48
+00:03:20.791 --> 00:03:26.512
+About 34 percent reaches the load in this
+model. Friction accounts for the rest.
