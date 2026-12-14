@@ -5395,5 +5395,151 @@ Object.assign(window.me3180PracticeQuestions, {
       ],
       "tryAgain": "Width enters under a square root in the contact equation. Square the stress ratio before multiplying by the initial width."
     }
+  ],
+  "studio-44": [
+    {
+      "prompt": "A single idler transfers steady torque between two external spur gears. One marked tooth passes the two mesh points on opposite sides each turn. Which treatment matches the textbook two-way bending recommendation?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Multiply the nominal tangential load at each contact by 0.70.",
+          "feedback": "That would reduce the applied load and incorrectly increase the safety margin."
+        },
+        {
+          "label": "Keep 70% of the bending and contact strengths.",
+          "feedback": "A particular flank sees one-sided contact. The reversal concerns bending at the root."
+        },
+        {
+          "label": "Use 70% of the one-way bending strength at both idler root checks. Keep each flank check separate.",
+          "feedback": "The same tooth bends in both senses. The two contacts load opposite flanks."
+        },
+        {
+          "label": "Count the two tangential reactions together as one tooth force.",
+          "feedback": "The combined reaction belongs to the shaft diagram. Each mesh transmits its own force."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Draw a dot on one flank of one tooth. Turn the idler halfway and follow that same dot."
+        ],
+        [
+          "Setup",
+          "Apply the multiplier to \\(S_t\\) for a root that bends in two senses. Ask whether that one flank also receives reverse pressure."
+        ]
+      ],
+      "solution": [
+        "As the tooth moves to the opposite mesh, its lever arm reverses relative to the transverse force. The other flank takes contact.",
+        "Use \\(0.70S_t\\) in each idler bending check. Find a separate contact stress and strength at each flank."
+      ]
+    },
+    {
+      "prompt": "A mesh transmits 420 N tangentially. Use \\(K_o=1.10,\\ K_v=1.18,\\ K_s=1,\\ K_H=1.15,\\ K_B=1\\). The narrower working face is 18 mm, module 2 mm and \\(J=0.35\\). What root stress does the metric AGMA equation give?",
+      "unit": "MPa",
+      "answer": 49.7566666667,
+      "tolerance": 0.06,
+      "hints": [
+        [
+          "Concept",
+          "Apply the four common multipliers once before using the bending geometry factor."
+        ],
+        [
+          "Setup",
+          "Use \\(\\sigma_b=W_t K_o K_v K_s K_H K_B/(bmJ)\\). The denominator has units of square millimeters."
+        ]
+      ],
+      "solution": [
+        "Adjusted load \\(=420(1.10)(1.18)(1)(1.15)=626.934\\) N.",
+        "The denominator is \\(18(2)(0.35)=12.6\\) mm². The bending stress is \\(626.934/12.6=49.76\\) MPa."
+      ],
+      "feedback": "The result uses one face, one transmitted component and one set of load factors.",
+      "mistakes": [
+        {
+          "value": 33.33,
+          "feedback": "That uses only the nominal load."
+        },
+        {
+          "value": 43.27,
+          "feedback": "Include the distribution factor as well."
+        },
+        {
+          "value": 626.934,
+          "feedback": "That is the adjusted force before dividing by the bending denominator."
+        }
+      ],
+      "tryAgain": "Apply the four common multipliers once before using the bending geometry factor. Use \\(\\sigma_b=W_t K_o K_v K_s K_H K_B/(bmJ)\\). The denominator has units of square millimeters."
+    },
+    {
+      "prompt": "A supplier gives 240 MPa for one-way bending with the specified reliability already included. An idler has \\(Y_N=0.95,\\ K_T=1\\) and a calculated root stress of 80 MPa. Find its bending stress safety factor.",
+      "unit": "",
+      "answer": 1.995,
+      "tolerance": 0.006,
+      "hints": [
+        [
+          "Concept",
+          "Identify which corrections are still missing from the supplier value."
+        ],
+        [
+          "Setup",
+          "Use \\(S_F=0.70\\bar S_tY_N/(K_T\\sigma_b)\\)."
+        ]
+      ],
+      "solution": [
+        "The available root strength is \\(0.70(240)(0.95)=159.6\\) MPa.",
+        "The stress margin is \\(159.6/80=1.995\\). The stated reliability is included once."
+      ],
+      "feedback": "The bending margin is about two.",
+      "mistakes": [
+        {
+          "value": 2.85,
+          "feedback": "That omits the two-way bending correction."
+        },
+        {
+          "value": 1.596,
+          "feedback": "Dividing by 1.25 would repeat a reliability correction already included."
+        },
+        {
+          "value": 2.1,
+          "feedback": "Include the cycle factor as well as reversal."
+        }
+      ],
+      "tryAgain": "Identify which corrections are still missing from the supplier value. Use \\(S_F=0.70\\bar S_tY_N/(K_T\\sigma_b)\\)."
+    },
+    {
+      "prompt": "A 24 mm trial face gives \\(S_F=2.40\\) and \\(S_H=1.40\\). Both stress factors must reach at least 1.75. Hold the distribution and all other factors fixed for a first estimate. What minimum common width does the estimate require?",
+      "unit": "mm",
+      "answer": 37.5,
+      "tolerance": 0.04,
+      "hints": [
+        [
+          "Concept",
+          "One margin grows with width. The other grows with its square root."
+        ],
+        [
+          "Setup",
+          "Take the larger of \\(24(1.75/2.40)\\) and \\(24(1.75/1.40)^2\\)."
+        ]
+      ],
+      "solution": [
+        "Bending requires 17.5 mm. Contact requires \\(24(1.25)^2=37.5\\) mm.",
+        "The surface controls. A design decision also requires recalculating the distribution factor at the selected stock width."
+      ],
+      "feedback": "The estimate is 37.5 mm before distribution is updated.",
+      "mistakes": [
+        {
+          "value": 30,
+          "feedback": "That scales contact margin linearly. Square the ratio."
+        },
+        {
+          "value": 17.5,
+          "feedback": "That is the bending-only threshold."
+        },
+        {
+          "value": 24,
+          "feedback": "The trial misses the required surface margin."
+        }
+      ],
+      "tryAgain": "One margin grows with width. The other grows with its square root. Take the larger of \\(24(1.75/2.40)\\) and \\(24(1.75/1.40)^2\\)."
+    }
   ]
 });

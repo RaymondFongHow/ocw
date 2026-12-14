@@ -170,5 +170,9 @@ window.ocwVideoVersions = {
   "Studio/43 Lewis bending stress and velocity effects.mp4": {
     "version": 1,
     "sha256": "2179dd1c5f2df5b3df8aa548a497db0a8dfcb50335316d75c1cc1ad3beb2fafc"
+  },
+  "Studio/44 AGMA bending and contact stress.mp4": {
+    "version": 1,
+    "sha256": "b89ab270b430466155446f31a23ab21af6359226fdd1f7c957b5f216e08e09af"
   }
 };

@@ -1,0 +1,1305 @@
+WEBVTT
+
+00:00:00.280 --> 00:00:03.000
+Return to the twenty millimeter
+face we started with.
+
+00:00:03.000 --> 00:00:05.600
+Follow the sideways load down to the root.
+
+00:00:05.600 --> 00:00:08.520
+Near the root, repeated
+tension can start a crack.
+
+00:00:09.365 --> 00:00:13.305
+Farther up the same tooth, contact
+is concentrated in a narrow patch.
+
+00:00:13.305 --> 00:00:16.775
+Pieces of the surface can
+break away, leaving pits.
+
+00:00:17.633 --> 00:00:20.533
+We will use the AGMA
+method for both modes.
+
+00:00:20.533 --> 00:00:23.953
+Set a minimum bending safety
+factor of one point seven
+
+00:00:23.953 --> 00:00:27.683
+and a minimum contact stress
+factor of one point seven.
+
+00:00:28.400 --> 00:00:30.720
+The duty lasts ten thousand hours.
+
+00:00:30.720 --> 00:00:34.100
+Each member must clear both targets
+at every mesh where it works.
+
+00:00:34.100 --> 00:00:36.700
+How many separate checks will that take?
+
+00:00:37.562 --> 00:00:41.002
+Start on the left. Check
+gear one and then gear two
+
+00:00:41.002 --> 00:00:43.862
+against the same tooth load
+at their shared contact.
+
+00:00:44.698 --> 00:00:47.958
+On the right, check gear two
+against its other neighbor,
+
+00:00:47.958 --> 00:00:50.928
+then check gear three.
+That makes four rows.
+
+00:00:50.928 --> 00:00:52.788
+Keep both rows for the idler.
+
+00:00:53.545 --> 00:00:55.665
+Each mesh transmits five hundred newtons
+
+00:00:55.665 --> 00:00:58.135
+tangentially at the same pitch speed.
+
+00:00:58.135 --> 00:01:02.705
+The thousand newtons we found on
+the idler shaft includes two contacts.
+
+00:01:02.705 --> 00:01:05.695
+A single tooth sees only
+one of them at a time.
+
+00:01:06.522 --> 00:01:11.312
+The module is two millimeters and
+the pressure angle is twenty degrees.
+
+00:01:11.312 --> 00:01:13.392
+The pitch diameters are eighty,
+
+00:01:13.392 --> 00:01:16.022
+sixty and forty millimeters
+from left to right.
+
+00:01:16.925 --> 00:01:19.665
+Lay out the two calculations side by side.
+
+00:01:19.665 --> 00:01:22.465
+They start from the same transmitted load.
+
+00:01:22.465 --> 00:01:25.595
+Geometry changes which part
+of the tooth carries that load.
+
+00:01:26.437 --> 00:01:29.707
+The lower case sigma symbols
+describe the stress demand.
+
+00:01:29.707 --> 00:01:31.707
+One belongs to bending
+at the root and the other
+
+00:01:31.707 --> 00:01:35.907
+to compression at the flank.
+We use positive magnitudes.
+
+00:01:36.700 --> 00:01:38.720
+We also need available strengths.
+
+00:01:38.720 --> 00:01:42.500
+The stars mark strengths after
+we account for duty and material.
+
+00:01:42.500 --> 00:01:45.030
+Keep these separate from
+the calculated stresses.
+
+00:01:45.895 --> 00:01:49.685
+In each column, divide the adjusted
+strength by its own stress.
+
+00:01:49.685 --> 00:01:52.085
+Both ratios are dimensionless.
+
+00:01:52.085 --> 00:01:55.505
+A larger number means more
+capacity relative to that demand.
+
+00:01:56.443 --> 00:01:59.373
+Start with the five hundred
+newton tangential component.
+
+00:01:59.373 --> 00:02:03.713
+We will collect four corrections into
+one quantity called the adjusted load.
+
+00:02:04.582 --> 00:02:08.362
+The overload factor allows for
+variations coming from outside the mesh,
+
+00:02:08.362 --> 00:02:10.492
+such as torque pulses
+from the driving machine.
+
+00:02:11.263 --> 00:02:15.153
+The dynamic factor covers additional
+loading from the gears themselves.
+
+00:02:15.153 --> 00:02:18.053
+Spacing errors make tooth
+engagement less smooth.
+
+00:02:18.965 --> 00:02:22.115
+The size factor represents
+differences in material
+
+00:02:22.115 --> 00:02:24.025
+response associated with
+the size of the tooth.
+
+00:02:24.945 --> 00:02:28.155
+Finally, the face load
+distribution factor accounts
+
+00:02:28.155 --> 00:02:30.505
+for a load concentrated
+toward one end of a tooth.
+
+00:02:30.505 --> 00:02:33.115
+Both our equations use this same product.
+
+00:02:33.988 --> 00:02:36.448
+For this example assume a uniform
+power source and a steady
+
+00:02:36.448 --> 00:02:40.608
+load without extra shock.
+Use one for overload.
+
+00:02:40.608 --> 00:02:43.307
+A pulsing source would
+call for another choice.
+
+00:02:44.115 --> 00:02:46.505
+Use one for size as
+allowed by the textbook,
+
+00:02:46.505 --> 00:02:50.395
+assuming no adverse material
+size effect for this small tooth.
+
+00:02:50.395 --> 00:02:53.695
+This assumption stays fixed
+across our trial widths.
+
+00:02:54.472 --> 00:02:57.352
+The previous lesson estimated
+the effect of cutting
+
+00:02:57.352 --> 00:03:00.442
+errors using a hobbed
+profile at this speed.
+
+00:03:00.442 --> 00:03:02.542
+That gave about one point three one five.
+
+00:03:03.477 --> 00:03:06.147
+For now take an equivalent
+quality number of four.
+
+00:03:06.147 --> 00:03:10.237
+The AGMA equation predicts
+one point three one seven.
+
+00:03:10.237 --> 00:03:13.357
+Next lesson we will check that
+estimate against the process.
+
+00:03:14.167 --> 00:03:15.837
+Use the new value once.
+
+00:03:15.837 --> 00:03:19.777
+Multiplying the two numbers together
+would count the dynamic effect twice.
+
+00:03:20.575 --> 00:03:24.645
+Think of the face as a strip running
+into the page of our tooth drawing.
+
+00:03:24.645 --> 00:03:27.105
+Spread the same total
+load evenly along it.
+
+00:03:27.105 --> 00:03:29.765
+Every little slice sees
+the same intensity.
+
+00:03:30.693 --> 00:03:34.443
+A tiny tilt can shift much
+more load toward one edge.
+
+00:03:34.443 --> 00:03:38.703
+The arrows on that side grow
+even when the total stays fixed.
+
+00:03:38.703 --> 00:03:40.693
+This increases the local peak.
+
+00:03:41.493 --> 00:03:43.753
+The distribution factor starts at one.
+
+00:03:43.753 --> 00:03:47.133
+Inside the parentheses
+a geometry and mounting
+
+00:03:47.133 --> 00:03:48.633
+term adds to a term for alignment.
+
+00:03:48.633 --> 00:03:53.263
+Let us reduce those five symbols
+to just the two we need to calculate.
+
+00:03:54.115 --> 00:03:57.655
+The textbook fit assumes the gears
+are supported between bearings,
+
+00:03:57.655 --> 00:04:00.625
+with loaded contact
+across the narrower face.
+
+00:04:00.625 --> 00:04:03.255
+The width must stay
+within twice the smaller
+
+00:04:03.255 --> 00:04:05.755
+pitch diameter and within
+the range of the fit.
+
+00:04:06.553 --> 00:04:08.823
+Return to the original idler shaft,
+
+00:04:08.823 --> 00:04:11.893
+before we moved the gear as an experiment.
+
+00:04:11.893 --> 00:04:14.263
+The supports are a hundred
+millimeters apart.
+
+00:04:14.263 --> 00:04:17.803
+The face center is forty
+millimeters from the left support.
+
+00:04:18.617 --> 00:04:21.477
+Measure the offset from
+the midpoint of the bearing span.
+
+00:04:21.477 --> 00:04:24.527
+Forty minus fifty has
+magnitude ten millimeters.
+
+00:04:25.195 --> 00:04:26.755
+Divide ten by a hundred.
+
+00:04:26.755 --> 00:04:31.405
+The result is below the textbook
+threshold of zero point one seven five.
+
+00:04:31.405 --> 00:04:33.665
+The pinion mounting factor is one.
+
+00:04:34.520 --> 00:04:36.800
+Pinion here means the smaller member.
+
+00:04:36.800 --> 00:04:39.920
+Gear two is the pinion on the left mesh.
+
+00:04:39.920 --> 00:04:42.820
+Gear three is the pinion
+on the right mesh.
+
+00:04:42.820 --> 00:04:45.540
+Assume it lies near
+the midpoint of its own span,
+
+00:04:45.540 --> 00:04:47.080
+so the same factor applies.
+
+00:04:47.987 --> 00:04:50.237
+Start with the full
+distribution expression.
+
+00:04:50.237 --> 00:04:52.387
+Read it from the outer multiplier inward.
+
+00:04:53.198 --> 00:04:55.408
+The teeth are straight across the face.
+
+00:04:55.408 --> 00:04:59.308
+There is no intentional crown,
+so the first multiplier is one.
+
+00:05:00.057 --> 00:05:01.987
+We just checked the mounting location.
+
+00:05:01.987 --> 00:05:04.687
+Its multiplier is also
+one for both meshes.
+
+00:05:05.340 --> 00:05:08.230
+Assume no special adjustment
+at assembly and no lapping
+
+00:05:08.230 --> 00:05:12.170
+to improve the contact.
+The final multiplier is one.
+
+00:05:12.170 --> 00:05:14.790
+Cross those three factors
+out of the arithmetic.
+
+00:05:15.617 --> 00:05:16.927
+We need two terms.
+
+00:05:16.927 --> 00:05:21.107
+The pinion proportion depends
+on width compared with diameter.
+
+00:05:21.107 --> 00:05:24.727
+The alignment term depends on
+the enclosure and the width.
+
+00:05:24.727 --> 00:05:27.837
+We must return to both
+whenever we resize the gears.
+
+00:05:28.758 --> 00:05:33.258
+For mesh one to two, the smaller gear
+has a sixty millimeter pitch diameter.
+
+00:05:33.258 --> 00:05:37.668
+Divide the twenty millimeter
+width by ten times sixty.
+
+00:05:37.668 --> 00:05:41.168
+The ratio is zero point
+zero three three three.
+
+00:05:42.122 --> 00:05:45.812
+For mesh two to three use the forty
+millimeter pitch diameter.
+
+00:05:45.812 --> 00:05:49.132
+The same ratio is zero point zero five.
+
+00:05:50.100 --> 00:05:52.490
+The textbook sets a floor
+of zero point zero
+
+00:05:52.490 --> 00:05:54.950
+five on this ratio before the subtraction.
+
+00:05:54.950 --> 00:05:57.930
+Both meshes start from
+the same value on this trial.
+
+00:05:58.682 --> 00:06:02.632
+For a width up to one inch,
+subtract zero point zero two five.
+
+00:06:02.632 --> 00:06:07.022
+The pinion proportion term is zero
+point zero two five on both meshes.
+
+00:06:07.785 --> 00:06:11.505
+The commercial enclosure table
+uses the numerical width in inches.
+
+00:06:11.505 --> 00:06:14.175
+Divide twenty by twenty five point four.
+
+00:06:14.175 --> 00:06:17.125
+Enter zero point seven eight
+seven four in that fit.
+
+00:06:18.022 --> 00:06:20.252
+Start with zero point one two seven.
+
+00:06:20.252 --> 00:06:23.262
+Add the term proportional to width,
+
+00:06:23.262 --> 00:06:27.142
+then subtract the small term
+proportional to width squared.
+
+00:06:27.990 --> 00:06:30.500
+Substitute the converted
+width in both places.
+
+00:06:30.500 --> 00:06:34.340
+The alignment contribution is about
+zero point one three nine four.
+
+00:06:35.248 --> 00:06:38.598
+Add the pinion proportion and
+alignment contributions to one.
+
+00:06:38.598 --> 00:06:42.308
+The distribution factor is one
+point one six four four.
+
+00:06:43.147 --> 00:06:44.627
+Compared with uniform contact,
+
+00:06:44.627 --> 00:06:47.867
+the peak goes up about
+sixteen percent in our model.
+
+00:06:47.867 --> 00:06:50.427
+Go back to millimeters
+for the stress equations.
+
+00:06:51.190 --> 00:06:52.980
+Return to the common product.
+
+00:06:52.980 --> 00:06:57.670
+The outside load, dynamics, size and
+distribution are now accounted for.
+
+00:06:58.430 --> 00:07:00.860
+Multiply five hundred by
+the two nontrivial factors.
+
+00:07:00.860 --> 00:07:04.490
+Keep the ones in the line so
+we can check what was assumed.
+
+00:07:05.253 --> 00:07:08.073
+The result is about
+seven hundred sixty seven
+
+00:07:08.073 --> 00:07:09.818
+newtons for the local stress calculation.
+
+00:07:10.675 --> 00:07:13.415
+This larger value represents
+demand on the teeth.
+
+00:07:13.415 --> 00:07:16.635
+The nominal shaft still
+transmits the original torque
+
+00:07:16.635 --> 00:07:19.665
+and the nominal five hundred
+newton tangential force.
+
+00:07:19.665 --> 00:07:23.515
+The distribution factor alone
+cannot create extra shaft torque.
+
+00:07:24.195 --> 00:07:26.575
+Start from a shape you know.
+
+00:07:26.575 --> 00:07:30.865
+Bending stress still scales with
+force divided by width and module.
+
+00:07:30.865 --> 00:07:34.155
+Now divide by the AGMA bending
+geometry factor, capital J.
+
+00:07:34.940 --> 00:07:37.420
+This factor includes stress
+concentration near the root.
+
+00:07:37.420 --> 00:07:40.510
+Read it for a specific tooth and its mate.
+
+00:07:40.510 --> 00:07:43.300
+It takes the place
+of the simpler Lewis factor.
+
+00:07:43.300 --> 00:07:46.710
+Adding a separate root
+concentration would count it twice.
+
+00:07:47.632 --> 00:07:51.012
+The multiplier on top accounts
+for a thin rim beneath the root.
+
+00:07:51.012 --> 00:07:54.142
+Use the narrower working face
+of the two gears for width.
+
+00:07:55.050 --> 00:07:58.640
+On the metric line of the textbook
+equation you will see Y
+
+00:07:58.640 --> 00:08:01.730
+sub J for the geometry factor
+and a subscript on the module.
+
+00:08:01.730 --> 00:08:04.490
+For our spur gears these
+give the same expression.
+
+00:08:05.313 --> 00:08:07.443
+On the horizontal axis of the spur chart,
+
+00:08:07.443 --> 00:08:12.353
+find the forty teeth we are checking.
+For a thirty tooth neighbor,
+
+00:08:12.353 --> 00:08:16.003
+read between the twenty five
+and thirty five tooth curves.
+
+00:08:16.003 --> 00:08:17.983
+Take about zero point three nine.
+
+00:08:18.692 --> 00:08:22.212
+Reverse the roles. For the thirty
+tooth idler against forty,
+
+00:08:22.212 --> 00:08:24.522
+take about zero point three seven.
+
+00:08:24.522 --> 00:08:27.952
+We are using conservative chart
+estimates for this exercise.
+
+00:08:28.762 --> 00:08:30.522
+Stay on the thirty tooth count.
+
+00:08:30.522 --> 00:08:33.672
+On its other side the idler
+meets twenty teeth.
+
+00:08:33.672 --> 00:08:36.152
+We take zero point three six here.
+
+00:08:36.152 --> 00:08:38.822
+One gear can have two
+different bending checks.
+
+00:08:39.747 --> 00:08:42.367
+Finally, for the twenty
+tooth output against thirty,
+
+00:08:42.367 --> 00:08:44.277
+take zero point three two.
+
+00:08:44.277 --> 00:08:48.167
+Use the curves for the highest point
+of single tooth contact throughout.
+
+00:08:48.167 --> 00:08:51.467
+Smaller values increase
+the calculated bending stress.
+
+00:08:52.443 --> 00:08:55.353
+Gear three has a forty
+millimeter pitch diameter.
+
+00:08:55.353 --> 00:08:58.613
+Subtract the standard
+root depth on each side.
+
+00:08:58.613 --> 00:09:01.133
+One and a quarter modules per side leaves
+
+00:09:01.133 --> 00:09:03.073
+a thirty five millimeter root diameter.
+
+00:09:03.787 --> 00:09:07.197
+Assume a seventeen millimeter
+bore and a solid gear body.
+
+00:09:07.197 --> 00:09:11.187
+Subtract the bore diameter
+and divide by two.
+
+00:09:11.187 --> 00:09:14.217
+Nine millimeters of radial
+material support the tooth.
+
+00:09:15.163 --> 00:09:17.683
+The whole tooth height
+is two and a quarter modules,
+
+00:09:17.683 --> 00:09:19.273
+or four and a half millimeters.
+
+00:09:19.995 --> 00:09:22.975
+Divide the rim thickness
+by the whole height.
+
+00:09:22.975 --> 00:09:26.285
+The backup ratio is two,
+above the one point two threshold.
+
+00:09:26.285 --> 00:09:28.025
+Use one for the rim factor.
+
+00:09:28.775 --> 00:09:32.425
+Assume plain twenty millimeter
+bores in gears one and two.
+
+00:09:32.425 --> 00:09:34.315
+Both leave more material.
+
+00:09:34.315 --> 00:09:38.325
+A recess, web or keyway near the tooth
+root would need its own check.
+
+00:09:39.278 --> 00:09:41.348
+Use the output tooth as our example.
+
+00:09:41.348 --> 00:09:45.408
+Its bending stress has the adjusted
+load times the rim factor on top.
+
+00:09:46.330 --> 00:09:48.830
+On the bottom multiply
+twenty millimeters of face
+
+00:09:48.830 --> 00:09:53.120
+by two millimeters of module
+and zero point three two.
+
+00:09:53.120 --> 00:09:55.470
+The result is about sixty
+newtons per square millimeter,
+
+00:09:55.470 --> 00:09:57.220
+or sixty megapascals.
+
+00:09:57.942 --> 00:10:00.542
+Repeat with the other
+three geometry factors.
+
+00:10:00.542 --> 00:10:05.162
+The two idler values are about fifty
+two and fifty three megapascals.
+
+00:10:06.000 --> 00:10:08.530
+The output has the highest root stress.
+
+00:10:08.530 --> 00:10:12.220
+Does that automatically make
+its root the most likely to fail?
+
+00:10:12.220 --> 00:10:15.430
+Keep that prediction until we
+compare the available strengths.
+
+00:10:16.180 --> 00:10:17.840
+Think back to Hertz contact.
+
+00:10:17.840 --> 00:10:20.670
+Under load the two
+flanks flatten slightly.
+
+00:10:20.670 --> 00:10:25.030
+A narrow strip of contact, called
+the patch, carries a large local pressure.
+
+00:10:25.955 --> 00:10:29.125
+Both curvatures matter.
+The radii highlighted on
+
+00:10:29.125 --> 00:10:33.425
+the pressure line belong
+to the two surfaces touching here.
+
+00:10:34.222 --> 00:10:38.272
+In the contact equation,
+put the adjusted load over face width,
+
+00:10:38.272 --> 00:10:42.512
+smaller pitch diameter and the pair
+geometry factor, capital I.
+
+00:10:42.512 --> 00:10:47.392
+Take the square root and multiply
+by the elastic coefficient.
+
+00:10:48.100 --> 00:10:51.960
+Assume a normal surface condition
+and set its multiplier to one.
+
+00:10:51.960 --> 00:10:54.970
+It appears only in
+the contact calculation.
+
+00:10:54.970 --> 00:10:57.550
+The metric equation uses the three labels
+
+00:10:57.550 --> 00:10:59.260
+at the bottom for these same factors.
+
+00:10:59.945 --> 00:11:02.485
+Define a positive ratio for geometry.
+
+00:11:02.485 --> 00:11:04.995
+Divide the larger tooth
+count by the smaller,
+
+00:11:04.995 --> 00:11:06.665
+even when the large gear drives.
+
+00:11:07.460 --> 00:11:11.890
+For these external spur gears,
+multiply half the product
+
+00:11:11.890 --> 00:11:18.180
+of cosine and sine by the ratio
+over the ratio plus one.
+
+00:11:18.180 --> 00:11:23.610
+The angle part gives zero
+point one six zero seven.
+
+00:11:24.347 --> 00:11:27.007
+On the left the ratio is four thirds.
+
+00:11:27.007 --> 00:11:30.617
+Divide four thirds by seven
+thirds to get four sevenths.
+
+00:11:30.617 --> 00:11:34.577
+The geometry factor is about
+zero point zero nine one eight.
+
+00:11:35.518 --> 00:11:38.788
+On the right we have three
+halves divided by five halves.
+
+00:11:38.788 --> 00:11:41.748
+Multiply the same angle term by three
+
+00:11:41.748 --> 00:11:44.528
+fifths to get zero point
+zero nine six four.
+
+00:11:44.528 --> 00:11:47.238
+Pair it with the forty
+millimeter pinion diameter.
+
+00:11:48.153 --> 00:11:51.353
+Use the steel elastic coefficient
+we calculated earlier.
+
+00:11:51.353 --> 00:11:55.623
+One hundred ninety point two seven
+carries square root megapascals.
+
+00:11:55.623 --> 00:11:59.653
+Multiplying by the second square
+root brings us back to megapascals.
+
+00:12:00.480 --> 00:12:04.940
+For the left mesh, divide
+seven hundred sixty seven
+
+00:12:04.940 --> 00:12:08.590
+by twenty times sixty
+times its geometry factor.
+
+00:12:08.590 --> 00:12:12.440
+Take the square root before multiplying.
+
+00:12:12.440 --> 00:12:16.790
+The pressure is about five
+hundred two megapascals.
+
+00:12:17.535 --> 00:12:19.835
+For the right mesh, switch to forty
+
+00:12:19.835 --> 00:12:21.725
+millimeters and the second
+geometry factor.
+
+00:12:21.725 --> 00:12:24.325
+We get about six hundred megapascals.
+
+00:12:25.217 --> 00:12:28.877
+The diameter dropped enough to outweigh
+the slightly larger geometry factor.
+
+00:12:28.877 --> 00:12:32.217
+The right mesh has higher contact stress.
+
+00:12:32.217 --> 00:12:36.087
+Each of the two flanks there needs
+a separate strength comparison.
+
+00:12:37.087 --> 00:12:41.017
+For our trial supplier assume
+two values at ten million cycles.
+
+00:12:41.017 --> 00:12:46.767
+The bending strength is two hundred
+twenty megapascals for one way loading.
+
+00:12:46.767 --> 00:12:50.237
+The contact strength is eight
+hundred twenty seven.
+
+00:12:50.237 --> 00:12:52.827
+Both already include our
+individual reliability
+
+00:12:52.827 --> 00:12:55.197
+target of ninety nine point nine percent.
+
+00:12:55.882 --> 00:12:59.112
+If we started with the textbook base
+strengths at ninety nine percent,
+
+00:12:59.112 --> 00:13:01.582
+we would divide by the reliability factor.
+
+00:13:01.582 --> 00:13:05.892
+At ninety nine point nine percent
+the table gives one point two five.
+
+00:13:06.860 --> 00:13:10.860
+The bars over our symbols mean
+the supplier already made that correction.
+
+00:13:10.860 --> 00:13:13.910
+Dividing these values by one point two
+
+00:13:13.910 --> 00:13:15.680
+five again would count reliability twice.
+
+00:13:16.442 --> 00:13:19.902
+The supplier does not know
+how fast each of our shafts
+
+00:13:19.902 --> 00:13:22.452
+turns or whether a tooth
+bends in both directions.
+
+00:13:22.452 --> 00:13:24.462
+Those adjustments remain ours.
+
+00:13:25.212 --> 00:13:27.862
+Track a single idler tooth, marked in red.
+
+00:13:27.862 --> 00:13:32.542
+On the left, it points left and
+the tangential force pushes up.
+
+00:13:33.455 --> 00:13:35.815
+Half a turn later the tooth points right.
+
+00:13:35.815 --> 00:13:39.015
+The tangential force again
+points up in the room.
+
+00:13:39.015 --> 00:13:42.405
+Relative to that same tooth
+the bend is now opposite.
+
+00:13:42.405 --> 00:13:44.065
+The other flank is loaded.
+
+00:13:44.867 --> 00:13:48.447
+This is two way bending.
+The textbook recommends
+
+00:13:48.447 --> 00:13:50.647
+keeping seventy percent
+of the one way bending strength.
+
+00:13:50.647 --> 00:13:54.817
+We call that fraction rho.
+Use it on both idler root checks.
+
+00:13:55.547 --> 00:14:00.087
+Each flank still gets one
+contact per turn on its own side.
+
+00:14:00.087 --> 00:14:03.877
+Leave the seventy percent
+multiplier out of contact strength.
+
+00:14:03.877 --> 00:14:08.217
+The input and output roots also
+keep their full one way values.
+
+00:14:09.002 --> 00:14:12.052
+Use the magnitude of each speed
+in revolutions per minute.
+
+00:14:12.052 --> 00:14:16.072
+Multiply by sixty and by
+operating hours to find turns.
+
+00:14:16.072 --> 00:14:20.052
+Follow a single tooth, so there is no
+multiplier for the number of teeth.
+
+00:14:20.847 --> 00:14:22.877
+The six hundred revolution
+per minute output makes
+
+00:14:22.877 --> 00:14:26.047
+three hundred sixty million
+turns in ten thousand hours.
+
+00:14:26.827 --> 00:14:28.677
+Read the other rows the same way.
+
+00:14:28.677 --> 00:14:31.277
+The input sees a hundred eighty million.
+
+00:14:31.277 --> 00:14:35.127
+The idler sees two hundred forty
+million contacts per flank.
+
+00:14:35.127 --> 00:14:38.557
+A full alternating bend
+takes one complete turn.
+
+00:14:39.445 --> 00:14:44.525
+For this long life example choose
+the two textbook curve branches shown.
+
+00:14:44.525 --> 00:14:46.735
+The first power corrects bending strength.
+
+00:14:46.735 --> 00:14:49.335
+The other corrects contact strength.
+
+00:14:49.335 --> 00:14:52.355
+Use the actual cycle count,
+including the millions.
+
+00:14:53.038 --> 00:14:55.918
+For gear three, enter three
+hundred sixty million.
+
+00:14:55.918 --> 00:14:59.988
+Both exponents are negative,
+so both factors fall below one.
+
+00:14:59.988 --> 00:15:02.598
+We get about zero point nine five five for
+
+00:15:02.598 --> 00:15:05.568
+bending and zero point
+nine two one for contact.
+
+00:15:06.227 --> 00:15:08.347
+Now build both available strengths.
+
+00:15:08.347 --> 00:15:12.637
+On the left multiply by the reversal
+fraction and the bending life factor.
+
+00:15:12.637 --> 00:15:15.467
+On the right multiply by the contact life
+
+00:15:15.467 --> 00:15:17.127
+factor and any hardness ratio credit.
+
+00:15:17.798 --> 00:15:21.558
+Assume gear and oil temperatures
+below a hundred twenty
+
+00:15:21.558 --> 00:15:23.888
+degrees Celsius,
+so the temperature factor is one.
+
+00:15:23.888 --> 00:15:27.708
+Use equally hard surfaces and
+take no hardness ratio credit.
+
+00:15:28.675 --> 00:15:32.575
+For the idler root, seventy
+percent of two hundred twenty times
+
+00:15:32.575 --> 00:15:35.615
+the bending life factor gives about
+a hundred forty eight megapascals.
+
+00:15:36.588 --> 00:15:39.538
+For the output flank
+multiply eight hundred
+
+00:15:39.538 --> 00:15:41.678
+twenty seven by its own
+contact life factor.
+
+00:15:41.678 --> 00:15:45.228
+About seven hundred sixty
+two megapascals remain.
+
+00:15:45.228 --> 00:15:48.758
+Now compare each corrected number
+against its corresponding stress.
+
+00:15:49.615 --> 00:15:51.635
+Start with the three left columns.
+
+00:15:51.635 --> 00:15:55.095
+Find the mesh, the gear
+under study and its mate.
+
+00:15:55.095 --> 00:15:58.525
+Compare root stress with adjusted
+root strength in that row.
+
+00:15:59.163 --> 00:16:03.013
+Divide strength by stress.
+For the idler on the right mesh,
+
+00:16:03.013 --> 00:16:07.293
+divide one hundred forty eight point
+one by fifty three point two five.
+
+00:16:07.293 --> 00:16:09.983
+That gives about two point seven eight.
+
+00:16:09.983 --> 00:16:12.513
+That is the smallest bending factor.
+
+00:16:12.513 --> 00:16:14.923
+Even this root clears one point seven.
+
+00:16:15.730 --> 00:16:18.090
+Move to the contact columns.
+
+00:16:18.090 --> 00:16:21.950
+Within a single mesh the two members
+share one calculated contact stress.
+
+00:16:21.950 --> 00:16:26.170
+Their strength limits differ because
+they turn at different rates.
+
+00:16:27.050 --> 00:16:30.150
+Divide each flank strength
+by the contact stress.
+
+00:16:30.150 --> 00:16:33.440
+All four results fall
+below one point seven.
+
+00:16:33.440 --> 00:16:37.010
+The output is lowest
+at about one point two seven.
+
+00:16:37.010 --> 00:16:39.670
+We need more face width
+or a stronger surface.
+
+00:16:40.580 --> 00:16:43.510
+For a first estimate,
+freeze the distribution factor.
+
+00:16:43.510 --> 00:16:46.720
+Bending stress varies
+inversely with width.
+
+00:16:46.720 --> 00:16:51.440
+The strength over stress ratio
+therefore grows directly with width.
+
+00:16:52.170 --> 00:16:55.270
+Contact stress falls with
+the square root of width.
+
+00:16:55.270 --> 00:16:59.600
+The contact safety factor only
+grows with the square root.
+
+00:17:00.428 --> 00:17:04.068
+Multiply the starting width by
+target divided by actual factor.
+
+00:17:04.068 --> 00:17:07.898
+For contact, square that entire
+ratio to undo the square root.
+
+00:17:07.898 --> 00:17:11.498
+The target here is a stress
+factor in both columns.
+
+00:17:12.305 --> 00:17:15.665
+For the limiting root this gives
+just over twelve millimeters.
+
+00:17:15.665 --> 00:17:20.025
+For the output flank we get thirty
+five point eight six millimeters.
+
+00:17:20.025 --> 00:17:22.795
+We need to recalculate
+at that larger size.
+
+00:17:23.637 --> 00:17:26.657
+Round that estimate to thirty
+six millimeters for a trial.
+
+00:17:26.657 --> 00:17:28.947
+Divide by twenty five point four.
+
+00:17:28.947 --> 00:17:32.537
+Our width in inches has crossed
+one, which changes the formula.
+
+00:17:33.395 --> 00:17:37.045
+On the right mesh take
+thirty six over four hundred.
+
+00:17:37.045 --> 00:17:39.815
+That gives zero point zero
+nine, now above the floor.
+
+00:17:40.567 --> 00:17:43.367
+Between one and seventeen
+inches the proportion
+
+00:17:43.367 --> 00:17:46.227
+term has an extra width contribution.
+
+00:17:46.227 --> 00:17:48.517
+Subtract zero point zero three seven five,
+
+00:17:48.517 --> 00:17:52.287
+then add zero point zero one
+two five times the inch width.
+
+00:17:53.025 --> 00:17:56.525
+The proportion term becomes
+zero point zero seven zero two.
+
+00:17:56.525 --> 00:17:59.145
+The alignment term also grows slightly.
+
+00:17:59.145 --> 00:18:03.445
+Together they raise the distribution
+factor to one point two one nine four.
+
+00:18:04.382 --> 00:18:06.502
+Use the new distribution factor every time
+
+00:18:06.502 --> 00:18:09.212
+we evaluate the output contact stress.
+
+00:18:09.212 --> 00:18:12.972
+Divide the same available
+strength by that new stress.
+
+00:18:12.972 --> 00:18:15.082
+The target is still one point seven.
+
+00:18:15.987 --> 00:18:18.817
+Thirty six millimeters only
+gives one point six six.
+
+00:18:18.817 --> 00:18:22.927
+Our first estimate was too small
+because the edge loading grew.
+
+00:18:23.802 --> 00:18:26.152
+Thirty eight millimeters
+clears the target.
+
+00:18:26.152 --> 00:18:30.072
+Now we know the minimum lies
+between thirty six and thirty eight.
+
+00:18:30.072 --> 00:18:32.742
+Try intermediate values
+to narrow that interval.
+
+00:18:33.593 --> 00:18:35.113
+Look at the extra digits.
+
+00:18:35.113 --> 00:18:38.623
+Thirty seven point seven five
+is slightly below the target.
+
+00:18:38.623 --> 00:18:41.753
+Thirty seven point seven
+six is slightly above.
+
+00:18:41.753 --> 00:18:44.903
+Rounding the factor to two
+decimals would hide the difference.
+
+00:18:45.700 --> 00:18:49.400
+In this numerical model,
+at hundredth millimeter increments
+
+00:18:49.400 --> 00:18:53.940
+the first passing width
+is thirty seven point seven six.
+
+00:18:53.940 --> 00:18:56.520
+Those digits describe the calculation.
+
+00:18:56.520 --> 00:19:00.210
+The real geometry and manufacturing
+factors have uncertainty.
+
+00:19:00.932 --> 00:19:02.612
+Follow the left columns again.
+
+00:19:02.612 --> 00:19:05.122
+Repeating the calculation
+on each root gives
+
+00:19:05.122 --> 00:19:08.522
+thresholds from about eight
+to twelve millimeters.
+
+00:19:08.522 --> 00:19:11.482
+These are mathematical
+thresholds for bending alone.
+
+00:19:12.363 --> 00:19:14.483
+Contact needs more width in every row.
+
+00:19:14.483 --> 00:19:18.953
+The right mesh is the problem.
+The output threshold
+
+00:19:18.953 --> 00:19:22.693
+is just above thirty seven
+point seven five millimeters.
+
+00:19:23.432 --> 00:19:26.932
+Round the unrounded thresholds
+upward to whole millimeters.
+
+00:19:26.932 --> 00:19:28.392
+The largest is thirty eight.
+
+00:19:28.392 --> 00:19:32.612
+The idler must present enough
+working face at both meshes,
+
+00:19:32.612 --> 00:19:34.932
+and the narrower mate limits each contact.
+
+00:19:35.652 --> 00:19:39.582
+If all three faces were thirty eight
+millimeters wide, they would pass.
+
+00:19:39.582 --> 00:19:42.592
+Suppose our housing
+allows only thirty two.
+
+00:19:42.592 --> 00:19:46.632
+What quality and hardness could give
+us enough strength inside that space?
+
