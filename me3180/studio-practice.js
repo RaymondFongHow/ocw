@@ -1076,6 +1076,148 @@ Object.assign(window.me3180PracticeQuestions, {
       "tryAgain": "The opening and outside have a common centerline. Use \\(I=(b_o h_o^3-b_i h_i^3)/12\\)."
     }
   ],
+  "studio-13": [
+    {
+      "prompt": "A hoist bracket is a straight, uniform cantilever with a downward force at the right tip. At an interior section, far from either end, what does a lengthwise gauge on its upper face read?",
+      "answer": 1,
+      "options": [
+        {
+          "label": "Negative strain",
+          "feedback": "A simply supported rail under a central downward force shortens on top. Sketch the shape of this cantilever instead."
+        },
+        {
+          "label": "Positive strain",
+          "feedback": "The top lies on the outside of the bend. The upper fibers lengthen."
+        },
+        {
+          "label": "Zero strain",
+          "feedback": "The centroidal layer has zero bending strain. An ordinary upper face is offset from it."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Imagine drawing two lengthwise stripes on a ruler, then holding its left end and bending the free end downward."
+        ],
+        [
+          "Setup",
+          "Use upward-positive \\(y\\) and the moment on the right face of the left piece. The tip force produces a negative internal bending moment."
+        ]
+      ],
+      "solution": [
+        "At the top face, \\(y>0\\). Throughout the interior, the curvature is negative and \\(M<0\\).",
+        "For pure bending strain, \\(\\varepsilon_x=-My/(EI)\\), so the gauge gives a positive reading. The same downward force direction can produce opposite signs under different support conditions."
+      ]
+    },
+    {
+      "prompt": "A rectangular steel arm is 20 mm wide and 30 mm deep. At an interior cut its bending moment is −90 N·m. Using upward-positive y and positive sagging moment, find the signed normal stress at the top face. Assume bending alone.",
+      "unit": "MPa",
+      "answer": 30,
+      "tolerance": 0.1,
+      "hints": [
+        [
+          "Concept",
+          "A negative moment puts the top in tension. Use the horizontal centroidal axis."
+        ],
+        [
+          "Setup",
+          "Convert the moment to N·mm. Use \\(I=bh^3/12\\), \\(y=+h/2\\), and \\(\\sigma_x=-My/I\\)."
+        ]
+      ],
+      "solution": [
+        "\\(I=20(30)^3/12=45{,}000\\,\\mathrm{mm}^4\\) and \\(y=+15\\,\\mathrm{mm}\\).",
+        "\\(M=-90{,}000\\,\\mathrm{N\\,mm}\\), so \\(\\sigma_x=-(-90{,}000)(15)/45{,}000=+30\\,\\mathrm{MPa}\\)."
+      ],
+      "feedback": "The top stretches under this negative moment.",
+      "mistakes": [
+        {
+          "value": -30,
+          "feedback": "The top has positive y, and the moment is negative. Keep the leading minus sign."
+        },
+        {
+          "value": 0.03,
+          "feedback": "Convert the 90 N·m to 90,000 N·mm."
+        },
+        {
+          "value": 60,
+          "feedback": "Measure the top from the neutral axis, halfway up the section. The 30 mm is the full depth."
+        },
+        {
+          "value": 67.5,
+          "feedback": "The vertical depth is cubed when finding I about the horizontal axis."
+        }
+      ],
+      "tryAgain": "A negative moment puts the top in tension. Use the horizontal centroidal axis. Convert the moment to N·mm. Use \\(I=bh^3/12\\), \\(y=+h/2\\), and \\(\\sigma_x=-My/I\\)."
+    },
+    {
+      "prompt": "A new test gives +80 microstrain at a gauge 16 mm below a neutral axis. At the same section, what should a gauge 6 mm above the axis read? Both gauges run lengthwise. Assume bending alone.",
+      "unit": "με",
+      "answer": -30,
+      "tolerance": 0.15,
+      "hints": [
+        [
+          "Concept",
+          "Both gauges see the same curvature at this cut. One is above the neutral line and the other lies below it."
+        ],
+        [
+          "Setup",
+          "Strain varies linearly with signed height. Use \\(\\varepsilon_2/\\varepsilon_1=y_2/y_1\\)."
+        ]
+      ],
+      "solution": [
+        "The two signed heights are \\(y_1=-16\\,\\mathrm{mm}\\) and \\(y_2=+6\\,\\mathrm{mm}\\).",
+        "\\(\\varepsilon_2=(80)(6/-16)=-30\\,\\mu\\varepsilon\\). The upper gauge is closer to the axis and shortens."
+      ],
+      "feedback": "The smaller distance reduces the magnitude, and crossing the axis reverses the sign.",
+      "mistakes": [
+        {
+          "value": 30,
+          "feedback": "The gauges lie on opposite sides of the axis."
+        },
+        {
+          "value": -213.33,
+          "feedback": "The second gauge lies closer. Its reading must have smaller magnitude."
+        },
+        {
+          "value": -80,
+          "feedback": "That would require a second gauge exactly 16 mm above the axis."
+        }
+      ],
+      "tryAgain": "Both gauges see the same curvature at this cut. One is above the neutral line and the other lies below it. Strain varies linearly with signed height. Use \\(\\varepsilon_2/\\varepsilon_1=y_2/y_1\\)."
+    },
+    {
+      "prompt": "Replace a uniform elastic rail by one with exactly the same shape and twice the modulus. Keep the same supports and prescribed forces on a simply supported beam. Ignore self-weight. What changes at a section carrying a nonzero moment?",
+      "answer": 2,
+      "options": [
+        {
+          "label": "Peak stress and curvature both halve.",
+          "feedback": "Check the free body. Forces and distances are unchanged, and so is the moment."
+        },
+        {
+          "label": "Peak stress doubles, curvature stays fixed.",
+          "feedback": "That would apply if the same curvature were imposed. Here the loads are prescribed."
+        },
+        {
+          "label": "Peak stress stays fixed, curvature halves.",
+          "feedback": "Doubling EI halves the curvature under a given moment. The geometric stress distribution must carry the same moment."
+        }
+      ],
+      "hints": [
+        [
+          "Concept",
+          "Separate the equilibrium calculation from the elastic response."
+        ],
+        [
+          "Setup",
+          "Compare \\(\\kappa=M/(EI)\\) with \\(|\\sigma|_{\\max}=|M|c/I\\)."
+        ]
+      ],
+      "solution": [
+        "The support reactions and internal moment are unchanged for this statically determinate beam. The shape fixes the outer distance and second moment of area.",
+        "Doubling the modulus halves the curvature and the gauge strain at a given height. Multiplying that strain by twice the modulus gives the original stress."
+      ]
+    }
+  ],
   "studio-26": [
     {
       "prompt": "A solid steel rod 17 mm in diameter is pinned at both ends, 800 mm apart. Its elastic modulus is 200,000 MPa. Its slenderness is 188.2 and the transition is 125.7. Find the ideal buckling load.",
