@@ -149,3 +149,19 @@
 .practice-solution {
   margin-top: .65rem;
 }
+
+.practice .katex {
+  font-size: 1.04em;
+}
+
+.practice .katex-display {
+  margin: .45em 0;
+  padding-block: .15em;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.practice .katex-display > .katex {
+  width: max-content;
+  min-width: 100%;
+}

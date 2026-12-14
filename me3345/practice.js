@@ -14,6 +14,16 @@
     return node;
   }
 
+  function typeset(node) {
+    window.renderMathInElement?.(node, {
+      delimiters: [
+        { left: "\\(", right: "\\)", display: false },
+        { left: "\\[", right: "\\]", display: true }
+      ],
+      trust: false
+    });
+  }
+
   function makeFigure(diagram) {
     const figure = element("figure", "practice-figure");
     for (const [left, path, right] of diagram.rows) {
@@ -92,6 +102,7 @@
       const result = grade(question, new FormData(form).get("answer"));
       const prefix = result.correct === undefined ? "" : result.correct ? "Correct. " : "Try again. ";
       feedback.textContent = prefix + result.message;
+      typeset(feedback);
       feedback.dataset.correct = String(result.correct === true);
     });
 
@@ -103,6 +114,7 @@
       const [title, text] = question.hints[shown];
       const hint = element("li");
       hint.append(element("strong", "", title + " "), document.createTextNode(text));
+      typeset(hint);
       hints.append(hint);
       const next = question.hints[++shown];
       hintButton.textContent = next ? "Show " + next[0].toLowerCase() + " hint" : "All hints shown";
@@ -113,6 +125,7 @@
     solution.append(element("summary", "", "Worked solution"));
     for (const step of question.solution) solution.append(element("p", "", step));
     form.append(fieldset, actions, feedback, hints, solution);
+    typeset(form);
     return form;
   }
 
