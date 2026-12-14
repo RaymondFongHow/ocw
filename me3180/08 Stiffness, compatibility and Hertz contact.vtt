@@ -1,270 +1,489 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:04.858
-Follow the force through two springs
-connected in series. Each spring carries the
+00:00:00.250 --> 00:00:03.507
+Follow the force through two
+springs connected in series.
 
 2
-00:00:04.858 --> 00:00:09.408
-same force F. Their separate extensions add,
-so the reciprocal of the equivalent
+00:00:03.507 --> 00:00:05.622
+Each spring carries the same force F.
 
 3
-00:00:09.408 --> 00:00:12.537
-stiffness equals the sum of the individual
-reciprocals.
+00:00:05.622 --> 00:00:09.394
+Their separate extensions add, so
+the reciprocal of the equivalent
 
 4
-00:00:12.917 --> 00:00:17.759
+00:00:09.394 --> 00:00:12.537
+stiffness equals the sum of
+the individual reciprocals.
+
+5
+00:00:12.917 --> 00:00:17.778
 In parallel, both springs connect the same
 moving points, so their extensions match.
 
-5
-00:00:17.759 --> 00:00:22.774
-The external force is the sum of the spring
-forces. Since each force is stiffness times
-
 6
-00:00:22.774 --> 00:00:27.443
-the shared extension, the equivalent
-stiffness is the sum of the two stiffnesses.
+00:00:17.778 --> 00:00:20.730
+The external force is the
+sum of the spring forces.
 
 7
-00:00:27.833 --> 00:00:35.039
-Stiffness is a load divided by the matching
-response. Axial force over extension gives A
+00:00:20.730 --> 00:00:24.029
+Since each force is stiffness
+times the shared extension,
 
 8
-00:00:35.039 --> 00:00:41.917
-E over L. Torque over angle gives G J over
-L. For a cantilever with a point force at
+00:00:24.029 --> 00:00:27.443
+the equivalent stiffness is
+the sum of the two stiffnesses.
 
 9
-00:00:41.917 --> 00:00:46.584
-its tip, the bending stiffness is three E I
-over L cubed.
+00:00:27.833 --> 00:00:31.870
+Read each expression as a load
+divided by its matching movement.
 
 10
-00:00:47.000 --> 00:00:52.368
-Double the length while holding the material
-and section fixed. The axial and torsional
+00:00:31.870 --> 00:00:35.150
+For tension, use force over
+extension. For twisting,
 
 11
-00:00:52.368 --> 00:00:57.304
-stiffnesses each drop to one-half. The
-cantilever tip-bending stiffness drops to
+00:00:35.150 --> 00:00:39.061
+use torque over angle. For
+bending, use force over tip travel.
 
 12
-00:00:57.304 --> 00:01:00.204
-one-eighth because the span enters as its
-cube.
+00:00:39.061 --> 00:00:42.467
+If we double the span, which
+stiffness falls the most?
 
 13
-00:01:01.250 --> 00:01:05.807
-The clamp and roller make a propped
-cantilever. The roller adds a vertical
+00:00:45.875 --> 00:00:49.762
+Double the length while holding
+the material and section fixed.
 
 14
-00:01:05.807 --> 00:01:10.611
-reaction at B, giving one more unknown than
-force and moment balance alone can
+00:00:49.762 --> 00:00:54.266
+The axial and torsional stiffnesses
+each drop to one-half. The cantilever
 
 15
-00:01:10.611 --> 00:01:15.661
-determine. The actual roller supplies the
-missing condition by preventing vertical
+00:00:54.266 --> 00:00:59.079
+tip-bending stiffness drops to one-eighth
+because the span enters as its cube.
 
 16
-00:01:15.661 --> 00:01:16.523
-movement at B.
+00:01:00.125 --> 00:01:02.922
+There are three unknowns
+in vertical bending.
 
 17
-00:01:16.917 --> 00:01:22.028
-Release the roller to get a cantilever whose
-tip can move. Draw two responses on that
+00:01:02.922 --> 00:01:07.584
+The clamp supplies a force and a moment.
+The roller supplies another force.
 
 18
-00:01:22.028 --> 00:01:27.079
-released beam. The distributed load bends
-the tip downward, while the unknown upward
+00:01:07.584 --> 00:01:11.313
+Vertical balance and moment
+balance give only two equations.
 
 19
-00:01:27.079 --> 00:01:29.545
-reaction bends it in the other direction.
+00:01:11.313 --> 00:01:15.974
+At the roller, what do we know is zero,
+the force or the vertical movement?
 
 20
-00:01:29.958 --> 00:01:37.559
-Take downward displacement as positive. At
-B, the load term is w L to the fourth over
+00:01:20.375 --> 00:01:24.137
+The vertical movement is zero
+while the beam rests on the roller.
 
 21
-00:01:37.559 --> 00:01:45.427
-eight E I. Subtract the reaction term, B sub
-y times L cubed over three E I. Set the sum
+00:01:24.137 --> 00:01:27.263
+The roller can push up, and
+the beam can still rotate.
 
 22
-00:01:45.427 --> 00:01:49.093
-to zero to restore the roller constraint.
+00:01:27.263 --> 00:01:31.488
+Look at the slanted tangent where the
+curved beam returns to the support.
 
 23
-00:01:49.500 --> 00:01:54.784
-The stiffness and three powers of length
-cancel when you solve the displacement
+00:01:31.875 --> 00:01:36.878
+Temporarily remove the roller. Follow
+the lower beam to the free tip.
 
 24
-00:01:54.784 --> 00:02:00.336
-equation. The upward roller reaction is
-three-eighths of w L, the total distributed
+00:01:36.878 --> 00:01:42.026
+Find a cantilever with load spread
+over its entire length in the table.
 
 25
-00:02:00.336 --> 00:02:05.755
-force. Use this reaction in force and moment
-balance to find the clamp reactions.
+00:01:42.026 --> 00:01:47.319
+Its downward tip travel is w times L
+to the fourth, divided by eight E I.
 
 26
-00:02:06.833 --> 00:02:11.699
-At the left, an ideal sphere loads a
-circular contact patch with radius a. At the
+00:01:47.708 --> 00:01:52.511
+A single force at midspan gives the right
+total force and moment for equilibrium.
 
 27
-00:02:11.699 --> 00:02:16.985
-right, a cylinder loads a narrow rectangular
-strip with half-width b. Its length follows
+00:01:52.511 --> 00:01:56.720
+Moving every bit of load there would
+change the bending along the beam.
 
 28
-00:02:16.985 --> 00:02:20.229
-the cylinder axis and is marked as the
-contact length.
+00:01:56.720 --> 00:01:59.803
+Keep the distributed load
+when you calculate travel.
 
 29
-00:02:20.625 --> 00:02:25.627
-The contacting pieces both deform. S
-collects their elastic compliance and kappa
+00:02:00.875 --> 00:02:04.893
+We know the height of the tip. Our
+job is to choose an upward force that
 
 30
-00:02:25.627 --> 00:02:30.567
-collects their curvature. For fixed
-materials and curvature, the sphere’s patch
+00:02:04.893 --> 00:02:09.023
+brings it back to that height. Keep
+your eye on the right end of the beam.
 
 31
-00:02:30.567 --> 00:02:35.695
-radius grows with the cube root of force.
-The cylinder’s half-width grows with the
+00:02:09.417 --> 00:02:14.731
+Both curves use the same clamp. The dashed
+curve shows the reaction acting alone.
 
 32
-00:02:35.695 --> 00:02:37.008
-square root of force.
+00:02:14.731 --> 00:02:19.913
+It must lift the tip by exactly as much
+as the distributed load pushes it down.
 
 33
-00:02:37.417 --> 00:02:42.714
-The pressure falls outward from the centre.
-For the sphere, the peak equals three times
+00:02:19.913 --> 00:02:23.325
+Do their deflections also
+have to cancel at midspan?
 
 34
-00:02:42.714 --> 00:02:47.769
-the force divided by twice pi times the
-squared radius. For the cylinder, use twice
+00:02:26.708 --> 00:02:30.570
+Only the tip has to return to
+the roller. The middle can sag.
 
 35
-00:02:47.769 --> 00:02:51.666
-the force over pi times the half-width times
-the contact length.
+00:02:30.570 --> 00:02:34.622
+Take downward travel as positive.
+Subtract the upward tip travel
 
 36
-00:02:52.042 --> 00:02:57.598
-Increasing force spreads the contact while
-also raising the peak. Doubling the load
+00:02:34.622 --> 00:02:38.547
+from the downward tip travel,
+then set the difference to zero.
 
 37
-00:02:57.598 --> 00:03:03.356
-multiplies the sphere’s peak by 1.26 and the
-cylinder’s by 1.41. To evaluate yielding,
+00:02:38.958 --> 00:02:43.262
+Divide both terms by the shared
+length cubed over bending stiffness.
 
 38
-00:03:03.356 --> 00:03:08.913
-use the relevant local three-dimensional
-stress state, including stresses below the
+00:02:43.262 --> 00:02:47.692
+Multiply by three. The roller carries
+three eighths of the total load.
 
 39
-00:03:08.913 --> 00:03:09.448
-surface.
+00:02:47.692 --> 00:02:50.667
+For two kilonewtons per
+meter over four meters,
 
 40
-00:03:10.500 --> 00:03:16.072
-Read each contact sketch using the signed
-curvature convention. A convex diameter is
+00:02:50.667 --> 00:02:54.274
+that gives three kilonewtons,
+leaving five for the clamp.
 
 41
-00:03:16.072 --> 00:03:21.311
-positive. A flat surface contributes zero
-reciprocal diameter. A concave mating
+00:02:55.333 --> 00:02:57.944
+Zoom in where the roller touches the plate.
 
 42
-00:03:21.311 --> 00:03:26.750
-surface has negative diameter, so its
-curvature contribution can partly cancel the
+00:02:57.944 --> 00:03:00.737
+Under load, the two
+surfaces flatten a little.
 
 43
-00:03:26.750 --> 00:03:27.480
-convex one.
+00:03:00.737 --> 00:03:04.379
+The patch is the small area
+that actually carries the force.
 
 44
-00:03:27.875 --> 00:03:33.686
-For the cylinder on a flat, add the steel
-and aluminium terms. For each body, use one
+00:03:04.379 --> 00:03:07.172
+The red mark shows its
+width in this end view.
 
 45
-00:03:33.686 --> 00:03:39.019
-minus Poisson’s ratio squared, divided by
-Young’s modulus. Only the cylinder’s
+00:03:07.583 --> 00:03:11.594
+Both materials give a little.
+Young’s modulus measures stiffness,
 
 46
-00:03:39.019 --> 00:03:44.556
-reciprocal diameter contributes to kappa.
-The load is 50 lbf across half an inch.
+00:03:11.594 --> 00:03:14.741
+and the Greek letter nu
+represents Poisson’s ratio.
 
 47
-00:03:44.958 --> 00:03:50.979
-The cylinder contact formula gives b, the
-half-width. Substituting the given
+00:03:14.741 --> 00:03:17.765
+Add the two terms to get
+the combined compliance.
 
 48
-00:03:50.979 --> 00:03:57.554
-compliance, curvature, force and contact
-length gives 0.001690 in. The whole loaded
+00:03:17.765 --> 00:03:21.961
+The softer aluminum contributes
+more because its modulus is smaller.
 
 49
-00:03:57.554 --> 00:04:02.941
-strip spans from negative b to positive b,
-so it is twice this wide.
+00:03:22.375 --> 00:03:25.273
+The second input is
+curvature, labeled kappa.
 
 50
-00:04:03.333 --> 00:04:08.726
-Trace across the strip from one edge to the
-other. The ellipse reaches the peak pressure
+00:03:25.273 --> 00:03:30.039
+These particular formulas use diameters.
+A flat plate has infinite radius,
 
 51
-00:04:08.726 --> 00:04:13.750
-p sub zero at the centre and drops to zero
-at both edges. Integrating this profile
+00:03:30.039 --> 00:03:34.869
+so its reciprocal diameter contributes
+zero. If we replace the plate with a
 
 52
-00:04:13.750 --> 00:04:18.713
-across the width and multiplying by the
-contact length recovers the applied load.
+00:03:34.869 --> 00:03:39.248
+softer one at the same load, will
+the contact get wider or narrower?
 
 53
-00:04:19.125 --> 00:04:25.303
-Substitute the half-width into twice the
-load over pi b times the contact length. The
+00:03:42.625 --> 00:03:46.168
+It gets wider. A lower modulus
+makes the compliance larger.
 
 54
-00:04:25.303 --> 00:04:31.335
-peak pressure is 37.67 ksi. With the same
-load, a concave mating surface can reduce
+00:03:46.168 --> 00:03:50.191
+The surfaces flatten farther and
+more of the plate shares the load.
 
 55
-00:04:31.335 --> 00:04:37.513
-effective curvature, widen the patch and
-lower the peak within the Hertz assumptions.
+00:03:50.191 --> 00:03:53.674
+Watch where that compliance
+appears in each width formula.
+
+56
+00:03:54.750 --> 00:03:59.195
+At the left, an ideal sphere loads a
+circular contact patch with radius a.
+
+57
+00:03:59.195 --> 00:04:03.761
+At the right, a cylinder loads a narrow
+rectangular strip with half-width b.
+
+58
+00:04:03.761 --> 00:04:08.146
+Its length follows the cylinder axis
+and is marked as the contact length.
+
+59
+00:04:08.542 --> 00:04:12.919
+The contacting pieces both deform.
+S collects their elastic compliance
+
+60
+00:04:12.919 --> 00:04:17.296
+and kappa collects their curvature.
+For fixed materials and curvature,
+
+61
+00:04:17.296 --> 00:04:21.048
+the sphere’s patch radius grows
+with the cube root of force.
+
+62
+00:04:21.048 --> 00:04:24.924
+The cylinder’s half-width grows
+with the square root of force.
+
+63
+00:04:25.333 --> 00:04:27.963
+The pressure falls outward from the centre.
+
+64
+00:04:27.963 --> 00:04:31.694
+For the sphere, the peak equals
+three times the force divided
+
+65
+00:04:31.694 --> 00:04:35.057
+by twice pi times the squared
+radius. For the cylinder,
+
+66
+00:04:35.057 --> 00:04:39.583
+use twice the force over pi times the
+half-width times the contact length.
+
+67
+00:04:39.958 --> 00:04:44.310
+Increasing force spreads the
+contact while also raising the peak.
+
+68
+00:04:44.310 --> 00:04:49.800
+Doubling the load multiplies the sphere’s
+peak by 1.26 and the cylinder’s by 1.41.
+
+69
+00:04:49.800 --> 00:04:53.951
+To evaluate yielding, use the
+relevant local three-dimensional
+
+70
+00:04:53.951 --> 00:04:57.365
+stress state, including
+stresses below the surface.
+
+71
+00:04:58.417 --> 00:05:03.065
+Look straight down at the strip. The
+dashed line runs along the roller axis.
+
+72
+00:05:03.065 --> 00:05:06.796
+The distance from that line to
+one edge is the half-width, b.
+
+73
+00:05:06.796 --> 00:05:09.487
+Which width goes into the area of the strip?
+
+74
+00:05:12.875 --> 00:05:17.387
+Include both halves. Multiply twice
+the half-width by the contact length.
+
+75
+00:05:17.387 --> 00:05:21.343
+Dividing the force by this full
+area gives the average pressure.
+
+76
+00:05:21.750 --> 00:05:24.761
+The actual pressure peaks
+along the red centerline.
+
+77
+00:05:24.761 --> 00:05:29.602
+The Hertz formula for the peak already
+accounts for the shape of the distribution.
+
+78
+00:05:29.602 --> 00:05:32.436
+Use the half-width where
+the formula asks for b.
+
+79
+00:05:32.436 --> 00:05:35.978
+Should the peak come out larger
+or smaller than the average?
+
+80
+00:05:38.875 --> 00:05:43.215
+Divide the peak by the average.
+Force, length and width all cancel.
+
+81
+00:05:43.215 --> 00:05:45.935
+Four over pi is about one point two seven.
+
+82
+00:05:45.935 --> 00:05:51.247
+If your peak comes out below average, check
+whether you used the full width twice.
+
+83
+00:05:52.292 --> 00:05:56.470
+Read each contact sketch using
+the signed curvature convention.
+
+84
+00:05:56.470 --> 00:06:00.583
+A convex diameter is positive.
+A flat surface contributes zero
+
+85
+00:06:00.583 --> 00:06:05.093
+reciprocal diameter. A concave
+mating surface has negative diameter,
+
+86
+00:06:05.093 --> 00:06:09.272
+so its curvature contribution
+can partly cancel the convex one.
+
+87
+00:06:09.667 --> 00:06:13.573
+Use the same steel roller on the
+aluminum plate. Add the compliance
+
+88
+00:06:13.573 --> 00:06:17.888
+of each material, then use only the
+roller diameter in the curvature term.
+
+89
+00:06:17.888 --> 00:06:21.911
+We are spreading fifty pounds of
+force along half an inch of contact.
+
+90
+00:06:22.292 --> 00:06:24.508
+The half-width is 0.001690 in.
+
+91
+00:06:24.508 --> 00:06:29.087
+The full strip is just over three
+thousandths of an inch wide.
+
+92
+00:06:29.087 --> 00:06:35.218
+That narrow footprint explains how a small
+force can produce a very large pressure.
+
+93
+00:06:35.625 --> 00:06:40.588
+Start at the center of the pressure curve
+and move six tenths of a half-width to the
+
+94
+00:06:40.588 --> 00:06:44.959
+right. Square that fraction, subtract
+from one, then take the square root.
+
+95
+00:06:44.959 --> 00:06:48.445
+The marked point carries eight
+tenths of the peak pressure.
+
+96
+00:06:48.445 --> 00:06:50.749
+At either edge, pressure falls to zero.
+
+97
+00:06:51.125 --> 00:06:56.388
+Substitute the half-width in the peak
+formula. The center reaches 37.67 ksi.
+
+98
+00:06:56.388 --> 00:07:00.682
+Eight tenths of that gives about
+30.1 ksi at the marked point.
+
+99
+00:07:00.682 --> 00:07:06.014
+Its pressure is lower than the peak even
+though it is still inside the strip.
