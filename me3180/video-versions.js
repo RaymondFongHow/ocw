@@ -158,5 +158,9 @@ window.ocwVideoVersions = {
   "Studio/40 Gear geometry, pitch and power transmission.mp4": {
     "version": 1,
     "sha256": "feb584c0fc4d2d69ab735888381857ad9d215db0d1ec5b09eca3f9f0216e45a6"
+  },
+  "Studio/41 Involute action and signed gear train ratios.mp4": {
+    "version": 1,
+    "sha256": "9c6f544f03c4bf92829e802615bef994d092bfbae1bf0bc47e9eca4c4bb7650d"
   }
 };

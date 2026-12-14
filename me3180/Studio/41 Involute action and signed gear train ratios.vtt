@@ -1,0 +1,1281 @@
+WEBVTT
+
+00:00:00.150 --> 00:00:04.130
+The original winder had a twenty tooth
+pinion driving a forty tooth gear.
+
+00:00:04.130 --> 00:00:08.850
+To cut the center distance in half we
+tried making each tooth half as big.
+
+00:00:08.850 --> 00:00:11.370
+The new centers are
+thirty millimeters apart.
+
+00:00:12.392 --> 00:00:16.612
+We also tried keeping the tooth
+size and halving both counts.
+
+00:00:16.612 --> 00:00:20.282
+The lower pair gives exactly the same
+spacing and the same speed ratio.
+
+00:00:20.282 --> 00:00:23.622
+Look at how much thicker those teeth are.
+
+00:00:24.478 --> 00:00:27.818
+The important question is what
+happens as one tooth enters the gap.
+
+00:00:27.818 --> 00:00:32.118
+Can its tip pass the root of the other
+tooth while keeping the same motion?
+
+00:00:32.838 --> 00:00:35.618
+Imagine winding an inextensible
+string around a fixed disk.
+
+00:00:35.618 --> 00:00:39.498
+Attach a pen to its free
+end, right at the rim.
+
+00:00:39.498 --> 00:00:41.348
+We call the rim the base circle.
+
+00:00:42.188 --> 00:00:45.308
+Pull the string taut and start unwinding.
+
+00:00:45.308 --> 00:00:49.548
+The straight part of the string
+is red. The pen is the blue dot.
+
+00:00:50.217 --> 00:00:51.437
+Keep unwinding.
+
+00:00:51.437 --> 00:00:55.307
+The dark point moves around
+the disk as the string peels away.
+
+00:00:55.307 --> 00:00:59.767
+The blue pen leaves a curved trace.
+That curve is an involute.
+
+00:01:00.785 --> 00:01:03.755
+The straight length equals
+the length of arc we unwound.
+
+00:01:03.755 --> 00:01:07.385
+At the point of departure,
+the string is tangent to the base circle.
+
+00:01:07.385 --> 00:01:09.935
+That fact will control
+the motion of two gears.
+
+00:01:10.742 --> 00:01:14.252
+Freeze the pen.
+In this instant it sweeps sideways
+
+00:01:14.252 --> 00:01:16.542
+around the point where
+the string leaves the circle.
+
+00:01:16.542 --> 00:01:19.492
+The short black line gives
+its direction of travel,
+
+00:01:19.492 --> 00:01:20.892
+tangent to the new curve.
+
+00:01:21.870 --> 00:01:24.770
+The taut string is perpendicular
+to that tangent.
+
+00:01:24.770 --> 00:01:26.520
+A line perpendicular to a surface
+
+00:01:26.520 --> 00:01:28.940
+at the point of contact
+is called a normal.
+
+00:01:29.652 --> 00:01:33.172
+If we neglect friction, a mating
+tooth pushes along that normal.
+
+00:01:33.172 --> 00:01:35.212
+So the same straight line is normal
+
+00:01:35.212 --> 00:01:37.422
+to the tooth and tangent
+to its base circle.
+
+00:01:38.260 --> 00:01:42.090
+Zoom in on the original gears,
+with the small one driving clockwise.
+
+00:01:42.090 --> 00:01:45.340
+The blue dot marks one
+pair of contacting flanks.
+
+00:01:45.340 --> 00:01:47.510
+Follow it along the red line of action.
+
+00:01:48.335 --> 00:01:49.595
+The flanks move.
+
+00:01:49.595 --> 00:01:53.705
+Their contact point reaches the dashed
+line joining the shaft centers.
+
+00:01:54.412 --> 00:01:58.332
+Now it has passed that line.
+The teeth touch at a new point,
+
+00:01:58.332 --> 00:02:00.982
+but their common normal
+is still the same red line.
+
+00:02:01.833 --> 00:02:05.353
+Mark the crossing with
+the letter P for pitch point.
+
+00:02:05.353 --> 00:02:08.373
+The pitch point stays put while
+the actual contact travels.
+
+00:02:08.373 --> 00:02:12.023
+Away from the pitch point, the flanks
+can slide relative to each other.
+
+00:02:12.845 --> 00:02:16.145
+Leave the teeth out and
+look at the two base disks.
+
+00:02:16.145 --> 00:02:18.705
+To stay in contact without
+passing through each other,
+
+00:02:18.705 --> 00:02:21.785
+the two flanks need the same
+velocity along the red line.
+
+00:02:22.495 --> 00:02:24.985
+Each base radius is the perpendicular
+
+00:02:24.985 --> 00:02:27.065
+distance from a shaft center to that line.
+
+00:02:27.065 --> 00:02:29.665
+Picture a string paying off each disk.
+
+00:02:29.665 --> 00:02:32.655
+Its speed is angular speed
+times the base radius.
+
+00:02:33.340 --> 00:02:36.180
+Equate the two string speeds and divide.
+
+00:02:36.180 --> 00:02:38.480
+Output speed over input speed equals
+
+00:02:38.480 --> 00:02:40.280
+the first base radius
+divided by the second.
+
+00:02:41.157 --> 00:02:43.377
+The radii are built into the teeth.
+
+00:02:43.377 --> 00:02:48.247
+They stay fixed while contact moves,
+so the speed ratio stays constant.
+
+00:02:48.247 --> 00:02:50.237
+We call that conjugate action.
+
+00:02:51.122 --> 00:02:53.662
+The common pitch tangent is vertical here.
+
+00:02:53.662 --> 00:02:56.662
+The angle between that
+vertical and the line of action
+
+00:02:56.662 --> 00:03:00.542
+is the pressure angle.
+Our original gears use twenty degrees.
+
+00:03:01.357 --> 00:03:03.737
+Find the small right triangle on the left.
+
+00:03:03.737 --> 00:03:06.207
+The pitch radius reaches the crossing.
+
+00:03:06.207 --> 00:03:09.587
+The base radius meets the red
+line at a right angle.
+
+00:03:09.587 --> 00:03:13.817
+Project the pitch radius by multiplying
+by the cosine of the pressure angle.
+
+00:03:14.707 --> 00:03:16.577
+Use twenty millimeters for the smaller
+
+00:03:16.577 --> 00:03:18.927
+pitch radius and forty for the larger.
+
+00:03:18.927 --> 00:03:21.537
+Multiply both by the cosine
+of twenty degrees.
+
+00:03:22.415 --> 00:03:25.055
+The base radii are about
+eighteen point seven
+
+00:03:25.055 --> 00:03:27.995
+nine and thirty seven point
+five nine millimeters.
+
+00:03:27.995 --> 00:03:31.445
+Keep their sum, fifty six
+point three eight millimeters.
+
+00:03:32.162 --> 00:03:34.362
+Add the two base radius equations.
+
+00:03:34.362 --> 00:03:37.702
+The two pitch radii add
+to the center distance.
+
+00:03:37.702 --> 00:03:41.132
+That gives center distance times
+cosine of the pressure angle.
+
+00:03:42.000 --> 00:03:44.790
+Move the right shaft one
+millimeter farther away.
+
+00:03:44.790 --> 00:03:47.460
+Both base circles stay the same size.
+
+00:03:47.460 --> 00:03:50.410
+The line tangent to both rotates slightly.
+
+00:03:50.410 --> 00:03:53.930
+We now have sixty one times
+the cosine of an unknown angle.
+
+00:03:54.822 --> 00:03:57.302
+Divide the sum of base radii by sixty one,
+
+00:03:57.302 --> 00:04:00.552
+then take the inverse cosine in degrees.
+
+00:04:00.552 --> 00:04:04.032
+The operating angle rises to about
+twenty two point four four degrees.
+
+00:04:04.835 --> 00:04:07.815
+The base radius ratio
+still gives one half.
+
+00:04:07.815 --> 00:04:10.185
+The drive keeps its speed ratio,
+
+00:04:10.185 --> 00:04:13.145
+but there is more play
+when we reverse direction.
+
+00:04:13.145 --> 00:04:14.445
+This extra play is backlash.
+
+00:04:14.445 --> 00:04:18.305
+The teeth also stay in
+contact for less of the turn.
+
+00:04:19.085 --> 00:04:20.835
+Go back to sixty millimeters.
+
+00:04:20.835 --> 00:04:24.685
+Each gear has a tip circle
+through the ends of its teeth.
+
+00:04:24.685 --> 00:04:27.355
+Actual contact can only
+occur where the line
+
+00:04:27.355 --> 00:04:29.425
+of action is inside both tip circles.
+
+00:04:30.110 --> 00:04:32.550
+Rotate that line onto the horizontal.
+
+00:04:32.550 --> 00:04:36.150
+The two black ends mark
+tangency to the base circles.
+
+00:04:36.150 --> 00:04:39.790
+The shorter thick part between
+them is the actual contact path.
+
+00:04:40.645 --> 00:04:43.345
+As a tooth pair leaves,
+another has to enter.
+
+00:04:43.345 --> 00:04:45.125
+The distance between successive pairs
+
+00:04:45.125 --> 00:04:47.555
+along this line is called the base pitch.
+
+00:04:48.245 --> 00:04:51.095
+Project the circular pitch
+onto the line of action.
+
+00:04:51.095 --> 00:04:55.495
+Multiply pi times module by the cosine
+of the standard pressure angle.
+
+00:04:55.495 --> 00:04:58.625
+The base pitch is about
+five point nine millimeters.
+
+00:04:59.488 --> 00:05:04.448
+Measure how far a tip reaches along
+the line from the base tangent.
+
+00:05:04.448 --> 00:05:06.508
+The hypotenuse is the tip radius.
+
+00:05:06.508 --> 00:05:11.288
+Subtract the squared base radius from
+its square and take the square root.
+
+00:05:11.288 --> 00:05:12.388
+Call that reach u.
+
+00:05:13.118 --> 00:05:16.378
+For the pinion, add one
+module to the pitch radius.
+
+00:05:16.378 --> 00:05:19.228
+The tip radius is twenty two millimeters.
+
+00:05:19.228 --> 00:05:21.848
+The first reach is about
+eleven point four four.
+
+00:05:22.648 --> 00:05:26.318
+On the larger gear the tip
+radius is forty two millimeters.
+
+00:05:26.318 --> 00:05:30.408
+With the larger base radius we get
+a reach of eighteen point seven four.
+
+00:05:31.250 --> 00:05:33.730
+Between the two base
+tangent points the distance
+
+00:05:33.730 --> 00:05:36.510
+is the center spacing
+projected along the line.
+
+00:05:36.510 --> 00:05:38.890
+Sixty times the sine of twenty degrees
+
+00:05:38.890 --> 00:05:41.080
+gives twenty point five two millimeters.
+
+00:05:41.887 --> 00:05:44.227
+We want the overlap of these two reaches.
+
+00:05:44.227 --> 00:05:47.857
+Add them, then subtract the span
+between the tangent points.
+
+00:05:47.857 --> 00:05:50.027
+Let us see why that subtraction works.
+
+00:05:50.965 --> 00:05:52.915
+Start at the left tangent point.
+
+00:05:52.915 --> 00:05:56.915
+The pinion tip reaches about eleven and
+a half millimeters toward the right.
+
+00:05:57.840 --> 00:06:01.380
+Start at the opposite end.
+The larger gear tip reaches
+
+00:06:01.380 --> 00:06:03.790
+almost nineteen millimeters
+back toward the left.
+
+00:06:04.645 --> 00:06:07.595
+The shaded distance lies
+inside both reaches.
+
+00:06:07.595 --> 00:06:11.135
+Adding the two arrow lengths
+counts this part twice.
+
+00:06:11.135 --> 00:06:15.165
+Removing one full span leaves
+exactly one copy of the overlap.
+
+00:06:15.950 --> 00:06:18.330
+With the unrounded numbers,
+the active contact
+
+00:06:18.330 --> 00:06:21.570
+path is about nine point
+six five millimeters.
+
+00:06:21.570 --> 00:06:24.950
+How does that compare with
+the spacing between successive pairs?
+
+00:06:25.702 --> 00:06:29.102
+Draw the distance for which
+a single pair remains in contact.
+
+00:06:29.102 --> 00:06:32.162
+The bar runs for nine
+point six five millimeters.
+
+00:06:33.030 --> 00:06:36.010
+Start the next pair one base pitch later.
+
+00:06:36.010 --> 00:06:39.260
+Its bar starts after just
+five point nine millimeters.
+
+00:06:39.260 --> 00:06:41.040
+Does the first pair still touch?
+
+00:06:41.835 --> 00:06:46.035
+Yes. The bars overlap. Divide
+the whole contact path by one
+
+00:06:46.035 --> 00:06:50.435
+base pitch to get the contact ratio,
+about one point six four.
+
+00:06:51.372 --> 00:06:54.722
+There are times with one pair
+engaged and times with two.
+
+00:06:54.722 --> 00:06:59.102
+One point six four is the average
+number of contacting pairs over a cycle.
+
+00:06:59.102 --> 00:07:01.062
+It does not mean a fraction of a tooth.
+
+00:07:01.987 --> 00:07:04.787
+Now try that extra millimeter
+of center spacing again.
+
+00:07:04.787 --> 00:07:08.537
+Use the new angle. The span
+between tangency points
+
+00:07:08.537 --> 00:07:11.507
+increases to about twenty three
+point two eight millimeters.
+
+00:07:12.325 --> 00:07:16.265
+Neither tip radius nor base radius
+changed, so both reaches stay fixed.
+
+00:07:16.265 --> 00:07:20.395
+The overlap shrinks to six
+point eight nine millimeters.
+
+00:07:21.168 --> 00:07:23.328
+The base pitch is built into the gears.
+
+00:07:23.328 --> 00:07:26.128
+Divide by the same five point nine to get
+
+00:07:26.128 --> 00:07:28.428
+a contact ratio of just
+one point one seven.
+
+00:07:29.382 --> 00:07:33.572
+The textbook suggests about one
+point two or more in ordinary design.
+
+00:07:33.572 --> 00:07:38.512
+We still have theoretical overlap,
+but little room for error.
+
+00:07:38.512 --> 00:07:42.752
+Preserving the speed ratio alone
+does not settle the spacing decision.
+
+00:07:43.603 --> 00:07:46.533
+Return to the compact ten
+and twenty tooth pair.
+
+00:07:46.533 --> 00:07:50.483
+The tangent points are only
+thirty times the sine of twenty
+
+00:07:50.483 --> 00:07:52.673
+degrees apart, about ten
+point two six millimeters.
+
+00:07:53.460 --> 00:07:56.420
+The twenty tooth gear now
+serves as the larger gear.
+
+00:07:56.420 --> 00:07:59.310
+Its tip still reaches
+eleven point four four
+
+00:07:59.310 --> 00:08:01.530
+millimeters from the right
+hand tangency point.
+
+00:08:01.530 --> 00:08:03.760
+Follow the arrow to the left.
+
+00:08:04.725 --> 00:08:07.065
+The tip goes past the pinion tangent point
+
+00:08:07.065 --> 00:08:09.715
+by about one point one eight millimeters.
+
+00:08:09.715 --> 00:08:13.955
+There is no continuation of that
+working involute farther along the line.
+
+00:08:14.822 --> 00:08:17.412
+The gear tip would enter
+the pinion root region.
+
+00:08:17.412 --> 00:08:22.102
+That is interference. The tooth
+counts give the intended speed ratio,
+
+00:08:22.102 --> 00:08:26.152
+yet the proposed standard profiles
+cannot run through the required contact.
+
+00:08:26.930 --> 00:08:28.880
+We know why the tip overreaches.
+
+00:08:28.880 --> 00:08:31.410
+For unmodified external spur gears,
+
+00:08:31.410 --> 00:08:34.470
+the textbook also gives
+a minimum pinion count.
+
+00:08:34.470 --> 00:08:38.300
+Start with the positive tooth count ratio.
+
+00:08:38.300 --> 00:08:41.170
+Call it G here, to keep
+it separate from module.
+
+00:08:42.010 --> 00:08:45.140
+For full depth teeth,
+the addendum is one module.
+
+00:08:45.140 --> 00:08:48.200
+That makes the coefficient k equal to one.
+
+00:08:48.200 --> 00:08:50.700
+Use the standard twenty
+degree pressure angle.
+
+00:08:51.382 --> 00:08:53.572
+Calculate the repeated part first.
+
+00:08:53.572 --> 00:08:56.482
+One plus twice the ratio gives five.
+
+00:08:56.482 --> 00:08:59.432
+Multiply by the square
+of sine twenty degrees to get
+
+00:08:59.432 --> 00:09:02.972
+about zero point five eight
+five. Call this number s.
+
+00:09:03.813 --> 00:09:08.343
+Now take the square root of the
+ratio squared plus that number.
+
+00:09:08.343 --> 00:09:12.783
+Add the ratio. Multiply
+the sum by twice the addendum
+
+00:09:12.783 --> 00:09:15.173
+coefficient and divide
+by the repeated number.
+
+00:09:16.182 --> 00:09:18.992
+With our numbers the result
+is fourteen point one six.
+
+00:09:18.992 --> 00:09:21.792
+Which whole pinion count should we choose?
+
+00:09:22.585 --> 00:09:26.455
+Round upward to fifteen.
+Fourteen falls below the limit.
+
+00:09:26.455 --> 00:09:29.495
+To preserve the ratio,
+pair fifteen teeth with thirty.
+
+00:09:30.355 --> 00:09:34.045
+At module two, the new spacing
+is forty five millimeters.
+
+00:09:34.045 --> 00:09:36.605
+That exceeds our space allowance.
+
+00:09:36.605 --> 00:09:40.185
+And the ideal pair calculation
+leaves a manufacturing question.
+
+00:09:41.080 --> 00:09:43.390
+A rack cutter has a straight row of teeth.
+
+00:09:43.390 --> 00:09:45.240
+When it generates a small pinion,
+
+00:09:45.240 --> 00:09:48.090
+it can cut into the base
+of the working flank.
+
+00:09:48.090 --> 00:09:51.150
+That removal of root material
+is called undercutting.
+
+00:09:51.902 --> 00:09:54.342
+Check a standard
+unshifted rack separately.
+
+00:09:54.342 --> 00:09:58.962
+Two divided by the square of sine twenty
+degrees gives seventeen point one.
+
+00:09:58.962 --> 00:10:02.812
+Round up to eighteen teeth.
+The fifteen tooth pinion could
+
+00:10:02.812 --> 00:10:05.602
+pass the mating pair calculation
+and still be undercut.
+
+00:10:06.500 --> 00:10:07.940
+For thirty millimeter centers,
+
+00:10:07.940 --> 00:10:11.400
+return to the twenty and forty
+tooth pair at module one.
+
+00:10:11.400 --> 00:10:13.110
+It clears both geometry checks.
+
+00:10:13.110 --> 00:10:16.210
+The smaller teeth still
+need a strength check.
+
+00:10:17.023 --> 00:10:19.113
+We can now connect multiple gears.
+
+00:10:19.113 --> 00:10:22.073
+Keep one viewing direction
+for every shaft and call
+
+00:10:22.073 --> 00:10:25.693
+counterclockwise positive.
+Here the motor turns clockwise.
+
+00:10:26.582 --> 00:10:29.102
+At the pitch point
+the left gear moves down.
+
+00:10:29.102 --> 00:10:33.652
+The facing rim must move down too,
+so the right gear turns counterclockwise.
+
+00:10:33.652 --> 00:10:36.032
+External contact reverses the sign.
+
+00:10:36.765 --> 00:10:40.985
+Lower case n gives signed speed
+and capital N counts teeth.
+
+00:10:40.985 --> 00:10:43.245
+The train value, lower case e,
+
+00:10:43.245 --> 00:10:45.575
+is signed output speed
+divided by input speed.
+
+00:10:45.575 --> 00:10:49.085
+For this external pair
+use minus the driving
+
+00:10:49.085 --> 00:10:51.435
+tooth count over the driven tooth count.
+
+00:10:52.222 --> 00:10:55.142
+Negative twenty over forty
+gives negative one half.
+
+00:10:55.142 --> 00:10:57.002
+The sign tells direction.
+
+00:10:57.002 --> 00:11:01.472
+The magnitude says the output takes
+two input turns to complete one turn.
+
+00:11:02.183 --> 00:11:05.843
+Put the small gear inside a ring
+with teeth on its inner surface.
+
+00:11:05.843 --> 00:11:09.883
+Both centers stay fixed.
+Look at the contact on the right.
+
+00:11:09.883 --> 00:11:11.933
+Both radii point toward the right.
+
+00:11:12.892 --> 00:11:15.642
+The small gear moves
+down at its right edge.
+
+00:11:15.642 --> 00:11:20.032
+To move down at its own right edge,
+the ring also has to turn clockwise.
+
+00:11:20.775 --> 00:11:22.895
+Internal contact keeps the sign.
+
+00:11:22.895 --> 00:11:27.055
+With twenty teeth driving sixty,
+the train value is positive one third.
+
+00:11:27.935 --> 00:11:30.965
+For a clockwise input of nine
+hundred revolutions per minute,
+
+00:11:30.965 --> 00:11:36.425
+use negative nine hundred. The ring
+turns at negative three hundred.
+
+00:11:36.425 --> 00:11:38.685
+A positive ratio can
+give a negative speed.
+
+00:11:39.592 --> 00:11:43.522
+Insert a twenty five tooth gear
+between the original twenty and forty.
+
+00:11:43.522 --> 00:11:45.632
+It spins on a fixed shaft.
+
+00:11:45.632 --> 00:11:49.142
+Begin with negative nine hundred
+revolutions per minute on the left.
+
+00:11:49.940 --> 00:11:52.170
+The first contact reverses direction.
+
+00:11:52.170 --> 00:11:56.400
+Multiply negative nine hundred by
+negative twenty over twenty five.
+
+00:11:56.400 --> 00:11:59.270
+The middle gear turns
+at positive seven hundred twenty.
+
+00:12:00.195 --> 00:12:03.035
+The second contact also
+reverses direction.
+
+00:12:03.035 --> 00:12:06.985
+Multiply seven hundred twenty by
+negative twenty five over forty.
+
+00:12:06.985 --> 00:12:10.475
+The output is negative four hundred
+fifty revolutions per minute.
+
+00:12:11.292 --> 00:12:14.122
+The output now turns
+the same way as the input.
+
+00:12:14.122 --> 00:12:17.972
+The intermediate gear changed
+the sign compared with direct contact.
+
+00:12:17.972 --> 00:12:20.372
+What did it do to the magnitude?
+
+00:12:21.068 --> 00:12:23.038
+Write the two ratios as a product.
+
+00:12:23.038 --> 00:12:26.508
+The middle speed appears once
+on top and once on the bottom.
+
+00:12:27.305 --> 00:12:30.865
+Now put the tooth counts in.
+The same twenty five teeth
+
+00:12:30.865 --> 00:12:34.475
+are driven at the first contact
+and drive at the second.
+
+00:12:35.373 --> 00:12:39.373
+Cancel those two factors.
+The result is positive one half.
+
+00:12:39.373 --> 00:12:41.213
+We call the middle gear an idler.
+
+00:12:41.963 --> 00:12:44.733
+Its count drops out
+of the final speed ratio.
+
+00:12:44.733 --> 00:12:48.483
+It still matters to the intermediate
+speed and where the shafts fit.
+
+00:12:48.483 --> 00:12:51.293
+The idler and its bearings
+still carry loads.
+
+00:12:51.997 --> 00:12:54.037
+Separate the two meshes
+into different planes.
+
+00:12:54.037 --> 00:12:56.737
+The upper forty tooth
+gear and lower twenty
+
+00:12:56.737 --> 00:12:58.967
+tooth gear are fastened to one shaft.
+
+00:12:58.967 --> 00:13:02.167
+We have drawn the two planes
+apart to show both contacts.
+
+00:13:03.122 --> 00:13:06.612
+Gear two runs at negative one
+half the speed of gear one.
+
+00:13:06.612 --> 00:13:09.272
+Gear three has the same speed as gear two
+
+00:13:09.272 --> 00:13:11.152
+because the shaft locks them together.
+
+00:13:12.030 --> 00:13:14.350
+The lower mesh starts
+with twenty teeth again.
+
+00:13:14.350 --> 00:13:15.800
+It drives another forty,
+
+00:13:15.800 --> 00:13:19.070
+so this stage also multiplies
+speed by negative one half.
+
+00:13:19.807 --> 00:13:22.447
+The two factors now give
+positive one quarter.
+
+00:13:22.447 --> 00:13:25.147
+We can cancel the shared shaft speed.
+
+00:13:25.147 --> 00:13:26.737
+We cannot cancel a forty
+tooth count against
+
+00:13:26.737 --> 00:13:30.217
+a twenty tooth count as
+if they were one idler.
+
+00:13:30.893 --> 00:13:32.653
+Suppose the output must turn clockwise
+
+00:13:32.653 --> 00:13:35.033
+at a hundred eighty
+revolutions per minute.
+
+00:13:35.033 --> 00:13:37.603
+Which way must the motor
+turn, and how fast?
+
+00:13:40.852 --> 00:13:43.882
+Start at the right and
+undo the last stage.
+
+00:13:43.882 --> 00:13:46.902
+We multiplied by negative
+one half going forward.
+
+00:13:46.902 --> 00:13:49.742
+Divide by negative one
+half going backward.
+
+00:13:49.742 --> 00:13:53.392
+The shared shaft must turn
+at positive three hundred sixty.
+
+00:13:54.128 --> 00:13:55.758
+Repeat for the first stage.
+
+00:13:55.758 --> 00:13:59.428
+Divide positive three hundred
+sixty by negative one half.
+
+00:13:59.428 --> 00:14:02.768
+The motor needs negative seven
+hundred twenty revolutions per minute.
+
+00:14:03.505 --> 00:14:05.765
+Check forward with the overall ratio.
+
+00:14:05.765 --> 00:14:09.435
+A quarter of negative seven hundred
+twenty is negative one hundred eighty.
+
+00:14:09.435 --> 00:14:11.895
+The direction and the magnitude both work.
+
+00:14:12.760 --> 00:14:16.900
+Now place a sun gear at the center
+and a planet beside it, inside a ring.
+
+00:14:16.900 --> 00:14:19.290
+Here the letters identify the gears.
+
+00:14:19.290 --> 00:14:21.670
+The sun and planet each have twenty teeth,
+
+00:14:21.670 --> 00:14:23.293
+and the surrounding ring has sixty.
+
+00:14:24.275 --> 00:14:27.095
+The bar joins the sun
+center to the planet center.
+
+00:14:27.095 --> 00:14:31.045
+We call the bar the carrier.
+The planet can turn on its pin.
+
+00:14:31.755 --> 00:14:35.605
+If the carrier turns, the planet
+center also travels around the sun.
+
+00:14:35.605 --> 00:14:38.795
+A fixed center calculation
+misses that extra motion.
+
+00:14:39.445 --> 00:14:41.435
+Check the picture along a radius.
+
+00:14:41.435 --> 00:14:45.245
+From the middle to the ring
+we have one sun radius plus
+
+00:14:45.245 --> 00:14:48.835
+the full planet diameter.
+At the same module the ring
+
+00:14:48.835 --> 00:14:52.025
+count must be twenty plus
+twice twenty, or sixty.
+
+00:14:52.755 --> 00:14:54.665
+Hold the ring fixed to the housing.
+
+00:14:54.665 --> 00:14:58.775
+Drive the sun counterclockwise at six
+hundred revolutions per minute.
+
+00:14:58.775 --> 00:15:00.575
+We want the speed of the carrier,
+
+00:15:00.575 --> 00:15:02.575
+and we need both of those
+given conditions.
+
+00:15:03.297 --> 00:15:05.587
+Imagine a camera attached to the carrier.
+
+00:15:05.587 --> 00:15:07.307
+The camera turns with the bar,
+
+00:15:07.307 --> 00:15:10.017
+so the planet center stays
+in one spot in the picture.
+
+00:15:10.755 --> 00:15:13.855
+Subtract the camera speed
+from every absolute speed.
+
+00:15:13.855 --> 00:15:17.915
+The sun appears to turn at six
+hundred minus the carrier speed.
+
+00:15:17.915 --> 00:15:21.755
+Even the fixed ring appears to turn,
+at minus the carrier speed.
+
+00:15:22.613 --> 00:15:25.773
+The carrier itself now has
+zero speed in the picture.
+
+00:15:25.773 --> 00:15:29.123
+In this rotating view
+the centers stay fixed,
+
+00:15:29.123 --> 00:15:31.343
+so the ordinary mesh rules work again.
+
+00:15:32.117 --> 00:15:36.027
+In the carrier view the sun drives
+the planet through an external contact.
+
+00:15:36.027 --> 00:15:39.497
+Twenty teeth over twenty with
+a minus sign gives negative one.
+
+00:15:40.463 --> 00:15:43.323
+The planet drives the ring
+through an internal contact.
+
+00:15:43.323 --> 00:15:45.573
+They turn the same way in this view.
+
+00:15:45.573 --> 00:15:48.563
+Use positive twenty over
+sixty, or one third.
+
+00:15:49.475 --> 00:15:53.725
+Multiply. Ring speed relative
+to the carrier divided by sun
+
+00:15:53.725 --> 00:15:56.435
+speed relative to the carrier
+equals negative one third.
+
+00:15:57.152 --> 00:16:00.092
+Replace the two relative
+speeds by their definitions.
+
+00:16:00.092 --> 00:16:04.052
+Subtract the same carrier speed
+in the numerator and denominator.
+
+00:16:04.052 --> 00:16:07.682
+That subtraction is what distinguishes
+the planetary calculation.
+
+00:16:08.360 --> 00:16:09.990
+Insert the ground speeds.
+
+00:16:09.990 --> 00:16:14.420
+The ring is fixed, so the numerator
+is zero minus carrier speed.
+
+00:16:14.420 --> 00:16:17.630
+The denominator is six
+hundred minus carrier speed.
+
+00:16:18.458 --> 00:16:19.668
+Cross multiply.
+
+00:16:19.668 --> 00:16:23.858
+Three times the numerator gives
+negative three times the carrier speed.
+
+00:16:23.858 --> 00:16:27.648
+The negative sign on the other side
+changes the subtraction to addition.
+
+00:16:28.480 --> 00:16:32.320
+Move the carrier term to the left
+and divide by negative four.
+
+00:16:32.320 --> 00:16:35.570
+The carrier turns at positive one hundred
+
+00:16:35.570 --> 00:16:37.200
+fifty revolutions per minute,
+counterclockwise.
+
+00:16:37.902 --> 00:16:39.432
+Check in the rotating view.
+
+00:16:39.432 --> 00:16:42.552
+The ring appears to turn
+at negative one hundred fifty
+
+00:16:42.552 --> 00:16:45.862
+and the sun appears to turn
+at positive four hundred fifty.
+
+00:16:46.658 --> 00:16:48.208
+Divide those two numbers.
+
+00:16:48.208 --> 00:16:51.838
+Negative one third, exactly
+the value from the gear teeth.
+
+00:16:51.838 --> 00:16:55.708
+Setting the ring speed to zero in
+the moving view would lose this motion.
+
+00:16:56.542 --> 00:16:59.992
+One more distinction.
+The planet has its own spin.
+
+00:16:59.992 --> 00:17:03.452
+In the moving camera the equal
+tooth counts make the planet
+
+00:17:03.452 --> 00:17:06.452
+turn opposite to the sun
+at negative four hundred fifty.
+
+00:17:07.282 --> 00:17:10.372
+To return to the stationary view,
+add the carrier speed back.
+
+00:17:11.080 --> 00:17:13.470
+Negative four hundred fifty
+plus one hundred fifty
+
+00:17:13.470 --> 00:17:15.740
+gives negative three hundred
+revolutions per minute.
+
+00:17:16.413 --> 00:17:17.913
+Watch the two arrows.
+
+00:17:17.913 --> 00:17:21.333
+The short arrow shows
+the planet spinning clockwise.
+
+00:17:21.333 --> 00:17:25.223
+The long arrow shows its center
+orbiting counterclockwise.
+
+00:17:25.223 --> 00:17:27.873
+The two motions can have
+opposite directions.
+
+00:17:28.620 --> 00:17:31.900
+Leave the winder and start
+a separate industrial drive.
+
+00:17:31.900 --> 00:17:34.400
+Three shafts have fixed centers.
+
+00:17:34.400 --> 00:17:37.470
+Gear one on the left
+receives twenty newton meters
+
+00:17:37.470 --> 00:17:39.620
+at positive three hundred
+revolutions per minute.
+
+00:17:40.508 --> 00:17:43.368
+The gears have forty,
+thirty and twenty teeth.
+
+00:17:43.368 --> 00:17:45.408
+With a two millimeter module,
+
+00:17:45.408 --> 00:17:49.178
+the pitch radii in millimeters
+are forty, thirty and twenty.
+
+00:17:49.178 --> 00:17:53.638
+Adding adjacent radii gives seventy
+and fifty millimeters between centers.
+
+00:17:54.538 --> 00:17:56.768
+Cover the output side of the calculation.
+
+00:17:56.768 --> 00:18:02.118
+Will the last shaft rotate clockwise
+or counterclockwise? How fast?
+
+00:18:05.520 --> 00:18:08.570
+Two external contacts
+give two negative signs.
+
+00:18:08.570 --> 00:18:10.790
+The thirty tooth count cancels.
+
+00:18:10.790 --> 00:18:14.590
+Forty divided by twenty gives
+a positive speed multiplier of two.
+
+00:18:15.517 --> 00:18:19.447
+The output turns counterclockwise
+at six hundred revolutions per minute.
+
+00:18:19.447 --> 00:18:23.507
+Speed has doubled. What happens
+to the transmitted torque?
+
+00:18:24.193 --> 00:18:26.623
+Keep the intermediate
+speed for the bearing work.
+
+00:18:26.623 --> 00:18:29.153
+Negative forty over
+thirty times three hundred
+
+00:18:29.153 --> 00:18:31.363
+gives negative four hundred
+revolutions per minute.
+
+00:18:32.098 --> 00:18:34.668
+With no losses, power stays constant.
+
+00:18:34.668 --> 00:18:37.118
+Multiply the input torque
+magnitude by the input
+
+00:18:37.118 --> 00:18:40.998
+speed magnitude divided by
+the output speed magnitude.
+
+00:18:41.773 --> 00:18:43.733
+Twenty times three
+hundred over six hundred
+
+00:18:43.733 --> 00:18:45.853
+gives ten newton meters at the output.
+
+00:18:45.853 --> 00:18:48.233
+Double the speed means half the torque.
+
+00:18:49.003 --> 00:18:51.633
+Find the two blue contact
+points on the idler.
+
+00:18:51.633 --> 00:18:55.783
+Each neighbor pushes on it.
+Even if the turning effects balance,
+
+00:18:55.783 --> 00:18:58.483
+what force must the shaft
+and its bearings support?
+
