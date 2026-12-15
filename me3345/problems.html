@@ -13,7 +13,7 @@ layout: null
 <link rel="stylesheet" href="../assets/ocw-footer.css">
 <link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
 <link rel="stylesheet" href="reader.css?v=69fec8738f60">
-<link rel="stylesheet" href="problems.css?v=53f64bfcb9b1">
+<link rel="stylesheet" href="problems.css?v=15537b7b5b0c">
 </head>
 <body>
 <div class="wrap">
@@ -30,12 +30,13 @@ layout: null
 <div id="loading" role="status" hidden>Loading diagram…</div>
 <div id="step-host"></div>
 <div id="current-work" hidden></div>
+<div id="followup" hidden></div>
 <div class="meta" id="reference" hidden>
 <p class="tag" id="source"></p>
 <h2 id="name"></h2>
 <details id="math">
-<summary>Question and calculations so far</summary>
-<p id="prompt"></p><div id="solution"></div>
+<summary>Calculations so far</summary>
+<div id="solution"></div>
 </details>
 <div id="prereqs"></div>
 <div class="links" id="related"></div>
@@ -77,6 +78,10 @@ layout: null
 <script src="../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
 <script src="reader.js?v=18550df45b62"></script>
 <script src="problem-data.js?v=eaf17f707095"></script>
-<script src="problems.js?v=5958f085f5bd"></script>
+<script src="question-data.js?v=8d3da3be98eb"></script>
+<dialog id="question-dialog" role="dialog" aria-label="Question">
+<div class="q-actions"><button type="button" id="return-step" autofocus>Back to solution</button></div>
+</dialog>
+<script src="problems.js?v=5b69c56915d7"></script>
 </body>
 </html>

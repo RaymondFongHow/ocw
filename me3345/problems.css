@@ -46,3 +46,62 @@ header nav,.set div{display:flex;gap:.45rem 1.25rem;flex-wrap:wrap;font-size:.95
  #ocw-reader #step-count{display:block;margin-bottom:4px}
  .set div{gap:.55rem 1rem}
 }
+
+/* Independent attempts and the same question reopened over a solution. */
+#ocw-reader.question-first :is(#step-canvas,#step-focus,.step-links),
+#current-work[hidden],#reference [hidden],#attempt[hidden],#followup[hidden]{display:none!important}
+.question-first .step-extras{margin-top:0}
+#ocw-reader #show-question{font-weight:650;background:var(--cream)}
+#ocw-reader #show-question:hover{background:var(--warm)}
+#attempt,#followup{padding:clamp(15px,2vw,24px) 3%;overflow-wrap:anywhere;font:1rem/1.5 var(--ocw-font);color:var(--ink)}
+#attempt .q-title,.q-actions{display:flex;align-items:center;justify-content:space-between;gap:.25rem .8rem;flex-wrap:wrap}
+#attempt .q-title{margin-bottom:.5rem}
+#attempt .q-title span,#attempt small{font-size:.87rem;color:var(--muted);white-space:nowrap}
+#attempt h2,#attempt h3{margin:0;letter-spacing:normal;line-height:1.25;color:var(--wine)}
+#attempt h2{font-size:1.25rem}
+#attempt h3{font-size:1.02rem;margin-bottom:.32em}
+#attempt p,#followup p{margin:0}
+#attempt strong,#followup strong{color:var(--wine);margin-right:.24rem}
+#attempt .katex,#followup .katex{font-size:1.045em;white-space:normal}
+#attempt p+p,#attempt li+li{margin-top:.38rem}
+#attempt ol{margin:0;padding-left:1.65em;list-style-type:lower-alpha}
+#attempt li{padding-left:.18em}
+#attempt li::marker{font-weight:700;color:var(--wine)}
+#attempt li:only-child{list-style-type:disc}
+.q-grid{display:grid;grid-template-columns:minmax(0,43%) minmax(0,1fr);gap:.7rem 4%;align-items:center;margin:.85rem 0;border-block:1px solid var(--border);padding-block:.85rem}
+.q-grid :is(canvas,svg){width:100%;max-width:450px;height:auto;display:block;margin:auto}
+.q-grid :is(canvas,svg):only-child{grid-column:1/-1}
+.q-grid svg text{fill:var(--ink);stroke:none}
+.q-reference{margin-bottom:.9rem}
+.q-table{overflow-x:auto;margin-top:.4rem}
+.q-table table{border-collapse:collapse;font-size:.94rem;width:100%;font-variant-numeric:tabular-nums}
+.q-table caption{margin-bottom:.25rem;text-align:left;color:var(--muted)}
+.q-table th,.q-table td{border-bottom:1px solid var(--border);padding:.25rem .45rem;text-align:center;white-space:nowrap}
+.q-table th{background:var(--cream)}
+#attempt .q-grid p,#attempt .q-reference p,#attempt li,#followup p{overflow-x:auto;overflow-y:hidden;padding-block:.1em}
+#attempt li{overflow:visible}
+#followup{background:var(--cream);border-block:1px solid var(--border)}
+body:has(#question-dialog[open]){overflow:hidden}
+#question-dialog{width:min(900px,95vw);max-width:100%;max-height:94svh;overscroll-behavior:contain;scroll-padding-top:76px;margin:auto;border:1px solid var(--border);border-radius:7px;background:white;padding:0}
+#question-dialog::backdrop{background:#332c29}
+.q-actions{position:sticky;top:0;z-index:2;padding:9px 3%;background:var(--cream);border-bottom:1px solid var(--border)}
+#return-step{background:var(--wine);color:white;border:0;border-radius:5px;min-height:42px;font-weight:650;cursor:pointer;padding:.42rem .95rem}
+#return-step:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+@media(max-width:680px){
+ #attempt{padding:14px 4%}
+ #attempt .q-grid{grid-template-columns:minmax(0,1fr);padding-block:.65rem}
+ #attempt .q-table table{font-size:.84rem}
+ #attempt .q-table th,#attempt .q-table td{padding:.24rem .28rem}
+ #ocw-reader .step-top{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px}
+ #ocw-reader .step-top select{grid-row:2;grid-column:1/-1;width:100%;max-width:100%;min-height:38px}
+ #ocw-reader .step-top button{padding:5px 8px;min-height:40px}
+ #step-tag{white-space:normal}
+ #expand-board{grid-column:3}
+ #show-question{grid-column:2}
+ #step-hint{display:block}
+ #question-dialog{width:98vw;max-height:98svh}
+}
+#step-tag{white-space:normal;max-width:35%}
+#attempt .q-grid canvas{filter:contrast(1.12)}
+#attempt .q-grid svg{max-height:220px}
+@media(max-width:680px){#step-tag{max-width:none}}
