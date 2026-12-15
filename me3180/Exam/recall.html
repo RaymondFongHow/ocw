@@ -1,0 +1,439 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Hao Fang">
+<title>What the formula sheet leaves out · ME 3180</title>
+<link rel="stylesheet" href="../../assets/ocw-player.css?v=2">
+<link rel="stylesheet" href="../../assets/ocw-navigation.css">
+<link rel="stylesheet" href="../../assets/ocw-footer.css">
+<link rel="stylesheet" href="../../assets/katex-0.19.1/katex.min.css">
+<style>
+.wrap{max-width:1168px;padding:clamp(15px,3.2vw,38px)}
+header nav,.route,.refs,.act,.quick{display:flex;align-items:baseline;flex-wrap:wrap;gap:.45rem 1rem}
+header nav{font-size:.94rem}
+header h1{font-size:clamp(1.84rem,4.25vw,2.75rem);margin:.45rem 0 .6rem}
+header .lead{color:var(--ink);font-size:1.04rem;max-width:80ch}
+.by,.cap,.number{font-size:.82rem;font-weight:700;letter-spacing:.055em;text-transform:uppercase}
+.by{margin:1.15rem 0 0}
+header{margin:0;padding-bottom:1.1rem}
+.route{margin-top:1rem;font-size:.94rem;font-weight:600}
+header .route a:first-child,.action{background:var(--wine);color:white;border:1px solid var(--wine);text-decoration:none;border-radius:5px;padding:.55em .9em;font-weight:640}
+:target{scroll-margin-top:12px}
+section{margin:1.6rem 0}
+h2{margin-bottom:.65rem}
+h3{font-size:1.24rem;letter-spacing:-.018em;line-height:1.23}
+strong,.cap,.number{color:var(--wine)}
+a:hover,summary:hover{text-decoration-thickness:2px}
+p+p,figure+p{margin-top:.62rem}
+.grid,.jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.jump{gap:0;border:1px solid var(--border);background:white}
+.jump a{display:grid;grid-template-columns:2.05rem 1fr;align-items:start;padding:.85rem 1.05rem;color:var(--ink);text-decoration:none}
+.jump a:nth-child(odd){border-right:1px solid var(--border)}
+.jump a:nth-child(-n+2){border-bottom:1px solid var(--border)}
+.jump a:hover,.jump a:focus-visible{background:var(--warm)}
+.jump b{color:var(--wine);text-decoration:underline;text-underline-offset:.18em}
+.jump .number{margin-top:.18rem}
+.card,.extra,#quiz{background:white;border:1px solid var(--border);min-width:0;padding:clamp(15px,2vw,24px)}
+.card{display:flex;flex-direction:column}
+.card:target,.extra:target{border-color:var(--wine)}
+.card h3,.extra h3{margin:.2rem 0 .65rem}
+.cap{font-size:.78rem;letter-spacing:.04em}
+.refs{margin-top:auto;gap:.35rem 1rem;font-size:.89rem;font-weight:620;border-top:1px solid var(--border);padding-top:.7rem}
+.pad{height:.96rem}
+.sheet{color:var(--muted);font-size:.9rem}
+.katex{font-size:1.08em}
+math{font-size:1em}
+.rule{background:#fbf6ed;border-left:3px solid #bd7a30;padding:.62rem .78rem;margin:.85rem 0}
+figure{margin:.28rem 0 .75rem}
+svg{display:block;width:100%;max-width:444px;height:auto;margin:0 auto}
+svg text{font:14px var(--ocw-font);fill:var(--ink)}
+svg .hot{fill:var(--wine);font-weight:680}
+svg .axis{stroke:#675853;stroke-width:1.5;fill:none}
+svg .plot{stroke:var(--wine);stroke-width:3;fill:none}
+svg .dashed{stroke:#a86015;stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+table{border-collapse:collapse;width:100%;margin:.68rem 0;font-size:.945rem}
+th,td{text-align:left;border-bottom:1px solid var(--border);padding:.3rem .26rem;vertical-align:top}
+th{color:var(--wine);background:#f9f5ef}
+td:first-child{font-weight:610}
+caption{text-align:left;color:var(--muted);font-size:.89rem;padding:0 0 .35em}
+summary{font-weight:670;color:var(--wine);cursor:pointer;padding:.65rem 0}
+details{border-top:1px solid var(--border)}
+details p:last-child{padding-bottom:.72rem}
+.intro{margin:0 0 1rem}
+details:first-of-type{margin-top:.88rem}
+.extra{margin-top:1rem}
+.extra h3{font-size:1.12rem}
+.extra details{margin:0}
+.study{max-width:78ch}
+.act{margin:1rem 0 0;align-items:center;gap:.55rem}
+button{font:inherit;font-weight:620;cursor:pointer;padding:.55em .85em;border-radius:5px;color:var(--wine);border:1px solid var(--border);background:white}
+button:hover,.route a:first-child:hover{box-shadow:0 0 0 2px var(--wine)}
+button:focus-visible{outline:3px solid #b75800;outline-offset:3px}
+#quiz{border-top:4px solid var(--wine)}
+#quiz h2{margin:.25rem 0 .6rem}
+#quiz .question{font-size:1.13rem;font-weight:600;line-height:1.52}
+#quiz li{margin-top:.85rem}
+#quiz .reply{border-left:3px solid #b76821;padding:.2rem 0 .25rem 1rem;margin:.95rem 0}
+#quiz .reply a{display:block;width:fit-content;max-width:100%;margin-top:.65rem}
+#quiz.ready ol{list-style:none;padding:0;margin:0}
+#quiz .quick{justify-content:space-between}
+#quiz .quick button{border:none;text-decoration:underline;font-size:.94rem;padding:.25rem .15rem}
+#quiz li:focus,#feedback:focus{outline:none}
+#quiz .meter{background:#eadfd6;height:5px;margin:.7rem 0 1rem}
+#quiz .meter div{background:#b76821;height:100%}
+#feedback{font-weight:660}
+#evidence{font-size:.938rem}
+#evidence li{margin:.45rem 0}
+#evidence ul{padding-left:1.35rem}
+@media(max-width:760px){
+ .grid,.jump{grid-template-columns:1fr}
+ .jump a:nth-child(odd){border-right:0}
+ .jump a:nth-child(3){border-bottom:1px solid var(--border)}
+ .jump a{padding:.72rem;grid-template-columns:1.8rem 1fr}
+ .card,.extra,#quiz{padding:14px}
+ .route{gap:.7rem 1rem}
+ .cap{letter-spacing:.025em}
+}
+@media(max-width:380px){.wrap{padding:12px}th,td{font-size:.84rem;padding:.27rem .18rem}.card,.extra,#quiz{padding:12px}.katex{font-size:1.03em}svg text{font-size:15px}}
+@media print{body{background:white}.wrap{padding:0}.grid,.jump{display:block}.card,.extra{break-inside:avoid;margin-top:1rem}header nav,.route,#quiz,footer{display:none}.jump a{border:0!important}details{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header id="top">
+<nav aria-label="Course navigation"><a class="ocw-home" href="../../"><span aria-hidden="true">←</span>OCW Home</a><a href="../">ME 3180 Machine Design</a><a href="../Worked/">Worked problems</a></nav>
+<p class="by">Final review · Section B · Fall 2026</p>
+<h1>What the formula sheet leaves out</h1>
+<p class="lead">Learn the four decisions behind the sample final. Use the sheet for the equations, derive the missing steps and practise finding the right table entry.</p>
+<nav class="route" aria-label="Study options"><a href="#quiz">Test yourself · 10 questions</a><a href="final-recall.pdf">Two-page review PDF</a><a href="https://gatech.instructure.com/courses/535456/files/75919549?module_item_id=6689108">Official sheet ↗</a><a href="formula-guide.pdf?v=a81b9a21f3f2">Sheet walkthrough</a></nav>
+</header>
+<main>
+<section aria-labelledby="quick-title">
+<h2 id="quick-title">Four decisions to know cold</h2>
+<nav class="jump" aria-label="Sample final topics">
+<a href="#bolts"><span class="number">01</span><span><b>Bolts</b> · Check each load extreme. Once the joint opens, the bolt takes the whole pull.</span></a>
+<a href="#bearings"><span class="number">02</span><span><b>Bearings</b> · Ball life uses \(3\), roller life \(10/3\). Invert each exponent to find a rating.</span></a>
+<a href="#gears"><span class="number">03</span><span><b>Gears</b> · Match the torque to its own pitch diameter. Pick the speed formula by finish and units.</span></a>
+<a href="#shafts"><span class="number">04</span><span><b>Shafts</b> · Follow a point as it rotates. Steady sideways load reverses bending stress. Steady torque gives mean shear.</span></a>
+</nav>
+<p class="sheet" style="margin-top:.8rem">The <a href="https://gatech.instructure.com/courses/535456/files/75918551">syllabus, p. 4</a> specifies a closed-book, closed-notes exam with an instructor-provided sheet. Use this guide for practice beforehand. These priorities are study recommendations.</p>
+<nav class="route" aria-label="More topics"><a href="#tables">Sample appendix</a><a href="#beyond">Beyond the sample</a><a href="#evidence">Sources</a></nav>
+</section>
+<section aria-label="How to start each sample final problem" class="grid">
+<article class="card" id="bolts">
+<div class="cap">01 · Bolted joints · Sheet 3, rows 2–4</div>
+<h3>Does the joint stay closed?</h3>
+<p>For one preloaded bolt under axial pull \(P\), the stiffness fraction \(C=k_b/(k_b+k_m)\) tells you how much added load goes into the bolt. The rest releases compression in the plates.</p>
+<figure>
+<svg viewBox="0 0 400 160" role="img" aria-label="Bolt tension starts at preload and rises with slope C. At separation it changes to slope one.">
+<path fill="#fdf1dc" d="M239 15H372V131H239Z"/>
+<path class="axis" d="M36 13V131H380"/>
+<path class="dashed" d="M239 65V132M239 65L370 55.17"/>
+<path class="plot" d="M36 80.23L239 65L370 22.4"/>
+<circle cx="239" cy="65" r="4" fill="#722c3c"/>
+<text x="47" y="24">Bolt tension</text>
+<text x="45" y="103">Preload</text><text x="80" y="59" class="hot">Slope C</text>
+<text x="259" y="87" class="hot">Slope 1</text><text x="260" y="106">Plates apart</text>
+<text x="216" y="150">Opens</text><text x="331" y="150">Pull</text>
+</svg>
+</figure>
+<p><strong>Derive.</strong> Set the sheet’s signed member force \(F_m=-F_i+(1-C)P\) to zero. The preload is \(F_i\).</p>
+<div class="rule">Opening load \(\displaystyle P_{\rm sep}=\frac{F_i}{1-C}\)<br>Below it, \(F_b=F_i+CP\).<br>At or above it, \(F_b=P\) and \(F_m=0\).</div>
+<p><strong>Do both endpoints.</strong> Compute bolt tension at the low and high loads. Divide each by tensile area \(A_t\), then use sheet 2 for mean and amplitude. Check opening with \(P_{\rm sep}/P_{\max}\), yield with \(S_y/\sigma_{\max}\), and fatigue separately.</p>
+<details><summary>Why sample Q1 crosses the line</summary>
+<p>For (c)–(e) the problem replaces the earlier stiffnesses. Use \(C=6/(6+20)=3/13\). A preload of \(1{,}100\,\mathrm{lbf}\) gives an opening load of \(1{,}430\,\mathrm{lbf}\).</p>
+<p>The \(500\,\mathrm{lbf}\) pull leaves the joint closed, with \(1{,}215.4\,\mathrm{lbf}\) in the bolt. At \(1{,}500\,\mathrm{lbf}\) the joint opens, so the bolt carries \(1{,}500\,\mathrm{lbf}\). Extending the dashed line would give only \(1{,}446.2\,\mathrm{lbf}\).</p></details>
+<details><summary>Grip, washers and compression cones</summary>
+<p>For a through-bolt, count all layers under the head up to the nut, including both washers. A fully threaded grip uses \(A_t\) throughout. A partly threaded grip has plain and threaded segments in series. In HW8’s tapped-hole model, include half the lesser of nominal diameter and lower plate thickness inside that plate.</p>
+<p>In the standard HW8 model, start each cone at \(D_0=1.5d\) and use half-angle \(30^\circ\). Moving a distance \(t\) toward the middle adds \(2t\tan30^\circ\) to the outer diameter. Split at every material boundary and where the cones meet. Add the segment compliances \(1/k_i\). Follow any dimensions specified in the problem.</p></details>
+<details><summary>Proof, preload and tightening</summary>
+<p>Thread pitch in inches is \(1/\mathrm{TPI}\), where TPI means threads per inch. On a metric thread the second number is pitch in millimetres. A finer thread of the same nominal diameter generally leaves a larger tensile area. Proof load is \(F_p=S_pA_t\). Shigley’s trial preloads are \(0.75F_p\) for a reusable connection and \(0.90F_p\) for a permanent one. To stay closed and within proof at peak pull, require \(F_i&gt;(1-C)P_{\max}\) and \(F_i\le F_p-CP_{\max}\). Recheck fatigue. The torque approximation on the sheet assumes nut factor \(0.2\).</p>
+<p>Use proof strength \(S_p\) for proof, yield strength \(S_y\) for yielding and the ASME ellipse. <a href="https://piazza.com/class/msxoznq3oca5br/post/130">Piazza #130 ↗</a></p></details>
+<div class="pad"></div><div class="refs"><a href="../Worked/#final-1/1">Sample Q1</a><a href="../Worked/#hw8c-3/1">Tapped grip</a><a href="../Worked/#hw8d-1/1">Opening</a><a href="../Worked/#hw8e-4/1">ASME fatigue</a></div>
+</article>
+<article class="card" id="bearings">
+<div class="cap">02 · Bearings · Sheet 3, row 1</div>
+<h3>Which load belongs in the life equation?</h3>
+<p>Resolve forces relative to the shaft axis. Combine perpendicular radial components as \(F_r=\sqrt{F_x^2+F_y^2}\) for a shaft along \(z\). Keep axial thrust \(F_a=|F_z|\) separate.</p>
+<table>
+<caption>The two unlabeled powers on the sheet</caption>
+<thead><tr><th>Bearing</th><th>Find rating</th><th>Find life</th></tr></thead>
+<tbody><tr><td>Ball</td><td>\(1/3\)</td><td>\(3\)</td></tr><tr><td>Roller</td><td>\(3/10\)</td><td>\(10/3\)</td></tr></tbody>
+</table>
+<p><strong>Recall.</strong> \(L_{10}\) is the life that 90% of a population is expected to reach. On the usual \(C_{10}\) basis, \(L_R=10^6\) revolutions. For \(n\) rpm and \(h\) hours, \(L_D=60nh\) revolutions.</p>
+<div class="rule">For life exponent \(a\), solve the printed rating law backward.<br>\(\displaystyle L_{10}=10^6\left(\frac{C_{10}}{F_e}\right)^a\) revolutions.</div>
+<p><strong>Static vs dynamic.</strong> \(C_0\) limits permanent indentation. For radial load only and unit static design factor, \(C_{0,\min}=F_r\). Use the dynamic rating \(C_{10}\) for fatigue life.</p>
+<p><strong>Ball bearing with thrust.</strong> Find the row with \(F_a/C_0\). Compare \(F_a/(VF_r)\) with its threshold \(e\) to choose \(X,Y\) in the sheet’s equivalent load equation. \(V\) accounts for which ring turns relative to the load.</p>
+<figure>
+<svg viewBox="0 0 400 129" role="img" aria-label="Use axial force over static rating to find the row and threshold e. Compare axial force over V times radial force with e to get X and Y.">
+<rect x="4" y="8" width="171" height="51" fill="#fbf2df"/><rect x="213" y="8" width="183" height="51" fill="#fbf2df"/>
+<text x="89" y="28" text-anchor="middle" class="hot">1 · Find the row</text>
+<text x="89" y="48" text-anchor="middle">Read threshold e</text>
+<path class="axis" d="M179 33H207m-7-6 7 6-7 6M304 61V73H98V84M304 73V84"/>
+<text x="305" y="28" text-anchor="middle" class="hot">2 · Compare</text><text x="305" y="48" text-anchor="middle">Thrust / (V × radial)</text>
+<text x="98" y="101" text-anchor="middle">Ratio ≤ e</text><text x="98" y="122" text-anchor="middle" class="hot">X = 1, Y = 0</text>
+<text x="304" y="101" text-anchor="middle">Ratio &gt; e</text><text x="304" y="122" text-anchor="middle" class="hot">Use high-thrust X, Y</text>
+</svg>
+</figure>
+<details><summary>Try the two ratios in Q2(c)</summary>
+<p>Reset the ratings to \(C_0=4\,\mathrm{kN}\) and \(C_{10}=8\,\mathrm{kN}\). The inner ring turns relative to the load, so \(V=1\). This ball-bearing convention uses \(V=1.2\) for outer-ring rotation.</p>
+<p>First \(F_a/C_0=440/4000=0.110\) gives \(e=0.30\). Then \(F_a/(VF_r)=440/943.4=0.466\). Use the higher-thrust entries \(X=0.56,\ Y=1.45\). You get \(F_e=1{,}166.3\,\mathrm N\) and \(322.7\) million revolutions.</p></details>
+<details><summary>What if two bearings must survive?</summary><p>For independent failures, multiply the survival probabilities. A 90% system target split equally requires \(\sqrt{0.90}=94.87\%\) per bearing. Use the specified reliability model to adjust the life calculation.</p></details>
+<div class="pad"></div><div class="refs"><a href="../Worked/#final-2/1">Sample Q2</a><a href="../Worked/#hw7a-1/1">Roller life</a><a href="../Worked/#hw7a-5/1">Ball rating</a><a href="../Worked/#transfer-3/1">Bearing pair</a></div>
+</article>
+<article class="card" id="gears">
+<div class="cap">03 · Gears · Sheet 3, rows 5–9</div>
+<h3>Which gear gave you the torque?</h3>
+<p><strong>Trace the train.</strong> Each external mesh reverses direction. An internal mesh keeps it. Gears fixed to one shaft turn together, even with different tooth counts.</p>
+<figure>
+<svg viewBox="10 -5 412 140" role="img" aria-label="Gear 1 turns positive. Gear 2 and gear 3 both turn negative on their common shaft. Gear 4 turns positive.">
+<rect x="112" y="2" width="174" height="126" rx="9" fill="#fdf1dc"/>
+<path class="axis" d="M130 64H260" style="stroke-width:6"/>
+<g stroke="#722c3c" fill="#fffcfa" stroke-width="2">
+<circle cx="58" cy="64" r="24"/><circle cx="130" cy="64" r="48"/><circle cx="260" cy="64" r="24"/><circle cx="344" cy="64" r="60"/>
+</g>
+<g text-anchor="middle"><text class="hot" x="58" y="69">1 +</text><text class="hot" x="130" y="69">2 −</text><text class="hot" x="260" y="69">3 −</text><text class="hot" x="344" y="69">4 +</text><text x="210" y="110">One shaft</text></g>
+</svg>
+</figure>
+<p><strong>Derive at the pitch circle.</strong> The tangential force \(W_t\) acts at radius \(d/2\). Pair the torque and diameter of the same gear. Both sides of a mesh have equal force magnitudes and pitch speeds.</p>
+<div class="rule">\(W_t=2|T|/d\) &nbsp;·&nbsp; \(W_n=W_t/\cos\phi\)<br>Power \(\mathcal P=|T\omega|=W_t V\)<br>Speed \(|\omega|=2\pi |n|/60\) in rad/s for \(n\) rpm.</div>
+<p>Here \(W_n\) acts along the line of contact, \(\phi\) is the pressure angle and \(V\) is pitch speed. With \(d\) in inches use \(V=\pi d|n|/12\) in ft/min. With \(d\) in metres use \(V=\pi d|n|/60\) in m/s.</p>
+<table><caption>Which printed \(K_v\) formula? Match the constant in the last two rows.</caption>
+<thead><tr><th>Tooth finish</th><th>ft/min</th><th>m/s</th></tr></thead><tbody>
+<tr><td>Cast</td><td>600</td><td>3.05</td></tr><tr><td>Cut or milled</td><td>1200</td><td>6.1</td></tr><tr><td>Hobbed or shaped</td><td>50</td><td>3.56</td></tr><tr><td>Shaved or ground</td><td>78</td><td>5.56</td></tr>
+</tbody></table>
+<p class="sheet">Use the full printed expression. The last two columns on the sheet involve square roots.</p>
+<details><summary>Check the last mesh of Q3</summary><p>Gear 4 has \(60\) teeth at \(16\) teeth/in, giving \(d_4=3.75\,\mathrm{in}\). With \(400\,\mathrm{lbf\,in}\) at \(360\,\mathrm{rpm}\), get \(W_t=213.3\,\mathrm{lbf}\) and \(V=353.4\,\mathrm{ft/min}\). Milled teeth give \(K_v=1+V/1200=1.295\).</p><p>Read Lewis \(Y\) for each tooth count and profile. Compare both roots. For the sample’s simplified model, divide each allowable stress by the applied stress magnitude. Contact stress varies with \(\sqrt{W_t}\), so doubling load multiplies it by \(\sqrt2\) at fixed speed and geometry.</p></details>
+<div class="pad"></div><div class="refs"><a href="../Worked/#final-3/1">Sample Q3</a><a href="../Worked/#hw7c-4/1">Ratios</a><a href="../Worked/#hw7d-5/1">Pitch speed</a><a href="../Worked/#hw7e-4/1">Contact</a></div>
+</article>
+<article class="card" id="shafts">
+<div class="cap">04 · Shafts and fatigue · Sheets 1–2</div>
+<h3>What does a point on the shaft feel?</h3>
+<p><strong>Cut before calculating.</strong> A pulley can have the same bending moment on either side and a different torque. In Q4 the machine takes power out on the left.</p>
+<figure>
+<svg viewBox="0 0 400 184" role="img" aria-label="Shaft simply supported at A and F. The bending moment magnitude peaks at C and D on either side of the pulley. Torque is present only to the left.">
+<path class="axis" d="M28 39H376M28 39L18 54H38ZM376 39L366 54H386Z"/>
+<rect x="196" y="22" width="12" height="34" stroke="#794730" fill="#fbecd1"/>
+<path class="plot" d="M202 33V5M195 13L202 5L209 13"/>
+<text x="220" y="17" class="hot">600 N</text>
+<text x="20" y="29">A</text><text x="173" y="30">C</text><text x="219" y="34">D</text><text x="371" y="30">F</text>
+<path class="dashed" d="M202 58V167"/>
+<path class="axis" d="M28 107H376M28 163H376"/>
+<path class="plot" d="M28 107L202 64L376 107M28 163V131H202V163H376"/>
+<text x="31" y="76" class="hot">Bending</text><text x="266" y="61">75 N·m peak</text>
+<text x="30" y="122" class="hot">Torque</text><text x="89" y="154">24 N·m</text><text x="258" y="154">0 N·m</text>
+</svg>
+</figure>
+<p>In Q4 the parallel belt pulls add to \(600\,\mathrm N\). Each support carries half over a \(0.25\,\mathrm m\) arm, so peak bending is \(75\,\mathrm{N\,m}\). The belt moments oppose. Torque is \((500-100)(0.060)=24\,\mathrm{N\,m}\). Check the loaded side of the pulley and the grooves using their smaller root diameter and local concentration factors.</p>
+<div class="rule"><strong>Fixed transverse load, rotating shaft</strong><br>Each surface point goes from tension to compression. Bending is fully reversed, so \(M_a=|M|\) and \(M_m=0\). Steady transmission gives \(T_m=T\) and \(T_a=0\).</div>
+<p><strong>Two checks.</strong> For yield use the largest actual combined stress in the cycle. For fatigue combine the alternating components first, then the mean components. Taking the range of a nonnegative von Mises stress would lose the reversal.</p>
+<details><summary>Build the two fatigue inputs</summary>
+<p>At one section of a round shaft, combine orthogonal bending moments as \(M=\sqrt{M_y^2+M_z^2}\). For a solid shaft use the sheet’s \(I,J\) with outer radius \(d/2\) to get \(\sigma_b=32M/(\pi d^3)\) and \(\tau=16T/(\pi d^3)\).</p>
+<p>For the course’s combined bending and torsion model, \(\sigma'_a=\sqrt{\sigma_a^2+3\tau_a^2}\) and \(\sigma'_m=\sqrt{\sigma_m^2+3\tau_m^2}\). Under Q4 loading these reduce to \(|\sigma_b|\) and \(\sqrt3|\tau|\). Use local stresses at the same section.</p></details>
+<details><summary>Label the three criteria on sheet 2</summary>
+<p>Read the second-to-last row left to right. <strong>Modified Goodman</strong> is linear with ultimate strength \(S_{ut}\) on the mean axis. <strong>Gerber</strong> squares the mean term only, also using \(S_{ut}\). <strong>ASME elliptic</strong> squares both terms and uses yield strength \(S_y\). All three use endurance strength \(S_e\) for the alternating term.</p>
+<p>Check peak yield separately even when the fatigue factor exceeds one. For a compressive uniaxial mean, the conservative course extension ignores any fatigue benefit from compression and still checks both signed extremes.</p></details>
+<details><summary>Use the right notch factor</summary>
+<p>Read bending \(K_t\) and torsion \(K_{ts}\) from the appropriate geometry charts. For fatigue use \(K_f=1+q(K_t-1)\) and the shear analogue if notch sensitivities are given. Without supplied sensitivity information use \(K_f=K_t\) and \(K_{fs}=K_{ts}\) in this course. <a href="https://piazza.com/class/msxoznq3oca5br/post/123">Piazza #123 ↗</a></p>
+<p>The diameter shortcut on sheet 2 prints \(K_t,K_{ts}\). The walkthrough’s groove estimates of 5 and 3 are screening values. Use the actual chart and problem assumptions when available.</p></details>
+<div class="pad"></div><div class="refs"><a href="../Worked/#final-4/1">Sample Q4</a><a href="../Worked/#transfer-2/1">Shaft sizing</a><a href="../#studio-32/1">Notches</a><a href="../#studio-34/1">Combined fatigue</a></div>
+</article>
+</section>
+<section id="tables" aria-labelledby="table-title">
+<h2 id="table-title">Which numbers should you memorize?</h2>
+<p class="study"><strong>Spend your time on the selection rules.</strong> The three-page sheet contains equations. The Spring 2022 <a href="https://gatech.instructure.com/courses/535456/files/75919547?module_item_id=6689112">sample final ↗</a> also included the references below. The contents of the Fall 2026 exam appendix are unconfirmed.</p>
+<div class="extra">
+<h3>What came with the sample</h3>
+<table><thead><tr><th>PDF page</th><th>Supplied</th><th>What you still choose</th></tr></thead>
+<tbody>
+<tr><td>3, 7, 9</td><td>Material properties for bolts, plates, gears and shaft</td><td>Which part and which strength. Q1 gives aluminum \(E=10\,\mathrm{Mpsi}\), \(\nu=0.33\). These are data for that problem.</td></tr>
+<tr><td>11–13</td><td>Formula sheet</td><td>Load path, units, applicable model and any switch in behavior.</td></tr>
+<tr><td>14</td><td>Beam diagrams</td><td>Support type, load pattern and the point where displacement is requested.</td></tr>
+<tr><td>15</td><td>Groove charts and ball-bearing factors</td><td>Bending vs torsion, dimension ratios, which bearing row and which branch.</td></tr>
+<tr><td>16</td><td>Metric and inch threads, Lewis factors</td><td>Thread pitch and tensile area, tooth profile and number of teeth on each gear.</td></tr>
+</tbody></table>
+<p class="sheet">A worked problem on OCW may bring a table value into the question for practice. On the exam, scan the supplied references first. If a necessary value is missing, show the symbolic step and name the missing input before assuming a value.</p>
+</div>
+</section>
+<section id="beyond" aria-labelledby="more-title">
+<h2 id="more-title">Beyond the four sample problems</h2>
+<p class="intro study">The instructor’s <a href="https://gatech.instructure.com/courses/535456/files/75919545?module_item_id=6689110">final goals, pp. 10–14 ↗</a> include Marin factors, preload range, gear geometry and AGMA stresses. Practise setting these up next. Use the mechanics review if an earlier step slows you down.</p>
+<div class="extra">
+<details><summary>Fatigue · What if the problem gives only steel strength?</summary>
+<p>For a steel estimate with strengths in MPa, the specimen endurance limit is \(S'_e\approx\min(0.5S_{ut},700\,\mathrm{MPa})\). Prefer supplied test data. To get the component endurance limit in this course, use \(S_e=k_a k_b k_c k_d k_e S'_e\).</p>
+<p>The factors in order are surface, size, load type, temperature and reliability. Use finish coefficients matched to the units of \(S_{ut}\) in \(k_a=aS_{ut}^{\,b}\). For rotating bending of a round bar, use the diameter at the section you are checking. The course load factors are 1 for bending, 0.85 for axial loading and 0.59 for pure torsion. Use 1 in the combined bending and torsion method that already converts shear to equivalent normal stress.</p>
+<p><strong>Stop if corrected.</strong> A fully corrected \(S_e\) already includes the stated corrections. If instead you need a finite-life strength, interpolate the sloped stress–life segment in log–log coordinates. From anchors \((N_1,S_1)\) and \((N_2,S_2)\), get \(b=\ln(S_2/S_1)/\ln(N_2/N_1)\), then \(S(N)=S_1(N/N_1)^b\). This slope is unrelated to the surface fit.</p>
+<p><a href="../#studio-31/20">Marin factors</a> · <a href="../#studio-31/38">Size law</a> · <a href="../#studio-30/29">Stress–life interpolation</a></p>
+</details>
+<details><summary>DP2 · What keeps the hub from rotating or sliding?</summary>
+<p>A parallel key transmits torque. A retaining ring locates a component axially. Draw the forces before you choose an area. With shaft diameter \(d\), a single key takes \(F=2|T|/d\). For effective key length \(\ell\), width \(w\) and height \(h\), use shear area \(w\ell\). Assuming half the height bears on each side, use projected bearing area \(h\ell/2\).</p>
+<p>For the ideal symmetric cross-pin model, the two equal and opposite forces form a couple with separation approximately \(d\). Each pin cut therefore sees \(|T|/d\). A solid pin of diameter \(d_p\) has area \(\pi d_p^2/4\) per cut. Check bearing on the actual contact area separately.</p>
+<p><a href="../#studio-36/18">Key force</a> · <a href="../#studio-36/52">Cross-pin couple</a> · <a href="../#studio-37/1">Fits and grooves</a></p>
+</details>
+<details><summary>HW7 · What can you recover from a pitch diameter?</summary>
+<p>With tooth count \(N\), pitch diameter \(d\) and pressure angle \(\phi\), the sheet gives module \(m=d/N\) or diametral pitch \(P_d=N/d\). Circular pitch is circumference per tooth, \(p=\pi d/N\). With zero backlash the pitch-circle tooth thickness is \(p/2\). Base diameter is \(d\cos\phi\). Use half the sum of pitch diameters for standard external center distance and half the difference for an internal pair.</p>
+<p>For the usual unshifted full-depth system, one module is the addendum. Dedendum is \(1.25m\), leaving \(0.25m\) clearance. Outside diameter is \(d+2m\), root diameter \(d-2.5m\). In inch units replace \(m\) by \(1/P_d\). Follow any specified tooth system.</p>
+<p><a href="../Worked/#hw7b-5/1">Base circle</a> · <a href="../Worked/#hw7b-6/1">Root diameter</a> · <a href="../#studio-41/1">Why involutes work</a></p>
+</details>
+<details><summary>DP3 · When do you need the AGMA model?</summary>
+<p>Q3 asks for simplified gear stresses. The final goals also call for applying AGMA. If asked for AGMA, start with the tangential force at one mesh. For the metric spur-gear convention of Lesson 44, form \(W^*=W_tK_oK_vK_sK_H\). These factors cover overload, dynamics, size and load distribution. Use the AGMA dynamic factor once.</p>
+<div class="rule">Root bending \(\displaystyle \sigma_b=\frac{W^* K_B}{b\,m\,J}\)<br>Flank contact \(\displaystyle |\sigma_c|=C_p\sqrt{\frac{W^* C_f}{b\,d_p\,I}}\)</div>
+<p>Here \(b\) is working face width, \(m\) is module, \(d_p\) is pinion pitch diameter, \(K_B\) adjusts for the rim and \(C_f\) for surface condition. \(C_p\) is the elastic coefficient. \(J\) belongs to the individual tooth and mate, \(I\) to the pair. With newtons and millimetres, stresses are MPa when \(C_p\) uses \(\sqrt{\mathrm{MPa}}\).</p>
+<p>Check each tooth root against its own adjusted allowable and compare contact stress with each flank’s allowable. A gear serving two meshes needs both checks at each mesh. Use the problem’s quality, life and reliability data. Do not insert the Lewis factor \(Y\) for \(J\).</p>
+<p><a href="../#studio-44/45">AGMA load</a> · <a href="../#studio-44/69">Contact geometry</a> · <a href="../Worked/#transfer-1/1">Gear forces to bearing reactions</a></p>
+</details>
+<details><summary>HW6 · Twist, beam cases and column ends</summary>
+<p>Use radians for \(\theta\). Tangential travel at radius \(r\) is \(s=r\theta\). For a uniform round shaft the printed twist relation gives \(k_\theta=T/\theta=GJ/L\).</p>
+<p>For constant \(EI\), the magnitudes below apply at the free tip of a cantilever or the middle of a simply supported beam. Superpose signed displacements evaluated at the <strong>same point</strong>. A uniform load \(w\) has force per length units.</p>
+<table><thead><tr><th>Support</th><th>Point load \(P\)</th><th>Full span \(w\)</th></tr></thead><tbody>
+<tr><td>Cantilever</td><td>Tip<br>\(PL^3/(3EI)\)</td><td>\(wL^4/(8EI)\)</td></tr>
+<tr><td>Simple</td><td>Center<br>\(PL^3/(48EI)\)</td><td>\(5wL^4/(384EI)\)</td></tr>
+</tbody></table>
+<p>For column buckling, compare \(L/k\) to the transition on sheet 2. A larger value selects Euler, a smaller one Johnson when both are allowed. For equal end restraint the smallest \(I\) governs. HW6’s recommended \(C\) values are 0.25 for fixed–free, 1 for pinned–pinned and 1.2 for fixed–pinned or fixed–fixed. Ideal restraint values can differ. Use the specified convention.</p>
+<p><a href="../Worked/#hw6b-1/1">Twist</a> · <a href="../Worked/#hw6c-1/1">Tip load</a> · <a href="../Worked/#hw6e-4/1">Buckling</a></p>
+</details>
+<details><summary>Mechanics · Which stress and which units?</summary>
+<p>Start with equilibrium, \(\sum\mathbf F=0\) and \(\sum\mathbf M=0\), including reaction components in both transverse planes. At a section, add signed normal stresses at the same point. Keep the transverse shear and torsional shear directions. For a beam joint the shear flow \(q=VQ/I\) is force per length, so a fastener carrying one pitch \(s\) of constant flow takes \(qs\) if it alone carries that load.</p>
+<p>In plane stress add the third principal stress \(0\) to the two in-plane values. The full maximum shear is half the largest principal spread. For ductile yielding the Tresca equivalent stress is that full spread, while the distortion-energy check uses sheet 2’s von Mises formula. Under pure shear the corresponding yield stresses are \(S_y/2\) and \(S_y/\sqrt3\).</p>
+<p>\(1\,\mathrm{MPa}=1\,\mathrm{N/mm^2}\), \(1\,\mathrm{N\,m}=10^3\,\mathrm{N\,mm}\), \(1\,\mathrm{ksi}=10^3\,\mathrm{psi}\). Keep a consistent force and length system throughout the calculation.</p>
+<p><a href="../Worked/#drill-1/1">Mechanics drill</a> · <a href="formula-guide.pdf#page=4">Stress transformations</a></p>
+</details>
+<details><summary>Concept checks · What would you say in one sentence?</summary>
+<p><strong>Why does a softer stack hurt bolt fatigue?</strong> Reducing member stiffness increases the bolt’s share of every load increment. A compliant gasket can raise stress amplitude. A wider bearing face can spread the pressure and stiffen the clamped material.</p>
+<p><strong>Why use involute teeth?</strong> A small change in center distance changes operating pressure angle, but the common normal stays tangent to both base circles. The ideal speed ratio stays constant while proper contact continues.</p>
+<p><strong>Why check two gear failure modes?</strong> Repeated root bending can crack a tooth. Repeated rolling contact can pit a flank. A wider face reduces both stresses, but the contact stress changes with the square root of load per width.</p>
+<p><strong>Why check yield and fatigue?</strong> A rare high peak can cause permanent deformation. Many smaller reversals can grow a crack even with every peak below yield.</p>
+</details>
+</div>
+</section>
+<section id="quiz" aria-labelledby="drill-heading">
+<div class="quick"><div class="cap">Closed-notes practice</div><button hidden id="reset" type="button">Start over</button></div>
+<h2 id="drill-heading">Can you start without hints?</h2>
+<p id="drill-note">Keep only the three-page formula sheet open. Say the first step aloud, then reveal the answer. Mark anything you hesitated on for another pass.</p>
+<noscript>The questions and answers are listed below. Enable JavaScript for one-at-a-time practice and retries.</noscript>
+<div id="progress" hidden><div class="meter"><div></div></div><div class="cap" id="counter"></div></div>
+<ol id="deck">
+<li>
+<p class="question">A joint has \(F_i=900\,\mathrm N\) and \(C=0.25\). The pull cycles from \(400\) to \(1{,}400\,\mathrm N\). What bolt tension belongs at each endpoint?</p>
+<div class="reply">Opening occurs at \(900/0.75=1{,}200\,\mathrm N\). At the low end the bolt carries \(900+0.25(400)=1{,}000\,\mathrm N\). At the high end it carries \(1{,}400\,\mathrm N\). The closed formula would wrongly predict \(1{,}250\,\mathrm N\).<a href="../Worked/#hw8d-1/1">Practise joint opening →</a></div>
+</li>
+<li>
+<p class="question">A washer is \(3\,\mathrm{mm}\) thick. A compression cone starts at \(15\,\mathrm{mm}\) diameter with a \(30^\circ\) half-angle. Where does the plate’s frustum start?</p>
+<div class="reply">At the far face of the washer. Add the expansion on both sides, \(2(3)\tan30^\circ\). The plate starts at \(18.46\,\mathrm{mm}\) diameter. Use this as the small end while the cone widens.<a href="../Worked/#hw8b-1/1">Practise pressure diameters →</a></div>
+</li>
+<li>
+<p class="question">At fixed rating, you double the equivalent load on a ball bearing. What happens to life? What changes for rollers?</p>
+<div class="reply">Ball life falls to \(2^{-3}=1/8\). Roller life falls to \(2^{-10/3}\approx0.099\) of its old value. The powers on the sheet are reciprocals because those formulas solve for rating.<a href="../Worked/#hw7a-1/1">Practise roller life →</a></div>
+</li>
+<li>
+<p class="question">A ball bearing has \(F_a=300\,\mathrm N\), \(F_r=800\,\mathrm N\), \(C_0=3{,}000\,\mathrm N\), \(V=1\). The applicable threshold is \(e=0.29\). Which two ratios do you use?</p>
+<div class="reply">Find the row with \(F_a/C_0=0.10\). Compare \(F_a/(VF_r)=0.375\) to \(0.29\). Use the high-thrust coefficients from that row in \(F_e=XVF_r+YF_a\).<a href="../Worked/#final-2/1">Practise combined bearing load →</a></div>
+</li>
+<li>
+<p class="question">An external gear pair drives a second external pair through a common shaft. The pairs have 20 to 40 teeth and 15 to 45 teeth. If the input turns at \(+900\,\mathrm{rpm}\), what is the output?</p>
+<div class="reply">Two reversals restore the positive sign. The shared shaft turns at \(-450\,\mathrm{rpm}\). Multiplying by \(-15/45\) gives \(+150\,\mathrm{rpm}\).<a href="../Worked/#hw7c-4/1">Practise compound ratios →</a></div>
+</li>
+<li>
+<p class="question">A milled gear with \(100\,\mathrm{mm}\) pitch diameter carries \(20\,\mathrm{N\,m}\) at \(600\,\mathrm{rpm}\). Find the tangential force and choose the printed speed factor.</p>
+<div class="reply">Use \(d=0.1\,\mathrm m\). Then \(W_t=20/0.05=400\,\mathrm N\), \(V=\pi(0.1)(600)/60=\pi\,\mathrm{m/s}\). Use the second SI formula, \(K_v=1+V/6.1\approx1.515\).<a href="../Worked/#hw7e-4/1">Practise a milled mesh →</a></div>
+</li>
+<li>
+<p class="question">Two parallel belt runs pull upward at \(350\) and \(150\,\mathrm N\) on opposite sides of a \(100\,\mathrm{mm}\) pulley. What goes into the bending and torque diagrams?</p>
+<div class="reply">The transverse load is \(500\,\mathrm N\). The torque magnitude is \((350-150)(0.05)=10\,\mathrm{N\,m}\). Follow the torque from the pulley to the element taking power out.<a href="../Worked/#final-4/1">Practise shaft cuts →</a></div>
+</li>
+<li>
+<p class="question">A shaft rotates under a fixed sideways load and steady torque. Peak nominal bending stress is \(90\,\mathrm{MPa}\) and steady shear is \(30\,\mathrm{MPa}\). With no notch, what pair goes into Goodman?</p>
+<div class="reply">At a material point, bending reverses and shear stays constant. The alternating equivalent is \(90\,\mathrm{MPa}\). The mean equivalent is \(\sqrt3(30)=52.0\,\mathrm{MPa}\). Peak von Mises stress belongs in the separate yield check.<a href="../#studio-34/1">Review combined fatigue →</a></div>
+</li>
+<li>
+<p class="question">A groove has \(K_t=2.5\) and specified \(q=0.8\). The problem gives a fully corrected endurance limit. What changes on the stress and strength sides?</p>
+<div class="reply">The alternating nominal bending stress takes \(K_f=1+0.8(2.5-1)=2.2\), assuming the groove effect is handled on the stress side. Use the corrected endurance limit directly. Do not apply the Marin adjustments again.<a href="../#studio-32/1">Review notch sensitivity →</a></div>
+</li>
+<li>
+<p class="question">A bolt has \(S_p=85\), \(S_y=92\) and \(S_{ut}=120\,\mathrm{ksi}\). Which strengths enter proof load, peak yield, ASME elliptic and modified Goodman?</p>
+<div class="reply">Proof uses \(85\,\mathrm{ksi}\) times tensile area. Peak yield uses \(92\,\mathrm{ksi}\). The mean term uses \(92\,\mathrm{ksi}\) in the ASME ellipse and \(120\,\mathrm{ksi}\) in modified Goodman. Both fatigue criteria use \(S_e\) for alternating stress.<a href="../Worked/#hw8e-4/1">Practise the ASME ellipse →</a></div>
+</li>
+</ol>
+<p id="feedback" tabindex="-1" hidden></p>
+<div class="act">
+<button class="action" id="show" type="button" hidden>Reveal answer</button>
+<button class="action" id="got" type="button" hidden>Got it</button>
+<button id="again" type="button" hidden>Review again</button>
+<button class="action" id="retry" type="button" hidden>Retry missed questions</button>
+</div>
+</section>
+<section id="evidence" aria-labelledby="source-title">
+<h2 id="source-title">Check the source</h2>
+<p class="sheet">Hao Fang · Independent study guide · 14 December 2026. Canvas and Piazza links require course access.</p>
+<ul>
+<li><a href="https://gatech.instructure.com/courses/535456/files/75919549?module_item_id=6689108">Official three-page sheet</a> and <a href="https://gatech.instructure.com/courses/535456/files/75919545?module_item_id=6689110">final exam goals</a>. Page 5 explains how the formula sheet will be used. Pages 10–14 list conceptual and calculation skills.</li>
+<li><a href="https://gatech.instructure.com/courses/535456/files/75919547?module_item_id=6689112">Spring 2022 sample</a> and <a href="https://gatech.instructure.com/courses/535456/pages/sample-final-exam-answers?module_item_id=6689106">instructor answers</a>. Sample page numbers above refer to the PDF viewer.</li>
+<li><a href="https://gatech.instructure.com/courses/535456/pages/16-november-8-december-2026?module_item_id=6626266">December 8 recording, 1:24–2:38</a> and <a href="https://gatech.instructure.com/courses/535456/modules/items/6689104">Shigley practice list</a>. The instructor emphasizes identifying the steps needed to start a problem.</li>
+<li><cite>Shigley’s Mechanical Engineering Design</cite>, 11th ed. Use Tables 8–1 and 8–2 for thread areas, 11–1 for ball-bearing loads, 14–2 for Lewis factors and Eq. 14–4 for speed factors. See <a href="https://piazza.com/class/msxoznq3oca5br/post/123">#123 on notches</a> and <a href="https://piazza.com/class/msxoznq3oca5br/post/130">#130 on bolt strength</a> for course conventions.</li>
+</ul>
+<div class="refs"><a href="#top">Back to top ↑</a><a href="#quiz">Test yourself</a><a href="../Worked/#final-1/1">Start the sample final →</a></div>
+</section>
+</main>
+{% capture course_resources %}<a href="../">ME 3180</a><a href="../Worked/">Worked questions</a><a href="final-recall.pdf">Review PDF</a>{% endcapture %}
+{% include ocw-footer.html resources=course_resources %}
+</div>
+<script src="../../assets/katex-0.19.1/katex.min.js"></script>
+<script src="../reader.js?v=02aeab66cbec"></script>
+<script>
+(() => {
+  'use strict';
+  if(window.OCWReader) OCWReader.typeset(document.querySelector('main'));
+  const byId=id=>document.getElementById(id), quiz=byId('quiz'), items=Array.from(byId('deck').children);
+  const show=byId('show'),got=byId('got'),again=byId('again'),retry=byId('retry'),reset=byId('reset'),feedback=byId('feedback');
+  let round,missed,index,active;
+  function display(move) {
+    items.forEach((item,i)=>{
+      item.hidden=true;item.tabIndex=-1;
+      const answer=item.querySelector('.reply');
+      answer.id='answer-'+i;answer.hidden=true;
+    });
+    const end=index===round.length;
+    byId('progress').hidden=byId('drill-note').hidden=end;
+    show.hidden=end;got.hidden=again.hidden=true;
+    retry.hidden=!end||!missed.length;
+    feedback.hidden=!end;
+    if(end) {
+      feedback.textContent='You recalled '+(round.length-missed.length)+' of '+round.length+' on this pass. '+(missed.length?'Retry the '+missed.length+' you marked for review.':'Try a full sample problem next.');
+      active=null;
+      feedback.focus({preventScroll:true});
+    } else {
+      active=round[index];active.hidden=false;
+      byId('counter').textContent='Question '+(index+1)+' of '+round.length;
+      byId('progress').querySelector('.meter div').style.width=((index+1)*100/round.length)+'%';
+      show.setAttribute('aria-controls',active.querySelector('.reply').id);
+      if(move)active.focus({preventScroll:true});
+    }
+    if(move)quiz.scrollIntoView({block:'start'});
+  }
+  function start(list,move=true) {
+    round=list.slice();index=0;missed=[];display(move);
+  }
+  function rate(ok) {
+    if(!active||active.querySelector('.reply').hidden)return;
+    if(!ok)missed.push(active);
+    index++;display(true);
+  }
+  show.onclick=()=>{
+    active.querySelector('.reply').hidden=false;
+    show.hidden=true;got.hidden=again.hidden=false;
+    got.focus({preventScroll:true});
+    active.querySelector('.reply').scrollIntoView({block:'nearest'});
+  };
+  got.onclick=()=>rate(true);again.onclick=()=>rate(false);
+  retry.onclick=()=>start(missed);reset.onclick=()=>start(items);
+  reset.hidden=false;quiz.classList.add('ready');start(items,false);
+  if(location.hash==='#quiz')quiz.scrollIntoView({block:'start'});
+})();
+</script>
+</body>
+</html>
