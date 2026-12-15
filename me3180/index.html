@@ -2,7 +2,7 @@
 layout: null
 title: ME 3180 Machine Design
 subject: Mechanical Engineering
-runtime_seconds: 35501
+runtime_seconds: 36191
 ---
 <!doctype html>
 <html lang="en">
@@ -53,7 +53,7 @@ runtime_seconds: 35501
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a>
 <h1>ME 3180 Machine Design</h1>
 <p>Lectures by Hao Fang <span id="course-runtime"></span></p>
-<p id="worked-jump"><a href="Worked/">Exam &amp; homework walkthroughs</a> · 205 questions · <a href="Exam/recall.html">Final exam recall guide</a></p>
+<p id="worked-jump"><a href="Worked/">Exam &amp; homework walkthroughs</a> · 205 questions · <a href="Exam/narrated.html">Watch the sample final · 11:30</a> · <a href="Exam/recall.html">Final exam recall guide</a></p>
 </header>
 <div class="layout">
 <main class="viewer">
@@ -98,6 +98,8 @@ runtime_seconds: 35501
 <a href="Worked/">Find a worked question →</a>
 <span class="detail">Search 205 walkthroughs by topic or number. Sketch the setup, then reveal one step at a time.</span>
 <h3>Prepare for the final</h3>
+<a href="Exam/narrated.html">Narrated sample final <small>4 videos · 11:30</small></a>
+<span class="detail">Watch the Spring 2022 solutions, reopen the question or follow along in the written steps.</span>
 <a href="Exam/recall.html">What the formula sheet leaves out</a>
 <span class="detail">Four sample problems, missing steps and a 10-question self-test.</span>
 <a href="Exam/final-recall.pdf">Two-page recall guide <small>PDF</small></a>
@@ -254,7 +256,7 @@ function timestamp(seconds) {
 }
 const finished = lessons.filter(lesson => lesson.video);
 const totalDuration = finished.reduce((sum,lesson) => sum + lesson.duration,0);
-get("course-runtime").textContent = " · 56 lessons · " + finished.length + " videos (" + timestamp(totalDuration) + ") · 56 storyboards";
+get("course-runtime").textContent = " · 56 lessons · " + finished.length + " lecture videos + 4 sample final videos · " + timestamp(totalDuration + 689.958333) + " total";
 for (const [start,end,label] of groups) {
   const heading = document.createElement("h3");
   heading.textContent = label;

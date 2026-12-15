@@ -1,0 +1,264 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Hao Fang">
+<title>Sample final walkthroughs · ME 3180 · Open Courseware</title>
+<link rel="stylesheet" href="../../assets/ocw-player.css?v=2">
+<link rel="stylesheet" href="../../assets/ocw-navigation.css">
+<link rel="stylesheet" href="../../assets/ocw-footer.css">
+<link rel="stylesheet" href="../../assets/katex-0.19.1/katex.min.css">
+<style>
+header nav,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin-top:.85rem}
+.actions button,dialog button{padding:.42rem .8rem;background:var(--wine);color:white;border:0;border-radius:.25rem;cursor:pointer;font-weight:600}
+#spoken{min-height:3.9rem;display:grid;place-items:center;padding:.48rem .82rem;text-align:center;font-size:1rem;background:#292423;color:white;line-height:1.42}
+@media(max-width:480px){#spoken{min-height:5.25rem}}
+.links .cc{margin-left:0;color:var(--ink)}
+.links label{cursor:pointer}
+.episode,.chapter{min-height:44px;align-items:center;overflow-wrap:anywhere}
+.chapter[aria-current=true]{font-weight:650;background:var(--cream)}
+dialog{width:min(56rem,94vw);max-width:100%;max-height:90dvh;padding:0;border:1px solid var(--border);color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:#211c1bbb}
+body:has(dialog[open]){overflow:hidden}
+.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1rem;background:var(--cream);position:sticky;top:0;z-index:1;border-bottom:1px solid var(--border)}
+.dialog-head h2{font-size:1.2rem}
+#problem{padding:1rem clamp(1rem,3vw,1.75rem) 1.5rem;overflow-wrap:anywhere}
+#problem h3{font-size:1rem;margin:1rem 0 .4rem;color:var(--wine)}
+#problem p+p,#problem li+li{margin-top:.55rem}
+#problem ul{margin:.3rem 0;padding-left:1.2rem}
+#problem .reset{background:var(--warm);padding:.6rem .8rem;margin:.8rem 0}
+.katex{font-size:1.06em}
+.sketch{position:relative;aspect-ratio:2;overflow:hidden;width:100%;max-width:492px;margin:0 auto .7rem}
+.sketch img{position:absolute;display:block;width:260.162602%;left:-2.845529%;top:-69.105691%}
+@media(min-width:801px){.mobile{display:none}}
+@media(max-width:480px){.links{gap:.6rem 1rem}.dialog-head h2{font-size:1rem}.actions button{width:100%}}
+</style>
+</head>
+<body>
+<a class="skip" href="#questions">Skip to questions</a>
+<div class="wrap">
+<header>
+<a class="ocw-home" href="../../"><span aria-hidden="true">←</span>OCW Home</a>
+<h1>ME 3180 Machine Design</h1>
+<p>Spring 2022 sample final · Walkthroughs by Hao Fang · <span class="time" id="runtime"></span></p>
+<nav aria-label="Study resources"><a href="../">Course lectures</a><a href="recall.html">What the formula sheet leaves out</a><a class="mobile" href="#questions">Choose a question</a></nav>
+</header>
+<div class="layout">
+<main class="viewer">
+<video id="video" controls playsinline preload="metadata"></video>
+<div id="spoken" aria-live="off" hidden></div>
+<div class="meta">
+<p class="tag" id="tag"></p>
+<h2 id="title" aria-live="polite"></h2>
+<div class="actions">
+<button type="button" id="show" aria-haspopup="dialog">Read full question</button>
+<a id="written">Written walkthrough</a>
+</div>
+<div class="links">
+<a id="pdf" hidden>Storyboard PDF</a>
+<a id="mp4" download>Download MP4</a>
+<a id="vtt" download>English captions</a>
+</div>
+<div class="links">
+<label class="cc"><input id="cc" type="checkbox"> Show captions</label>
+<label><input id="next" type="checkbox" checked> Play next</label>
+</div>
+<p class="status" id="status" role="status"></p>
+<details class="chapter-panel" open>
+<summary>Jump to a section</summary>
+<div class="chapter-key"><span>Start</span><span>Section</span><span class="section-length">Length</span></div>
+<ol id="chapters"></ol>
+</details>
+</div>
+</main>
+<aside id="questions" aria-label="Question list">
+<h2>Questions</h2>
+<h3>Sample final <span class="time" id="total"></span></h3>
+<ol id="list"></ol>
+</aside>
+</div>
+{% capture resources %}<a href="../">ME 3180</a><a href="recall.html">Formula sheet review</a>{% endcapture %}
+{% include ocw-footer.html resources=resources video=true %}
+</div>
+<dialog id="reader" aria-labelledby="question-title">
+<form method="dialog" class="dialog-head">
+<h2 id="question-title"></h2><button autofocus>Close</button>
+</form>
+<div id="problem"></div>
+</dialog>
+{% raw %}<script type="application/json" id="lessons">[{"id": 1, "title": "A bolted joint under a cyclic pull", "video": "01-bolted-joint.mp4", "vtt": "01-bolted-joint.vtt", "pdf": "01-bolted-joint.pdf", "duration": 185.04166666666666, "steps": [0.0, 13.958333333333334, 25.0, 39.625, 53.083333333333336, 66.70833333333333, 81.95833333333333, 96.45833333333333, 110.66666666666667, 124.25, 137.125, 152.29166666666666, 166.125], "chapters": [{"title": "Read the joint", "start": 0.0}, {"title": "Bolt stiffness", "start": 13.958333333333334}, {"title": "Bronze stiffness", "start": 39.625}, {"title": "Load sharing and separation", "start": 81.95833333333333}, {"title": "Bolt force and yield", "start": 124.25}, {"title": "Fatigue and the ASME ellipse", "start": 152.29166666666666}], "problem": {"title": "A bolted joint under a cyclic pull", "setup": "A fully threaded #10–24 UNC bolt clamps a bronze plate to an aluminum plate. The bolt has an initial tension of \\(1{,}100\\,\\mathrm{lbf}\\). An external force \\(P\\) pulls the plates apart and cycles between \\(500\\) and \\(1{,}500\\,\\mathrm{lbf}\\).", "data": ["SAE grade 5 bolt with \\(d=0.190\\,\\mathrm{in}\\), tensile area \\(A_t=0.0175\\,\\mathrm{in^2}\\) and \\(E_b=30\\,\\mathrm{Mpsi}\\).", "From the head down, the stack contains a steel washer, \\(0.25\\,\\mathrm{in}\\) of C510 bronze, \\(0.75\\,\\mathrm{in}\\) of 2024-T351 aluminum and another steel washer under the nut.", "Each washer is \\(0.049\\,\\mathrm{in}\\) thick. The elastic moduli of steel, bronze and aluminum are \\(30\\), \\(16\\) and \\(10\\,\\mathrm{Mpsi}\\), respectively."], "asks": ["Find the axial stiffness of the bolt in \\(\\mathrm{lbf/in}\\).", "Find the compressive stiffness of the bronze layer alone in \\(\\mathrm{lbf/in}\\).", "What is the safety factor against joint separation?", "What is the safety factor against bolt yielding?", "What is the fatigue safety factor for the bolt using the ASME ellipse and radial scaling of the stress cycle?"], "refs": ["For the member model, use a \\(30^\\circ\\) pressure cone starting at diameter \\(1.5d\\) and a bore of diameter \\(d\\)."], "resets": {"2": "For (c)–(e), use the prescribed stiffnesses \\(k_b=600{,}000\\,\\mathrm{lbf/in}\\) and \\(k_m=2{,}000{,}000\\,\\mathrm{lbf/in}\\) regardless of (a) and (b). The bolt has \\(S_y=92\\,\\mathrm{ksi}\\) and corrected \\(S_e=18.6\\,\\mathrm{ksi}\\)."}}}, {"id": 2, "title": "Selecting a ball bearing", "video": "02-ball-bearing.mp4", "vtt": "02-ball-bearing.vtt", "pdf": "02-ball-bearing.pdf", "duration": 129.83333333333334, "steps": [0.0, 15.166666666666666, 29.041666666666668, 42.166666666666664, 55.75, 68.91666666666667, 84.0, 98.54166666666667, 114.25], "chapters": [{"title": "The bearing problem", "start": 0.0}, {"title": "Required life and dynamic rating", "start": 42.166666666666664}, {"title": "New ratings and axial thrust", "start": 68.91666666666667}, {"title": "Life with thrust", "start": 114.25}], "problem": {"title": "Selecting a ball bearing", "setup": "A ball bearing supports a shaft turning at \\(2{,}500\\,\\mathrm{rpm}\\) inside a stationary housing. The inner ring turns with the shaft. The design calls for \\(10{,}000\\,\\mathrm{h}\\) of service at \\(90\\%\\) reliability.", "data": ["The shaft runs along \\(z\\). The bearing carries \\(F_x=500\\,\\mathrm{N}\\) and \\(F_y=800\\,\\mathrm{N}\\) in perpendicular radial directions.", "For (a) and (b), \\(F_z=0\\). Use a static design factor of 1 and a reference life for \\(C_{10}\\) of \\(10^6\\) revolutions."], "asks": ["Find the minimum static rating \\(C_0\\) in newtons.", "Find the minimum basic dynamic rating \\(C_{10}\\) in kilonewtons.", "How many shaft revolutions correspond to \\(L_{10}\\) under this combined loading?"], "resets": {"2": "For (c), retain the radial loads and add \\(F_z=440\\,\\mathrm{N}\\). Use a bearing rated \\(C_0=4\\,\\mathrm{kN}\\) and \\(C_{10}=8\\,\\mathrm{kN}\\) regardless of your earlier results."}, "refs": ["For (c), use \\(V=1\\) and the applicable row of Shigley Table 11–1. The threshold is \\(e=0.30\\). For \\(F_a/(VF_r)\\le e\\), use \\((X,Y)=(1,0)\\). Above it use \\((0.56,1.45)\\)."]}}, {"id": 3, "title": "A two-stage spur gear drive", "video": "03-spur-gears.mp4", "vtt": "03-spur-gears.vtt", "pdf": "03-spur-gears.pdf", "duration": 186.29166666666666, "steps": [0.0, 16.125, 29.666666666666668, 42.666666666666664, 56.583333333333336, 70.875, 86.16666666666667, 100.66666666666667, 114.45833333333333, 128.16666666666666, 142.375, 156.125, 170.54166666666666], "chapters": [{"title": "Shaft spacing", "start": 0.0}, {"title": "Input speed and direction", "start": 42.666666666666664}, {"title": "Tooth-root bending", "start": 70.875}, {"title": "Contact stress and safety", "start": 128.16666666666666}], "problem": {"title": "A two-stage spur gear drive", "setup": "Gear 1 drives gear 2 on shaft \\(B\\). Gear 3 is locked to the same shaft and drives gear 4. Both meshes are external. Gear 4 delivers \\(400\\,\\mathrm{lbf\\cdot in}\\) at \\(+360\\,\\mathrm{rpm}\\). Take its rotation as positive for every shaft.", "data": ["The tooth counts in order are \\(24,\\ 48,\\ 24,\\ 60\\). All four gears have diametral pitch \\(16\\,\\mathrm{in}^{-1}\\), pressure angle \\(20^\\circ\\) and face width \\(0.75\\,\\mathrm{in}\\).", "The gears are milled steel with \\(E=30\\,\\mathrm{Mpsi}\\) and \\(\\nu=0.30\\). The allowable stresses are \\(50\\,\\mathrm{ksi}\\) in bending and \\(150\\,\\mathrm{ksi}\\) in contact."], "asks": ["Find the center distance between gears 1 and 2 in inches.", "Find the speed of gear 1 in rpm and its direction relative to gear 4.", "What safety factor governs tooth-root bending in the last mesh?", "What is the contact stress safety factor in that mesh?"], "resets": {"2": "For (c) and (d), use the simplified tooth stress models for gears 3 and 4. Express each factor as allowable stress divided by applied stress."}, "refs": ["For milled teeth use \\(K_v=(1200+V)/1200\\) with pitch-line speed \\(V\\) in ft/min. For the \\(20^\\circ\\) full-depth profile, the Lewis factors are \\(Y_{24}=0.337\\) and \\(Y_{60}=0.422\\) (Shigley Table 14–2)."]}}, {"id": 4, "title": "A rotating shaft with retaining rings", "video": "04-shaft-fatigue.mp4", "vtt": "04-shaft-fatigue.vtt", "pdf": "04-shaft-fatigue.pdf", "duration": 188.79166666666666, "steps": [0.0, 15.375, 27.541666666666668, 41.75, 56.0, 69.45833333333333, 84.5, 99.75, 114.25, 129.33333333333334, 145.58333333333334, 158.04166666666666, 172.375], "chapters": [{"title": "Belt loads and critical sections", "start": 0.0}, {"title": "Check the retaining ring groove", "start": 69.45833333333333}, {"title": "Yield at the pulley", "start": 114.25}, {"title": "Fatigue over one revolution", "start": 145.58333333333334}], "problem": {"title": "A rotating shaft with retaining rings", "setup": "A belt drives a thin pulley secured by a set screw at midspan. Both belt runs pull upward, one with \\(500\\,\\mathrm{N}\\) and the other with \\(100\\,\\mathrm{N}\\), on opposite sides of the \\(120\\,\\mathrm{mm}\\) pitch diameter. The machine on the left absorbs the torque at a steady \\(600\\,\\mathrm{rpm}\\).", "data": ["The solid AISI 4140 shaft has diameter \\(15\\,\\mathrm{mm}\\). Bearing centers \\(A\\) and \\(F\\) are simple supports \\(500\\,\\mathrm{mm}\\) apart. Each bearing is \\(10\\,\\mathrm{mm}\\) wide.", "Grooves \\(B\\) and \\(E\\) lie at the inner bearing edges. Each has root diameter \\(14.3\\,\\mathrm{mm}\\), width \\(1.1\\,\\mathrm{mm}\\) and fillet radius \\(0.07\\,\\mathrm{mm}\\). Sections \\(C\\) and \\(D\\) lie immediately left and right of the pulley.", "The steel has \\(S_y=800\\,\\mathrm{MPa}\\), \\(S_{ut}=950\\,\\mathrm{MPa}\\) and corrected \\(S_e=270\\,\\mathrm{MPa}\\)."], "asks": ["Which of sections \\(A\\) through \\(F\\) would you expect to fail first? Justify your choice.", "At the section you chose in (a), find the safety factor against yielding.", "At the same section, find the fatigue safety factor using modified Goodman."], "refs": ["For a first estimate at a retaining ring, use \\(K_t=5\\) for bending and \\(K_{ts}=3\\) for torsion (Shigley Table 7–1). For this walkthrough, use these factors for the groove fatigue check as well. Treat the shaft at the pulley as smooth and neglect pulley width."]}}]</script>{% endraw %}
+{% assign build_key = site.time | date: "%Y%m%d%H%M%S" %}
+<script src="../video-versions.js?v={{ build_key }}"></script>
+<script>
+// The shared player looks up video names relative to this page, one level below the course.
+for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
+  if (path.startsWith("Exam/")) window.ocwVideoVersions[path.slice(5)] = version;
+}
+</script>
+<script src="../../assets/ocw-video-version.js?v={{ build_key }}"></script>
+<script src="../../assets/katex-0.19.1/katex.min.js"></script>
+<script src="../../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const lessons = JSON.parse($("lessons").textContent);
+  const video = $("video"), reader = $("reader"), cc = $("cc");
+  let lesson, captions;
+  const clock = seconds => {
+    const s = Math.max(0, Math.round(seconds)), two = n => String(n).padStart(2, "0");
+    return (s >= 3600 ? Math.floor(s / 3600) + ":" + two(Math.floor(s / 60) % 60) : Math.floor(s / 60)) + ":" + two(s % 60);
+  };
+  function add(parent, tag, text = "", cls = "") {
+    const element = document.createElement(tag);
+    element.className = cls;
+    element.textContent = text;
+    parent.append(element);
+    return element;
+  }
+  function question() {
+    video.pause();
+    const p = lesson.problem, box = $("problem");
+    $("question-title").textContent = "Q" + lesson.id + " · " + p.title;
+    box.replaceChildren();
+    const img = add(add(box, "div", "", "sketch"), "img");
+    img.alt = p.title + " schematic";
+    img.src = "../Worked/final-" + lesson.id + "/1.webp";
+    add(box, "p", p.setup);
+    add(box, "h3", "Given");
+    const data = add(box, "ul");
+    for (const line of p.data) add(data, "li", line);
+    add(box, "h3", "Find");
+    p.asks.forEach((ask, i) => {
+      if (p.resets?.[i]) add(box, "p", p.resets[i], "reset");
+      const line = add(box, "p");
+      add(line, "strong", "(" + String.fromCharCode(97 + i) + ") ");
+      line.append(ask);
+    });
+    if (p.refs?.length) {
+      add(box, "h3", "Reference data");
+      for (const line of p.refs) add(box, "p", line);
+    }
+    window.renderMathInElement?.(box, {delimiters:[{left:"\\(",right:"\\)",display:false}],throwOnError:false,trust:false});
+    reader.showModal();
+    reader.scrollTop = 0;
+  }
+  function play() {
+    video.play().catch(error => {
+      if (error.name === "NotAllowedError") $("status").textContent = "Use the video’s Play button to continue.";
+    });
+  }
+  function sync() {
+    const t = video.currentTime + .001;
+    const step = Math.max(1, lesson.steps.filter(start => start <= t).length);
+    const written = $("written"), url = "../Worked/#final-" + lesson.id + "/" + step;
+    if (written.getAttribute("href") !== url) {
+      written.href = url;
+      written.textContent = "Written walkthrough · Step " + step;
+    }
+    const active = Math.max(0, lesson.chapters.filter(c => c.start <= t).length - 1);
+    $("chapters").querySelectorAll("button").forEach((button, i) => button.setAttribute("aria-current", i === active));
+  }
+  function select(item, start = false) {
+    if (reader.open) reader.close();
+    video.pause();
+    lesson = item;
+    $("status").textContent = "";
+    $("tag").textContent = "Question " + item.id + " of " + lessons.length + " · " + clock(item.duration);
+    $("title").textContent = item.title;
+    video.setAttribute("aria-label", item.title);
+    $("list").querySelectorAll("a").forEach(a => a.setAttribute("aria-current", a.hash === "#q" + item.id));
+    const src = window.ocwVersionedVideo?.(item.video) || item.video;
+    $("mp4").href = src;
+    $("pdf").hidden = !item.pdf;
+    if (item.pdf) $("pdf").href = item.pdf;
+    else $("pdf").removeAttribute("href");
+    $("vtt").href = item.vtt + new URL(src, document.baseURI).search;
+    captions = document.createElement("track");
+    captions.kind = "captions";
+    captions.srclang = "en";
+    captions.label = "English";
+    captions.src = $("vtt").href;
+    captions.default = false;
+    captions.track.oncuechange = paint;
+    captions.onerror = () => { $("status").textContent = "Captions unavailable. Download the English captions to follow along."; };
+    video.replaceChildren(captions);
+    video.src = src;
+    video.load();
+    configureCaptions();
+    $("chapters").replaceChildren();
+    item.chapters.forEach((c, i) => {
+      const button = add(add($("chapters"), "li"), "button", "", "chapter");
+      const end = item.chapters[i + 1]?.start ?? item.duration;
+      add(button, "span", clock(c.start), "time");
+      add(button, "span", c.title);
+      add(button, "span", clock(Math.round(end) - Math.round(c.start)), "time section-length");
+      button.onclick = () => {
+        video.currentTime = c.start;
+        sync();
+        play();
+        video.scrollIntoView({block:"nearest"});
+      };
+    });
+    sync();
+    if (start) play();
+  }
+  const fromHash = () => lessons.find(item => location.hash === "#q" + item.id);
+  $("runtime").textContent = $("total").textContent = clock(lessons.reduce((sum, item) => sum + item.duration, 0));
+  for (const item of lessons) {
+    const a = add(add($("list"), "li"), "a", "", "episode");
+    a.href = "#q" + item.id;
+    add(a, "span", "Q" + item.id, "time");
+    add(a, "span", item.title);
+    add(a, "span", clock(item.duration), "time");
+    a.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.replaceState(null, "", a.hash);
+      if (lesson !== item) select(item, true);
+      else play();
+      video.scrollIntoView({block:"nearest"});
+    };
+  }
+  $("show").onclick = question;
+  $("written").onclick = () => video.pause();
+  // In the page, put captions below the video so they never mask a formula.
+  function paint() {
+    const inline = cc.checked && captions.track.mode === "hidden";
+    $("spoken").hidden = !inline;
+    $("spoken").textContent = inline ? Array.from(captions.track.activeCues || [], cue => cue.text.replace(/\n/g, " ")).join(" ") : "";
+  }
+  function configureCaptions() {
+    const full = document.fullscreenElement === video || video.webkitDisplayingFullscreen;
+    captions.track.mode = cc.checked ? (full ? "showing" : "hidden") : "disabled";
+    paint();
+  }
+  cc.onchange = configureCaptions;
+  video.textTracks.onchange = () => {
+    cc.checked = captions.track.mode !== "disabled";
+    paint();
+  };
+  document.addEventListener("fullscreenchange", configureCaptions);
+  video.addEventListener("webkitbeginfullscreen", configureCaptions);
+  video.addEventListener("webkitendfullscreen", configureCaptions);
+  video.ontimeupdate = video.onseeking = video.onseeked = sync;
+  video.onplaying = () => { $("status").textContent = ""; };
+  video.onerror = () => { $("status").textContent = "Video unavailable. Open the written walkthrough or try the MP4 download."; };
+  video.onended = () => {
+    const next = lessons[lessons.indexOf(lesson) + 1];
+    if (!next || !$("next").checked || reader.open) return;
+    history.replaceState(null, "", "#q" + next.id);
+    select(next, true);
+  };
+  window.onhashchange = () => {
+    const target = fromHash();
+    if (target && target !== lesson) select(target);
+  };
+  select(fromHash() || lessons[0]);
+})();
+</script>
+</body>
+</html>

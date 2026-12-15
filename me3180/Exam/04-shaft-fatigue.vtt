@@ -1,0 +1,171 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:04.400
+Two bearings, 500 mm apart,
+support a spinning shaft.
+
+00:00:04.400 --> 00:00:08.940
+A belt pulls upward on the central
+pulley and drives a machine on the left.
+
+00:00:08.940 --> 00:00:10.760
+Which section would fail first,
+
+00:00:10.760 --> 00:00:13.260
+and what are its yield and
+fatigue safety factors?
+
+00:00:15.475 --> 00:00:20.705
+Both belt runs pull upward.
+500 + 100 gives 600 N.
+
+00:00:20.705 --> 00:00:23.115
+The pulley sits halfway
+between the bearings,
+
+00:00:23.115 --> 00:00:26.775
+so each bearing pushes down
+with half that force, or 300 N.
+
+00:00:27.722 --> 00:00:30.512
+Imagine pulling up on
+opposite edges of a wheel.
+
+00:00:30.512 --> 00:00:33.932
+The two pulls try to turn
+it in opposite directions.
+
+00:00:33.932 --> 00:00:36.592
+Multiply their difference, 400 N,
+
+00:00:36.592 --> 00:00:40.962
+by the 60 mm radius to get
+24,000 N·mm of torque.
+
+00:00:41.910 --> 00:00:44.120
+Follow the upper triangle to its peak.
+
+00:00:44.120 --> 00:00:50.860
+300 N times half the span,
+250 mm, gives 75,000 N·mm.
+
+00:00:50.860 --> 00:00:55.260
+The pulley is thin, so both neighboring
+cuts share that peak bending moment.
+
+00:00:56.260 --> 00:00:58.120
+Now follow the lower diagram.
+
+00:00:58.120 --> 00:01:00.210
+The machine draws torque to the left,
+
+00:01:00.210 --> 00:01:04.380
+so section C carries the full
+torque while section D carries none.
+
+00:01:04.380 --> 00:01:08.310
+With equal bending, that extra twist
+makes C the more demanding cut.
+
+00:01:09.808 --> 00:01:11.218
+Could a groove be worse?
+
+00:01:11.218 --> 00:01:17.488
+Groove B lies about 5 mm from the left
+support, so bending there is small.
+
+00:01:17.488 --> 00:01:18.628
+Even multiplying the bending stress
+
+00:01:18.628 --> 00:01:23.728
+at the reduced diameter
+by 5 gives just 26.12 MPa.
+
+00:01:24.720 --> 00:01:27.970
+Groove B still carries the full torque.
+
+00:01:27.970 --> 00:01:32.830
+The groove triples the estimated
+shear stress to 125.4 MPa.
+
+00:01:32.830 --> 00:01:38.990
+Combining shear and bending gives
+a von Mises stress of about 219 MPa.
+
+00:01:39.920 --> 00:01:42.280
+Keep both groove factors
+for this estimate.
+
+00:01:42.280 --> 00:01:46.400
+Modified Goodman separates reversing
+bending from steady torque.
+
+00:01:46.400 --> 00:01:50.590
+Invert the sum on screen to get
+a fatigue factor of 3.07,
+
+00:01:50.590 --> 00:01:53.110
+below the yield factor of 3.66.
+
+00:01:54.540 --> 00:02:00.200
+Back at section C, use the full 15 mm
+diameter and assume a smooth surface.
+
+00:02:00.200 --> 00:02:05.240
+The peak bending moment gives
+about 226 MPa of bending stress,
+
+00:02:05.240 --> 00:02:08.560
+and torque gives about 36 MPa of shear.
+
+00:02:09.503 --> 00:02:12.713
+For yielding, combine both
+stresses at the same instant.
+
+00:02:12.713 --> 00:02:18.943
+Divide the yield strength, 800 MPa,
+by the peak von Mises stress,
+
+00:02:18.943 --> 00:02:24.478
+234.88 MPa. The yield factor is 3.406.
+
+00:02:25.783 --> 00:02:27.833
+Picture a dot painted on the shaft.
+
+00:02:27.833 --> 00:02:31.253
+Half a turn takes
+the dot from tension into
+
+00:02:31.253 --> 00:02:33.353
+equal compression,
+so bending has zero mean.
+
+00:02:33.353 --> 00:02:37.273
+Steady torque keeps the shear constant,
+so its alternating part is zero.
+
+00:02:38.172 --> 00:02:42.042
+Apply von Mises separately
+to the alternating and mean stresses.
+
+00:02:42.042 --> 00:02:45.742
+The alternating part is pure bending.
+
+00:02:45.742 --> 00:02:51.642
+For the mean, multiply the steady
+shear by √3 to get 62.73 MPa.
+
+00:02:52.625 --> 00:02:55.425
+Divide alternating stress by
+the corrected endurance limit,
+
+00:02:55.425 --> 00:02:57.855
+and mean stress by ultimate strength.
+
+00:02:57.855 --> 00:03:02.915
+Invert their sum to get
+1.106. Section C governs,
+
+00:03:02.915 --> 00:03:06.615
+with little margin above the Goodman
+threshold for infinite fatigue life.
