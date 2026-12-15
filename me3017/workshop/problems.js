@@ -36,24 +36,74 @@
     fig.append(img,OCWReader.typeset(make('figcaption',captions[row.key])));return fig;
   }
   const sketch=make('div');
+  const dialog=$('prompt-dialog'), recall=make('button','Question');
+  recall.type='button';
+  recall.id='recall';
+  recall.setAttribute('aria-haspopup','dialog');
+  const stepPath=(row,n)=>'#'+row.key+'/'+(n===1?'1':'s'+n);
+  function buildQuestion(row){
+    const sheet=make('section',null,'question-sheet');
+    sheet.setAttribute('aria-label','Question');
+    const facts=make('div',null,'facts');
+    const graphic=window.figure3017(row.key);
+    const context=make('div',null,'setup');
+    for(const line of row.setup)context.append(make('p',line));
+    if(graphic)facts.append(graphic);
+    facts.append(context);
+    const tasks=make('ol',null,'tasks');
+    for(const part of row.tasks)tasks.append(make('li',part));
+    sheet.append(facts,make('h3','Your task'+(row.tasks.length>1?'s':'')),tasks);
+    return OCWReader.typeset(sheet);
+  }
+  let prompt;
+  recall.addEventListener('click',()=>{
+    $('prompt-title').textContent=active.ref+' · '+active.title;
+    const copy=prompt.cloneNode(true);
+    copy.hidden=false;
+    $('prompt-copy').replaceChildren(copy);
+    $('return').textContent='Back to step '+current;
+    dialog.showModal();
+    dialog.scrollTop=0;
+  });
+  $('return').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('keydown',e=>e.stopPropagation());
+  dialog.addEventListener('close',()=>{if(!recall.hidden)recall.focus({preventScroll:true})});
+
   const reader = OCWReader.mount('#step-host',{
     onChange({key,step}){
       if (key !== active.key) return;
+      const crossingQuestion=(current===1)!==(step===1);
       current = step;
       sketch.replaceChildren();
-      if (active.plot && step===active.eq.length) sketch.append(trace(active));
-      formula(math,active.eq[step-1]);
+      const question=step===1;
+      recall.hidden=question;
+      solution.hidden=document.querySelector('.meta').hidden=question;
+      if(question){
+        solution.open=panel.open=false;
+        math.replaceChildren();
+        $('step-next').textContent='Next →';
+      }else{
+        if (active.plot && step===active.eq.length+1) sketch.append(trace(active));
+        formula(math,active.eq[step-2]);
+      }
+      if(crossingQuestion && $('ocw-reader').getBoundingClientRect().top<0)
+        $('ocw-reader').scrollIntoView({block:'start'});
       document.title = active.ref + ' · ' + active.title + ' · Step ' + step + ' | ME 3017';
       for (const [i,a] of Array.from($('worked').querySelectorAll('a')).entries())
-        if (i+1===step) a.setAttribute('aria-current','step'); else a.removeAttribute('aria-current');
+        if (i+2===step) a.setAttribute('aria-current','step'); else a.removeAttribute('aria-current');
     },
     onBoundary(delta){
       const index = sequence.indexOf(active);
       const target = index < 0 ? null : sequence[index+delta];
-      if (target) navigate(target, delta>0 ? 1 : target.eq.length);
+      if (target) navigate(target, delta>0 ? 1 : target.eq.length+1);
       else if (delta > 0) practice();
     }
   });
+  // Keep a pending image change from moving the lesson behind a modal.
+  new MutationObserver(()=>{
+    recall.disabled=$('ocw-reader').getAttribute('aria-busy')==='true';
+  }).observe($('ocw-reader'),{attributes:true,attributeFilter:['aria-busy']});
+  $('expand-board').before(recall);
   $('step-note').after(math,sketch);
   function practice(){
     panel.open = true;
@@ -64,18 +114,17 @@
     const label = a => a && a.code;
     const next = i>=0 && sequence[i+1];
     const prev = i>0 && sequence[i-1];
-    reader.open({...active, label:active.code, previous:label(prev),next:label(next),
-      image:k=>'workshop/'+active.key+'/'+pad(k)+'.webp?v='+active.version},n);
-  }
-  function toggle(show){
-    $('steps').hidden = !show;
-    $('try').textContent = show ? 'Hide solution' : 'Show steps';
-    $('try').setAttribute('aria-expanded', String(show));
-    if (show) present(current);
-    else reader.close();
+    const row=active;
+    reader.open({...row, label:row.code, previous:label(prev),next:label(next),
+      question:prompt, stepPath:k=>stepPath(row,k),
+      notes:['',...row.notes],focus:['',...row.focus],anchors:[null,...row.anchors],
+      chapters:[{step:1,label:'Question'},...row.chapters.map((c,i)=>({
+        step:c.step+1,label:row.chapters.length===1?'Worked solution':'Solution · Part '+(i+1)
+      }))],
+      image:k=>'workshop/'+row.key+'/'+pad(k-1)+'.webp?v='+row.version},n);
   }
   function navigate(row,n){
-    const hash='#'+row.key+'/'+n;
+    const hash=stepPath(row,n);
     if (location.hash !== hash) history.pushState(null,'',hash);
     open(row,n,true);
   }
@@ -86,6 +135,7 @@
     });
   }
   function open(row,n,focus){
+    if(dialog.open)dialog.close();
     if (!visible.includes(row)) reset();
     if (sequence !== visible){
       reader.close();
@@ -100,7 +150,7 @@
       nav.scrollTop += link.getBoundingClientRect().top - nav.getBoundingClientRect().top - 62;
       $('ref').textContent=row.ref+' · '+(row.key.startsWith('m')?'Original mock':'Worked variant');
       $('title').textContent=row.title;
-      OCWReader.text($('ask'),row.ask);
+      prompt=buildQuestion(row);
       $('lesson').textContent=pad(row.lesson)+' · '+titles[row.lesson];
       $('lesson').href='./#studio-'+pad(row.lesson)+'/1';
       $('formula').href='studio/Formulas.pdf#page='+row.page;
@@ -113,7 +163,7 @@
       math.replaceChildren();
     }
     current=n;
-    toggle(true);
+    present(n);
     if(focus){
       reader.focus();
       document.querySelector('.viewer').scrollIntoView({block:'start'});
@@ -123,9 +173,9 @@
     if (!solution.open || $('worked').children.length) return;
     const row=active;
     row.eq.forEach((tex,i)=>{
-      const item=make('li'), a=make('a','Step '+(i+1)), equation=make('div',null,'formula');
-      a.href='#'+row.key+'/'+(i+1);
-      activate(a,()=>{solution.open=false;navigate(row,i+1)});
+      const item=make('li'), a=make('a','Step '+(i+2)), equation=make('div',null,'formula');
+      a.href=stepPath(row,i+2);
+      activate(a,()=>{solution.open=false;navigate(row,i+2)});
       formula(equation,tex);
       item.append(a,equation,OCWReader.typeset(make('p',row.notes[i])));
       if (row.plot && i===row.eq.length-1) item.append(trace(row));
@@ -133,9 +183,6 @@
     });
   }
   solution.addEventListener('toggle',renderSolution);
-  $('try').addEventListener('click',()=>toggle($('steps').hidden));
-  activate($('answer'),()=>{if ($('steps').hidden)toggle(true);solution.open=true;renderSolution();go(solution.querySelector('summary'))});
-  activate($('test'),practice);
   activate($('again'),()=>navigate(active,1));
   activate($('find'),()=>{go($('catalog'));$('set').focus({preventScroll:true})});
   const groups = new Map();
@@ -148,7 +195,7 @@
       groups.set(row.set,group);
     }
     const a=make('a',null,'episode'), desc=make('span',row.title);
-    desc.append(make('small',row.skill+' · '+row.eq.length+' steps'));
+    desc.append(make('small',row.eq.length+' worked steps'));
     a.href='#'+row.key+'/1';
     a.append(make('span',row.number,'time'),desc);
     activate(a,()=>navigate(row,1));
@@ -161,7 +208,7 @@
       .replace(/midterm\s*(?:q(?:uestion)?\s*)?(\d+)\b/g,'midtermq$1');
     const q=raw.split(/\s+/).map(normalize);
     visible=rows.filter(r=>{
-      const text=normalize([r.ref, r.title, r.skill, r.set, r.key, r.tags,titles[r.lesson],r.askIndex || r.ask].join(' '));
+      const text=normalize([r.ref, r.title, r.skill, r.set, r.key, r.tags,titles[r.lesson],r.askIndex, ...r.setup, ...r.tasks].join(' '));
       const ok=(!$('set').value||r.set===$('set').value)&&q.every(t=>/^midtermq\d+$/.test(t)?normalize(r.ref)===t:text.includes(t));
       links.get(r.key).hidden=!ok;
       return ok;
@@ -180,7 +227,10 @@
     if (!row && !first && key) return;
     if (!row) row=rows[0];
     const jump=first&&['resources','catalog','coverage'].includes(key)?key:null;
-    open(row,step,!first);
+    // Old numbered links after the opener refer to the original worked boards.
+    const part=location.hash.split('/')[1]||'';
+    const n=/^s[0-9]+$/.test(part)?Number(part.slice(1)):step>1?step+1:1;
+    open(row,n,!first);
     if(jump){ if(jump==='coverage')$('coverage').open=true;go($(jump)); }
   }
   filter();window.addEventListener('hashchange',()=>route(false));route(true);

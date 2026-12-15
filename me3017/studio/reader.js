@@ -219,7 +219,16 @@
       step=n;
       const id=++ticket;
       const section = row.chapters.reduce((i,c,k)=>c.step<=n?k:i,0);
-      const path = "#" + row.key + "/" + n;
+      const path = row.stepPath ? row.stepPath(n) : "#" + row.key + "/" + n;
+      const question = n===1 && row.question;
+      if (row.question) {
+        shell.hidden=!!question;
+        row.question.hidden=!question;
+        if (question) {
+          shell.before(row.question);
+          copyArea.hidden=true;
+        }
+      }
       slider.value=String(n);
       slider.setAttribute("aria-valuetext","Step "+n+" of "+all);
       picker.value=String(row.chapters[section].step);
@@ -231,7 +240,10 @@
       const img = new Image();
       function commit(ok){
         if (id!==ticket || !row)return;
-        if(ok){
+        if (row.question) copyArea.hidden=!!question;
+        if(question){
+          get("board").style.visibility="hidden";
+        }else if(ok){
           img.id="board";
           img.alt=row.title+", step "+n+". "+row.chapters[section].label;
           img.width=1920;img.height=1080;
@@ -257,10 +269,11 @@
         setFocus(n,ok);
         if(onChange)onChange({key:row.key,step:n,section,ok});
         preload=[];
-        for(const i of [n+1,n-1]) if(i>=1 && i<=all) {
+        for(const i of [n+1,n-1]) if(i>=(row.question?2:1) && i<=all) {
           const cache=new Image();cache.src=row.image(i);preload.push(cache);
         }
       }
+      if(question){commit(true);return;}
       img.onload=async()=>{
         if(id!==ticket)return;
         try {await img.decode();}catch{if(!img.naturalWidth)return commit(false);}
@@ -273,6 +286,7 @@
       if(!lesson?.notes?.length || lesson.chapters?.[0]?.step!==1 || typeof lesson.image!=="function" ||
          !/^[\w.-]+$/.test(lesson.key)) throw Error("Check lesson data for OCW reader.");
       if(row?.key===lesson.key){show(n);return;}
+      row?.question?.remove();
       row=lesson;lastPos=null;showing=null;box.hidden=true;
       visible=0;
       get("board").style.visibility="hidden";
@@ -287,6 +301,7 @@
     }
     function close(){
       clearEdge();
+      row?.question?.remove();
       ticket++;row=null;showing=null;lastPos=null;step=visible=0;preload=[];
       reader.hidden=true;
       if(expanded)zoom(false);

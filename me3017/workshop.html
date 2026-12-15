@@ -16,7 +16,7 @@ layout: null
 <link rel="stylesheet" href="studio/practice.css?v=4a088b7bd044">
 <link rel="stylesheet" href="studio/reader.css?v=69fec8738f60">
 <link rel="stylesheet" href="studio/course.css?v=b4a296553198">
-<link rel="stylesheet" href="workshop/problems.css?v=1b279a47c85e">
+<link rel="stylesheet" href="workshop/problems.css?v=15c667f4548a">
 </head>
 <body>
 <a class="skip" href="#catalog">Find a problem</a>
@@ -24,7 +24,7 @@ layout: null
 <header>
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a> · <a href="./">ME 3017 lectures</a>
 <h1>Exam prep and worked problems</h1>
-<div class="byline"><p>Hao Fang · 88 walkthroughs · 548 steps</p>
+<div class="byline"><p>Hao Fang · 88 questions · 548 worked steps</p>
 <a href="#resources">Mock papers, solutions and formulas</a></div>
 </header>
 <div class="layout">
@@ -32,19 +32,20 @@ layout: null
 <div id="problem">
 <div class="line"><p class="tag" id="ref"></p><a href="#catalog" id="find">Find a problem</a></div>
 <h2 id="title" tabindex="-1"></h2>
-<p id="ask"></p>
-<div class="line actions"><button type="button" id="try" aria-controls="steps" aria-expanded="true">Hide solution</button>
-<a id="answer" href="#solution">Full solution</a><a href="#practice" id="test">Practice</a>
 </div>
-</div>
+<dialog id="prompt-dialog" role="dialog" aria-labelledby="prompt-title">
+<div class="line dialog-bar"><h2 id="prompt-title"></h2>
+<button type="button" id="return" autofocus>Back to step</button></div>
+<div id="prompt-copy"></div>
+</dialog>
 <div id="steps">
 <div id="step-host"></div>
-<details class="chapter-panel" id="solution">
+<details class="chapter-panel" id="solution" hidden>
 <summary>Full solution</summary>
 <ol id="worked"></ol>
 </details>
 </div>
-<div class="meta">
+<div class="meta" hidden>
 <p class="tag">Related lesson</p>
 <a id="lesson"></a>
 <div class="links"><a id="formula">Relevant formulas</a><a id="apply" hidden>Exam workshop</a><a id="again">Start over</a></div>
@@ -99,8 +100,9 @@ layout: null
 <script src="studio/practice-bank.js?v=bdac13878811"></script>
 <script src="studio/practice.js?v=85232590e060"></script>
 <script src="studio/math.js?v=fc44418cb7e9"></script>
-<script src="studio/reader.js?v=18550df45b62"></script>
-<script src="workshop/data.js?v=821539527587"></script>
-<script src="workshop/problems.js?v=06b650f5f9ba"></script>
+<script src="studio/reader.js?v=07b0bfdd08e2"></script>
+<script src="workshop/data.js?v=66cd0d929f3e"></script>
+<script src="workshop/figures.js?v=3b4b6c13f81b"></script>
+<script src="workshop/problems.js?v=48cc508cdacc"></script>
 </body>
 </html>
