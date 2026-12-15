@@ -110,11 +110,12 @@ button:focus-visible{outline:3px solid #b75800;outline-offset:3px}
 <p class="by">Final review · Section B · Fall 2026</p>
 <h1>What the formula sheet leaves out</h1>
 <p class="lead">Learn the four decisions behind the sample final. Use the sheet for the equations, derive the missing steps and practise finding the right table entry.</p>
-<nav class="route" aria-label="Study options"><a href="narrated.html">Watch all four solutions · 11:30</a><a href="#quiz">Test yourself · 10 questions</a><a href="final-recall.pdf">Two-page review PDF</a><a href="https://gatech.instructure.com/courses/535456/files/75919549?module_item_id=6689108">Official sheet ↗</a><a href="formula-guide.pdf?v=a81b9a21f3f2">Sheet walkthrough</a></nav>
+<nav class="route" aria-label="Study options"><a href="annotated.pdf">Annotated final formula sheet</a><a href="narrated.html">Watch 12 solutions · 25:27</a><a href="#quiz">Test yourself · 10 questions</a><a href="final-recall.pdf">Two-page review PDF</a><a href="https://gatech.instructure.com/courses/535456/files/75919549?module_item_id=6689108">Official sheet ↗</a><a href="formula-guide.pdf?v=a81b9a21f3f2">Sheet walkthrough</a></nav>
 </header>
 <main>
 <section aria-labelledby="quick-title">
 <h2 id="quick-title">Four decisions to know cold</h2>
+<p class="intro"><strong>First priority for Section B.</strong> In the <a href="https://gatech.instructure.com/courses/535456/pages/16-november-8-december-2026?module_item_id=6626266">December 8 review at 1:27–2:38</a>, the instructor named HW7, HW8, DP2 and DP3. Expect four or five questions. Practise static and fatigue failure, shafts and connections, bearings, gears and fasteners. Earlier mechanics feed into these design problems. The sample illustrates the skills and the exact mix may vary.</p>
 <nav class="jump" aria-label="Sample final topics">
 <a href="#bolts"><span class="number">01</span><span><b>Bolts</b> · Check each load extreme. Once the joint opens, the bolt takes the whole pull.</span></a>
 <a href="#bearings"><span class="number">02</span><span><b>Bearings</b> · Ball life uses \(3\), roller life \(10/3\). Invert each exponent to find a rating.</span></a>
@@ -167,7 +168,13 @@ button:focus-visible{outline:3px solid #b75800;outline-offset:3px}
 </table>
 <p><strong>Recall.</strong> \(L_{10}\) is the life that 90% of a population is expected to reach. On the usual \(C_{10}\) basis, \(L_R=10^6\) revolutions. For \(n\) rpm and \(h\) hours, \(L_D=60nh\) revolutions.</p>
 <div class="rule">For life exponent \(a\), solve the printed rating law backward.<br>\(\displaystyle L_{10}=10^6\left(\frac{C_{10}}{F_e}\right)^a\) revolutions.</div>
-<p><strong>Static vs dynamic.</strong> \(C_0\) limits permanent indentation. For radial load only and unit static design factor, \(C_{0,\min}=F_r\). Use the dynamic rating \(C_{10}\) for fatigue life.</p>
+<details><summary>What are the two minimum catalog ratings?</summary>
+<p><strong>Static load.</strong> To limit permanent indentation, use the required safety factor \(n_0\) and the equivalent static load \(P_0\). With radial loading alone, \(P_0=F_r\).</p>
+<div class="rule">\(C_{0,\min}=n_0P_0\)<br>Q2(a) gives \(1\sqrt{500^2+800^2}=943.4\,\mathrm N\).</div>
+<p>With thrust, check the bearing’s static factors. A <a href="https://www.skf.com/hr/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/loads">single deep-groove ball bearing</a> uses the larger of \(F_r\) and \(0.6F_r+0.5F_a\). <a href="https://piazza.com/class/msxoznq3oca5br/post/131">Instructor guidance ↗</a></p>
+<p><strong>Dynamic load.</strong> The required rating depends on how many revolutions the bearing must survive. At 90% reliability use the equivalent dynamic load \(F_e\) and life exponent \(a\).</p>
+<div class="rule">\(\displaystyle C_{10,\min}=F_e\left(\frac{60nh}{10^6}\right)^{1/a}\)<br>Q2(b) gives \(943.4\sqrt[3]{1500}\,\mathrm N\), or \(10.80\,\mathrm{kN}\).</div>
+<p>Check both catalog columns independently. In part (c), use the new ratings and thrust specified in the question.</p></details>
 <p><strong>Ball bearing with thrust.</strong> Find the row with \(F_a/C_0\). Compare \(F_a/(VF_r)\) with its threshold \(e\) to choose \(X,Y\) in the sheet’s equivalent load equation. \(V\) accounts for which ring turns relative to the load.</p>
 <figure>
 <svg viewBox="0 0 400 129" role="img" aria-label="Use axial force over static rating to find the row and threshold e. Compare axial force over V times radial force with e to get X and Y.">

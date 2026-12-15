@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.180 --> 00:00:02.470
+The gear in the middle drives the shaft.
+
+00:00:02.470 --> 00:00:07.640
+The coupling on the left
+delivers 155 N·m at 300 rpm.
+
+00:00:07.640 --> 00:00:10.430
+Find the power, tooth forces,
+bearing reactions,
+
+00:00:10.430 --> 00:00:14.350
+peak bending moment, and where
+the shaft carries torque.
+
+00:00:16.628 --> 00:00:19.668
+First, how far does
+the shaft turn in one second?
+
+00:00:19.668 --> 00:00:24.348
+300 turns per minute
+means 5 turns per second.
+
+00:00:24.348 --> 00:00:28.588
+Each turn covers 2π radians,
+so the angular speed is 10π rad/s.
+
+00:00:29.583 --> 00:00:32.943
+Torque tells us how much work
+the shaft delivers per radian.
+
+00:00:32.943 --> 00:00:39.133
+Multiply by radians per second
+to get work per second, in watts.
+
+00:00:39.133 --> 00:00:42.023
+Converting to kilowatts gives
+4.87 kW at the coupling.
+
+00:00:43.388 --> 00:00:47.438
+Look at the rightward arrow
+at the top of the gear.
+
+00:00:47.438 --> 00:00:50.908
+This tangential force acts one
+pitch radius from the center.
+
+00:00:50.908 --> 00:00:55.198
+Divide the torque by that radius,
+0.05 m, to get 3,100 N.
+
+00:00:56.250 --> 00:00:59.150
+The tooth force points
+20° below the tangent.
+
+00:00:59.150 --> 00:01:01.650
+Its downward component
+is opposite that angle,
+
+00:01:01.650 --> 00:01:05.790
+so multiply the tangential
+force by tan 20°.
+
+00:01:05.790 --> 00:01:09.210
+That gives about 1,128
+N toward the center.
+
+00:01:10.445 --> 00:01:13.315
+Sketch the shaft in two
+separate loading planes.
+
+00:01:13.315 --> 00:01:17.335
+Each load acts halfway between
+the bearings, so each bearing takes half.
+
+00:01:17.335 --> 00:01:19.035
+In the end view,
+the bearings push left against
+
+00:01:19.035 --> 00:01:22.384
+the tangential load and up
+against the radial load.
+
+00:01:23.265 --> 00:01:26.955
+Each bearing pushes on the shaft
+in two perpendicular directions.
+
+00:01:26.955 --> 00:01:31.215
+They form the legs of a right
+triangle. Square each component,
+
+00:01:31.215 --> 00:01:35.625
+add, then take the square root
+to get about 1,649 N per bearing.
+
+00:01:36.800 --> 00:01:39.170
+Imagine cutting the shaft at the gear.
+
+00:01:39.170 --> 00:01:42.000
+Moving the cut from the left bearing
+
+00:01:42.000 --> 00:01:44.670
+toward the gear increases the lever arm.
+
+00:01:44.670 --> 00:01:50.360
+At the gear, multiply the bearing
+force by 0.18 m for roughly 297 N·m.
+
+00:01:51.345 --> 00:01:55.355
+The gear supplies torque and
+the left coupling takes it out.
+
+00:01:55.355 --> 00:01:57.115
+Neither bearing resists rotation.
+
+00:01:57.115 --> 00:02:01.195
+A cut between the coupling
+and gear carries all 155 N·m,
+
+00:02:01.195 --> 00:02:04.325
+while a cut to the right
+of the gear carries none.

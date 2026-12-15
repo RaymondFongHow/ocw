@@ -7,7 +7,7 @@ layout: null
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Hao Fang">
-<title>Sample final walkthroughs · ME 3180 · Open Courseware</title>
+<title>Narrated final practice · ME 3180 · Open Courseware</title>
 <link rel="stylesheet" href="../../assets/ocw-player.css?v=2">
 <link rel="stylesheet" href="../../assets/ocw-navigation.css">
 <link rel="stylesheet" href="../../assets/ocw-footer.css">
@@ -19,6 +19,16 @@ header nav,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2
 @media(max-width:480px){#spoken{min-height:5.25rem}}
 .links .cc{margin-left:0;color:var(--ink)}
 .links label{cursor:pointer}
+#questions h3{font-size:.93rem}
+#questions h3:not(:first-child){border-top:1px solid var(--border)}
+.episode .origin{display:block;color:var(--wine);font-size:.8rem;line-height:1.45;font-weight:600}
+.episode .subject{display:block}
+.episode .time{overflow-wrap:normal}
+#clarification{background:var(--cream);font-size:.93rem;margin:.75rem 0 0;padding:.65rem .85rem;border-left:3px solid var(--wine)}
+header nav a:first-child{font-weight:650}
+.dialog-head button{flex-shrink:0}
+#problem .katex{white-space:normal}
+#problem li{overflow-x:auto;overflow-y:clip}
 .episode,.chapter{min-height:44px;align-items:center;overflow-wrap:anywhere}
 .chapter[aria-current=true]{font-weight:650;background:var(--cream)}
 dialog{width:min(56rem,94vw);max-width:100%;max-height:90dvh;padding:0;border:1px solid var(--border);color:var(--ink);overscroll-behavior:contain}
@@ -44,8 +54,8 @@ body:has(dialog[open]){overflow:hidden}
 <header>
 <a class="ocw-home" href="../../"><span aria-hidden="true">←</span>OCW Home</a>
 <h1>ME 3180 Machine Design</h1>
-<p>Spring 2022 sample final · Walkthroughs by Hao Fang · <span class="time" id="runtime"></span></p>
-<nav aria-label="Study resources"><a href="../">Course lectures</a><a href="recall.html">What the formula sheet leaves out</a><a class="mobile" href="#questions">Choose a question</a></nav>
+<p>12 narrated solutions by Hao Fang · <span class="time" id="runtime"></span></p>
+<nav aria-label="Study resources"><a href="annotated.pdf">Annotated final formula sheet</a><a href="../">Course lectures</a><a href="recall.html">What the formula sheet leaves out</a><a class="mobile" href="#questions">Choose a question</a></nav>
 </header>
 <div class="layout">
 <main class="viewer">
@@ -54,6 +64,7 @@ body:has(dialog[open]){overflow:hidden}
 <div class="meta">
 <p class="tag" id="tag"></p>
 <h2 id="title" aria-live="polite"></h2>
+<p id="clarification" hidden></p>
 <div class="actions">
 <button type="button" id="show" aria-haspopup="dialog">Read full question</button>
 <a id="written">Written walkthrough</a>
@@ -77,8 +88,7 @@ body:has(dialog[open]){overflow:hidden}
 </main>
 <aside id="questions" aria-label="Question list">
 <h2>Questions</h2>
-<h3>Sample final <span class="time" id="total"></span></h3>
-<ol id="list"></ol>
+<div id="list"></div>
 </aside>
 </div>
 {% capture resources %}<a href="../">ME 3180</a><a href="recall.html">Formula sheet review</a>{% endcapture %}
@@ -86,11 +96,11 @@ body:has(dialog[open]){overflow:hidden}
 </div>
 <dialog id="reader" aria-labelledby="question-title">
 <form method="dialog" class="dialog-head">
-<h2 id="question-title"></h2><button autofocus>Close</button>
+<h2 id="question-title"></h2><button autofocus type="submit">Return to video</button>
 </form>
 <div id="problem"></div>
 </dialog>
-{% raw %}<script type="application/json" id="lessons">[{"id": 1, "title": "A bolted joint under a cyclic pull", "video": "01-bolted-joint.mp4", "vtt": "01-bolted-joint.vtt", "pdf": "01-bolted-joint.pdf", "duration": 185.04166666666666, "steps": [0.0, 13.958333333333334, 25.0, 39.625, 53.083333333333336, 66.70833333333333, 81.95833333333333, 96.45833333333333, 110.66666666666667, 124.25, 137.125, 152.29166666666666, 166.125], "chapters": [{"title": "Read the joint", "start": 0.0}, {"title": "Bolt stiffness", "start": 13.958333333333334}, {"title": "Bronze stiffness", "start": 39.625}, {"title": "Load sharing and separation", "start": 81.95833333333333}, {"title": "Bolt force and yield", "start": 124.25}, {"title": "Fatigue and the ASME ellipse", "start": 152.29166666666666}], "problem": {"title": "A bolted joint under a cyclic pull", "setup": "A fully threaded #10–24 UNC bolt clamps a bronze plate to an aluminum plate. The bolt has an initial tension of \\(1{,}100\\,\\mathrm{lbf}\\). An external force \\(P\\) pulls the plates apart and cycles between \\(500\\) and \\(1{,}500\\,\\mathrm{lbf}\\).", "data": ["SAE grade 5 bolt with \\(d=0.190\\,\\mathrm{in}\\), tensile area \\(A_t=0.0175\\,\\mathrm{in^2}\\) and \\(E_b=30\\,\\mathrm{Mpsi}\\).", "From the head down, the stack contains a steel washer, \\(0.25\\,\\mathrm{in}\\) of C510 bronze, \\(0.75\\,\\mathrm{in}\\) of 2024-T351 aluminum and another steel washer under the nut.", "Each washer is \\(0.049\\,\\mathrm{in}\\) thick. The elastic moduli of steel, bronze and aluminum are \\(30\\), \\(16\\) and \\(10\\,\\mathrm{Mpsi}\\), respectively."], "asks": ["Find the axial stiffness of the bolt in \\(\\mathrm{lbf/in}\\).", "Find the compressive stiffness of the bronze layer alone in \\(\\mathrm{lbf/in}\\).", "What is the safety factor against joint separation?", "What is the safety factor against bolt yielding?", "What is the fatigue safety factor for the bolt using the ASME ellipse and radial scaling of the stress cycle?"], "refs": ["For the member model, use a \\(30^\\circ\\) pressure cone starting at diameter \\(1.5d\\) and a bore of diameter \\(d\\)."], "resets": {"2": "For (c)–(e), use the prescribed stiffnesses \\(k_b=600{,}000\\,\\mathrm{lbf/in}\\) and \\(k_m=2{,}000{,}000\\,\\mathrm{lbf/in}\\) regardless of (a) and (b). The bolt has \\(S_y=92\\,\\mathrm{ksi}\\) and corrected \\(S_e=18.6\\,\\mathrm{ksi}\\)."}}}, {"id": 2, "title": "Selecting a ball bearing", "video": "02-ball-bearing.mp4", "vtt": "02-ball-bearing.vtt", "pdf": "02-ball-bearing.pdf", "duration": 129.83333333333334, "steps": [0.0, 15.166666666666666, 29.041666666666668, 42.166666666666664, 55.75, 68.91666666666667, 84.0, 98.54166666666667, 114.25], "chapters": [{"title": "The bearing problem", "start": 0.0}, {"title": "Required life and dynamic rating", "start": 42.166666666666664}, {"title": "New ratings and axial thrust", "start": 68.91666666666667}, {"title": "Life with thrust", "start": 114.25}], "problem": {"title": "Selecting a ball bearing", "setup": "A ball bearing supports a shaft turning at \\(2{,}500\\,\\mathrm{rpm}\\) inside a stationary housing. The inner ring turns with the shaft. The design calls for \\(10{,}000\\,\\mathrm{h}\\) of service at \\(90\\%\\) reliability.", "data": ["The shaft runs along \\(z\\). The bearing carries \\(F_x=500\\,\\mathrm{N}\\) and \\(F_y=800\\,\\mathrm{N}\\) in perpendicular radial directions.", "For (a) and (b), \\(F_z=0\\). Use a static design factor of 1 and a reference life for \\(C_{10}\\) of \\(10^6\\) revolutions."], "asks": ["Find the minimum static rating \\(C_0\\) in newtons.", "Find the minimum basic dynamic rating \\(C_{10}\\) in kilonewtons.", "How many shaft revolutions correspond to \\(L_{10}\\) under this combined loading?"], "resets": {"2": "For (c), retain the radial loads and add \\(F_z=440\\,\\mathrm{N}\\). Use a bearing rated \\(C_0=4\\,\\mathrm{kN}\\) and \\(C_{10}=8\\,\\mathrm{kN}\\) regardless of your earlier results."}, "refs": ["For (c), use \\(V=1\\) and the applicable row of Shigley Table 11–1. The threshold is \\(e=0.30\\). For \\(F_a/(VF_r)\\le e\\), use \\((X,Y)=(1,0)\\). Above it use \\((0.56,1.45)\\)."]}}, {"id": 3, "title": "A two-stage spur gear drive", "video": "03-spur-gears.mp4", "vtt": "03-spur-gears.vtt", "pdf": "03-spur-gears.pdf", "duration": 186.29166666666666, "steps": [0.0, 16.125, 29.666666666666668, 42.666666666666664, 56.583333333333336, 70.875, 86.16666666666667, 100.66666666666667, 114.45833333333333, 128.16666666666666, 142.375, 156.125, 170.54166666666666], "chapters": [{"title": "Shaft spacing", "start": 0.0}, {"title": "Input speed and direction", "start": 42.666666666666664}, {"title": "Tooth-root bending", "start": 70.875}, {"title": "Contact stress and safety", "start": 128.16666666666666}], "problem": {"title": "A two-stage spur gear drive", "setup": "Gear 1 drives gear 2 on shaft \\(B\\). Gear 3 is locked to the same shaft and drives gear 4. Both meshes are external. Gear 4 delivers \\(400\\,\\mathrm{lbf\\cdot in}\\) at \\(+360\\,\\mathrm{rpm}\\). Take its rotation as positive for every shaft.", "data": ["The tooth counts in order are \\(24,\\ 48,\\ 24,\\ 60\\). All four gears have diametral pitch \\(16\\,\\mathrm{in}^{-1}\\), pressure angle \\(20^\\circ\\) and face width \\(0.75\\,\\mathrm{in}\\).", "The gears are milled steel with \\(E=30\\,\\mathrm{Mpsi}\\) and \\(\\nu=0.30\\). The allowable stresses are \\(50\\,\\mathrm{ksi}\\) in bending and \\(150\\,\\mathrm{ksi}\\) in contact."], "asks": ["Find the center distance between gears 1 and 2 in inches.", "Find the speed of gear 1 in rpm and its direction relative to gear 4.", "What safety factor governs tooth-root bending in the last mesh?", "What is the contact stress safety factor in that mesh?"], "resets": {"2": "For (c) and (d), use the simplified tooth stress models for gears 3 and 4. Express each factor as allowable stress divided by applied stress."}, "refs": ["For milled teeth use \\(K_v=(1200+V)/1200\\) with pitch-line speed \\(V\\) in ft/min. For the \\(20^\\circ\\) full-depth profile, the Lewis factors are \\(Y_{24}=0.337\\) and \\(Y_{60}=0.422\\) (Shigley Table 14–2)."]}}, {"id": 4, "title": "A rotating shaft with retaining rings", "video": "04-shaft-fatigue.mp4", "vtt": "04-shaft-fatigue.vtt", "pdf": "04-shaft-fatigue.pdf", "duration": 188.79166666666666, "steps": [0.0, 15.375, 27.541666666666668, 41.75, 56.0, 69.45833333333333, 84.5, 99.75, 114.25, 129.33333333333334, 145.58333333333334, 158.04166666666666, 172.375], "chapters": [{"title": "Belt loads and critical sections", "start": 0.0}, {"title": "Check the retaining ring groove", "start": 69.45833333333333}, {"title": "Yield at the pulley", "start": 114.25}, {"title": "Fatigue over one revolution", "start": 145.58333333333334}], "problem": {"title": "A rotating shaft with retaining rings", "setup": "A belt drives a thin pulley secured by a set screw at midspan. Both belt runs pull upward, one with \\(500\\,\\mathrm{N}\\) and the other with \\(100\\,\\mathrm{N}\\), on opposite sides of the \\(120\\,\\mathrm{mm}\\) pitch diameter. The machine on the left absorbs the torque at a steady \\(600\\,\\mathrm{rpm}\\).", "data": ["The solid AISI 4140 shaft has diameter \\(15\\,\\mathrm{mm}\\). Bearing centers \\(A\\) and \\(F\\) are simple supports \\(500\\,\\mathrm{mm}\\) apart. Each bearing is \\(10\\,\\mathrm{mm}\\) wide.", "Grooves \\(B\\) and \\(E\\) lie at the inner bearing edges. Each has root diameter \\(14.3\\,\\mathrm{mm}\\), width \\(1.1\\,\\mathrm{mm}\\) and fillet radius \\(0.07\\,\\mathrm{mm}\\). Sections \\(C\\) and \\(D\\) lie immediately left and right of the pulley.", "The steel has \\(S_y=800\\,\\mathrm{MPa}\\), \\(S_{ut}=950\\,\\mathrm{MPa}\\) and corrected \\(S_e=270\\,\\mathrm{MPa}\\)."], "asks": ["Which of sections \\(A\\) through \\(F\\) would you expect to fail first? Justify your choice.", "At the section you chose in (a), find the safety factor against yielding.", "At the same section, find the fatigue safety factor using modified Goodman."], "refs": ["For a first estimate at a retaining ring, use \\(K_t=5\\) for bending and \\(K_{ts}=3\\) for torsion (Shigley Table 7–1). For this walkthrough, use these factors for the groove fatigue check as well. Treat the shaft at the pulley as smooth and neglect pulley width."]}}]</script>{% endraw %}
+{% raw %}<script type="application/json" id="lessons">[{"id": 1, "title": "A bolted joint under a cyclic pull", "video": "01-bolted-joint.mp4", "vtt": "01-bolted-joint.vtt", "pdf": "01-bolted-joint.pdf", "duration": 185.04166666666666, "steps": [0.0, 13.958333333333334, 25.0, 39.625, 53.083333333333336, 66.70833333333333, 81.95833333333333, 96.45833333333333, 110.66666666666667, 124.25, 137.125, 152.29166666666666, 166.125], "chapters": [{"title": "Read the joint", "start": 0.0}, {"title": "Bolt stiffness", "start": 13.958333333333334}, {"title": "Bronze stiffness", "start": 39.625}, {"title": "Load sharing and separation", "start": 81.95833333333333}, {"title": "Bolt force and yield", "start": 124.25}, {"title": "Fatigue and the ASME ellipse", "start": 152.29166666666666}], "problem": {"title": "A bolted joint under a cyclic pull", "setup": "A fully threaded #10–24 UNC bolt clamps a bronze plate to an aluminum plate. The bolt has an initial tension of \\(1{,}100\\,\\mathrm{lbf}\\). An external force \\(P\\) pulls the plates apart and cycles between \\(500\\) and \\(1{,}500\\,\\mathrm{lbf}\\).", "data": ["SAE grade 5 bolt with \\(d=0.190\\,\\mathrm{in}\\), tensile area \\(A_t=0.0175\\,\\mathrm{in^2}\\) and \\(E_b=30\\,\\mathrm{Mpsi}\\).", "From the head down, the stack contains a steel washer, \\(0.25\\,\\mathrm{in}\\) of C510 bronze, \\(0.75\\,\\mathrm{in}\\) of 2024-T351 aluminum and another steel washer under the nut.", "Each washer is \\(0.049\\,\\mathrm{in}\\) thick. The elastic moduli of steel, bronze and aluminum are \\(30\\), \\(16\\) and \\(10\\,\\mathrm{Mpsi}\\), respectively."], "asks": ["Find the axial stiffness of the bolt in \\(\\mathrm{lbf/in}\\).", "Find the compressive stiffness of the bronze layer alone in \\(\\mathrm{lbf/in}\\).", "What is the safety factor against joint separation?", "What is the safety factor against bolt yielding?", "What is the fatigue safety factor for the bolt using the ASME ellipse and radial scaling of the stress cycle?"], "refs": ["For the member model, use a \\(30^\\circ\\) pressure cone starting at diameter \\(1.5d\\) and a bore of diameter \\(d\\)."], "resets": {"2": "For (c)–(e), use the prescribed stiffnesses \\(k_b=600{,}000\\,\\mathrm{lbf/in}\\) and \\(k_m=2{,}000{,}000\\,\\mathrm{lbf/in}\\) regardless of (a) and (b). The bolt has \\(S_y=92\\,\\mathrm{ksi}\\) and corrected \\(S_e=18.6\\,\\mathrm{ksi}\\)."}}}, {"id": 2, "title": "Selecting a ball bearing", "video": "02-ball-bearing.mp4", "vtt": "02-ball-bearing.vtt", "pdf": "02-ball-bearing.pdf", "duration": 129.83333333333334, "steps": [0.0, 15.166666666666666, 29.041666666666668, 42.166666666666664, 55.75, 68.91666666666667, 84.0, 98.54166666666667, 114.25], "chapters": [{"title": "The bearing problem", "start": 0.0}, {"title": "Required life and dynamic rating", "start": 42.166666666666664}, {"title": "New ratings and axial thrust", "start": 68.91666666666667}, {"title": "Life with thrust", "start": 114.25}], "problem": {"title": "Selecting a ball bearing", "setup": "A ball bearing supports a shaft turning at \\(2{,}500\\,\\mathrm{rpm}\\) inside a stationary housing. The inner ring turns with the shaft. The design calls for \\(10{,}000\\,\\mathrm{h}\\) of service at \\(90\\%\\) reliability.", "data": ["The shaft runs along \\(z\\). The bearing carries \\(F_x=500\\,\\mathrm{N}\\) and \\(F_y=800\\,\\mathrm{N}\\) in perpendicular radial directions.", "For (a) and (b), \\(F_z=0\\). Use a static design factor of 1 and a reference life for \\(C_{10}\\) of \\(10^6\\) revolutions."], "asks": ["Find the minimum static rating \\(C_0\\) in newtons.", "Find the minimum basic dynamic rating \\(C_{10}\\) in kilonewtons.", "How many shaft revolutions correspond to \\(L_{10}\\) under this combined loading?"], "resets": {"2": "For (c), retain the radial loads and add \\(F_z=440\\,\\mathrm{N}\\). Use a bearing rated \\(C_0=4\\,\\mathrm{kN}\\) and \\(C_{10}=8\\,\\mathrm{kN}\\) regardless of your earlier results."}, "refs": ["For (c), use \\(V=1\\) and the applicable row of Shigley Table 11–1. The threshold is \\(e=0.30\\). For \\(F_a/(VF_r)\\le e\\), use \\((X,Y)=(1,0)\\). Above it use \\((0.56,1.45)\\)."]}}, {"id": 3, "title": "A two-stage spur gear drive", "video": "03-spur-gears.mp4", "vtt": "03-spur-gears.vtt", "pdf": "03-spur-gears.pdf", "duration": 186.29166666666666, "steps": [0.0, 16.125, 29.666666666666668, 42.666666666666664, 56.583333333333336, 70.875, 86.16666666666667, 100.66666666666667, 114.45833333333333, 128.16666666666666, 142.375, 156.125, 170.54166666666666], "chapters": [{"title": "Shaft spacing", "start": 0.0}, {"title": "Input speed and direction", "start": 42.666666666666664}, {"title": "Tooth-root bending", "start": 70.875}, {"title": "Contact stress and safety", "start": 128.16666666666666}], "problem": {"title": "A two-stage spur gear drive", "setup": "Gear 1 drives gear 2 on shaft \\(B\\). Gear 3 is locked to the same shaft and drives gear 4. Both meshes are external. Gear 4 delivers \\(400\\,\\mathrm{lbf\\cdot in}\\) at \\(+360\\,\\mathrm{rpm}\\). Take its rotation as positive for every shaft.", "data": ["The tooth counts in order are \\(24,\\ 48,\\ 24,\\ 60\\). All four gears have diametral pitch \\(16\\,\\mathrm{in}^{-1}\\), pressure angle \\(20^\\circ\\) and face width \\(0.75\\,\\mathrm{in}\\).", "The gears are milled steel with \\(E=30\\,\\mathrm{Mpsi}\\) and \\(\\nu=0.30\\). The allowable stresses are \\(50\\,\\mathrm{ksi}\\) in bending and \\(150\\,\\mathrm{ksi}\\) in contact."], "asks": ["Find the center distance between gears 1 and 2 in inches.", "Find the speed of gear 1 in rpm and its direction relative to gear 4.", "What safety factor governs tooth-root bending in the last mesh?", "What is the contact stress safety factor in that mesh?"], "resets": {"2": "For (c) and (d), use the simplified tooth stress models for gears 3 and 4. Express each factor as allowable stress divided by applied stress."}, "refs": ["For milled teeth use \\(K_v=(1200+V)/1200\\) with pitch-line speed \\(V\\) in ft/min. For the \\(20^\\circ\\) full-depth profile, the Lewis factors are \\(Y_{24}=0.337\\) and \\(Y_{60}=0.422\\) (Shigley Table 14–2)."]}}, {"id": 4, "title": "A rotating shaft with retaining rings", "video": "04-shaft-fatigue.mp4", "vtt": "04-shaft-fatigue.vtt", "pdf": "04-shaft-fatigue.pdf", "duration": 188.79166666666666, "steps": [0.0, 15.375, 27.541666666666668, 41.75, 56.0, 69.45833333333333, 84.5, 99.75, 114.25, 129.33333333333334, 145.58333333333334, 158.04166666666666, 172.375], "chapters": [{"title": "Belt loads and critical sections", "start": 0.0}, {"title": "Check the retaining ring groove", "start": 69.45833333333333}, {"title": "Yield at the pulley", "start": 114.25}, {"title": "Fatigue over one revolution", "start": 145.58333333333334}], "problem": {"title": "A rotating shaft with retaining rings", "setup": "A belt drives a thin pulley secured by a set screw at midspan. Both belt runs pull upward, one with \\(500\\,\\mathrm{N}\\) and the other with \\(100\\,\\mathrm{N}\\), on opposite sides of the \\(120\\,\\mathrm{mm}\\) pitch diameter. The machine on the left absorbs the torque at a steady \\(600\\,\\mathrm{rpm}\\).", "data": ["The solid AISI 4140 shaft has diameter \\(15\\,\\mathrm{mm}\\). Bearing centers \\(A\\) and \\(F\\) are simple supports \\(500\\,\\mathrm{mm}\\) apart. Each bearing is \\(10\\,\\mathrm{mm}\\) wide.", "Grooves \\(B\\) and \\(E\\) lie at the inner bearing edges. Each has root diameter \\(14.3\\,\\mathrm{mm}\\), width \\(1.1\\,\\mathrm{mm}\\) and fillet radius \\(0.07\\,\\mathrm{mm}\\). Sections \\(C\\) and \\(D\\) lie immediately left and right of the pulley.", "The steel has \\(S_y=800\\,\\mathrm{MPa}\\), \\(S_{ut}=950\\,\\mathrm{MPa}\\) and corrected \\(S_e=270\\,\\mathrm{MPa}\\)."], "asks": ["Which of sections \\(A\\) through \\(F\\) would you expect to fail first? Justify your choice.", "At the section you chose in (a), find the safety factor against yielding.", "At the same section, find the fatigue safety factor using modified Goodman."], "refs": ["For a first estimate at a retaining ring, use \\(K_t=5\\) for bending and \\(K_{ts}=3\\) for torsion (Shigley Table 7–1). For this walkthrough, use these factors for the groove fatigue check as well. Treat the shaft at the pulley as smooth and neglect pulley width."]}}, {"id": 5, "route": "case1", "key": "transfer-1", "title": "Gear forces and bearing reactions", "label": "Gearbox case · Q1", "video": "05-gear-forces.mp4", "pdf": "05-gear-forces.pdf", "vtt": "05-gear-forces.vtt", "duration": 126.45833333333333, "steps": [0.0, 16.458333333333332, 29.333333333333332, 43.208333333333336, 56.0, 70.375, 83.125, 96.75, 111.125], "chapters": [{"title": "From speed to power", "start": 0.0}, {"title": "Tooth forces", "start": 43.208333333333336}, {"title": "Bearing reactions", "start": 70.375}, {"title": "Bending and torque", "start": 96.75}], "problem": {"setup": "A central spur gear \\(G\\) drives an output shaft supported by simple bearings \\(A\\) and \\(B\\), each \\(180\\,\\mathrm{mm}\\) from \\(G\\). A coupling left of \\(A\\) transmits only torque.", "data": ["The shaft delivers \\(155\\,\\mathrm{N\\,m}\\) at \\(300\\,\\mathrm{rpm}\\). The gear has a \\(100\\,\\mathrm{mm}\\) pitch diameter and a \\(20^\\circ\\) pressure angle.", "In the end view the tooth load on \\(G\\) has a rightward tangential component and a downward radial component. Ignore weight, losses, friction and thrust."], "asks": ["Find output power in kW and both tooth-force components in N.", "Sketch each loading plane. Find the bearing reactions on the shaft and their resultant magnitudes in N. Find peak resultant bending moment in \\(\\mathrm{N\\,m}\\) and state which portion carries torque."]}}, {"id": 6, "route": "case2", "key": "transfer-2", "title": "Choose the shaft blank", "label": "Gearbox case · Q2", "video": "06-shaft-sizing.mp4", "pdf": "06-shaft-sizing.pdf", "vtt": "06-shaft-sizing.vtt", "duration": 138.75, "steps": [0.0, 15.5, 30.416666666666668, 44.291666666666664, 58.75, 74.04166666666667, 89.70833333333333, 106.45833333333333, 121.95833333333333], "chapters": [{"title": "Follow the paint mark", "start": 0.0}, {"title": "Test the smaller shaft", "start": 44.291666666666664}, {"title": "Check peak stress", "start": 89.70833333333333}, {"title": "Size the shaft", "start": 106.45833333333333}], "problem": {"setup": "A solid round shaft rotates under a bending moment of \\(296.91\\,\\mathrm{N\\,m}\\) fixed in space and steady torque \\(155\\,\\mathrm{N\\,m}\\). A paint mark lies at the shoulder immediately left of the gear.", "data": ["Choose a shoulder diameter of \\(36\\) or \\(40\\,\\mathrm{mm}\\). The geometry scales with diameter. Keep all material properties and stress factors fixed.", "Use corrected \\(S_e=220\\,\\mathrm{MPa}\\), \\(S_{ut}=660\\,\\mathrm{MPa}\\) and \\(S_y=420\\,\\mathrm{MPa}\\).", "Fatigue factors are \\(K_f=1.55\\), \\(K_{fs}=1.30\\). Elastic factors are \\(K_t=1.80\\), \\(K_{ts}=1.50\\).", "Use distortion-energy equivalent stresses and modified Goodman fatigue. Require at least \\(2.0\\) against both fatigue and first-cycle yield."], "asks": ["Sketch the bending and torsional stresses at the paint mark over one turn. Identify mean and alternating components.", "Calculate both safety factors at \\(36\\,\\mathrm{mm}\\). Find the smallest qualifying stock size using the dependence on diameter."]}}, {"id": 7, "route": "case3", "key": "transfer-3", "title": "Ball bearing selection and pair reliability", "label": "Gearbox case · Q3", "video": "07-bearing-pair.mp4", "pdf": "07-bearing-pair.pdf", "vtt": "07-bearing-pair.vtt", "duration": 132.875, "steps": [0.0, 14.916666666666666, 30.291666666666668, 43.083333333333336, 55.916666666666664, 70.375, 84.875, 100.66666666666667, 116.45833333333333], "chapters": [{"title": "Choose a pair of bearings", "start": 0.0}, {"title": "Load and required life", "start": 14.916666666666666}, {"title": "Compare the offers", "start": 55.916666666666664}, {"title": "Reliability of the pair", "start": 100.66666666666667}], "problem": {"setup": "Two ball bearings support a shaft at \\(300\\,\\mathrm{rpm}\\). Each bearing carries a constant radial load of \\(1.6495\\,\\mathrm{kN}\\) with no thrust. Both offers fit the journals.", "data": ["Each bearing must reach \\(3{,}600\\,\\mathrm{h}\\) at \\(90\\%\\) survival. Use a single load multiplier of \\(1.20\\) and life exponent \\(3\\).", "Offer A costs $24 per bearing, with dynamic rating \\(C_{10}=7.80\\,\\mathrm{kN}\\) and static rating \\(C_0=5.90\\,\\mathrm{kN}\\).", "Offer B costs $33 per bearing, with \\(C_{10}=8.20\\,\\mathrm{kN}\\) and \\(C_0=5.60\\,\\mathrm{kN}\\)."], "asks": ["Choose the least expensive qualifying pair. Find its cost and the selected bearing’s \\(L_{10}\\) life in hours.", "Both bearings must work. At a time when each has exactly \\(90\\%\\) survival, what is the pair’s survival probability if failures are independent? What individual survival would provide \\(90\\%\\) for the pair?"]}}, {"id": 8, "route": "case4", "key": "transfer-4", "title": "Investigate the leaking cover", "label": "Gearbox case · Q4", "video": "08-cover-preload.mp4", "pdf": "08-cover-preload.pdf", "vtt": "08-cover-preload.vtt", "duration": 128.91666666666666, "steps": [0.0, 14.25, 29.0, 43.125, 58.25, 71.54166666666667, 85.16666666666667, 98.41666666666667, 111.125], "chapters": [{"title": "The leaking cover", "start": 0.0}, {"title": "Find the opening load", "start": 43.125}, {"title": "Find an acceptable preload", "start": 71.54166666666667}, {"title": "Check tighter control", "start": 98.41666666666667}], "problem": {"setup": "A hydraulic test pulls a rigid cover away from its base with a centered \\(96\\,\\mathrm{kN}\\) force. Four bolts share this external load equally, even with variations in preload. Ignore bending and prying.", "data": ["While local contact holds, model one bolt and its clamped material as linear springs with \\(k_b=200\\,\\mathrm{kN/mm}\\) and \\(k_m=800\\,\\mathrm{kN/mm}\\). Each bolt’s proof load is \\(30\\,\\mathrm{kN}\\).", "For the preload specification, each location must keep strictly positive compression throughout the test and each bolt must stay at or below proof."], "asks": ["With \\(18\\,\\mathrm{kN}\\) initial tension in each bolt, at what total applied force does contact open? Find the force per bolt at full test load.", "Can any target preload satisfy both requirements with \\(\\pm20\\%\\) scatter? Test \\(22.2\\,\\mathrm{kN}\\) per bolt with \\(\\pm10\\%\\) scatter. Give the minimum remaining compression and maximum bolt force in kN for the tighter band."]}}, {"id": 9, "route": "case5", "key": "hw8c-3", "title": "Joint constant for a tapped cap screw", "label": "HW8c · Q3", "video": "09-joint-stiffness.mp4", "pdf": "09-joint-stiffness.pdf", "vtt": "09-joint-stiffness.vtt", "duration": 86.5, "steps": [0.0, 15.375, 29.583333333333332, 43.291666666666664, 56.458333333333336, 71.04166666666667], "chapters": [{"title": "Effective grip", "start": 0.0}, {"title": "Compression cones", "start": 29.583333333333332}, {"title": "Load sharing", "start": 56.458333333333336}], "problem": {"setup": "A fully threaded 1¼–7 cap screw passes through one washer and plate 1 into tapped plate 2.", "data": ["\\(d=1.25\\,\\mathrm{in}\\), \\(A_t=0.969\\,\\mathrm{in^2}\\), \\(t_w=0.165\\,\\mathrm{in}\\).", "Plate thicknesses \\((t_1,t_2)=(0.94,1.56)\\,\\mathrm{in}\\).", "\\(E_b=E_w=30\\,\\mathrm{Mpsi}\\), \\((E_1,E_2)=(10.7,24)\\,\\mathrm{Mpsi}\\).", "Use bore \\(d\\) and symmetric compression cones with \\(D_0=1.5d\\) and half-angle \\(30^\\circ\\).", "Model the load transfer plane at a depth \\(\\min(t_2,d)/2\\) into plate 2."], "asks": ["What fraction \\(C\\) of a small separating load increases the fastener tension while the joint stays closed?"]}}, {"id": 10, "route": "case6", "key": "hw8e-5", "title": "Governing check for an M8 tapped joint", "label": "HW8e · Q5", "video": "10-joint-failure.mp4", "pdf": "10-joint-failure.pdf", "vtt": "10-joint-failure.vtt", "duration": 92.16666666666667, "steps": [0.0, 14.708333333333334, 27.5, 44.666666666666664, 58.0, 72.75], "chapters": [{"title": "Three checks on a tapped screw", "start": 0.0}, {"title": "From external pull to screw stress", "start": 44.666666666666664}, {"title": "Which mode governs?", "start": 72.75}], "problem": {"setup": "A fully threaded class 8.8 \\(\\mathrm{M8}\\times1\\) screw passes through one washer and plate 1 into tapped plate 2. Positive axial load pulls the plates apart.", "data": ["\\(d=8\\,\\mathrm{mm}\\), \\(A_t=39.2\\,\\mathrm{mm^2}\\), \\(t_w=2.30\\,\\mathrm{mm}\\), \\((t_1,t_2)=(18,26)\\,\\mathrm{mm}\\).", "\\(E_b=E_w=210\\,\\mathrm{GPa}\\), \\((E_1,E_2)=(98,139.3)\\,\\mathrm{GPa}\\).", "Use bore \\(d\\) and symmetric compression cones with \\(D_0=1.5d\\) and half-angle \\(30^\\circ\\).", "Model the load transfer plane at a depth \\(\\min(t_2,d)/2\\) into plate 2.", "Preload \\(F_i=20{,}900\\,\\mathrm{N}\\). Load \\(P\\) cycles from \\(9300\\) to \\(27{,}000\\,\\mathrm{N}\\).", "Use \\((S_e,S_{ut},S_y)=(129,830,660)\\,\\mathrm{MPa}\\) with thread effects included."], "asks": ["Which mode governs, and what is the minimum safety factor for separation, peak tensile yield or radial modified Goodman fatigue?"]}, "noteStep": 5, "note": "The mean stress (659.63 MPa) nearly coincides with yield (660 MPa). Measure the amplitude from the mean to the peak, a rise of 61.67 MPa."}, {"id": 11, "route": "case7", "key": "hw6e-3", "title": "Critical buckling of a column", "label": "HW6e · Q3", "video": "11-buckling.mp4", "pdf": "11-buckling.pdf", "vtt": "11-buckling.vtt", "duration": 72.08333333333333, "steps": [0.0, 13.583333333333334, 28.416666666666668, 42.958333333333336, 56.166666666666664], "chapters": [{"title": "Column under compression", "start": 0.0}, {"title": "Find the weak axis", "start": 13.583333333333334}, {"title": "Choose the column model", "start": 42.958333333333336}], "problem": {"setup": "A straight channel column is pinned at the left and fixed at the right and loaded in concentric compression. Use the Euler and Johnson column models.", "data": ["\\(L=37.3\\,\\mathrm{in}\\), \\(A=1.22\\,\\mathrm{in^2}\\).", "\\(I_y=1.5\\,\\mathrm{in^4}\\), \\(I_z=0.994\\,\\mathrm{in^4}\\).", "\\(E=36.6\\times10^6\\,\\mathrm{psi}\\), \\(S_y=62.7\\,\\mathrm{ksi}\\).", "Use the recommended end-condition constant \\(C=1.2\\) in both planes."], "asks": ["Find the critical compressive load per unit area \\(P_{\\mathrm{cr}}/A\\) as a positive value in \\(\\mathrm{ksi}\\)."]}}, {"id": 12, "route": "case8", "key": "hw7a-6", "title": "Roller selection from a kilonewton load", "label": "HW7a · Q6", "video": "12-roller-life.mp4", "pdf": "12-roller-life.pdf", "vtt": "12-roller-life.vtt", "duration": 59.583333333333336, "steps": [0.0, 15.666666666666666, 30.0, 42.875], "chapters": [{"title": "The roller bearing", "start": 0.0}, {"title": "Solve for the dynamic rating", "start": 30.0}], "problem": {"setup": "A roller bearing runs under a steady radial load with no thrust. Use a one-million-revolution rating basis at \\(90\\%\\) reliability.", "data": ["Radial force \\(F=7.5\\,\\mathrm{kN}\\).", "Required life \\(L_{10}=270\\) million revolutions."], "asks": ["Find the minimum basic dynamic load rating \\(C_{10}\\) in newtons."]}}]</script>{% endraw %}
 {% assign build_key = site.time | date: "%Y%m%d%H%M%S" %}
 <script src="../video-versions.js?v={{ build_key }}"></script>
 <script>
@@ -107,7 +117,17 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
   const $ = id => document.getElementById(id);
   const lessons = JSON.parse($("lessons").textContent);
   const video = $("video"), reader = $("reader"), cc = $("cc");
-  let lesson, captions;
+  let lesson, captions, resume = null;
+  const key = item => item.key || "final-" + item.id;
+  const hash = item => "#" + (item.route || "q" + item.id);
+  const label = item => item.label || "Sample final · Q" + item.id;
+  const sequence = [...lessons.filter(item => item.key !== "hw6e-3"), ...lessons.filter(item => item.key === "hw6e-3")];
+  const groups = [
+    ["Sample final · Spring 2022", lessons.slice(0, 4)],
+    ["Gearbox case", lessons.slice(4, 8)],
+    ["Final practice · HW7–8", sequence.slice(8, 11)],
+    ["Midterm review · optional", sequence.slice(11)]
+  ];
   const clock = seconds => {
     const s = Math.max(0, Math.round(seconds)), two = n => String(n).padStart(2, "0");
     return (s >= 3600 ? Math.floor(s / 3600) + ":" + two(Math.floor(s / 60) % 60) : Math.floor(s / 60)) + ":" + two(s % 60);
@@ -119,14 +139,19 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
     parent.append(element);
     return element;
   }
+  reader.addEventListener("close", () => {
+    if (resume === lesson) play();
+    resume = null;
+  });
   function question() {
+    resume = video.paused ? null : lesson;
     video.pause();
     const p = lesson.problem, box = $("problem");
-    $("question-title").textContent = "Q" + lesson.id + " · " + p.title;
+    $("question-title").textContent = label(lesson) + " · " + lesson.title;
     box.replaceChildren();
     const img = add(add(box, "div", "", "sketch"), "img");
-    img.alt = p.title + " schematic";
-    img.src = "../Worked/final-" + lesson.id + "/1.webp";
+    img.alt = lesson.title + " schematic";
+    img.src = "../Worked/" + key(lesson) + "/1.webp";
     add(box, "p", p.setup);
     add(box, "h3", "Given");
     const data = add(box, "ul");
@@ -135,7 +160,7 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
     p.asks.forEach((ask, i) => {
       if (p.resets?.[i]) add(box, "p", p.resets[i], "reset");
       const line = add(box, "p");
-      add(line, "strong", "(" + String.fromCharCode(97 + i) + ") ");
+      if (p.asks.length > 1) add(line, "strong", "(" + String.fromCharCode(97 + i) + ") ");
       line.append(ask);
     });
     if (p.refs?.length) {
@@ -154,7 +179,8 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
   function sync() {
     const t = video.currentTime + .001;
     const step = Math.max(1, lesson.steps.filter(start => start <= t).length);
-    const written = $("written"), url = "../Worked/#final-" + lesson.id + "/" + step;
+    $("clarification").hidden = !lesson.note || step < lesson.noteStep;
+    const written = $("written"), url = "../Worked/#" + key(lesson) + "/" + step;
     if (written.getAttribute("href") !== url) {
       written.href = url;
       written.textContent = "Written walkthrough · Step " + step;
@@ -162,15 +188,19 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
     const active = Math.max(0, lesson.chapters.filter(c => c.start <= t).length - 1);
     $("chapters").querySelectorAll("button").forEach((button, i) => button.setAttribute("aria-current", i === active));
   }
-  function select(item, start = false) {
+  function select(item, start = false, step = 1) {
+    resume = null;
     if (reader.open) reader.close();
     video.pause();
     lesson = item;
     $("status").textContent = "";
-    $("tag").textContent = "Question " + item.id + " of " + lessons.length + " · " + clock(item.duration);
+    $("tag").textContent = label(item) + " · " + clock(item.duration);
+    $("clarification").hidden = true;
+    $("clarification").textContent = item.note || "";
+    document.title = label(item) + " · " + item.title + " · ME 3180";
     $("title").textContent = item.title;
     video.setAttribute("aria-label", item.title);
-    $("list").querySelectorAll("a").forEach(a => a.setAttribute("aria-current", a.hash === "#q" + item.id));
+    $("list").querySelectorAll("a").forEach(a => a.setAttribute("aria-current", a.hash === hash(item)));
     const src = window.ocwVersionedVideo?.(item.video) || item.video;
     $("mp4").href = src;
     $("pdf").hidden = !item.pdf;
@@ -187,6 +217,11 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
     captions.onerror = () => { $("status").textContent = "Captions unavailable. Download the English captions to follow along."; };
     video.replaceChildren(captions);
     video.src = src;
+    video.onloadedmetadata = () => {
+      if (lesson !== item) return;
+      if (step > 1) video.currentTime = item.steps[step - 1];
+      sync();
+    };
     video.load();
     configureCaptions();
     $("chapters").replaceChildren();
@@ -206,22 +241,36 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
     sync();
     if (start) play();
   }
-  const fromHash = () => lessons.find(item => location.hash === "#q" + item.id);
-  $("runtime").textContent = $("total").textContent = clock(lessons.reduce((sum, item) => sum + item.duration, 0));
-  for (const item of lessons) {
-    const a = add(add($("list"), "li"), "a", "", "episode");
-    a.href = "#q" + item.id;
-    add(a, "span", "Q" + item.id, "time");
-    add(a, "span", item.title);
-    add(a, "span", clock(item.duration), "time");
-    a.onclick = event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      history.replaceState(null, "", a.hash);
-      if (lesson !== item) select(item, true);
-      else play();
-      video.scrollIntoView({block:"nearest"});
-    };
+  function fromHash() {
+    const [fragment, position] = location.hash.split("/");
+    const item = lessons.find(entry => hash(entry) === fragment) || lessons[0];
+    const step = Math.max(1, Math.min(item.steps.length, parseInt(position, 10) || 1));
+    return {item, step};
+  }
+  const duration = items => clock(items.reduce((sum, item) => sum + item.duration, 0));
+  $("runtime").textContent = duration(lessons);
+  for (const [name, items] of groups) {
+    const heading = add($("list"), "h3", name);
+    add(heading, "span", duration(items), "time");
+    const list = add($("list"), "ol");
+    list.setAttribute("aria-label", name);
+    for (const item of items) {
+      const a = add(add(list, "li"), "a", "", "episode");
+      a.href = hash(item);
+      add(a, "span", String(sequence.indexOf(item) + 1).padStart(2, "0"), "time");
+      const description = add(a, "span");
+      add(description, "span", label(item), "origin");
+      add(description, "span", item.title, "subject");
+      add(a, "span", clock(item.duration), "time");
+      a.onclick = event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        history.replaceState(null, "", a.hash);
+        if (lesson !== item) select(item, true);
+        else play();
+        video.scrollIntoView({block:"nearest"});
+      };
+    }
   }
   $("show").onclick = question;
   $("written").onclick = () => video.pause();
@@ -248,16 +297,17 @@ for (const [path, version] of Object.entries(window.ocwVideoVersions || {})) {
   video.onplaying = () => { $("status").textContent = ""; };
   video.onerror = () => { $("status").textContent = "Video unavailable. Open the written walkthrough or try the MP4 download."; };
   video.onended = () => {
-    const next = lessons[lessons.indexOf(lesson) + 1];
+    const next = sequence[sequence.indexOf(lesson) + 1];
     if (!next || !$("next").checked || reader.open) return;
-    history.replaceState(null, "", "#q" + next.id);
+    history.replaceState(null, "", hash(next));
     select(next, true);
   };
-  window.onhashchange = () => {
-    const target = fromHash();
-    if (target && target !== lesson) select(target);
-  };
-  select(fromHash() || lessons[0]);
+  function route() {
+    const {item, step} = fromHash();
+    select(item, false, step);
+  }
+  window.onhashchange = route;
+  route();
 })();
 </script>
 </body>

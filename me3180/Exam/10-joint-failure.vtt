@@ -1,0 +1,96 @@
+WEBVTT
+
+00:00:00.340 --> 00:00:03.400
+A screw holds two plates
+together under a repeating pull.
+
+00:00:03.400 --> 00:00:05.330
+Which limit comes first?
+
+00:00:05.330 --> 00:00:09.010
+The plates might separate,
+the screw might yield at peak load,
+
+00:00:09.010 --> 00:00:12.600
+or the stress cycle might exceed
+the modified Goodman fatigue limit.
+
+00:00:14.888 --> 00:00:17.088
+The screw threads into the lower plate.
+
+00:00:17.088 --> 00:00:21.108
+Only 4 mm of that plate count
+toward our effective grip.
+
+00:00:21.108 --> 00:00:23.298
+Add the washer and the top plate.
+
+00:00:23.298 --> 00:00:26.758
+Use the tensile area throughout
+because the screw is fully threaded.
+
+00:00:27.730 --> 00:00:30.180
+Split the compressed
+material where the cones
+
+00:00:30.180 --> 00:00:32.370
+meet and wherever the material changes.
+
+00:00:32.370 --> 00:00:35.400
+Add the four reciprocal
+stiffnesses, then invert.
+
+00:00:35.400 --> 00:00:39.140
+Divide screw stiffness by
+the combined stiffness.
+
+00:00:39.140 --> 00:00:43.510
+When the plates touch, the screw
+takes about 27% of each load increase.
+
+00:00:44.807 --> 00:00:47.137
+Check contact before using that fraction.
+
+00:00:47.137 --> 00:00:52.237
+The opening load is about
+28,754 N, above the peak pull.
+
+00:00:52.237 --> 00:00:57.227
+So use preload plus the screw’s share
+of the pull at both ends of the cycle.
+
+00:00:58.310 --> 00:01:00.700
+Use the screw forces for the stress cycle.
+
+00:01:00.700 --> 00:01:04.700
+Divide their half difference and
+their average by the tensile area.
+
+00:01:04.700 --> 00:01:07.440
+The peak is the mean plus the amplitude.
+
+00:01:07.440 --> 00:01:09.230
+It exceeds the yield strength,
+
+00:01:09.230 --> 00:01:11.590
+even though the joint
+remains closed in this model.
+
+00:01:12.990 --> 00:01:16.220
+For modified Goodman, divide
+amplitude by endurance strength
+
+00:01:16.220 --> 00:01:20.110
+and mean stress by ultimate
+strength. Invert the sum.
+
+00:01:20.110 --> 00:01:23.970
+Fatigue gives the smallest
+factor, about 0.79.
+
+00:01:23.970 --> 00:01:27.810
+Yield also fails, so treat this as
+an elastic screening result.
+
+00:01:27.810 --> 00:01:30.000
+It does not predict cycles to failure.
