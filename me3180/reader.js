@@ -228,13 +228,17 @@
       prev.disabled=n===1 && !row.previous;
       prev.textContent=n===1 && row.previous ? "← "+row.previous : "← Back";
       next.textContent=n!==all ? "Next →" : row.next ? row.next+" →" : row.end || "Practice";
-      const img = new Image();
+      let img = new Image();
       function commit(ok){
         if (id!==ticket || !row)return;
         if(ok){
           img.id="board";
           img.alt=row.title+", step "+n+". "+row.chapters[section].label;
-          img.width=1920;img.height=1080;
+          if (row.page) {
+            img.setAttribute("role","img");
+            img.setAttribute("aria-label",img.alt);
+            img.style.visibility="";
+          } else {img.width=1920;img.height=1080;}
           get("board").replaceWith(img);
         }else{
           get("board").style.visibility="hidden";
@@ -258,8 +262,13 @@
         if(onChange)onChange({key:row.key,step:n,section,ok});
         preload=[];
         for(const i of [n+1,n-1]) if(i>=1 && i<=all) {
-          const cache=new Image();cache.src=row.image(i);preload.push(cache);
+          if (row.page) row.page(i).catch(()=>{});
+          else {const cache=new Image();cache.src=row.image(i);preload.push(cache);}
         }
+      }
+      if (row.page) {
+        row.page(n).then(canvas=>{img=canvas;commit(true);},()=>commit(false));
+        return;
       }
       img.onload=async()=>{
         if(id!==ticket)return;
@@ -270,9 +279,10 @@
       img.src=row.image(n);
     }
     function open(lesson,n=1){
-      if(!lesson?.notes?.length || lesson.chapters?.[0]?.step!==1 || typeof lesson.image!=="function" ||
+      if(!lesson?.notes?.length || lesson.chapters?.[0]?.step!==1 || typeof (lesson.page || lesson.image)!=="function" ||
          !/^[\w.-]+$/.test(lesson.key)) throw Error("Check lesson data for OCW reader.");
       if(row?.key===lesson.key){show(n);return;}
+      row?.release?.();
       row=lesson;lastPos=null;showing=null;box.hidden=true;
       visible=0;
       get("board").style.visibility="hidden";
@@ -287,6 +297,7 @@
     }
     function close(){
       clearEdge();
+      row?.release?.();
       ticket++;row=null;showing=null;lastPos=null;step=visible=0;preload=[];
       reader.hidden=true;
       if(expanded)zoom(false);
