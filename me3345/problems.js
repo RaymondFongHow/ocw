@@ -16,7 +16,7 @@
   }
   function visit(id){
     const t=el(id);t.scrollIntoView({block:"start"});
-    (id==="find"?search:t).focus({preventScroll:true});
+    (id==="find"&&!window.finalReview?search:t).focus({preventScroll:true});
   }
   for(const id of ["jump-index","jump-papers","jump-scope"]){
     el(id).addEventListener("click",e=>{e.preventDefault();visit(el(id).hash.slice(1));});
@@ -88,8 +88,10 @@
       link(related,"Worked PDF","materials/01-prerequisites.pdf#page="+(page+2));
     }
     const guide=p.key.startsWith("start-")?null:/^(re-|hwc-|paper-r)/.test(p.key)?"05-radiation-guide":/^(ve-|review-|paper-f)/.test(p.key)?"08-final-guide":"02-conduction-guide";
-    if(guide)link(related,"Formula guide","materials/"+guide+".pdf");
+    if(window.finalReview)link(related,"Final cribsheet","materials/final-review.pdf");
+    else if(guide)link(related,"Formula guide","materials/"+guide+".pdf");
     const a=link(related,"Find another question","#find");
+    if(window.finalReview)a.textContent="Attempt tracker";
     a.addEventListener("click",e=>{e.preventDefault();visit("find");});
     el("reference").hidden=false;
   }
@@ -122,7 +124,14 @@
     },
     onChange({key,step}){
       if(key!==current?.key)return;
+      el("reference").hidden=false;
       solution(current,step);
+      window.finalReview?.render(key,step);
+      if(pendingSection){
+        const section=pendingSection;pendingSection="";
+        history.replaceState(history.state,"","#"+section);
+        visit(section);
+      }
     }
   });
   el("ocw-reader").setAttribute("aria-label","Step-by-step solution");
@@ -287,7 +296,7 @@
         key:p.key,label,title:p.title,anchors:p.anchors,
         notes:[p.label,...p.rows.map(r=>r[3])],focus:["",...p.rows.map(r=>r[2])],
         chapters:[{step:1,label:"Question"},...p.rows.map((r,i)=>({step:i+2,label:(i+1)+" · "+r[0]}))],
-        image:views(image,p.cuts),previous:adjacent(-1)?"Prior":null,next:adjacent(1)?"Next Q":null,end:"Index",
+        image:views(image,p.cuts),previous:adjacent(-1)?"Prior":null,next:adjacent(1)?"Next Q":null,end:window.finalReview?"Tracker":"Index",
         hint:adjacent(1)?"Next Q opens the next problem in "+p.group+".":"End of "+p.group+". Choose another set in the index."
       },n);
       if(focus)reader.focus();
@@ -300,12 +309,14 @@
     };
     image.src=p.url;
   }
+  let pendingSection="";
   function route(focus){
     dismiss();
     const {key,step}=OCWReader.anchor();
+    pendingSection=["coverage","resources","find"].includes(key)?key:"";
     const p=byKey.get(key)||items[0];
-    open(p,Math.min(p.cuts.length,step),focus);
-    if(["coverage","resources","find"].includes(key))visit(key);
+    open(p,window.finalReview?.isTimed()?1:Math.min(p.cuts.length,step),focus);
+
   }
   window.addEventListener("hashchange",()=>route(true));
   document.addEventListener("click",e=>{

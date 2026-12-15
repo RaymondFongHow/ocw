@@ -1,0 +1,70 @@
+#session,.skill,#answers,#progress{border-top:1px solid var(--border)}
+#session{background:white;border:1px solid var(--border);padding:15px 2%;margin-bottom:18px}
+.bar,#running,#jump,.actions,#confirm form,.mrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bar,.mrow{justify-content:space-between}
+#mode{font-size:1.24rem;color:var(--wine)}
+#pace{margin-left:14px;color:var(--muted)}
+#clock{font-weight:700;font-variant-numeric:tabular-nums;font-size:1.3rem;color:var(--wine)}
+#jump{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
+#jump a{padding:7px 4px;text-align:center;color:var(--wine);text-decoration:none;background:var(--cream);border-bottom:3px solid transparent;font-weight:650}
+#jump a[aria-current]{background:var(--warm);border-color:var(--wine)}
+#jump small{margin-left:.5rem;color:var(--muted);font-size:.84rem;font-weight:500}
+#status,#find p,#answers p{margin-top:8px;color:var(--muted);font-size:.94rem}
+button,.actions a{padding:8px 12px;border:1px solid var(--border);border-radius:5px;background:white;color:var(--wine);font-weight:650;cursor:pointer;min-height:42px;text-decoration:none}
+button:hover,.actions a:hover{background:var(--warm)}
+button.primary,.actions a.primary{background:var(--wine);color:white;border-color:var(--wine)}
+button.primary:hover,.actions a.primary:hover{background:#50212b}
+#answers,.viewer.resources{padding:18px 3%}
+#answers h3,.skill h3{font-size:1.04rem;color:var(--wine)}
+#answers .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:12px;margin:12px 0}
+#answers input[type=number]{font:inherit;padding:6px;border:1px solid #99847b;border-radius:4px;display:block;width:100%;min-height:42px;margin-top:4px;background:white;color:var(--ink)}
+#answers .fields label{font-size:.94rem}
+#answers output,li output{color:var(--wine);display:block;font-weight:650}
+#answers details{padding:6px 0}
+#answers summary{color:var(--wine);font-weight:600;cursor:pointer}
+#attempt .options{display:grid;gap:3px;margin:.35rem 0 .7rem}
+.options label{padding:6px;background:var(--cream);cursor:pointer}
+.options label:has(:checked){background:var(--warm)}
+input{accent-color:var(--wine)}
+.options input{margin-right:8px}
+#progress{margin-top:.8rem}
+.mrow{padding:.73rem 0;border-bottom:1px solid var(--border);gap:4px}
+.mrow a{font-weight:650}
+.mrow span{color:var(--muted);font-size:.92rem}
+.mrow small{width:100%;font-size:.87rem}
+#find{padding:18px}
+#find h2{padding:0}
+#reset{margin-top:14px}
+.skill{margin-top:14px;padding-top:12px}
+.skill p{margin:4px 0}
+.plan{padding-left:1.45rem}
+.plan li+li{margin-top:.6rem}
+.actions{margin:12px 0 0}
+#confirm{width:min(95%,400px);border:1px solid var(--border);background:white;color:var(--ink);border-radius:8px;padding:20px}
+#confirm p{margin:12px 0}
+#confirm::backdrop{background:#20131388}
+#confirm form{justify-content:flex-end}
+.timed #session{position:sticky;top:0;z-index:6;margin-bottom:8px;padding-block:8px}
+.timed #ocw-reader .step-top,.timed #ocw-reader .step-controls,.timed #reader-copy,.timed #reference,.timed #resources,.timed #coverage,.timed #instructions,.timed #reset,.timed #status,.timed #step-canvas,.timed #current-work,.timed #followup,.timed #jump-papers,.timed #jump-scope{display:none!important}
+.timed #ocw-reader{scroll-margin-top:125px}
+.timed #pace{display:none}
+#step-link,.actions a{overflow-wrap:anywhere}
+@media(max-width:720px){
+ #pace{display:block;margin-left:0;font-size:.89rem}
+ #mode{font-size:1.03rem}
+ #jump{gap:3px}
+ #jump a{font-size:.9rem;padding:6px 0}
+ #jump small{display:block;margin:0;font-size:.74rem}
+ #session{padding:10px 8px}
+ .timed #ocw-reader{scroll-margin-top:137px}
+ #clock{font-size:1.08rem}
+ #running{gap:5px}
+ #start{width:100%}
+ #answers,.viewer.resources{padding:14px 4%}
+}
+@media print{header nav,#session,#find,#reference,.step-top,.step-controls,#answers,footer{display:none!important}.layout{display:block}}
+#question-dialog output{display:none}
+#question-dialog .options label:has(:checked){background:var(--cream)}
+#question-dialog .options input{display:none}
+#question-dialog .options label{pointer-events:none}
+.options .katex{white-space:normal}
