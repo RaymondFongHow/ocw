@@ -1,4 +1,20 @@
 window.ocwVideoVersions = {
+  "Exam/01-bolted-joint.mp4": {
+    "version": 1,
+    "sha256": "3656c819ec27859cd58ee52d5dea6ef1de08a7830990414ada1762ae7aa95c90"
+  },
+  "Exam/02-ball-bearing.mp4": {
+    "version": 1,
+    "sha256": "1ca14eb5f1d5d854a397c41c6627ef06ec0a7a8540595ca3e3797955f8293b62"
+  },
+  "Exam/03-spur-gears.mp4": {
+    "version": 1,
+    "sha256": "0660a1ed2d6ac98d0e24ab2b2ee992fa7d2cf5780a7c33aab68db91537f20469"
+  },
+  "Exam/04-shaft-fatigue.mp4": {
+    "version": 1,
+    "sha256": "ed094fc39d8595a66538dc10ba42732a79370f7cbe688b15f9b7695dcb789215"
+  },
   "Studio/01 Torque and moment arms.mp4": {
     "version": 1,
     "sha256": "274e702d0d6b42296d7721d394c6ca298ef636b8d2ccf11e2a8d08c6a69d43ab"

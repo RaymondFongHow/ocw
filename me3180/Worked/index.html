@@ -151,7 +151,7 @@ html:has(#prompt-window[open]){overflow:hidden;scrollbar-gutter:stable}
 </head>
 <body><div class="wrap">
 <header>
-<nav><a href="../">← ME 3180 Machine Design</a><a href="../Exam/recall.html">Final exam recall guide</a><a class="pick" href="#find">Find a question ↓</a></nav>
+<nav><a href="../">← ME 3180 Machine Design</a><a id="watch-final" href="../Exam/narrated.html">Narrated sample final</a><a href="../Exam/recall.html">Final exam recall guide</a><a class="pick" href="#find">Find a question ↓</a></nav>
 <h1>Exam &amp; homework walkthroughs</h1>
 <p>Try the question first. Use ← and → to step through the solution. Reopen <strong>Question</strong> at any step to check the givens.</p>
 </header>
@@ -303,6 +303,11 @@ function explain(q){
  $('source').textContent=groups[q.group]+' · '+q.label.split(' · ').pop()+(hw?' · Worked example, values may vary.':sources[q.group]?' · Independent solution.':' · Original OCW exercise.');
  $('try').textContent=hw?'Before trying another case, identify the given quantities, the unknown and the units of your answer.':'Try each part on paper. Use the step menu to check exactly where your approach diverges.';
  const more=$('more');more.replaceChildren();
+ const match=/^final-([1-4])$/.exec(q.key);
+ const watch=$('watch-final');
+ watch.href='../Exam/narrated.html'+(match?'#q'+match[1]:'');
+ watch.textContent=match?'Watch Q'+match[1]+' with narration':'Narrated sample final';
+ if(match)more.append(link(watch.href,watch.textContent));
  for(const n of q.review.slice(1)){
   const id=String(n).padStart(2,'0');
   more.append(link('../#studio-'+id+'/1','Lesson '+id+' · '+lessons[n]));

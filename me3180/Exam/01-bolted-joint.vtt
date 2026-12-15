@@ -1,0 +1,184 @@
+WEBVTT
+
+00:00:00.330 --> 00:00:04.630
+A bolt squeezes two plates
+together with 1,100 lbf of preload.
+
+00:00:04.630 --> 00:00:09.250
+Now pull the plates apart with a force
+that cycles from 500 to 1,500 lbf.
+
+00:00:09.250 --> 00:00:11.790
+Can they separate while
+the bolt stays elastic?
+
+00:00:14.108 --> 00:00:17.578
+Start with the bolt as a spring.
+How much of it stretches?
+
+00:00:17.578 --> 00:00:21.748
+Measure the grip from
+under the head to the nut.
+
+00:00:21.748 --> 00:00:24.218
+Include both washers,
+and you get 1.098 inches.
+
+00:00:25.200 --> 00:00:28.720
+Stiffness equals modulus
+times area divided by length.
+
+00:00:28.720 --> 00:00:31.350
+This bolt has threads
+along the entire grip,
+
+00:00:31.350 --> 00:00:35.610
+so use the thread tensile
+area, not the full circle.
+
+00:00:35.610 --> 00:00:38.510
+That gives about 478,000 lbf/in.
+
+00:00:39.845 --> 00:00:43.555
+Trace the dashed cone down
+through the top washer.
+
+00:00:43.555 --> 00:00:46.725
+The squeeze spreads out
+before reaching the bronze.
+
+00:00:46.725 --> 00:00:49.955
+Each side grows by the washer
+thickness times tan(30°),
+
+00:00:49.955 --> 00:00:52.315
+so the diameter grows
+by twice that amount.
+
+00:00:53.443 --> 00:00:59.193
+Now follow that cone through 0.25
+in of bronze. Stop at the aluminum.
+
+00:00:59.193 --> 00:01:03.863
+The outside diameter has grown
+from about 0.34 to 0.63 inches.
+
+00:01:03.863 --> 00:01:05.933
+The hole stays the same size.
+
+00:01:07.008 --> 00:01:09.608
+A single area would miss that change.
+
+00:01:09.608 --> 00:01:12.528
+The logarithm in the cone
+formula accounts for it.
+
+00:01:12.528 --> 00:01:17.218
+Use the two outside diameters,
+the hole diameter, and the bronze modulus.
+
+00:01:17.218 --> 00:01:20.838
+That’s 8.72 million
+lbf/in for bronze alone.
+
+00:01:22.088 --> 00:01:24.728
+Switch to the stiffnesses
+supplied for part (c).
+
+00:01:24.728 --> 00:01:28.158
+Divide bolt stiffness by
+the sum of both stiffnesses.
+
+00:01:28.158 --> 00:01:31.968
+That’s the joint constant,
+C. While the plates touch,
+
+00:01:31.968 --> 00:01:35.708
+about 23% of each added
+pound goes into bolt tension.
+
+00:01:36.858 --> 00:01:41.338
+Where does the other 77% go?
+It relieves compression in the plates.
+
+00:01:41.338 --> 00:01:43.928
+Follow the falling clamp line to zero.
+
+00:01:43.928 --> 00:01:49.908
+Divide the preload by 1 − C, and
+the plates just lose contact at 1,430 lbf.
+
+00:01:50.927 --> 00:01:53.497
+The peak pull reaches 1,500 lbf.
+
+00:01:53.497 --> 00:01:57.427
+Divide the opening load by that peak.
+
+00:01:57.427 --> 00:01:59.687
+The separation factor is 0.953.
+
+00:01:59.687 --> 00:02:03.124
+Below one means the plates
+actually open during each cycle.
+
+00:02:04.550 --> 00:02:06.280
+Use a different rule at each end.
+
+00:02:06.280 --> 00:02:10.790
+At 500 lbf the plates touch,
+so add the bolt’s share to preload.
+
+00:02:10.790 --> 00:02:13.200
+At the peak, contact is gone.
+
+00:02:13.200 --> 00:02:16.380
+The bolt alone carries the full 1,500 lbf.
+
+00:02:17.245 --> 00:02:19.905
+Divide that peak force
+by the tensile area.
+
+00:02:19.905 --> 00:02:23.835
+The stress reaches 85.7 ksi.
+
+00:02:23.835 --> 00:02:28.835
+Yield strength is 92 ksi,
+so the yield factor is 1.07.
+
+00:02:28.835 --> 00:02:31.135
+The joint opens before the bolt yields.
+
+00:02:32.522 --> 00:02:35.482
+For fatigue, use the bolt
+forces we just found.
+
+00:02:35.482 --> 00:02:38.342
+Half the difference gives
+the alternating force.
+
+00:02:38.342 --> 00:02:42.522
+Half the sum gives the mean.
+Divide each by the tensile area.
+
+00:02:42.522 --> 00:02:45.332
+Notice how preload keeps
+the mean stress high.
+
+00:02:46.355 --> 00:02:49.245
+For the fatigue ellipse,
+pair alternating stress with
+
+00:02:49.245 --> 00:02:52.035
+endurance strength, and mean
+stress with yield strength.
+
+00:02:52.035 --> 00:02:57.385
+Square each ratio, add them,
+and take the reciprocal square root.
+
+00:02:57.385 --> 00:02:59.655
+Fatigue gives 1.053.
+
+00:02:59.655 --> 00:03:02.905
+Separation governs because
+its factor falls below one.

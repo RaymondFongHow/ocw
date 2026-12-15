@@ -1,0 +1,176 @@
+WEBVTT
+
+00:00:00.180 --> 00:00:05.080
+Gear 4 delivers 400 lbf·in
+of torque at +360 rpm.
+
+00:00:05.080 --> 00:00:09.690
+Find the first shaft spacing
+and input speed and direction.
+
+00:00:09.690 --> 00:00:13.980
+Then check bending and contact
+safety where gears 3 and 4 meet.
+
+00:00:16.335 --> 00:00:18.965
+Picture smooth wheels
+rolling against each other.
+
+00:00:18.965 --> 00:00:22.625
+Diametral pitch counts teeth
+per inch of wheel diameter.
+
+00:00:22.625 --> 00:00:28.905
+Divide 24 teeth by 16 to get 1.5 in,
+and 48 by 16 to get 3 in.
+
+00:00:29.927 --> 00:00:31.267
+Look at the top pair.
+
+00:00:31.267 --> 00:00:34.907
+From the center of gear 1
+to the touching point is one radius,
+
+00:00:34.907 --> 00:00:37.997
+then another radius takes
+us to the next shaft.
+
+00:00:37.997 --> 00:00:41.517
+Half the sum of the diameters
+gives 2.25 in.
+
+00:00:42.837 --> 00:00:44.557
+Work backward from gear 4.
+
+00:00:44.557 --> 00:00:48.837
+The same number of teeth pass
+through the mesh each minute,
+
+00:00:48.837 --> 00:00:52.347
+so gear 3 turns 60/24 times as fast.
+
+00:00:52.347 --> 00:00:55.827
+External gears turn opposite
+ways, giving −900 rpm.
+
+00:00:56.923 --> 00:01:01.763
+Gears 2 and 3 share a shaft,
+so both turn at −900 rpm.
+
+00:01:01.763 --> 00:01:04.793
+Gear 1 has half the teeth.
+
+00:01:04.793 --> 00:01:09.763
+Reverse direction again and double
+the speed to get +1,800 rpm.
+
+00:01:11.025 --> 00:01:14.165
+Use the simplified
+checks on the last pair.
+
+00:01:14.165 --> 00:01:17.215
+Torque equals tangential
+force times pitch radius.
+
+00:01:17.215 --> 00:01:20.705
+Divide twice the output
+torque by gear 4’s diameter,
+
+00:01:20.705 --> 00:01:25.405
+3.75 in, to get 213.33 lbf.
+
+00:01:26.397 --> 00:01:28.917
+Multiply circumference by
+revolutions per minute,
+
+00:01:28.917 --> 00:01:30.577
+then divide by 12 for ft/min.
+
+00:01:30.577 --> 00:01:36.347
+For milled teeth, add pitch speed V
+to 1,200 and divide the sum by 1,200.
+
+00:01:36.347 --> 00:01:39.887
+The dynamic factor Kᵥ is about 1.295.
+
+00:01:40.817 --> 00:01:44.817
+Both teeth carry the same force,
+but their shapes differ.
+
+00:01:44.817 --> 00:01:48.957
+Look up the Lewis form factor for
+each tooth count in Table 14–2.
+
+00:01:48.957 --> 00:01:51.967
+Gear 3’s smaller factor Y
+sits in the denominator,
+
+00:01:51.967 --> 00:01:53.657
+so its bending stress is higher.
+
+00:01:54.778 --> 00:01:57.268
+Both gears have the same
+allowable bending stress,
+
+00:01:57.268 --> 00:02:02.568
+so gear 3 limits the pair.
+Divide 50 ksi by 17.482 ksi.
+
+00:02:02.568 --> 00:02:07.038
+The stress units cancel, leaving
+a bending safety factor of 2.86.
+
+00:02:08.447 --> 00:02:12.787
+Now picture the curved tooth
+surfaces pressing together.
+
+00:02:12.787 --> 00:02:15.307
+A sharper curve concentrates
+the load on a smaller patch.
+
+00:02:15.307 --> 00:02:19.277
+To find each surface’s
+local radius of curvature,
+
+00:02:19.277 --> 00:02:21.607
+multiply its pitch radius by sin 20°.
+
+00:02:22.715 --> 00:02:25.125
+Both steels have identical
+elastic properties,
+
+00:02:25.125 --> 00:02:27.505
+so the two surfaces contribute equally.
+
+00:02:27.505 --> 00:02:31.775
+Take the square root of the bracket,
+then take its reciprocal.
+
+00:02:31.775 --> 00:02:35.355
+That gives an elastic
+coefficient Cₚ of 2,290.6 √psi.
+
+00:02:36.395 --> 00:02:39.285
+Divide tangential force by cos 20° to get
+
+00:02:39.285 --> 00:02:41.585
+the force pressing the teeth together.
+
+00:02:41.585 --> 00:02:46.675
+Add the reciprocal radii
+under the square root.
+
+00:02:46.675 --> 00:02:49.805
+The contact stress
+magnitude is 105.93 ksi.
+
+00:02:50.742 --> 00:02:54.062
+Divide the allowable contact
+stress by the actual stress.
+
+00:02:54.062 --> 00:02:59.322
+150 ksi divided by 105.93 ksi gives 1.416.
+
+00:02:59.322 --> 00:03:04.132
+Contact governs because that’s
+below the bending factor of 2.86.
