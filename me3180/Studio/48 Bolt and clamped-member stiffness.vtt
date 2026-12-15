@@ -1,0 +1,1008 @@
+WEBVTT
+
+00:00:00.370 --> 00:00:02.790
+Start with the steel cover
+from the last lesson.
+
+00:00:02.790 --> 00:00:06.190
+Run the nut down by hand
+until both faces touch.
+
+00:00:06.190 --> 00:00:08.110
+Now turn it just a little farther.
+
+00:00:08.830 --> 00:00:12.760
+Look inside the bolt. The head
+and the nut pull its ends apart.
+
+00:00:12.760 --> 00:00:15.420
+Call the increase in length delta sub b.
+
+00:00:16.363 --> 00:00:19.143
+Now follow the arrows
+above and below the bolt.
+
+00:00:19.143 --> 00:00:21.533
+The plates and washers shorten.
+
+00:00:21.533 --> 00:00:25.793
+We call the amount of shortening
+delta sub m, a positive magnitude.
+
+00:00:26.737 --> 00:00:30.087
+The bolt pulls with as much
+force as the stack pushes back.
+
+00:00:30.087 --> 00:00:33.907
+Which changes length more?
+Compare both at the same force.
+
+00:00:34.832 --> 00:00:37.282
+We will keep the changes
+small and elastic.
+
+00:00:37.282 --> 00:00:39.782
+Center the bolt far
+enough from the edges that
+
+00:00:39.782 --> 00:00:41.922
+there is room for
+the compression to spread.
+
+00:00:42.793 --> 00:00:44.593
+Recall a straight bar of length L,
+
+00:00:44.593 --> 00:00:48.103
+cross section area
+A and Young’s modulus E.
+
+00:00:48.103 --> 00:00:53.043
+An axial force F stretches it by force
+times length over area times modulus.
+
+00:00:53.707 --> 00:00:57.977
+Divide by the force. We get the stretch
+per newton, called compliance.
+
+00:00:57.977 --> 00:01:00.537
+A long thin bar is easy to stretch.
+
+00:01:01.357 --> 00:01:05.047
+Turn that fraction over.
+The stiffness, lowercase k,
+
+00:01:05.047 --> 00:01:08.257
+measures how many newtons we
+need for a millimeter of stretch.
+
+00:01:08.257 --> 00:01:10.757
+Area times modulus, divided by length.
+
+00:01:11.640 --> 00:01:14.760
+Double the length while leaving
+area and material alone.
+
+00:01:14.760 --> 00:01:17.750
+Twice the stretch per newton
+means half the stiffness.
+
+00:01:18.757 --> 00:01:22.367
+The through bolt has twenty four
+point six millimeters inside the grip.
+
+00:01:22.367 --> 00:01:26.237
+Take the steel modulus as two
+hundred seven thousand megapascals.
+
+00:01:27.065 --> 00:01:29.475
+The blue part is the smooth shank.
+
+00:01:29.475 --> 00:01:31.665
+Use length thirteen millimeters and area
+
+00:01:31.665 --> 00:01:34.415
+fifty point two seven square millimeters.
+
+00:01:35.213 --> 00:01:36.753
+The brown part is threaded.
+
+00:01:36.753 --> 00:01:39.583
+Its length is eleven
+point six millimeters.
+
+00:01:39.583 --> 00:01:43.283
+Use the tensile area of thirty
+six point six square millimeters.
+
+00:01:44.087 --> 00:01:46.707
+Put a mark where the thread begins.
+
+00:01:46.707 --> 00:01:48.557
+The mark moves as the shank stretches.
+
+00:01:48.557 --> 00:01:51.637
+Then the threaded end moves even farther.
+
+00:01:51.637 --> 00:01:53.687
+That is why the two stretches add.
+
+00:01:54.633 --> 00:01:58.383
+This model keeps the two areas
+constant in their respective regions.
+
+00:01:58.383 --> 00:02:01.183
+It leaves out the detailed
+transition at the first thread.
+
+00:02:01.923 --> 00:02:03.923
+Replace each part by a spring.
+
+00:02:03.923 --> 00:02:07.223
+The dot between them feels
+equal and opposite pulls,
+
+00:02:07.223 --> 00:02:09.893
+so the force through
+both springs is the same.
+
+00:02:09.893 --> 00:02:13.153
+Give them stiffnesses k sub d and k sub t.
+
+00:02:13.962 --> 00:02:17.792
+For either spring, stretch equals
+force divided by stiffness.
+
+00:02:17.792 --> 00:02:20.682
+Add those two fractions
+to find the bolt extension.
+
+00:02:21.513 --> 00:02:23.383
+Divide both sides by F.
+
+00:02:23.383 --> 00:02:27.133
+The left side becomes one over
+the stiffness of the whole bolt.
+
+00:02:27.133 --> 00:02:29.463
+We call that stiffness k sub b.
+
+00:02:30.323 --> 00:02:32.333
+That arrangement is called series.
+
+00:02:32.333 --> 00:02:35.103
+For springs in series,
+add the compliances.
+
+00:02:35.810 --> 00:02:38.060
+Each part can stretch.
+
+00:02:38.060 --> 00:02:41.450
+Their total stretch must exceed
+either individual stretch.
+
+00:02:41.450 --> 00:02:45.320
+The combined stiffness has to fall
+below both individual values.
+
+00:02:46.128 --> 00:02:50.388
+Replace each spring compliance by
+its length over area times modulus.
+
+00:02:50.388 --> 00:02:52.308
+Both parts use the same steel.
+
+00:02:53.188 --> 00:02:55.468
+Give the fractions a common denominator.
+
+00:02:55.468 --> 00:03:00.028
+Multiply the smooth term by
+the threaded area, top and bottom.
+
+00:03:00.028 --> 00:03:03.038
+Multiply the threaded
+term by the smooth area.
+
+00:03:03.808 --> 00:03:05.838
+Now invert the whole expression.
+
+00:03:05.838 --> 00:03:09.438
+Find that shape on page three
+of the final equation sheet.
+
+00:03:09.438 --> 00:03:13.068
+Notice each length in the denominator
+pairs with the other area.
+
+00:03:13.768 --> 00:03:16.398
+Suppose the bolt is threaded
+everywhere inside the grip.
+
+00:03:16.398 --> 00:03:19.778
+Which length drops out?
+Try simplifying the formula.
+
+00:03:23.458 --> 00:03:27.188
+The smooth length is zero.
+Cancel the smooth area.
+
+00:03:27.188 --> 00:03:30.748
+Only the tensile area times
+modulus over the grip remains.
+
+00:03:31.537 --> 00:03:33.777
+Let’s compute the two rates separately.
+
+00:03:33.777 --> 00:03:37.957
+Start with the shank area from
+pi times eight squared over four.
+
+00:03:37.957 --> 00:03:42.717
+Carry its unrounded value, multiply by
+the modulus, and divide by thirteen.
+
+00:03:43.665 --> 00:03:47.735
+The shank stiffness is about eight
+hundred thousand newtons per millimeter.
+
+00:03:47.735 --> 00:03:52.005
+Check the units. Square millimeters
+cancel the area in megapascals.
+
+00:03:52.765 --> 00:03:55.135
+Now replace both the area and the length.
+
+00:03:55.135 --> 00:03:58.345
+The thread area is thirty six point six.
+
+00:03:58.345 --> 00:04:00.865
+The length here is eleven point six.
+
+00:04:01.862 --> 00:04:03.892
+The threaded part gives about six hundred
+
+00:04:03.892 --> 00:04:06.022
+fifty three thousand
+newtons per millimeter.
+
+00:04:06.022 --> 00:04:08.262
+It is shorter but also more flexible.
+
+00:04:09.127 --> 00:04:10.747
+Use the two boxed rates.
+
+00:04:10.747 --> 00:04:14.527
+Take the reciprocal of each one,
+add them and invert that sum.
+
+00:04:15.337 --> 00:04:18.197
+The bolt stiffness comes out
+to three hundred fifty nine
+
+00:04:18.197 --> 00:04:20.927
+thousand six hundred forty
+six newtons per millimeter.
+
+00:04:20.927 --> 00:04:24.007
+That is below both individual
+rates, as expected.
+
+00:04:24.827 --> 00:04:28.977
+Now apply six thousand newtons.
+Look at the scale on the left.
+
+00:04:28.977 --> 00:04:31.737
+We will measure stretch in micrometers.
+
+00:04:31.737 --> 00:04:34.727
+One millimeter holds
+a thousand micrometers.
+
+00:04:35.695 --> 00:04:38.215
+Force over shank
+stiffness gives about zero
+
+00:04:38.215 --> 00:04:40.885
+point zero zero seven five millimeters.
+
+00:04:40.885 --> 00:04:45.145
+That is seven point five micrometers.
+Mark that length in blue.
+
+00:04:46.052 --> 00:04:49.732
+The thread stretches another
+nine point one nine micrometers.
+
+00:04:49.732 --> 00:04:52.562
+Start the brown bar right
+where the blue bar ends.
+
+00:04:53.488 --> 00:04:56.628
+Using the original unrounded
+values we get a total
+
+00:04:56.628 --> 00:04:59.528
+of zero point zero one
+six six eight millimeters.
+
+00:05:00.497 --> 00:05:03.437
+That is sixteen point
+six eight micrometers.
+
+00:05:03.437 --> 00:05:07.457
+Dividing the same force by the whole
+bolt stiffness gives the same stretch.
+
+00:05:07.457 --> 00:05:09.727
+Keep that number for comparison.
+
+00:05:10.585 --> 00:05:13.985
+The original bolt had a smooth
+section and a threaded section.
+
+00:05:13.985 --> 00:05:15.795
+We calculated a stiffness just under three
+
+00:05:15.795 --> 00:05:18.675
+hundred sixty thousand
+newtons per millimeter.
+
+00:05:19.423 --> 00:05:21.183
+Keep the same steel and grip.
+
+00:05:21.183 --> 00:05:24.093
+Replace every smooth millimeter by thread.
+
+00:05:24.093 --> 00:05:25.933
+Predict the direction of the change.
+
+00:05:29.258 --> 00:05:31.928
+Now use the tensile area
+for the entire twenty four
+
+00:05:31.928 --> 00:05:35.408
+point six millimeter length.
+Just one bar remains.
+
+00:05:36.363 --> 00:05:38.963
+The new stiffness is about
+three hundred eight
+
+00:05:38.963 --> 00:05:40.793
+thousand newtons per
+millimeter. It went down.
+
+00:05:41.687 --> 00:05:44.877
+The new bolt has less area in
+the blue region we replaced.
+
+00:05:44.877 --> 00:05:48.127
+Under the same force,
+that region stretches farther.
+
+00:05:48.127 --> 00:05:50.927
+Now let’s look at the
+material being squeezed.
+
+00:05:51.763 --> 00:05:54.353
+Look at the small faces
+under the head and nut.
+
+00:05:54.353 --> 00:05:57.303
+We apply a concentrated
+squeeze near the hole.
+
+00:05:57.303 --> 00:06:00.493
+Would a strip of plate a meter
+away carry the same stress?
+
+00:06:01.425 --> 00:06:03.805
+The load spreads as we
+move into the plate.
+
+00:06:03.805 --> 00:06:07.275
+The tinted wedge is a side view
+of the region we will count.
+
+00:06:07.275 --> 00:06:09.815
+Imagine spinning it around the bolt axis.
+
+00:06:10.708 --> 00:06:13.508
+The nut does the same
+thing from the right.
+
+00:06:13.508 --> 00:06:15.528
+That gives us two truncated cones.
+
+00:06:15.528 --> 00:06:17.518
+Engineers call each one a frustum.
+
+00:06:18.447 --> 00:06:21.637
+For matching end faces, the two
+cones meet halfway through the grip.
+
+00:06:21.637 --> 00:06:25.120
+On this occasion the plate
+interface happens to be there too.
+
+00:06:25.800 --> 00:06:27.830
+The tint models an effective region.
+
+00:06:27.830 --> 00:06:30.060
+Real pressure fades gradually.
+
+00:06:30.060 --> 00:06:32.910
+Check there is enough material
+for this approximation,
+
+00:06:32.910 --> 00:06:35.280
+especially near a free
+edge or a neighboring hole.
+
+00:06:36.218 --> 00:06:40.028
+Remove the bolt and look
+at one frustum from the side.
+
+00:06:40.028 --> 00:06:42.228
+The white gap is the hole.
+
+00:06:42.228 --> 00:06:44.398
+In this approximation
+use the nominal diameter,
+
+00:06:44.398 --> 00:06:46.478
+eight millimeters, for lowercase d.
+
+00:06:47.315 --> 00:06:50.925
+Capital D measures the starting
+diameter under the loaded face.
+
+00:06:50.925 --> 00:06:54.705
+Use one and a half times eight,
+or twelve millimeters.
+
+00:06:54.705 --> 00:06:58.125
+The washer extends out to twenty
+five point four millimeters,
+
+00:06:58.125 --> 00:06:59.774
+well beyond this load footprint.
+
+00:07:00.635 --> 00:07:03.625
+Measure the angle from
+a line parallel to the bolt.
+
+00:07:03.625 --> 00:07:07.955
+The half angle, alpha, is thirty degrees
+in the usual pressure cone model.
+
+00:07:08.913 --> 00:07:11.073
+The length along the axis is t.
+
+00:07:11.073 --> 00:07:14.033
+Use half the grip, twelve
+point three millimeters,
+
+00:07:14.033 --> 00:07:16.403
+for one complete cone in this steel joint.
+
+00:07:17.292 --> 00:07:19.932
+The drawing simplifies the hole clearance.
+
+00:07:19.932 --> 00:07:22.292
+If a problem specifies
+a different bore or loaded
+
+00:07:22.292 --> 00:07:25.482
+diameter for the model,
+use those dimensions.
+
+00:07:26.215 --> 00:07:29.625
+Cut a thin slice at distance
+x from the loaded face.
+
+00:07:29.625 --> 00:07:34.055
+Turn the slice toward you. The blue
+area is a ring around the hole.
+
+00:07:35.028 --> 00:07:38.138
+The inner diameter stays
+fixed at lowercase d.
+
+00:07:38.138 --> 00:07:41.028
+Call the outside diameter
+of the ring B of x.
+
+00:07:41.897 --> 00:07:45.047
+The little triangle on the left
+shows how the radius grows.
+
+00:07:45.047 --> 00:07:47.667
+It gains x times tangent alpha.
+
+00:07:47.667 --> 00:07:50.337
+Count both sides to find the diameter.
+
+00:07:50.337 --> 00:07:53.437
+Start at capital D,
+then add twice that gain.
+
+00:07:54.163 --> 00:07:58.123
+To find the area, subtract
+the hole from the outer circle.
+
+00:07:58.123 --> 00:08:01.363
+That gives pi over four times
+the difference of the squared diameters.
+
+00:08:02.160 --> 00:08:04.120
+Give that thin ring thickness d x.
+
+00:08:04.120 --> 00:08:07.140
+Use the short bar formula on the ring.
+
+00:08:07.140 --> 00:08:09.360
+Its shortening is force times thickness
+
+00:08:09.360 --> 00:08:11.640
+divided by modulus times the local area.
+
+00:08:12.652 --> 00:08:14.512
+The slices are in series.
+
+00:08:14.512 --> 00:08:17.922
+Add their shortenings and
+divide by the common force.
+
+00:08:17.922 --> 00:08:21.902
+Insert the ring area and we have
+the integral on the left for compliance.
+
+00:08:22.942 --> 00:08:25.412
+The outer diameter
+increases linearly with x.
+
+00:08:25.412 --> 00:08:28.292
+Use that diameter as our variable.
+
+00:08:28.292 --> 00:08:31.572
+Its differential is twice
+tangent alpha times d x.
+
+00:08:31.572 --> 00:08:34.552
+The limits become the two end diameters.
+
+00:08:35.348 --> 00:08:37.358
+Now factor the difference of squares.
+
+00:08:37.358 --> 00:08:40.958
+The fraction on the right
+splits into two simpler terms.
+
+00:08:40.958 --> 00:08:43.988
+You can check by putting them
+back over a common denominator.
+
+00:08:44.795 --> 00:08:47.495
+Each term integrates
+to a natural logarithm.
+
+00:08:47.495 --> 00:08:50.805
+That explains where the logarithm
+in the sheet comes from.
+
+00:08:50.805 --> 00:08:53.775
+C zero here is just
+a constant of integration.
+
+00:08:54.587 --> 00:08:57.047
+Subtract the lower endpoint
+from the upper one.
+
+00:08:57.047 --> 00:09:01.754
+The constant cancels. We have
+four terms left. Line them up.
+
+00:09:02.495 --> 00:09:05.795
+For this step, let B alone
+mean the wide end diameter.
+
+00:09:05.795 --> 00:09:08.255
+Capital D still means the narrow end.
+
+00:09:09.005 --> 00:09:11.035
+Read the top line in two chunks.
+
+00:09:11.035 --> 00:09:15.535
+At the wide end take the log
+of B minus d over B plus d.
+
+00:09:15.535 --> 00:09:18.855
+Subtract the same expression
+evaluated at the narrow end.
+
+00:09:19.648 --> 00:09:22.158
+Subtracting logs divides their arguments.
+
+00:09:22.158 --> 00:09:25.028
+Flip the second ratio, then multiply.
+
+00:09:25.028 --> 00:09:27.928
+That puts capital D plus little d on top.
+
+00:09:28.793 --> 00:09:31.113
+Carry along the constant
+from the integral.
+
+00:09:31.113 --> 00:09:35.503
+One over pi times modulus times
+bore diameter times tangent alpha,
+
+00:09:35.503 --> 00:09:37.873
+multiplied by this log, gives compliance.
+
+00:09:38.640 --> 00:09:42.780
+Invert for stiffness. The natural
+logarithm goes downstairs.
+
+00:09:42.780 --> 00:09:44.490
+The modulus and the single length
+
+00:09:44.490 --> 00:09:47.100
+in the numerator leave
+newtons per millimeter.
+
+00:09:48.090 --> 00:09:50.650
+On your equation sheet,
+replace B by capital D
+
+00:09:50.650 --> 00:09:53.580
+plus twice the thickness
+times tangent alpha.
+
+00:09:53.580 --> 00:09:56.250
+You now have the printed
+expression for one frustum.
+
+00:09:57.125 --> 00:10:00.325
+Use millimeters throughout.
+The starting diameter is twelve.
+
+00:10:00.325 --> 00:10:05.665
+The bore is eight. Half
+the grip is twelve point three.
+
+00:10:05.665 --> 00:10:08.115
+Use degree mode for
+the thirty degree angle.
+
+00:10:08.952 --> 00:10:10.532
+Find the wide end first.
+
+00:10:10.532 --> 00:10:14.242
+Twelve plus twice twelve point
+three times tangent thirty degrees.
+
+00:10:15.235 --> 00:10:18.535
+That gives twenty six point
+two zero three millimeters.
+
+00:10:18.535 --> 00:10:21.435
+The steel plates have room
+for that cone in this example.
+
+00:10:22.333 --> 00:10:25.513
+Now form the ratio R before
+pressing the log key.
+
+00:10:25.513 --> 00:10:29.373
+Start with wide minus bore,
+times narrow plus bore.
+
+00:10:29.373 --> 00:10:32.843
+Divide by wide plus bore,
+times narrow minus bore.
+
+00:10:33.668 --> 00:10:36.478
+The ratio is about two point six six one.
+
+00:10:36.478 --> 00:10:40.298
+Its natural logarithm is zero
+point nine seven eight seven one.
+
+00:10:41.267 --> 00:10:44.097
+Both values go in the calculator
+with extra digits.
+
+00:10:44.097 --> 00:10:46.147
+If the logarithm comes out negative,
+
+00:10:46.147 --> 00:10:48.737
+check the order of the diameter
+terms before continuing.
+
+00:10:49.545 --> 00:10:51.005
+Return to the numerator.
+
+00:10:51.005 --> 00:10:55.715
+Multiply pi by two hundred seven
+thousand. Multiply by eight.
+
+00:10:55.715 --> 00:10:58.815
+Then multiply by the tangent
+of thirty degrees.
+
+00:10:58.815 --> 00:11:01.315
+Divide that product by
+the natural logarithm.
+
+00:11:02.358 --> 00:11:05.518
+Using the full precision in
+the calculator we get about
+
+00:11:05.518 --> 00:11:08.188
+three point zero seven million
+newtons per millimeter.
+
+00:11:08.188 --> 00:11:12.038
+Look left of the blue line.
+We have only calculated that half.
+
+00:11:12.898 --> 00:11:14.468
+The other half is identical.
+
+00:11:14.468 --> 00:11:16.848
+To get the stiffness
+of the complete stack,
+
+00:11:16.848 --> 00:11:18.578
+would you double this rate or halve it?
+
+00:11:22.707 --> 00:11:25.467
+The force passes through
+both halves in succession.
+
+00:11:25.467 --> 00:11:27.447
+Add the two compliances.
+
+00:11:27.447 --> 00:11:31.287
+One over k sub m equals
+one over k plus one over k.
+
+00:11:32.207 --> 00:11:35.787
+Invert the result and we get
+half the stiffness of one cone.
+
+00:11:35.787 --> 00:11:38.367
+The complete stack has a rate of about one
+
+00:11:38.367 --> 00:11:40.587
+point five three million
+newtons per millimeter.
+
+00:11:41.430 --> 00:11:45.160
+Bring back the bolt result.
+Under six thousand newtons
+
+00:11:45.160 --> 00:11:48.170
+of tension it stretched sixteen
+point six eight micrometers.
+
+00:11:48.982 --> 00:11:51.672
+Use six thousand newtons
+of compression on the stack.
+
+00:11:51.672 --> 00:11:54.212
+Divide by the larger member stiffness.
+
+00:11:54.212 --> 00:11:57.032
+The answer from this line
+comes out in millimeters.
+
+00:11:57.817 --> 00:12:01.947
+To convert millimeters to micrometers,
+multiply by one thousand.
+
+00:12:01.947 --> 00:12:05.647
+The stack shortened by just
+three point nine one micrometers.
+
+00:12:06.332 --> 00:12:09.442
+So the bolt moved about four
+and a quarter times as far.
+
+00:12:09.442 --> 00:12:11.372
+It was much more compliant.
+
+00:12:11.372 --> 00:12:13.862
+Both changes will matter
+when we tighten the nut.
+
+00:12:14.842 --> 00:12:18.562
+Now replace the left steel cover
+with aluminum of the same thickness.
+
+00:12:18.562 --> 00:12:22.092
+Use seventy one thousand
+megapascals for this example.
+
+00:12:22.092 --> 00:12:23.812
+Both washers stay steel.
+
+00:12:24.798 --> 00:12:27.798
+Can we still calculate one
+cone and halve its stiffness?
+
+00:12:27.798 --> 00:12:31.358
+Point to every place where
+the stiffness calculation should split.
+
+00:12:35.488 --> 00:12:38.628
+Start at the middle.
+The direction of spread changes.
+
+00:12:38.628 --> 00:12:41.518
+Read each cone from its narrow
+end toward the middle.
+
+00:12:42.247 --> 00:12:44.027
+Now look just under the head.
+
+00:12:44.027 --> 00:12:47.067
+The first washer ends and aluminum begins.
+
+00:12:47.067 --> 00:12:50.347
+The modulus changes.
+That needs another split.
+
+00:12:51.350 --> 00:12:54.660
+On the right, the steel washer
+and plate have the same modulus
+
+00:12:54.660 --> 00:12:58.260
+and share one continuous cone.
+We can treat them together.
+
+00:12:59.287 --> 00:13:01.967
+Zoom in on the upper wall
+of the hole on the left.
+
+00:13:01.967 --> 00:13:05.257
+The first piece is a two
+point three millimeter washer.
+
+00:13:05.257 --> 00:13:07.487
+Start the cone at diameter twelve.
+
+00:13:08.365 --> 00:13:11.745
+The blue line marks the interface.
+Add twice the washer
+
+00:13:11.745 --> 00:13:14.575
+thickness times tangent thirty
+to get the diameter there.
+
+00:13:15.598 --> 00:13:19.358
+The washer ends at fourteen
+point six five six millimeters.
+
+00:13:19.358 --> 00:13:22.528
+That same diameter starts
+the aluminum piece.
+
+00:13:22.528 --> 00:13:24.888
+The cone keeps spreading
+across the boundary.
+
+00:13:25.820 --> 00:13:29.630
+Add twice the ten millimeter cover
+thickness times tangent thirty degrees.
+
+00:13:30.562 --> 00:13:34.102
+We arrive back at twenty six
+point two zero three millimeters.
+
+00:13:34.102 --> 00:13:38.342
+The diameters close at the midpoint.
+Only the material changed.
+
+00:13:39.108 --> 00:13:40.728
+Read across the first row.
+
+00:13:40.728 --> 00:13:45.368
+The short steel washer goes from
+twelve to fourteen point six five six.
+
+00:13:45.368 --> 00:13:47.728
+The cone equation gives about seventy
+
+00:13:47.728 --> 00:13:49.798
+eight hundred kilonewtons per millimeter.
+
+00:13:49.798 --> 00:13:53.758
+The table uses gigapascals,
+so the forces come out in kilonewtons.
+
+00:13:54.647 --> 00:13:57.997
+The aluminum row starts
+at the last diameter of the washer.
+
+00:13:57.997 --> 00:14:01.917
+Use seventy one for its modulus.
+This region gives about
+
+00:14:01.917 --> 00:14:04.517
+seventeen hundred thirty four
+kilonewtons per millimeter.
+
+00:14:05.527 --> 00:14:08.667
+Start the right hand cone
+from the nut and move left.
+
+00:14:08.667 --> 00:14:11.717
+That rate is unchanged at three thousand
+
+00:14:11.717 --> 00:14:13.627
+sixty nine kilonewtons per millimeter.
+
+00:14:14.502 --> 00:14:17.912
+The same compressive force
+passes through all three regions.
+
+00:14:17.912 --> 00:14:20.832
+Add the three reciprocals,
+then invert once.
+
+00:14:21.860 --> 00:14:24.120
+The stack stiffness drops to nine hundred
+
+00:14:24.120 --> 00:14:26.400
+seventy point three
+kilonewtons per millimeter.
+
+00:14:26.400 --> 00:14:29.950
+The load will redistribute even
+though the bolt has not changed.
+
+00:14:30.795 --> 00:14:33.705
+Write down three numbers in
+kilonewtons per millimeter.
+
+00:14:33.705 --> 00:14:36.895
+We have one bolt rate and
+two possible member rates.
+
+00:14:37.832 --> 00:14:42.272
+The equation sheet calls this ratio
+capital C, the joint constant.
+
+00:14:42.272 --> 00:14:46.202
+Divide bolt stiffness by the sum
+of bolt and member stiffness.
+
+00:14:46.202 --> 00:14:47.432
+The units cancel.
+
+00:14:48.223 --> 00:14:50.523
+Use the all steel stack first.
+
+00:14:50.523 --> 00:14:53.333
+The ratio is about zero point one nine.
+
+00:14:54.200 --> 00:14:56.180
+Now replace just the member term.
+
+00:14:56.180 --> 00:14:59.050
+The ratio grows to about
+zero point two seven.
+
+00:15:00.058 --> 00:15:02.328
+A softer stack gives a larger C.
+
+00:15:02.328 --> 00:15:06.168
+We will see exactly how that changes
+the bolt force under an outside pull.
+
+00:15:06.168 --> 00:15:10.538
+First we need to know how much tension
+the nut creates during assembly.
+
