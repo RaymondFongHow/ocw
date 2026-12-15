@@ -1,7 +1,7 @@
 window.ocwVideoVersions = {
   "Exam/01-bolted-joint.mp4": {
-    "version": 1,
-    "sha256": "3656c819ec27859cd58ee52d5dea6ef1de08a7830990414ada1762ae7aa95c90"
+    "version": 2,
+    "sha256": "6f5baa0a1fb89b5b1f426797ef4ffb1f42a9141d0d71ccdfecb1f884911880fc"
   },
   "Exam/02-ball-bearing.mp4": {
     "version": 1,
