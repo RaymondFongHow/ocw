@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00:00.230 --> 00:00:02.440
+A rotating shaft carries a gear.
+
+00:00:02.440 --> 00:00:07.160
+At the shoulder just left of the gear,
+how does stress change over one turn?
+
+00:00:07.160 --> 00:00:10.450
+Choose the smaller available
+diameter that gives safety
+
+00:00:10.450 --> 00:00:13.350
+factors of at least 2 against
+both fatigue and yielding.
+
+00:00:15.820 --> 00:00:19.090
+Start the paint mark where bending
+stretches the surface most.
+
+00:00:19.090 --> 00:00:22.800
+Half a turn later, that same
+spot feels equal compression
+
+00:00:22.800 --> 00:00:25.730
+because the bending load
+stays fixed in space.
+
+00:00:25.730 --> 00:00:29.650
+The average is zero, and the amplitude
+equals the peak bending stress.
+
+00:00:30.557 --> 00:00:33.857
+Now imagine riding along
+with the paint mark.
+
+00:00:33.857 --> 00:00:36.487
+The torque keeps twisting
+the shaft in the same direction
+
+00:00:36.487 --> 00:00:39.227
+with the same strength.
+The shear stays constant,
+
+00:00:39.227 --> 00:00:43.157
+so its entire value goes into
+the mean and none into the amplitude.
+
+00:00:44.352 --> 00:00:46.572
+Try 36 mm first.
+
+00:00:46.572 --> 00:00:50.332
+Convert both moments to N·mm before
+dividing by the diameter cubed.
+
+00:00:50.332 --> 00:00:56.572
+The two formulas give about 65 MPa
+in bending and 17 MPa in shear,
+
+00:00:56.572 --> 00:00:58.012
+before accounting for the shoulder.
+
+00:00:58.850 --> 00:01:00.680
+The shoulder concentrates stress.
+
+00:01:00.680 --> 00:01:07.420
+Use the fatigue factors to multiply
+bending by 1.55 and shear by 1.30.
+
+00:01:07.420 --> 00:01:10.870
+Multiply that adjusted shear by √3
+
+00:01:10.870 --> 00:01:13.250
+to express it as
+an equivalent normal stress.
+
+00:01:14.442 --> 00:01:17.802
+Modified Goodman compares
+the alternating stress with the corrected
+
+00:01:17.802 --> 00:01:21.372
+endurance limit, and the mean
+stress with ultimate strength.
+
+00:01:21.372 --> 00:01:24.172
+Add the two fractions
+and take the reciprocal.
+
+00:01:24.172 --> 00:01:28.552
+The fatigue factor is 1.94,
+just below the required 2.
+
+00:01:30.018 --> 00:01:33.068
+For yielding, freeze
+the shaft at peak bending.
+
+00:01:33.068 --> 00:01:35.808
+The steady shear acts
+at that same instant,
+
+00:01:35.808 --> 00:01:40.048
+so combine both stresses using
+the elastic concentration factors.
+
+00:01:40.048 --> 00:01:45.308
+Dividing yield strength by
+this combined stress gives 3.37, a pass.
+
+00:01:46.688 --> 00:01:50.398
+Fatigue sets the diameter because
+its safety factor is smaller.
+
+00:01:50.398 --> 00:01:53.488
+Both stresses vary inversely
+with diameter cubed,
+
+00:01:53.488 --> 00:01:56.628
+so both safety factors
+grow with diameter cubed.
+
+00:01:56.628 --> 00:02:01.198
+The cube root gives a minimum
+diameter of 36.34 mm.
+
+00:02:02.258 --> 00:02:05.008
+The minimum falls between
+the two stock sizes.
+
+00:02:05.008 --> 00:02:09.378
+Scale both safety factors
+by the cube of 40/36.
+
+00:02:09.378 --> 00:02:16.578
+At 40 mm, fatigue gives 2.67 and
+yielding gives 4.62, so both pass.

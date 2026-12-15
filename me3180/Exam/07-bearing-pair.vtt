@@ -1,0 +1,129 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.340
+Two ball bearings support this shaft.
+
+00:00:02.340 --> 00:00:06.190
+Each needs a 90% chance
+of lasting 3,600 hours.
+
+00:00:06.190 --> 00:00:08.970
+Which pair meets that
+goal at the lowest price,
+
+00:00:08.970 --> 00:00:12.780
+and what happens to reliability when
+we need both bearings to survive?
+
+00:00:15.137 --> 00:00:17.317
+Look at the two load arrows.
+
+00:00:17.317 --> 00:00:21.697
+Each bearing already carries the full
+amount shown beside its arrow.
+
+00:00:21.697 --> 00:00:26.117
+With no thrust, multiply that
+radial force by 1.20 just once,
+
+00:00:26.117 --> 00:00:29.537
+giving an equivalent load of 1.9794 kN.
+
+00:00:30.432 --> 00:00:32.942
+How many turns must each bearing survive?
+
+00:00:32.942 --> 00:00:36.242
+Multiply 3,600 hours
+by 60 minutes per hour,
+
+00:00:36.242 --> 00:00:38.542
+then by 300 revolutions per minute.
+
+00:00:38.542 --> 00:00:42.322
+Counting in millions
+of revolutions gives 64.8.
+
+00:00:43.303 --> 00:00:46.093
+For ball bearings, divide
+the dynamic rating by the load
+
+00:00:46.093 --> 00:00:49.803
+and cube that ratio to predict
+life in millions of turns.
+
+00:00:49.803 --> 00:00:53.293
+To isolate the rating, take
+the cube root of both sides,
+
+00:00:53.293 --> 00:00:54.753
+then multiply by the load.
+
+00:00:56.167 --> 00:01:00.157
+Multiply our equivalent load
+by the cube root of 64.8.
+
+00:01:00.157 --> 00:01:03.717
+We need about 7.95 kN of dynamic capacity.
+
+00:01:03.717 --> 00:01:06.517
+Look down the dynamic column,
+because the static
+
+00:01:06.517 --> 00:01:09.617
+rating measures resistance
+to permanent dents.
+
+00:01:10.595 --> 00:01:14.325
+The cheaper bearing
+falls short at 7.80 kN.
+
+00:01:14.325 --> 00:01:19.345
+Offer B clears the requirement at 8.20 kN.
+
+00:01:19.345 --> 00:01:24.125
+Both positions need that rating,
+so buy two at $33 each, for $66.
+
+00:01:25.215 --> 00:01:27.785
+Now use the selected
+rating to predict life.
+
+00:01:27.785 --> 00:01:32.265
+Cube the rating to load ratio
+to get about 71 million turns.
+
+00:01:32.265 --> 00:01:35.455
+Divide by 18,000 turns per hour,
+
+00:01:35.455 --> 00:01:39.535
+and each bearing reaches about
+3,950 hours at 90% survival.
+
+00:01:40.937 --> 00:01:44.137
+At that time, each
+bearing has 90% survival.
+
+00:01:44.137 --> 00:01:47.697
+Both must work, and their
+failures are independent.
+
+00:01:47.697 --> 00:01:52.267
+Multiply 0.9 by 0.9
+to get 81% for the pair.
+
+00:01:52.267 --> 00:01:55.726
+Survival at 3,600 hours remains unknown.
+
+00:01:56.608 --> 00:01:59.348
+Suppose we want 90% survival for the pair.
+
+00:01:59.348 --> 00:02:03.408
+With identical bearings, we multiply
+the same probability by itself.
+
+00:02:03.408 --> 00:02:07.588
+Undo that square by taking
+the square root of 0.90.
+
+00:02:07.588 --> 00:02:10.728
+Each bearing needs about 94.87% survival.

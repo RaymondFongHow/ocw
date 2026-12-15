@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.390 --> 00:00:03.990
+A pin supports one end of this channel,
+and a clamp holds the other.
+
+00:00:03.990 --> 00:00:07.730
+The compressive force passes through
+the center of the cross section.
+
+00:00:07.730 --> 00:00:11.410
+What average compressive stress would
+make the column buckle sideways?
+
+00:00:13.963 --> 00:00:16.553
+Both bending directions
+have the same end restraint,
+
+00:00:16.553 --> 00:00:20.293
+so compare their area moments of inertia.
+
+00:00:20.293 --> 00:00:23.783
+A smaller value means less
+resistance to bending.
+
+00:00:23.783 --> 00:00:27.623
+The weak axis is the z-axis,
+with 0.994 in⁴.
+
+00:00:28.637 --> 00:00:31.507
+The radius of gyration tells us how far
+
+00:00:31.507 --> 00:00:33.367
+the material spreads from that weak axis.
+
+00:00:33.367 --> 00:00:36.707
+Divide inertia by area
+and take the square root.
+
+00:00:36.707 --> 00:00:41.797
+The column is about 41.3 of those
+radii long, its slenderness ratio.
+
+00:00:43.198 --> 00:00:46.488
+Use the same stress units for
+stiffness and yield strength.
+
+00:00:46.488 --> 00:00:50.678
+The transition formula gives
+a slenderness of about 118.
+
+00:00:50.678 --> 00:00:52.328
+Our column is well below that boundary,
+
+00:00:52.328 --> 00:00:55.408
+so we use the Johnson
+model for shorter columns.
+
+00:00:56.297 --> 00:01:00.827
+Subtract the Johnson
+correction from yield strength.
+
+00:01:00.827 --> 00:01:03.787
+That leaves about 58,828 psi.
+
+00:01:03.787 --> 00:01:09.947
+Divide by a thousand to report
+the positive critical stress, 58.83 ksi.

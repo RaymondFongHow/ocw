@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:02.080
+Four bolts hold down a cover.
+
+00:00:02.080 --> 00:00:05.150
+A hydraulic test pulls it up with 96 kN.
+
+00:00:05.150 --> 00:00:08.840
+We need to keep the cover sealed
+without overloading a bolt,
+
+00:00:08.840 --> 00:00:12.130
+even if tightening gives each
+bolt a slightly different preload.
+
+00:00:14.480 --> 00:00:16.200
+Start with equal preloads.
+
+00:00:16.200 --> 00:00:21.500
+Divide the pull among the four bolts.
+That’s 24 kN per location.
+
+00:00:21.500 --> 00:00:24.650
+The bolt spring is one fifth
+of the combined stiffness,
+
+00:00:24.650 --> 00:00:28.220
+so it picks up just 20%
+while the joint stays closed.
+
+00:00:29.290 --> 00:00:34.690
+At zero pull, the bolt pulls down with
+18 kN and the base pushes up with 18.
+
+00:00:34.690 --> 00:00:38.810
+As the external pull increases,
+bolt tension rises gently.
+
+00:00:38.810 --> 00:00:41.970
+The remaining compression
+falls four times as fast.
+
+00:00:43.285 --> 00:00:45.115
+Follow the falling line to zero.
+
+00:00:45.115 --> 00:00:51.205
+The base has stopped pushing back.
+Each location opens at 22.5 kN.
+
+00:00:51.205 --> 00:00:55.645
+Multiply by four to get
+90 kN on the entire cover.
+
+00:00:55.645 --> 00:00:57.495
+That’s below our test load.
+
+00:00:58.410 --> 00:01:00.460
+At full load, the gap is open.
+
+00:01:00.460 --> 00:01:03.490
+The base cannot pull the cover back down.
+
+00:01:03.490 --> 00:01:06.270
+Each bolt alone carries 24 kN.
+
+00:01:06.270 --> 00:01:10.360
+That’s below its proof load,
+yet the seal has already lost compression.
+
+00:01:11.842 --> 00:01:14.112
+Now choose a better preload.
+
+00:01:14.112 --> 00:01:18.142
+To keep positive compression,
+it must exceed 19.2 kN.
+
+00:01:18.142 --> 00:01:21.732
+To stay at or below proof,
+it can be at most 25.2.
+
+00:01:21.732 --> 00:01:24.412
+That’s the window for actual preload.
+
+00:01:25.437 --> 00:01:28.477
+With 20% scatter,
+test the weakest bolt for
+
+00:01:28.477 --> 00:01:30.457
+opening and the tightest bolt for proof.
+
+00:01:30.457 --> 00:01:35.317
+The target would have to be
+above 24 and at most 21 kN.
+
+00:01:35.317 --> 00:01:37.277
+Those ranges never overlap.
+
+00:01:38.547 --> 00:01:42.817
+Try a target of 22.2 kN with 10% scatter.
+
+00:01:42.817 --> 00:01:47.607
+Multiply by 0.9 for the low
+end and 1.1 for the high end.
+
+00:01:47.607 --> 00:01:50.387
+Both ends now fit inside
+the allowed window.
+
+00:01:51.285 --> 00:01:54.985
+The loosest bolt keeps
+0.78 kN of compression.
+
+00:01:54.985 --> 00:02:01.295
+The tightest reaches 29.22 kN
+of tension. Both requirements pass.
+
+00:02:01.295 --> 00:02:04.385
+A real gasket may need more
+than positive compression,
+
+00:02:04.385 --> 00:02:06.785
+so check its sealing
+specification separately.

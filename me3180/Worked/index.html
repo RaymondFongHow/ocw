@@ -151,7 +151,7 @@ html:has(#prompt-window[open]){overflow:hidden;scrollbar-gutter:stable}
 </head>
 <body><div class="wrap">
 <header>
-<nav><a href="../">← ME 3180 Machine Design</a><a id="watch-final" href="../Exam/narrated.html">Narrated sample final</a><a href="../Exam/recall.html">Final exam recall guide</a><a class="pick" href="#find">Find a question ↓</a></nav>
+<nav><a href="../">← ME 3180 Machine Design</a><a id="watch-final" href="../Exam/narrated.html">Watch 12 solutions</a><a href="../Exam/annotated.pdf"><strong>Annotated final formula sheet</strong></a><a href="../Exam/recall.html">Final exam recall guide</a><a class="pick" href="#find">Find a question ↓</a></nav>
 <h1>Exam &amp; homework walkthroughs</h1>
 <p>Try the question first. Use ← and → to step through the solution. Reopen <strong>Question</strong> at any step to check the givens.</p>
 </header>
@@ -262,6 +262,7 @@ const rd=OCWReader.mount('#host',{
    if(item===part)item.el.setAttribute('aria-current','step');else item.el.removeAttribute('aria-current');
   }
   presentQuestion(step);
+  videoLinks(current,step);
   lastMath=step;if(step>1&&$('readable').open)showMath();
  }
 });
@@ -297,17 +298,26 @@ function showMath(){
  for(const d of math.querySelectorAll('.line'))if(d.scrollWidth>d.clientWidth+2){d.tabIndex=0;wide=true;}
  if(wide){let p=elem('p','Scroll sideways for the full line.');p.className='wide';math.append(p);}
 }
+const videosByQuestion = new Map(Object.entries({"final-1": "q1", "final-2": "q2", "final-3": "q3", "final-4": "q4", "transfer-1": "case1", "transfer-2": "case2", "transfer-3": "case3", "transfer-4": "case4", "hw8c-3": "case5", "hw8e-5": "case6", "hw6e-3": "case7", "hw7a-6": "case8"}));
+function videoLinks(q,step){
+ const route=videosByQuestion.get(q.key);
+ const href='../Exam/narrated.html'+(route?'#'+route+(step>1?'/'+step:''):'');
+ const text=route?'Watch '+q.label+' with narration':'Watch 12 solutions';
+ const watch=$('watch-final');
+ watch.href=href;watch.textContent=text;
+ const jump=$('watch-step');
+ if(jump){jump.href=href;jump.textContent=step>1?'Watch step '+step+' with narration':text;}
+}
 function explain(q){
  const hw=q.group.startsWith('hw'),code=q.key.split('-')[0],siblings=questions.filter(r=>r.key.split('-')[0]===code);
  $('name').textContent=q.title;
  $('source').textContent=groups[q.group]+' · '+q.label.split(' · ').pop()+(hw?' · Worked example, values may vary.':sources[q.group]?' · Independent solution.':' · Original OCW exercise.');
  $('try').textContent=hw?'Before trying another case, identify the given quantities, the unknown and the units of your answer.':'Try each part on paper. Use the step menu to check exactly where your approach diverges.';
  const more=$('more');more.replaceChildren();
- const match=/^final-([1-4])$/.exec(q.key);
- const watch=$('watch-final');
- watch.href='../Exam/narrated.html'+(match?'#q'+match[1]:'');
- watch.textContent=match?'Watch Q'+match[1]+' with narration':'Narrated sample final';
- if(match)more.append(link(watch.href,watch.textContent));
+ if(videosByQuestion.has(q.key)){
+  const jump=elem('a');jump.id='watch-step';more.append(jump);
+ }
+ videoLinks(q,1);
  for(const n of q.review.slice(1)){
   const id=String(n).padStart(2,'0');
   more.append(link('../#studio-'+id+'/1','Lesson '+id+' · '+lessons[n]));

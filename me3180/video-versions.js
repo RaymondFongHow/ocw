@@ -15,6 +15,38 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "ed094fc39d8595a66538dc10ba42732a79370f7cbe688b15f9b7695dcb789215"
   },
+  "Exam/05-gear-forces.mp4": {
+    "version": 1,
+    "sha256": "6b153d3c6db168819e7d256d05537e0a10cb9c5411b3d6e58498b66c04d116d9"
+  },
+  "Exam/06-shaft-sizing.mp4": {
+    "version": 1,
+    "sha256": "e5de8d7c40368d70aa9b6319943ebc4966bafc4493a98627f01b7106fa55b3b6"
+  },
+  "Exam/07-bearing-pair.mp4": {
+    "version": 1,
+    "sha256": "93e0f51b5c5ad98a1b0f8dbb7ce4fccc7314d518d85f6a21dcec66c3c3d2d6e6"
+  },
+  "Exam/08-cover-preload.mp4": {
+    "version": 1,
+    "sha256": "600747e18a014a4dd93c4c41891d819f89a83337e7638ebd66a79b5c5beb71a0"
+  },
+  "Exam/09-joint-stiffness.mp4": {
+    "version": 1,
+    "sha256": "a6a3e1399d500282dfd9e2799831164426e175e37489b8d510237d25d50eeddd"
+  },
+  "Exam/10-joint-failure.mp4": {
+    "version": 1,
+    "sha256": "e4314096f854f91f77d2dadfd6d624a95db52e0fa6526ae2a01b0d9b1484509c"
+  },
+  "Exam/11-buckling.mp4": {
+    "version": 1,
+    "sha256": "cbccd5d38055ac75f37601d68dc688ceb7988cc8c66478456c1765d18baccc30"
+  },
+  "Exam/12-roller-life.mp4": {
+    "version": 1,
+    "sha256": "2f4f26cd38a692bb7a198cb4d51b52b01e77d2a2eb89b2468dfb9d3056e2cd7a"
+  },
   "Studio/01 Torque and moment arms.mp4": {
     "version": 1,
     "sha256": "274e702d0d6b42296d7721d394c6ca298ef636b8d2ccf11e2a8d08c6a69d43ab"
