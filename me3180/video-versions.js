@@ -174,5 +174,9 @@ window.ocwVideoVersions = {
   "Studio/44 AGMA bending and contact stress.mp4": {
     "version": 1,
     "sha256": "b89ab270b430466155446f31a23ab21af6359226fdd1f7c957b5f216e08e09af"
+  },
+  "Studio/48 Bolt and clamped-member stiffness.mp4": {
+    "version": 1,
+    "sha256": "937c431cd64197465fe54eb7e9ca89e75252f224939f46de30fab35ccbace285"
   }
 };
