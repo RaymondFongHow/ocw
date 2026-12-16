@@ -132,6 +132,10 @@ html{scroll-padding-top:var(--clock-offset,0px)}
 #readout{padding-block:4px}
 #readout #sleepCaption,#readout #speed{display:none}
 }
+#track{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 12px}
+#mode{padding:7px 9px;border:1px solid var(--border);background:white;border-radius:5px;font:inherit;color:var(--wine);font-weight:650;min-height:40px}
+#track .small{margin:0}
+#flexTime{padding:10px 18px;font-size:.91rem;color:#6a421e;background:#fff5df}
 </style>
 </head>
 <body>
@@ -140,6 +144,7 @@ html{scroll-padding-top:var(--clock-offset,0px)}
 <h1>Finals revision</h1><p><button id="toD">ME 3017<span>System Dynamics</span></button><button id="toH">ME 3345<span>Heat Transfer</span></button></p></div>
 <div id="meter"><div><span id="count">Your progress</span><span id="zone"></span></div><progress id="bar" aria-label="Completed steps" max="27" value="0"></progress></div>
 </header>
+<div id="track"><label for="mode">Practice</label> <select id="mode"><option value="focus">Focused sprint</option><option value="full">Full plan</option></select><span id="scope" class="small"></span></div>
 <section id="timing" aria-label="Live study pace" hidden>
 <div id="pacer">
 <div id="readout">
@@ -155,7 +160,7 @@ html{scroll-padding-top:var(--clock-offset,0px)}
 <details id="paceHelp">
 <summary id="budget"></summary>
 <p id="timingHint"></p>
-<p>Each study step counts by its planned minutes. Each Dynamics short question earns 2 min. Mark the full step complete after the 3-minute check. Use partial credit for longer steps. Navigation alone earns no credit.</p>
+<p id="credit">Each study step counts by its planned minutes. Each Dynamics short question earns 2 min. Mark the full step complete after the 3-minute check. Use partial credit for longer steps. Navigation alone earns no credit.</p>
 <p>Awake time excludes the remaining sleep reservation, including 30 min to settle. Study time also excludes breaks, packing, getting ready and exam setup. The pace compares unfinished work with those usable minutes.</p>
 <p>Doze off starts your selected break now. Set your own alarm. Choose I’m awake if you wake early, or Undo to restore the scheduled break. Your choices stay in this browser.</p>
 </details>
@@ -209,20 +214,69 @@ const key='ocw/finals/v1/'+location.pathname+'/'+start;
 let index=0,localURL='',stored=true;
 const read=(name)=>{try{return localStorage.getItem(key+name)}catch{stored=false;return null}};
 const save=(name,val)=>{try{localStorage.setItem(key+name,String(val))}catch{stored=false}};
-let done=steps.map((_,i)=>read('/'+i)==='1');
+// Original step numbers are stable across links, saved progress and both plans.
+const focused=params().get('plan')!=='full';
+const include=i=>!focused||i<7||i>11;
+const order=steps.map((_,i)=>i).filter(include);
+const rank=i=>order.indexOf(i)+1, size=order.length;
+const adjacent=d=>order[order.indexOf(index)+d];
+const progressKey=i=>focused&&[0,17,22,23].includes(i)?'focus/'+i:String(i);
+const readDone=i=>{
+ const val=read('/'+progressKey(i));
+ if(val!==null)return val==='1';
+ return read('/'+(focused&&i===22?17:i))==='1'
+};
+let done=steps.map((_,i)=>readDone(i));
+$('mode').value=focused?'focus':'full';
+$('mode').onchange=()=>{
+ const q=params();q.set('plan',$('mode').value);
+ history.replaceState(null,'','#'+q);location.reload()
+};
+$('bar').max=size;
+if(focused){
+ groups.find(g=>g[0]===23)[1]='Morning checks';
+ let offset=100;
+ for(const [i,mins] of [[0,5],[1,12],[2,12],[3,17],[4,11],[5,3],[6,5],[12,5],[13,24],[14,17],[15,17],[16,27],[17,5]]){
+  Object.assign(steps[i],{offset,mins});offset+=mins
+ }
+ Object.assign(steps[0],{short:'I.10 & I.11',title:'Routh stability and motor dynamics',actions:[
+ 'Take 2 min each for I.10 and I.11. Use the last minute to flag a sign or unit you need to check.',
+ 'Already attempted I.1–I.9? Leave them there. If you missed a topic, use Full plan to revisit it in the spare time.']});
+ for(const i of [1,2,3,4])steps[i].actions.push('At the time limit, circle the first unfinished line and move on.');
+ Object.assign(steps[5],{title:'Pick one Dynamics setup to redo',short:'Pick one repair',actions:[
+ 'Choose the error that blocked the most later steps. Write a question about that line.',
+ 'Save the sketch and your attempt for the morning. If you had no errors, pick the slowest setup.']});
+ steps[12].actions[0]='Get blank paper, a calculator and your allowed references. Skip the separate topic review. Keep worked solutions closed.';
+ const repair={...steps[17]};
+ Object.assign(steps[17],{title:'Finish the timed Heat paper',short:'Final checks',review:true,links:repair.links.slice(0,1),actions:[
+ 'Spend the last 5 min checking blank parts, signs, areas, units and temperatures in kelvins.',
+ 'End the timer. Keep your attempt and flag two uncertain answers for the morning.']});
+ Object.assign(steps[21],{paper:0,links:[],lessons:[],extra:[],actions:[steps[21].actions[0],'Set out your Heat attempt and the one Dynamics setup you flagged.']});
+ Object.assign(steps[22],repair,{offset:610,mins:20,title:'Repair two Heat errors',short:'Heat · two repairs',actions:[
+ 'Spend 5 min checking the mock. Find the first incorrect line in the two most costly errors.',
+ 'Take 7 min per error. Cover the solution, redo the setup and carry the corrected units through. Spend 1 min checking the results.',
+ 'If the paper was clean, try the boundary node instead. The following 35 min are spare time.']});
+ Object.assign(steps[23],{offset:665,mins:15,title:'Redo one Dynamics setup',short:'Dynamics · one repair',paper:4,pages:[9,10,11,12,13,14],actions:[
+ 'Spend 10 min rebuilding the one flagged setup from the question alone. Include signs, inputs and the first two equations.',
+ 'Check that case against the linked board for 5 min. Explain why the corrected line works, then stop.']});
+ $('credit').textContent='I.10 and I.11 earn 2 min each. Mark the step complete after the 1-minute check. Progress on shared problems carries over. Earlier short questions and separate Heat reviews stay available in Full plan.';
+}
+$('scope').textContent=focused?'80 min Dynamics · 115 min Heat · 35 min spare':'All short questions, topic reviews and repeat setups';
+
 const disp=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'America/New_York',hourCycle:'h23'});
 const time=n=>disp.format(start+n*60000);
-const live=()=>start?steps.findIndex(s=>Date.now()>=start+s.offset*60000&&Date.now()<start+(s.offset+s.mins)*60000):-1;
+const live=()=>start?steps.findIndex((s,i)=>include(i)&&Date.now()>=start+s.offset*60000&&Date.now()<start+(s.offset+s.mins)*60000):-1;
 const group=i=>groups.filter(([n])=>n<=i+1).pop()[1];
 const rows=[];
 $('zone').textContent=start?'Eastern time':'Self-paced';
 let opt;
 steps.forEach((s,i)=>{
+ if(!include(i))return;
  const heading=groups.find(g=>g[0]===i+1);
  if(heading){$('itinerary').append(el('h3',heading[1]));opt=el('optgroup');opt.label=heading[1];$('jump').append(opt)}
  const stamp=start?time(s.offset):s.mins+' min';
  const b=el('button','','episode');b.append(el('i'),el('span',s.short),el('time',stamp));b.onclick=()=>go(i);
- rows.push(b);$('itinerary').append(b);
+ rows[i]=b;$('itinerary').append(b);
  const option=el('option',stamp+' · '+s.short);option.value=String(i);opt.append(option)
 });
 for(const [name,which] of [['ME 3017 · System Dynamics',0],['ME 3345 · Heat Transfer',1]]){
@@ -238,8 +292,9 @@ function section(host,label,links){
  const part=el('section','','unit'),row=el('div','','resources');
  if(links.length===11)part.classList.add('variants');part.append(el('h3',label),row);for(const [j,[name,url]] of links.entries()){
   if(links.length===11){
+   if(focused&&j<9)continue;
    const r=el('div','','question'),check=el('input'),[lecture,href]=data.short[j],lesson=link(lecture.split(' · ')[0],href);
-   check.type='checkbox';check.checked=checks[j];check.setAttribute('aria-label','Attempted '+name);check.onchange=()=>{checks[j]=check.checked;save('/short/'+j,Number(check.checked));progress()};
+   check.dataset.short=j;check.type='checkbox';check.checked=checks[j];check.setAttribute('aria-label','Attempted '+name);check.onchange=()=>{checks[j]=check.checked;save('/short/'+j,Number(check.checked));progress()};
    lesson.title=lecture;lesson.setAttribute('aria-label',name+' · '+lecture);
    r.append(check,link(name,url),lesson);row.append(r)
   }else row.append(link(name,url))
@@ -247,11 +302,11 @@ function section(host,label,links){
 }
 const minute=60000, end=steps[N-1].offset+steps[N-1].mins;
 const study=i=>i<6||(i>=7&&i<=17)||(i>=22&&i<=24);
-const weight=steps.map((s,i)=>study(i)?s.mins:0);
+const weight=steps.map((s,i)=>include(i)&&study(i)?s.mins:0);
 const total=weight.reduce((a,b)=>a+b,0);
 const plan=steps.map(({offset,mins})=>({offset,mins}));
 const getChecks=()=>data.short.map((_,j)=>read('/short/'+j)==='1');
-const getParts=()=>steps.map((_,j)=>Math.min(3,Math.max(0,parseInt(read('/part/'+j),10)||0)));
+const getParts=()=>steps.map((_,j)=>Math.min(3,Math.max(0,parseInt(read('/part/'+progressKey(j)),10)||0)));
 let checks=getChecks(),parts=getParts();
 let reserve=read('/rest')==='210'?210:300;
 const getOverride=()=>{
@@ -269,7 +324,7 @@ const hhmmss=m=>{
 const duration=m=>{const v=Math.max(0,Math.round(m));return v<60?v+'m':Math.floor(v/60)+'h '+num(v%60)+'m'};
 const elapsed=()=> (Date.now()-start)/minute;
 const sleepSlot=()=>actual||{from:plan[21].offset-reserve,until:plan[21].offset};
-const perStep=i=>done[i]?1:i===0?checks.filter(Boolean).length*2/weight[0]:parts[i]/4;
+const perStep=i=>done[i]?1:i===0?checks.slice(focused?9:0).filter(Boolean).length*2/weight[0]:parts[i]/4;
 const pending=()=>weight.findIndex((v,i)=>v>0&&!done[i]);
 const originalPack=plan[18].offset;
 function adjustPlan(){
@@ -286,7 +341,7 @@ function paceAt(t){
  const {from,until}=sleepSlot(),now=Math.max(0,t);
  const left=(a,b)=>Math.max(0,Math.min(end,b)-Math.max(now,a));
  const awake=Math.max(0,end-now-left(from,until));
- const fixed=[[100,105],[steps[18].offset,steps[19].offset],[580,610],[685,end]];
+ const fixed=[[0,steps[0].offset],[steps[6].offset,steps[6].offset+steps[6].mins],[steps[18].offset,steps[19].offset],[580,610],[685,end]];
  const blocked=fixed.reduce((v,[a,b])=>v+left(a,b)-left(Math.max(a,from),Math.min(b,until)),0);
  const available=Math.max(0,awake-blocked);
  const work=weight.reduce((v,m,j)=>v+m*(1-perStep(j)),0);
@@ -335,7 +390,7 @@ $('doze').onclick=()=>{
  applyRest({from:t,until:t+reserve})
 };
 $('undoRest').onclick=()=>applyRest(null);
-$('part').onchange=e=>{parts[index]=Number(e.target.value);save('/part/'+index,parts[index]);progress()};
+$('part').onchange=e=>{parts[index]=Number(e.target.value);save('/part/'+progressKey(index),parts[index]);progress()};
 const stamp=s=>(start?time(s.offset)+'–'+time(s.offset+s.mins)+' · ':'')+duration(s.mins);
 function updatePartial(){
  $('partRow').hidden=!index||!study(index)||done[index]||weight[index]<10;
@@ -352,6 +407,9 @@ function nowTarget(t){
 }
 if(start){
  rows[17].after(extra);adjustPlan();
+ if(focused){
+  const flex=el('div',time(630)+'–'+time(665)+' · Spare time');flex.id='flexTime';rows[22].after(flex)
+ }
 }
 
 function clock(){
@@ -360,9 +418,10 @@ function clock(){
  $('now').hidden=$('nowSmall').hidden=!start||i<0;
  let label='Revision plan';
  if(start){
-  if(t<0)label='Starts at '+time(0)+' ET';
+  if(t<steps[0].offset)label='Starts at '+time(steps[0].offset)+' ET';
   else if(t>=end)label='Schedule finished';
   else if(actual&&paceAt(t).resting)label='Resting until '+time(actual.until)+' ET';
+  else if(focused&&t>=630&&t<665)label='Spare time until '+time(665)+' ET';
   else if(slot<0||actual&&(slot===19||slot===20))label=i<0?'All study complete':'Catch up · '+steps[i].short;
   else label='Now · '+steps[i].short+' · '+Math.ceil(steps[i].offset+steps[i].mins-t)+' min left'
  }
@@ -370,14 +429,14 @@ function clock(){
 }
 function progress(){
  updatePartial();
- const n=done.filter(Boolean).length;
- $('bar').value=n;$('count').textContent=n+' of '+N+' complete';$('finish').hidden=n!==N;
- $('done').checked=done[index];$('next').disabled=index===N-1&&n===N;
- $('next').textContent=index<N-1?'Next →':n===N?'Complete':done[index]?'First undone':'Finish';
+ const n=order.filter(i=>done[i]).length;
+ $('bar').value=n;$('count').textContent=n+' of '+size+' complete';$('finish').hidden=n!==size;
+ $('done').checked=done[index];$('next').disabled=index===N-1&&n===size;
+ $('next').textContent=index<N-1?'Next →':n===size?'Complete':done[index]?'First undone':'Finish';
  rows.forEach((r,i)=>{
   r.firstChild.textContent=done[i]?'✓':perStep(i)>0?'◐':'';
-  r.setAttribute('aria-label','Step '+(i+1)+' · '+steps[i].short+(done[i]?' · completed':''));
-  $('jump').options[i].textContent=(done[i]?'✓ ':'')+(start?time(steps[i].offset):steps[i].mins+' min')+' · '+steps[i].short
+  r.setAttribute('aria-label','Step '+rank(i)+' · '+steps[i].short+(done[i]?' · completed':''));
+  $('jump').options[rank(i)-1].textContent=(done[i]?'✓ ':'')+(start?time(steps[i].offset):steps[i].mins+' min')+' · '+steps[i].short
  });
  if(!stored)$('footnote').textContent='Browser storage is unavailable. Keep this tab open to retain your checkmarks. Links open in new tabs.'
 }
@@ -399,7 +458,7 @@ $('paper').onchange=e=>{
 };
 $('forget').onclick=()=>{URL.revokeObjectURL(localURL);localURL='';$('paper').value='';file()};
 const privatePdfs={};
-function course(){return index>=7&&index<=17?'heat':'dynamics'}
+function course(){return index>=7&&index<=17||focused&&index===22?'heat':'dynamics'}
 function guides(){
  const current=course(),heat=current==='heat',pages=steps[index].pages,url=privatePdfs[current];
  $('guidebox').hidden=!pages;$('guidebox').open=!!url&&!!pages;
@@ -426,15 +485,16 @@ if(start&&typeof ResizeObserver!=='undefined'){
 }
 function go(i,focus=true){
  if(!Number.isInteger(i)||i<0||i>=N)return;
+ if(!include(i))i=12;
  index=i;const s=steps[i],q=params();q.set('step',i+1);
  history.replaceState(null,'','#'+q);save('/step',i+1);
- $('position').textContent='Step '+(i+1)+' of '+N+' · '+group(i);
+ $('position').textContent='Step '+rank(i)+' of '+size+' · '+group(i);
  $('pace').textContent=stamp(s);
  $('title').textContent=s.title; $('task').replaceChildren(...s.actions.map(a=>el('li',a)));
  $('jump').value=String(i);$('prevTop').disabled=$('back').disabled=i===0;$('nextTop').disabled=i===N-1;
  $('resources').replaceChildren();$('later').replaceChildren();
  const hide=s.review;
- $('toD').setAttribute('aria-current',String(i<6||i>=22&&i<25));$('toH').setAttribute('aria-current',String(i>=6&&i<=17));
+ $('toD').setAttribute('aria-current',String(i<6||i>=22&&i<25&&course()==='dynamics'));$('toH').setAttribute('aria-current',String(i===6||course()==='heat'));
  const dest=hide?$('later'):$('resources');
  section($('resources'),s.mock?'Practice questions':s.paper?'OCW variants · different data':i===17?'Continue the mock':'Study resources',s.links);
  section(dest,'Lecture sections',s.lessons);
@@ -452,26 +512,26 @@ function go(i,focus=true){
   if(top<inset||top>innerHeight*.55)window.scrollTo(0,Math.max(0,window.scrollY+top-inset-(quick?quick+14:12)))
  }
 }
-$('done').onchange=e=>{done[index]=e.target.checked;save('/'+index,Number(done[index]));progress()};
+$('done').onchange=e=>{done[index]=e.target.checked;save('/'+progressKey(index),Number(done[index]));progress()};
 $('toD').onclick=()=>go(0);$('toH').onclick=()=>go(7);
- $('prevTop').onclick=$('back').onclick=()=>go(index-1);$('nextTop').onclick=()=>go(index+1);
-$('next').onclick=()=>{if(index<N-1)go(index+1);else if(!done[index])$('done').click();else go(done.indexOf(false))};
+ $('prevTop').onclick=$('back').onclick=()=>go(adjacent(-1));$('nextTop').onclick=()=>go(adjacent(1));
+$('next').onclick=()=>{if(index<N-1)go(adjacent(1));else if(!done[index])$('done').click();else go(order.find(i=>!done[i]))};
 $('now').onclick=$('nowSmall').onclick=()=>go(nowTarget(elapsed()));
 $('jump').onchange=e=>go(Number(e.target.value));
 document.addEventListener('keydown',e=>{
  if(e.defaultPrevented||e.altKey||e.metaKey||e.ctrlKey||e.shiftKey||e.target.closest('input,select,textarea,summary,[contenteditable]'))return;
- if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(index+(e.key==='ArrowRight'?1:-1))}
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(adjacent(e.key==='ArrowRight'?1:-1))}
 });
 function route(){
  const q=params();
- if((Number(q.get('start'))||0)!==(base||0)){location.reload();return}
+ if((Number(q.get('start'))||0)!==(base||0)||(q.get('plan')!=='full')!==focused){location.reload();return}
  const saved=[Number(q.get('step')),Number(read('/step')),1].find(n=>Number.isInteger(n)&&n>=1&&n<=N);
  go(saved-1,false)
 }
 addEventListener('hashchange',route);
 addEventListener('storage',e=>{if(e.key===null||e.key.startsWith(key+'/')&&e.key!==key+'/step'){
- done=steps.map((_,i)=>read('/'+i)==='1');checks=getChecks();parts=getParts();
- document.querySelectorAll('.question input').forEach((input,j)=>input.checked=checks[j]);
+ done=steps.map((_,i)=>readDone(i));checks=getChecks();parts=getParts();
+ document.querySelectorAll('.question input').forEach((input,j)=>input.checked=checks[Number(input.dataset.short)]);
  reserve=read('/rest')==='210'?210:300;actual=getOverride();refreshPlan()
 }});
 route();measureClock();addEventListener('resize',measureClock);setInterval(clock,1000);document.addEventListener('visibilitychange',clock);
