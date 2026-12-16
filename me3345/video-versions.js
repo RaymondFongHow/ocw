@@ -71,6 +71,18 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "e285f54a4610f375dacc42f0d755d45c7b1c3f4f432280029144cd2ab9bf35b5"
   },
+  "10 - Lumped capacitance and the Biot number.mp4": {
+    "version": 1,
+    "sha256": "ec3be65639a25e0d1aacc33333e3d8c05c414bd478f1d81459a575c559367727"
+  },
+  "11 - Transient conduction in finite solids.mp4": {
+    "version": 1,
+    "sha256": "5ad2290945ca9fe71d4e2f515ddcbc05d3bd21b8de94085480fc0b79cd93722c"
+  },
+  "12 - Semi-infinite solids and transient time stepping.mp4": {
+    "version": 1,
+    "sha256": "1b5f1e5eb1af6ba4bffed741c65d36bf95410e053cdb688e1c3d12760bdaa0b2"
+  },
   "13 - Thermal radiation, intensity and blackbody spectra.mp4": {
     "version": 1,
     "sha256": "d21732eb9ebb11e2dd7c3301fa357df5ccdb5c964472797b3342b6f9af7fd4e4"

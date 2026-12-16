@@ -1,0 +1,240 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.826
+Here's a panel at a hundred degrees Celsius.
+
+00:00:02.826 --> 00:00:05.227
+Both broad faces meet the same cool bath.
+
+00:00:05.227 --> 00:00:08.741
+Five hundred seconds later,
+will a thermometer at the center
+
+00:00:08.741 --> 00:00:12.195
+agree with one on the surface?
+Let's predict both readings.
+
+00:00:14.083 --> 00:00:18.696
+The panel is forty millimeters thick.
+We'll call half that thickness L.
+
+00:00:18.696 --> 00:00:23.113
+To test the single temperature
+model, divide volume by exposed area.
+
+00:00:23.113 --> 00:00:26.946
+Both large faces count, so we
+get half the thickness again.
+
+00:00:27.667 --> 00:00:32.498
+The convection coefficient is forty.
+The conductivity is point eight.
+
+00:00:32.498 --> 00:00:37.119
+Multiply forty by point zero two
+meters and divide by point eight.
+
+00:00:37.119 --> 00:00:40.691
+Our Biot number is one,
+ten times the usual cutoff.
+
+00:00:40.691 --> 00:00:43.281
+Which thermometer should read higher?
+
+00:00:45.583 --> 00:00:49.955
+The center stays warmer because
+heat must travel farther to escape.
+
+00:00:49.955 --> 00:00:54.066
+Symmetry lets us model the right
+half. Divide distance from the
+
+00:00:54.066 --> 00:00:57.721
+center by the half thickness.
+The surface is now at one.
+
+00:00:58.333 --> 00:01:01.783
+For temperature, divide the
+remaining excess above the bath
+
+00:01:01.783 --> 00:01:05.291
+by the original eighty kelvins.
+This fraction starts at one.
+
+00:01:05.291 --> 00:01:09.033
+The material's thermal diffusivity,
+conductivity divided by heat
+
+00:01:09.033 --> 00:01:12.775
+capacity per volume, controls how
+quickly that fraction changes.
+
+00:01:13.542 --> 00:01:18.361
+The diffusion time is the half thickness
+squared divided by diffusivity. That's
+
+00:01:18.361 --> 00:01:23.241
+a thousand seconds. Divide elapsed time
+by that scale to get the Fourier number.
+
+00:01:23.241 --> 00:01:27.450
+At point five, we're past the usual
+point two threshold for one mode.
+
+00:01:28.250 --> 00:01:30.918
+A mode is a shape that fades over time.
+
+00:01:30.918 --> 00:01:35.022
+Our scaled heat equation equates
+time change with curvature.
+
+00:01:35.022 --> 00:01:38.168
+Try a cosine. Differentiate
+it twice in space.
+
+00:01:38.168 --> 00:01:42.819
+Cancel the common cosine and the
+amplitude obeys a simple decay law.
+
+00:01:43.583 --> 00:01:46.257
+This is the exponential we saw last time.
+
+00:01:46.257 --> 00:01:49.843
+Larger values of lambda make
+the amplitude fade faster.
+
+00:01:49.843 --> 00:01:53.429
+Look at the flat tangent at
+the center. At the surface,
+
+00:01:53.429 --> 00:01:57.406
+conduction must match convection.
+That will determine lambda.
+
+00:01:58.125 --> 00:02:03.219
+The negative surface slope equals our
+resistance ratio times the surface value.
+
+00:02:03.219 --> 00:02:08.248
+Differentiating the cosine supplies a
+sine and a minus sign. The signs cancel.
+
+00:02:08.248 --> 00:02:12.310
+Divide out the amplitude and the
+surface cosine to get tangent.
+
+00:02:13.083 --> 00:02:18.116
+Use radians. Plot lambda times its
+tangent, and draw a horizontal line at one.
+
+00:02:18.116 --> 00:02:22.761
+The first crossing falls between point
+eight five and point eight seven.
+
+00:02:22.761 --> 00:02:26.245
+That's the slowest pattern,
+so that's the one to keep.
+
+00:02:26.917 --> 00:02:30.265
+Narrow the interval to get
+point eight six zero three.
+
+00:02:30.265 --> 00:02:33.861
+Multiply the initial profile
+by that cosine and integrate.
+
+00:02:33.861 --> 00:02:37.396
+Other modes drop out, just as
+in separation of variables.
+
+00:02:37.396 --> 00:02:41.550
+Divide by the integral of the cosine
+squared to isolate its weight.
+
+00:02:42.208 --> 00:02:45.455
+Those integrals give a
+weight slightly above one.
+
+00:02:45.455 --> 00:02:49.961
+Table five point one supplies both
+numbers in the plane wall column.
+
+00:02:49.961 --> 00:02:53.009
+Could we use this term
+alone at time zero? No.
+
+00:02:53.009 --> 00:02:55.924
+The other modes initially flatten the curve.
+
+00:02:56.667 --> 00:02:59.906
+Now we have everything we
+need. Put the weight, root,
+
+00:02:59.906 --> 00:03:04.430
+and Fourier number into that single
+mode. At the center the cosine is one.
+
+00:03:04.430 --> 00:03:08.036
+About seventy seven percent of
+the original excess remains.
+
+00:03:08.708 --> 00:03:12.821
+At the surface, multiply
+by the cosine of our root.
+
+00:03:12.821 --> 00:03:18.626
+Just over half remains. Multiply each
+fraction by eighty and add twenty.
+
+00:03:18.626 --> 00:03:24.835
+The center reads almost eighty two
+degrees, while the face reads about sixty.
+
+00:03:25.750 --> 00:03:29.316
+Which reading tells us how much
+energy remains in the panel?
+
+00:03:29.316 --> 00:03:32.466
+Neither one alone. Average
+the temperature across the
+
+00:03:32.466 --> 00:03:35.914
+thickness by integrating the
+cosine. Our mean temperature,
+
+00:03:35.914 --> 00:03:39.658
+seventy four and a half degrees,
+sits between the two readings.
+
+00:03:40.458 --> 00:03:43.502
+Change the geometry and
+the table changes too.
+
+00:03:43.502 --> 00:03:46.546
+Round solids use radius
+for the spatial model.
+
+00:03:46.546 --> 00:03:51.642
+A long cylinder uses a Bessel function,
+a sphere uses sine over its argument.
+
+00:03:51.642 --> 00:03:56.009
+For the extra credit experiment,
+compare two late center readings.
+
+00:03:56.750 --> 00:04:01.224
+These are simulated readings. Subtract
+the bath temperature before taking
+
+00:04:01.224 --> 00:04:05.453
+their ratio. A logarithm recovers
+diffusivity if we know the boundary
+
+00:04:05.453 --> 00:04:09.436
+condition independently. Save a
+third reading for a genuine test.
+
+00:04:09.436 --> 00:04:12.194
+Would it match forty
+nine and a half degrees?
+
