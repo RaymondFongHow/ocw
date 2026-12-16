@@ -90,6 +90,34 @@ aside h3{padding:15px 14px 5px;color:var(--wine);font-size:1rem}
 @media(max-width:540px){header p{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 header p button{line-height:1.35;font-size:.9rem}header p button span{display:block;font-weight:500;font-size:.85rem}header p button{font-weight:650;text-decoration:none}header p button[aria-current=true]{text-decoration:underline;text-underline-offset:3px}#quick{gap:5px}#quick select{padding:5px}#quick button{padding:6px}.question input{margin-top:11px}#resources .question{min-height:44px}}
 @media(min-width:541px){header p button span:before{content:' · '}}
+header{margin-bottom:14px;padding-bottom:12px}
+#timing{border:1px solid var(--border);border-radius:7px;background:#fff;margin:0 0 15px;font-variant-numeric:tabular-nums}
+#pacer{display:grid;grid-template-columns:1.05fr 1.2fr 1fr auto;gap:12px;align-items:center;padding:12px 18px}
+#timing small{display:block;font-size:.84rem;color:var(--muted)}
+#pacer strong{font-size:1.4rem;line-height:1.24;color:var(--wine);letter-spacing:-.02em;display:block}
+#pacer #awake{font-size:1.6rem;letter-spacing:.01em}
+#pacer #paceState.late{color:#994003}
+#sleepControls{display:flex;flex-wrap:wrap;gap:6px;justify-content:end}
+#reserve{display:flex;gap:0;max-width:200px;margin-top:2px}
+#reserve button{padding:.35em .7em;min-height:39px;flex:1;white-space:nowrap}
+#reserve button:first-child{border-radius:5px 0 0 5px}
+#reserve button:last-child{border-radius:0 5px 5px 0}
+#reserve button[aria-pressed=true]{background:#f2e4df;color:#56212e;border-color:var(--wine)}
+#reserve button:disabled{cursor:default}
+#paceHelp{border-top:1px solid #eee4da;padding:0 17px}
+#paceHelp summary{font-size:.91rem;color:#483c36;font-weight:540;padding:8px 0}
+#paceHelp p{margin-bottom:9px}
+#sleepNote{padding:9px 16px;background:var(--warm);font-size:.94rem;border-left:3px solid #ab5c1c}
+#extra{padding:9px 18px;background:var(--cream);color:#724217;font-size:.9rem}
+#partRow{display:flex;gap:8px;align-items:center;font-size:.9rem;color:var(--muted);margin-top:13px}
+#partRow select{padding:5px;min-height:36px;font:inherit}
+@media(max-width:900px){#pacer{grid-template-columns:1fr 1fr;gap:9px 14px;padding:10px 13px}
+#sleepControls{justify-content:start;align-self:end}#pacer strong{font-size:1.16rem}
+#pacer #awake{font-size:1.33rem}#timing small{font-size:.8rem}
+#reserve button,#sleepControls button{padding:.3em .55em;font-size:.95rem;min-height:41px}
+#paceHelp{padding:0 12px}#paceHelp summary{font-size:.85rem}#timing{margin-bottom:10px}}
+@media(max-width:410px){#pacer{gap:7px 8px;padding:9px 10px}#reserve button,#sleepControls button{padding:.28em .42em;font-size:.9rem}
+#pacer strong{font-size:1.08rem}#pacer #awake{font-size:1.23rem}#timing small{font-size:.77rem}}
 </style>
 </head>
 <body>
@@ -98,6 +126,22 @@ header p button{line-height:1.35;font-size:.9rem}header p button span{display:bl
 <h1>Finals revision</h1><p><button id="toD">ME 3017<span>System Dynamics</span></button><button id="toH">ME 3345<span>Heat Transfer</span></button></p></div>
 <div id="meter"><div><span id="count">Your progress</span><span id="zone"></span></div><progress id="bar" aria-label="Completed steps" max="27" value="0"></progress></div>
 </header>
+<section id="timing" aria-label="Live study pace" hidden>
+<div id="pacer">
+<div><small id="awakeLabel"></small><strong id="awake" role="timer" aria-live="off"></strong><small id="sleepCaption"></small></div>
+<div><small id="earned"></small><strong id="paceState"></strong><small id="speed"></small></div>
+<div><small id="sleepLabel">Sleep + 30 min to settle</small><div id="reserve" role="group" aria-labelledby="sleepLabel"><button id="longSleep" aria-pressed="true">4½ h</button><button id="shortSleep" aria-pressed="false">3 h</button></div></div>
+<div id="sleepControls"><button id="doze" class="main">Doze off</button><button id="undoRest" hidden>Undo</button></div>
+</div>
+<div id="sleepNote" hidden></div>
+<details id="paceHelp">
+<summary id="budget"></summary>
+<p id="timingHint"></p>
+<p>Each study step counts by its planned minutes. Each Dynamics short question earns 2 min. Mark the full step complete after the 3-minute check. Use partial credit for longer steps. Navigation alone earns no credit.</p>
+<p>Awake time excludes the remaining sleep reservation, including 30 min to settle. Study time also excludes breaks, packing, getting ready and exam setup. The pace compares unfinished work with those usable minutes.</p>
+<p>Doze off starts your selected break now. Set your own alarm. Choose I’m awake if you wake early, or Undo to restore the scheduled break. Your choices stay in this browser.</p>
+</details>
+</section>
 <noscript>Enable JavaScript to follow the steps.</noscript>
 <div id="quick"><button class="move" id="prevTop" aria-label="Previous step">←</button><select id="jump" aria-label="Jump to a step"></select><button id="nowSmall">Now</button><button class="move" id="nextTop" aria-label="Next step">→</button></div>
 <div class="layout">
@@ -107,6 +151,7 @@ header p button{line-height:1.35;font-size:.9rem}header p button span{display:bl
 <div class="content">
 <h2 id="title" tabindex="-1" aria-live="polite"></h2>
 <ol id="task"></ol>
+<label id="partRow" hidden>Step progress <select id="part"><option value="0">0%</option><option value="1">25%</option><option value="2">50%</option><option value="3">75%</option></select></label>
 <details id="filebox" hidden><summary id="filetitle">Open your own practice paper</summary>
 <p class="small">Select your own PDF to open the right page. It stays in this tab and is never uploaded.</p>
 <div class="row"><a id="openpaper" target="_blank" rel="noopener noreferrer" hidden></a><input type="file" id="paper" accept="application/pdf,.pdf" aria-label="Choose your local Dynamics practice PDF"><button id="forget" hidden>Remove PDF</button></div></details>
@@ -176,24 +221,143 @@ function section(host,label,links){
  if(links.length===11)part.classList.add('variants');part.append(el('h3',label),row);for(const [j,[name,url]] of links.entries()){
   if(links.length===11){
    const r=el('div','','question'),check=el('input'),[lecture,href]=data.short[j],lesson=link(lecture.split(' · ')[0],href);
-   check.type='checkbox';check.checked=read('/short/'+j)==='1';check.setAttribute('aria-label','Attempted '+name);check.onchange=()=>save('/short/'+j,Number(check.checked));
+   check.type='checkbox';check.checked=checks[j];check.setAttribute('aria-label','Attempted '+name);check.onchange=()=>{checks[j]=check.checked;save('/short/'+j,Number(check.checked));progress()};
    lesson.title=lecture;lesson.setAttribute('aria-label',name+' · '+lecture);
    r.append(check,link(name,url),lesson);row.append(r)
   }else row.append(link(name,url))
  }host.append(part)
 }
+const minute=60000, end=steps[N-1].offset+steps[N-1].mins;
+const study=i=>i<6||(i>=7&&i<=17)||(i>=22&&i<=24);
+const weight=steps.map((s,i)=>study(i)?s.mins:0);
+const total=weight.reduce((a,b)=>a+b,0);
+const plan=steps.map(({offset,mins})=>({offset,mins}));
+const getChecks=()=>data.short.map((_,j)=>read('/short/'+j)==='1');
+const getParts=()=>steps.map((_,j)=>Math.min(3,Math.max(0,parseInt(read('/part/'+j),10)||0)));
+let checks=getChecks(),parts=getParts();
+let reserve=read('/rest')==='210'?210:300;
+const getOverride=()=>{
+ try{
+  const v=JSON.parse(read('/actual'));
+  return v&&Number.isFinite(v.from)&&Number.isFinite(v.until)&&v.until>=v.from?v:null
+ }catch{return null}
+};
+let actual=getOverride();
+const extra=el('div','','');extra.id='extra';extra.hidden=true;
+const hhmmss=m=>{
+ const sec=Math.max(0,Math.ceil(m*60-1e-6));
+ return num(Math.floor(sec/3600))+':'+num(Math.floor(sec/60)%60)+':'+num(sec%60)
+};
+const duration=m=>{const v=Math.max(0,Math.round(m));return v<60?v+'m':Math.floor(v/60)+'h '+num(v%60)+'m'};
+const elapsed=()=> (Date.now()-start)/minute;
+const sleepSlot=()=>actual||{from:plan[21].offset-reserve,until:plan[21].offset};
+const perStep=i=>done[i]?1:i===0?checks.filter(Boolean).length*2/weight[0]:parts[i]/4;
+const pending=()=>weight.findIndex((v,i)=>v>0&&!done[i]);
+const originalPack=plan[18].offset;
+function adjustPlan(){
+ const shift=300-reserve;
+ for(const i of [18,19,20]){
+  const s=steps[i];s.offset=plan[i].offset+shift;
+  if(i===20)s.mins=reserve-30;
+  rows[i].lastChild.textContent=time(s.offset)
+ }
+ extra.hidden=!shift;extra.textContent=time(originalPack)+'–'+time(steps[18].offset)+' · Extra review time';
+ $('longSleep').setAttribute('aria-pressed',String(!shift));$('shortSleep').setAttribute('aria-pressed',String(!!shift));
+}
+function paceAt(t){
+ const {from,until}=sleepSlot(),now=Math.max(0,t);
+ const left=(a,b)=>Math.max(0,Math.min(end,b)-Math.max(now,a));
+ const awake=Math.max(0,end-now-left(from,until));
+ const fixed=[[100,105],[steps[18].offset,steps[19].offset],[580,610],[685,end]];
+ const blocked=fixed.reduce((v,[a,b])=>v+left(a,b)-left(Math.max(a,from),Math.min(b,until)),0);
+ const available=Math.max(0,awake-blocked);
+ const work=weight.reduce((v,m,j)=>v+m*(1-perStep(j)),0);
+ return {awake,available,work,margin:available-work,from,until,resting:t>=from&&t<until,finished:t>=end}
+}
+const show=(id,text)=>{if($(id).textContent!==text)$(id).textContent=text};
+function renderPace(){
+ if(!start)return;
+ const t=elapsed(),{awake,available,work,margin,from,until,resting,finished}=paceAt(t);
+ $('timing').hidden=false;
+ show('awakeLabel','Awake time to '+time(end)+' ET');
+ show('awake',hhmmss(awake));
+ const late=margin<=-1;
+ const percent=work?Math.min(99,Math.floor(100*(1-work/total)+1e-6)):100;
+ show('earned',percent+'% of study done');
+ show('paceState',!work?'Study complete':finished?'Time’s up':!available?'Study time over':late?duration(-margin)+' behind':margin>=1?duration(margin)+' spare':'On pace');
+ $('paceState').classList.toggle('late',!!work&&late);
+ show('speed',!work?'All topics checked':!available?'Review window closed':late?(work/available>2?'Prioritize key tasks':'Aim for '+(Math.ceil(work/available*100)/100).toFixed(2)+'× pace'):'At planned pace');
+ show('budget',duration(work)+' of work left · '+duration(available)+' study time available');
+ const spent=t>=until;
+ const caption=resting?'Rest ends '+time(until):spent?'Rest finished':(reserve===300?'5 h':'3½ h')+' reserved';
+ show('sleepCaption',caption);
+ const step=pending();
+ const goal=step<0||available<=0?'': ' Next unfinished step is '+steps[step].short+'. Budget '+Math.max(1,Math.round(weight[step]*(1-perStep(step))*Math.min(1,available/work)))+' min for it.';
+ const period='Rest '+time(from)+'–'+time(until)+' ET. ';
+ show('timingHint',period+(reserve===210&&!actual?'The shorter option adds 90 min before packing. ':'')+goal);
+ $('longSleep').disabled=$('shortSleep').disabled=!!actual||finished||t>=plan[21].offset;
+ $('doze').hidden=spent||finished;
+ $('doze').disabled=t<0;
+ show('doze',resting?'I’m awake':'Doze off');
+ $('undoRest').hidden=!actual||finished;
+ const note=finished?'':resting&&actual?'Awake timer paused · '+hhmmss(until-t)+' left. Set an alarm for '+time(until)+' ET.'+(until>plan[21].offset?' This is later than the planned '+time(plan[21].offset)+' wake-up.':''):resting?'Scheduled rest until '+time(until)+' ET. The awake timer is paused.':actual?'Rest ended at '+time(until)+' ET. No further sleep deduction.':'';
+ $('sleepNote').hidden=!note;show('sleepNote',note);
+}
+function refreshPlan(){
+ if(start)adjustPlan();
+ show('pace',stamp(steps[index]));
+ progress();clock()
+}
+function pickRest(n){reserve=n;save('/rest',n);refreshPlan()}
+function applyRest(v){actual=v;save('/actual',JSON.stringify(v));refreshPlan()}
+$('shortSleep').onclick=()=>pickRest(210);$('longSleep').onclick=()=>pickRest(300);
+$('doze').onclick=()=>{
+ const t=elapsed();
+ if(paceAt(t).resting){applyRest({...sleepSlot(),until:t});return}
+ applyRest({from:t,until:t+reserve})
+};
+$('undoRest').onclick=()=>applyRest(null);
+$('part').onchange=e=>{parts[index]=Number(e.target.value);save('/part/'+index,parts[index]);progress()};
+const stamp=s=>(start?time(s.offset)+'–'+time(s.offset+s.mins)+' · ':'')+duration(s.mins);
+function updatePartial(){
+ $('partRow').hidden=!index||!study(index)||done[index]||weight[index]<10;
+ $('part').value=String(parts[index]);
+ renderPace()
+}
+function nowTarget(t){
+ const i=live();
+ if(!start||t<0||t>=end)return -1;
+ const {resting}=paceAt(t);
+ if(actual&&resting)return 20;
+ if(i<0||actual&&(i===19||i===20))return pending();
+ return i
+}
+if(start){
+ rows[17].after(extra);adjustPlan();
+}
+
 function clock(){
- const i=live(),off=!start;
- $('now').hidden=$('nowSmall').hidden=off||i<0;
- $('when').textContent=off?'Revision plan':i<0?(Date.now()<start?'Starts at '+time(0)+' ET':'Schedule finished'):'Now · '+steps[i].short+' · '+Math.ceil((start+(steps[i].offset+steps[i].mins)*60000-Date.now())/60000)+' min left'
+ renderPace();
+ const t=elapsed(),i=nowTarget(t),slot=live();
+ $('now').hidden=$('nowSmall').hidden=!start||i<0;
+ let label='Revision plan';
+ if(start){
+  if(t<0)label='Starts at '+time(0)+' ET';
+  else if(t>=end)label='Schedule finished';
+  else if(actual&&paceAt(t).resting)label='Resting until '+time(actual.until)+' ET';
+  else if(slot<0||actual&&(slot===19||slot===20))label=i<0?'All study complete':'Catch up · '+steps[i].short;
+  else label='Now · '+steps[i].short+' · '+Math.ceil(steps[i].offset+steps[i].mins-t)+' min left'
+ }
+ show('when',label)
 }
 function progress(){
+ updatePartial();
  const n=done.filter(Boolean).length;
  $('bar').value=n;$('count').textContent=n+' of '+N+' complete';$('finish').hidden=n!==N;
  $('done').checked=done[index];$('next').disabled=index===N-1&&n===N;
  $('next').textContent=index<N-1?'Next →':n===N?'Complete':done[index]?'First undone':'Finish';
  rows.forEach((r,i)=>{
-  r.firstChild.textContent=done[i]?'✓':'';
+  r.firstChild.textContent=done[i]?'✓':perStep(i)>0?'◐':'';
   r.setAttribute('aria-label','Step '+(i+1)+' · '+steps[i].short+(done[i]?' · completed':''));
   $('jump').options[i].textContent=(done[i]?'✓ ':'')+(start?time(steps[i].offset):steps[i].mins+' min')+' · '+steps[i].short
  });
@@ -235,7 +399,7 @@ function go(i,focus=true){
  index=i;const s=steps[i],q=params();q.set('step',i+1);
  history.replaceState(null,'','#'+q);save('/step',i+1);
  $('position').textContent='Step '+(i+1)+' of '+N+' · '+group(i);
- $('pace').textContent=(start?time(s.offset)+'–'+time(s.offset+s.mins)+' · ':'')+(s.mins===270?'4 h 30 min':s.mins+' min');
+ $('pace').textContent=stamp(s);
  $('title').textContent=s.title; $('task').replaceChildren(...s.actions.map(a=>el('li',a)));
  $('jump').value=String(i);$('prevTop').disabled=$('back').disabled=i===0;$('nextTop').disabled=i===N-1;
  $('resources').replaceChildren();$('later').replaceChildren();
@@ -261,7 +425,7 @@ $('done').onchange=e=>{done[index]=e.target.checked;save('/'+index,Number(done[i
 $('toD').onclick=()=>go(0);$('toH').onclick=()=>go(7);
  $('prevTop').onclick=$('back').onclick=()=>go(index-1);$('nextTop').onclick=()=>go(index+1);
 $('next').onclick=()=>{if(index<N-1)go(index+1);else if(!done[index])$('done').click();else go(done.indexOf(false))};
-$('now').onclick=$('nowSmall').onclick=()=>go(live());
+$('now').onclick=$('nowSmall').onclick=()=>go(nowTarget(elapsed()));
 $('jump').onchange=e=>go(Number(e.target.value));
 document.addEventListener('keydown',e=>{
  if(e.defaultPrevented||e.altKey||e.metaKey||e.ctrlKey||e.shiftKey||e.target.closest('input,select,textarea,summary,[contenteditable]'))return;
@@ -274,8 +438,12 @@ function route(){
  go(saved-1,false)
 }
 addEventListener('hashchange',route);
-addEventListener('storage',e=>{if(e.key?.startsWith(key+'/')){done=steps.map((_,i)=>read('/'+i)==='1');progress()}});
-route();setInterval(clock,15000);document.addEventListener('visibilitychange',clock);
+addEventListener('storage',e=>{if(e.key===null||e.key.startsWith(key+'/')&&e.key!==key+'/step'){
+ done=steps.map((_,i)=>read('/'+i)==='1');checks=getChecks();parts=getParts();
+ document.querySelectorAll('.question input').forEach((input,j)=>input.checked=checks[j]);
+ reserve=read('/rest')==='210'?210:300;actual=getOverride();refreshPlan()
+}});
+route();setInterval(clock,1000);document.addEventListener('visibilitychange',clock);
 </script>
 </body>
 </html>
