@@ -1,0 +1,255 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.122
+Can a strong thermal emitter
+absorb very little sunlight?
+
+00:00:04.122 --> 00:00:09.761
+First trace the incident radiation. Power
+arriving per square meter is irradiation.
+
+00:00:09.761 --> 00:00:12.750
+The film can absorb, reflect or transmit it.
+
+00:00:13.333 --> 00:00:17.534
+At one wavelength, lambda, divide
+each share by the incident power.
+
+00:00:17.534 --> 00:00:21.422
+Alpha is the absorbed fraction,
+rho the reflected fraction and
+
+00:00:21.422 --> 00:00:24.745
+tau the transmitted fraction.
+Together they make one.
+
+00:00:25.333 --> 00:00:28.451
+An opaque coating transmits
+nothing. If it absorbs twenty
+
+00:00:28.451 --> 00:00:31.732
+percent of a beam, it must
+reflect the other eighty percent.
+
+00:00:32.333 --> 00:00:36.724
+Emission is a different measurement.
+At that wavelength divide the
+
+00:00:36.724 --> 00:00:41.247
+emitted flux by what a blackbody
+would emit at the same temperature.
+
+00:00:41.247 --> 00:00:44.108
+This ratio is spectral emissivity, epsilon.
+
+00:00:44.708 --> 00:00:49.652
+At thermal equilibrium, Kirchhoff's law
+matches emissivity to absorptivity at
+
+00:00:49.652 --> 00:00:54.661
+the same wavelength and direction. Theta
+measures tilt from the perpendicular.
+
+00:00:54.661 --> 00:00:57.422
+Phi locates the direction around that axis.
+
+00:00:58.000 --> 00:01:02.830
+Diffuse means no directional dependence.
+Gray means no wavelength dependence.
+
+00:01:02.830 --> 00:01:07.535
+A diffuse surface can behave very
+differently in sunlight and the infrared.
+
+00:01:08.125 --> 00:01:11.889
+For a diffuse surface the equality
+holds for each wavelength band.
+
+00:01:11.889 --> 00:01:16.508
+Does that guarantee that the total absorbed
+fraction equals the total emissivity?
+
+00:01:18.792 --> 00:01:22.912
+The hot sun and the cooler coating put
+most of their energy in different bands.
+
+00:01:22.912 --> 00:01:26.406
+To answer the question, we'll need
+two different weighted averages.
+
+00:01:27.000 --> 00:01:29.629
+First, how do we average over directions?
+
+00:01:29.629 --> 00:01:33.092
+A detector directly above
+the surface sees it face on.
+
+00:01:33.092 --> 00:01:37.132
+Move it away from the perpendicular.
+The apparent area shrinks.
+
+00:01:37.708 --> 00:01:40.675
+Suppose the directional
+emissivity is zero point
+
+00:01:40.675 --> 00:01:43.704
+two plus zero point six
+times sine squared theta.
+
+00:01:43.704 --> 00:01:47.968
+It depends on tilt alone. Rotating
+around the normal changes nothing.
+
+00:01:48.542 --> 00:01:52.207
+Face on, sine is zero and the
+emissivity is zero point two.
+
+00:01:52.207 --> 00:01:55.687
+At grazing angles the value
+approaches zero point eight.
+
+00:01:55.687 --> 00:01:59.228
+Which directions contribute
+most to the whole hemisphere?
+
+00:02:00.833 --> 00:02:04.610
+Imagine a narrow ring on the
+unit hemisphere at angle theta.
+
+00:02:04.610 --> 00:02:07.882
+Its radius is sine theta.
+Multiply its circumference
+
+00:02:07.882 --> 00:02:11.029
+by the small angular width
+to get the solid angle.
+
+00:02:11.625 --> 00:02:15.911
+Each ring contributes its emissivity
+times its projected area factor,
+
+00:02:15.911 --> 00:02:18.209
+cosine theta, times that solid angle.
+
+00:02:18.209 --> 00:02:22.930
+Dividing by the blackbody hemisphere
+integral cancels pi and leaves the two.
+
+00:02:23.500 --> 00:02:26.702
+Set the new variable equal
+to sine squared theta.
+
+00:02:26.702 --> 00:02:30.492
+Its differential absorbs the
+two, the sine and the cosine.
+
+00:02:30.492 --> 00:02:35.851
+As theta runs from zero to ninety degrees,
+the new variable runs from zero to one.
+
+00:02:36.417 --> 00:02:39.157
+The constant contributes zero point two.
+
+00:02:39.157 --> 00:02:42.652
+The linear term contributes
+half of zero point six.
+
+00:02:42.652 --> 00:02:46.421
+The whole hemisphere emits
+half as much as a blackbody.
+
+00:02:47.000 --> 00:02:50.839
+As a check, replace the
+angle-dependent function by a constant.
+
+00:02:50.839 --> 00:02:55.532
+The interval has width one, so the
+average must return exactly that constant.
+
+00:02:56.625 --> 00:03:00.719
+Return to our coating. The graph
+jumps at three micrometers.
+
+00:03:00.719 --> 00:03:04.608
+Emissivity and absorptivity
+are both low below the cutoff
+
+00:03:04.608 --> 00:03:07.952
+and high above it. Where
+does most sunlight fall?
+
+00:03:10.042 --> 00:03:14.094
+Call the blackbody fraction below
+the cutoff F. Weight zero point two
+
+00:03:14.094 --> 00:03:17.912
+by that fraction, and zero point
+eight by the fraction left over.
+
+00:03:18.500 --> 00:03:21.776
+For the coating's own emission
+use one thousand kelvins.
+
+00:03:21.776 --> 00:03:26.105
+Three micrometers times one thousand
+gives the table entry three thousand.
+
+00:03:26.105 --> 00:03:30.083
+About twenty-seven percent of
+blackbody power lies below the cutoff.
+
+00:03:30.667 --> 00:03:36.200
+Collect terms to get zero point eight minus
+zero point six times the table fraction.
+
+00:03:36.200 --> 00:03:39.560
+Total emissivity is about
+zero point six three six.
+
+00:03:39.560 --> 00:03:41.865
+Most emission is in the upper band.
+
+00:03:42.458 --> 00:03:46.994
+For the incoming light, model the sun
+as a diluted blackbody at fifty-eight
+
+00:03:46.994 --> 00:03:51.529
+hundred kelvins. The new table argument
+is seventeen thousand four hundred.
+
+00:03:51.529 --> 00:03:55.278
+Almost ninety-eight percent now
+falls below three micrometers.
+
+00:03:55.875 --> 00:03:59.992
+Same coating, new weights. The
+solar absorptivity is just zero
+
+00:03:59.992 --> 00:04:04.706
+point two one three. The wavelength
+by wavelength equality still holds.
+
+00:04:05.292 --> 00:04:09.436
+Under eight hundred watts per square
+meter, use the unrounded absorptivity
+
+00:04:09.436 --> 00:04:13.133
+to find about one hundred seventy
+watts per square meter absorbed.
+
+00:04:13.133 --> 00:04:15.765
+How would a gray finish
+absorbing half compare?
+
+00:04:17.875 --> 00:04:21.251
+The gray finish takes in four
+hundred watts per square meter.
+
+00:04:21.251 --> 00:04:24.572
+Our selective coating cuts that
+by about two hundred thirty.
+
+00:04:24.572 --> 00:04:28.391
+To predict its temperature, we still
+have to balance every heat path.
+

@@ -1,0 +1,261 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.704
+Can a shiny surface look
+bright without getting hot?
+
+00:00:03.704 --> 00:00:07.357
+Irradiation, G, is the power
+arriving per square meter.
+
+00:00:07.357 --> 00:00:11.342
+Radiosity, J, includes everything
+leaving, even reflections.
+
+00:00:12.458 --> 00:00:15.846
+For an opaque, diffuse gray
+wall, emissivity times the
+
+00:00:15.846 --> 00:00:19.359
+blackbody flux gives emission.
+The remaining fraction of
+
+00:00:19.359 --> 00:00:23.060
+incoming radiation bounces
+back. Add the two contributions.
+
+00:00:23.625 --> 00:00:27.384
+Subtract incoming from outgoing
+power per square meter.
+
+00:00:27.384 --> 00:00:31.757
+Multiply by area. A positive
+answer means the wall loses energy.
+
+00:00:31.757 --> 00:00:34.696
+Reflected power alone
+cannot cool the wall.
+
+00:00:35.292 --> 00:00:40.273
+To connect the wall temperature to its
+radiosity, eliminate the incoming flux.
+
+00:00:40.273 --> 00:00:45.445
+Rearranging that balance gives irradiation
+as radiosity minus net power per area.
+
+00:00:46.042 --> 00:00:48.530
+Substitute into the reflection term above.
+
+00:00:48.530 --> 00:00:52.737
+Collect the two radiosity terms. What
+remains on the left is emissivity
+
+00:00:52.737 --> 00:00:56.174
+times the difference between
+blackbody flux and radiosity.
+
+00:00:56.750 --> 00:01:00.920
+Divide through to isolate power.
+The surface resistance is one
+
+00:01:00.920 --> 00:01:04.350
+minus emissivity, divided
+by emissivity times area.
+
+00:01:04.350 --> 00:01:09.058
+For a black surface it vanishes.
+Radiosity then equals blackbody flux.
+
+00:01:09.625 --> 00:01:14.550
+Now cross the gap. Reciprocity gives the
+same exchange area in both directions.
+
+00:01:14.550 --> 00:01:17.729
+Multiply that area by the
+difference in radiosities
+
+00:01:17.729 --> 00:01:20.098
+to find the net power from one to two.
+
+00:01:20.667 --> 00:01:23.895
+The space resistance is one
+over that exchange area.
+
+00:01:23.895 --> 00:01:28.674
+Its units are inverse square meters
+because our driving difference is a flux.
+
+00:01:28.674 --> 00:01:31.716
+Temperature itself never
+enters this gap formula.
+
+00:01:32.833 --> 00:01:36.147
+Take two wide gray plates
+facing each other in vacuum.
+
+00:01:36.147 --> 00:01:40.319
+Trace one watt from the hot plate
+through the gap to the cold plate.
+
+00:01:40.319 --> 00:01:42.773
+Why does it encounter three resistances?
+
+00:01:44.583 --> 00:01:48.814
+Each plate sees only its neighbor.
+With the view factor equal to one,
+
+00:01:48.814 --> 00:01:52.124
+the space resistance becomes
+one over the common area.
+
+00:01:52.124 --> 00:01:54.822
+Even a vacuum has this geometric resistance.
+
+00:01:55.417 --> 00:01:59.417
+One surface resistance at each
+end, plus the gap in between.
+
+00:01:59.417 --> 00:02:03.084
+The same net power crosses
+all three, so the drops add.
+
+00:02:03.084 --> 00:02:05.485
+The intermediate radiosities cancel.
+
+00:02:06.083 --> 00:02:08.577
+Divide by the plate area to get flux.
+
+00:02:08.577 --> 00:02:12.554
+Each surface contributes one
+over its emissivity minus one.
+
+00:02:12.554 --> 00:02:17.474
+The gap adds one back. That leaves a
+single minus one in the denominator.
+
+00:02:18.042 --> 00:02:21.669
+Hold the plates at eight hundred
+and four hundred kelvins.
+
+00:02:21.669 --> 00:02:25.359
+Their emissivities are zero
+point eight and zero point six.
+
+00:02:25.359 --> 00:02:29.048
+Will the net flux exceed or
+fall below the blackbody value?
+
+00:02:31.167 --> 00:02:36.203
+Raise each absolute temperature to
+the fourth power before subtracting.
+
+00:02:36.203 --> 00:02:39.182
+Multiply by the Stefan Boltzmann constant.
+
+00:02:39.182 --> 00:02:42.941
+The blackbody limit is
+21,774 watts per square meter.
+
+00:02:43.542 --> 00:02:49.271
+Divide that limit by one point two five
+plus one point six six seven minus one.
+
+00:02:49.271 --> 00:02:52.172
+Reflection cuts the flux to about 11,360
+
+00:02:52.172 --> 00:02:55.508
+watts per square meter.
+That's just over half.
+
+00:02:56.083 --> 00:03:00.101
+Check both emissivities equal to
+one. The denominator becomes one.
+
+00:03:00.101 --> 00:03:02.718
+For finite plates, return to the individual
+
+00:03:02.718 --> 00:03:06.066
+resistances and account for
+any other surfaces in view.
+
+00:03:07.167 --> 00:03:10.927
+Could one thin shield cut the
+heat leak by more than half?
+
+00:03:10.927 --> 00:03:14.816
+Start with black outer walls.
+Float the shield between them.
+
+00:03:14.816 --> 00:03:18.771
+Give its two faces equal emissivity
+and a common temperature.
+
+00:03:20.458 --> 00:03:25.034
+Apply the two-plate result across
+the first gap. The hot wall is black.
+
+00:03:25.034 --> 00:03:28.127
+Its reciprocal emissivity
+cancels the minus one,
+
+00:03:28.127 --> 00:03:32.766
+leaving just the shield emissivity
+multiplying the blackbody difference.
+
+00:03:33.333 --> 00:03:38.166
+Across the second gap, the shield
+plays the hot role. At steady state,
+
+00:03:38.166 --> 00:03:43.828
+with no other heat path, its net radiative
+gain must equal its net radiative loss.
+
+00:03:44.417 --> 00:03:48.302
+Set those rates equal. The
+common emissivity cancels.
+
+00:03:48.302 --> 00:03:52.481
+Average the two fourth powers,
+then take the fourth root.
+
+00:03:52.481 --> 00:03:57.173
+The shield sits at 683 kelvins,
+well above the ordinary average.
+
+00:03:57.750 --> 00:04:01.868
+Put that fourth power back into
+either gap equation. The net flux
+
+00:04:01.868 --> 00:04:06.239
+is now half the shield emissivity
+times the original black-wall flux.
+
+00:04:06.833 --> 00:04:11.484
+A black shield cuts the flux to
+10,887 watts per square meter. Predict
+
+00:04:11.484 --> 00:04:16.667
+the result if polishing lowers the
+emissivity of both faces to zero point one.
+
+00:04:19.250 --> 00:04:23.978
+Multiply by one tenth. About 1,089 watts
+per square meter get through.
+
+00:04:23.978 --> 00:04:27.355
+Only five percent of the
+unshielded power remains.
+
+00:04:27.958 --> 00:04:31.722
+What if a support conducts heat
+away? The incoming power must
+
+00:04:31.722 --> 00:04:35.424
+then cover radiation out and
+conduction through the support.
+
+00:04:35.424 --> 00:04:38.880
+The two radiation rates can
+differ even at steady state.
+

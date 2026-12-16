@@ -71,6 +71,22 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "e285f54a4610f375dacc42f0d755d45c7b1c3f4f432280029144cd2ab9bf35b5"
   },
+  "13 - Thermal radiation, intensity and blackbody spectra.mp4": {
+    "version": 1,
+    "sha256": "d21732eb9ebb11e2dd7c3301fa357df5ccdb5c964472797b3342b6f9af7fd4e4"
+  },
+  "14 - Spectral absorptivity and emissivity.mp4": {
+    "version": 1,
+    "sha256": "b92cc90cc03c02561454789150f653f601c5ef0e41c4022c943c21238ebda939"
+  },
+  "15 - View factors and blackbody exchange.mp4": {
+    "version": 1,
+    "sha256": "4528659cecad1632b0331d7a8fc4514f7139c5a51a17e67e045b30dd444e69c8"
+  },
+  "16 - Radiosity networks and radiation shields.mp4": {
+    "version": 1,
+    "sha256": "4f14df8f349fdd63d75ab8ea358739041241401f4c02c79d7bccf46823bbde1e"
+  },
   "17 - Boundary layers and forced flow over a flat plate.mp4": {
     "version": 1,
     "sha256": "35b6c9cf24ab118df8221f743fe98c49a4f419606eac4f687ce6aedce82627ec"

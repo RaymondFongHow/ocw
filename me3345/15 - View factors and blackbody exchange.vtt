@@ -1,0 +1,233 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.382
+What fraction of a heater's
+power hits a small target?
+
+00:00:03.382 --> 00:00:07.268
+Tilt either patch and the fraction
+changes. Measure each angle from
+
+00:00:07.268 --> 00:00:10.574
+the dashed perpendicular to
+the line between the patches.
+
+00:00:11.667 --> 00:00:15.296
+The receiver covers a solid
+angle, measured in steradians.
+
+00:00:15.296 --> 00:00:18.111
+Project its area onto
+a plane facing the ray.
+
+00:00:18.111 --> 00:00:22.929
+Divide by the square of the separation.
+Twice as far means a quarter as much.
+
+00:00:23.500 --> 00:00:27.041
+A diffuse source has the same
+intensity in every direction.
+
+00:00:27.041 --> 00:00:29.742
+Its apparent area brings
+in the other cosine.
+
+00:00:29.742 --> 00:00:34.123
+Dividing by pi makes the fractions
+over the entire hemisphere sum to one.
+
+00:00:34.708 --> 00:00:39.606
+Add up all unobstructed patch pairs, then
+divide by the total emitting area. The
+
+00:00:39.606 --> 00:00:44.627
+view factor from one to two is the fraction
+leaving one that reaches two directly.
+
+00:00:45.208 --> 00:00:49.230
+Reverse the ray. Both cosines
+and the distance stay the same.
+
+00:00:49.230 --> 00:00:53.054
+That's why area one times its
+forward fraction equals area
+
+00:00:53.054 --> 00:00:56.812
+two times its reverse fraction.
+We call this reciprocity.
+
+00:00:57.417 --> 00:01:01.212
+Every ray ends somewhere. For
+a closed enclosure, each row of
+
+00:01:01.212 --> 00:01:05.693
+view factors sums to one. Model an
+opening as another receiving surface.
+
+00:01:06.292 --> 00:01:11.170
+Can a flat plate see itself? No straight
+ray leaving it comes back to that face.
+
+00:01:11.170 --> 00:01:15.805
+The same holds for the outside of a
+sphere. What about the inside of a bowl?
+
+00:01:17.917 --> 00:01:22.320
+A ray leaving one side of the bowl can
+strike the other. Keep that self-view
+
+00:01:22.320 --> 00:01:26.897
+in the row sum, even when it causes no
+net transfer within one uniform surface.
+
+00:01:28.000 --> 00:01:32.277
+Take a one-meter slice of a long
+triangular duct. Ignore the ends.
+
+00:01:32.277 --> 00:01:36.814
+The three flat walls have areas of
+three, four and five square meters.
+
+00:01:36.814 --> 00:01:39.860
+Can we find every view
+factor from those areas?
+
+00:01:40.458 --> 00:01:44.785
+Call the area of a wall times its
+view factor the exchange area, X.
+
+00:01:44.785 --> 00:01:49.886
+Reciprocity gives the same number either
+way, leaving just three unknown pairs.
+
+00:01:50.458 --> 00:01:56.104
+Wall one sees only two and three. So its
+exchange areas add to three square meters.
+
+00:01:56.104 --> 00:01:59.097
+For wall two, the corresponding sum is four.
+
+00:01:59.667 --> 00:02:03.375
+Wall three contributes the final
+sum of five. Which combination
+
+00:02:03.375 --> 00:02:07.260
+eliminates both connections to
+wall three? Try it before going on.
+
+00:02:09.875 --> 00:02:13.130
+Add the first two rows,
+then subtract the last.
+
+00:02:13.130 --> 00:02:16.593
+The connection between one
+and two survives twice.
+
+00:02:16.593 --> 00:02:21.650
+Three plus four minus five is two.
+Divide by two to get one square meter.
+
+00:02:22.250 --> 00:02:26.774
+Divide by the emitting area. From
+wall one, that's one over three.
+
+00:02:26.774 --> 00:02:31.571
+From wall two, one over four. Same
+exchange area, different fractions.
+
+00:02:32.167 --> 00:02:36.580
+The remaining fractions to wall three
+are two thirds and three quarters.
+
+00:02:36.580 --> 00:02:38.786
+Reverse the paths using reciprocity.
+
+00:02:38.786 --> 00:02:42.341
+Two fifths plus three fifths
+gives one, just as it should.
+
+00:02:42.917 --> 00:02:46.879
+Split a receiver in two and you can
+add the two view factors. Split the
+
+00:02:46.879 --> 00:02:51.065
+source instead, and you must weight by
+each emitting area before averaging.
+
+00:02:52.167 --> 00:02:54.817
+Both patches radiate, even the colder one.
+
+00:02:54.817 --> 00:02:59.991
+For two black surfaces in a transparent
+medium, how many watts cross between them?
+
+00:02:59.991 --> 00:03:02.704
+Count transfer from one to two as positive.
+
+00:03:03.292 --> 00:03:08.150
+Blackbody emission is a flux. Multiply
+the Stefan Boltzmann constant,
+
+00:03:08.150 --> 00:03:12.656
+sigma, by the fourth power of
+absolute temperature. Use kelvins.
+
+00:03:13.250 --> 00:03:16.596
+To get watts, multiply this
+flux by the emitting area.
+
+00:03:16.596 --> 00:03:21.739
+Then keep only the fraction that hits the
+other patch. That gives the forward rate.
+
+00:03:22.333 --> 00:03:26.830
+The cooler patch sends power back.
+Use its own emitting area, reverse
+
+00:03:26.830 --> 00:03:31.719
+view factor and temperature. Subtract
+this rate to obtain the net exchange.
+
+00:03:32.292 --> 00:03:37.435
+By reciprocity, the two exchange areas are
+identical. Factor that common area out.
+
+00:03:37.435 --> 00:03:41.762
+Raise each temperature to the fourth
+power separately, then subtract.
+
+00:03:42.333 --> 00:03:46.627
+Two square meters send forty percent
+of their power to four square meters.
+
+00:03:46.627 --> 00:03:48.542
+What fraction goes the other way?
+
+00:03:48.542 --> 00:03:51.676
+Check that both fractions
+give the same exchange area.
+
+00:03:54.083 --> 00:03:57.638
+The exchange area is zero
+point eight square meters.
+
+00:03:57.638 --> 00:04:00.919
+Divide by four to get
+zero point two in reverse.
+
+00:04:00.919 --> 00:04:06.455
+With eight hundred and four hundred kelvins,
+the net transfer is 17.42 kilowatts.
+
+00:04:07.042 --> 00:04:11.734
+At equal temperatures the two rates
+cancel. Now imagine reflective surfaces.
+
+00:04:11.734 --> 00:04:14.883
+What leaves the patch
+includes reflected power too.
+
+00:04:14.883 --> 00:04:18.155
+We'll need a quantity that
+counts both contributions.
+
