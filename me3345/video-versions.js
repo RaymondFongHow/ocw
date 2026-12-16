@@ -71,6 +71,22 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "e285f54a4610f375dacc42f0d755d45c7b1c3f4f432280029144cd2ab9bf35b5"
   },
+  "06 - Straight fins and tip conditions.mp4": {
+    "version": 1,
+    "sha256": "579777beb2a42d50c2accf26cdb25d593322656a2008dabc1d3560a962d11f48"
+  },
+  "07 - Annular fins and fin arrays.mp4": {
+    "version": 1,
+    "sha256": "b05a218d31de9de8af98639872b1671a8664acced508baa59c6a8804a6d620e2"
+  },
+  "08 - Two-dimensional conduction and shape factors.mp4": {
+    "version": 1,
+    "sha256": "7ba45a0df7aac0f356981f5cab9bce4fc8b05d8dc1aa0b174a62713805814ea1"
+  },
+  "09 - Steady finite differences and boundary nodes.mp4": {
+    "version": 1,
+    "sha256": "06240d3bfa900a4df307873f3f5a3119fc7c4fdc13a691552979ecfbb4b0668f"
+  },
   "10 - Lumped capacitance and the Biot number.mp4": {
     "version": 1,
     "sha256": "ec3be65639a25e0d1aacc33333e3d8c05c414bd478f1d81459a575c559367727"

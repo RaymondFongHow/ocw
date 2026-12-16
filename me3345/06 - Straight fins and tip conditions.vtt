@@ -1,0 +1,237 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.631
+A hot plate needs more cooling. Attach
+an aluminum strip, called a fin.
+
+00:00:04.631 --> 00:00:08.704
+Heat enters through the base. Air
+carries it away along the sides.
+
+00:00:08.704 --> 00:00:11.790
+Will doubling the length
+double the cooling power?
+
+00:00:14.375 --> 00:00:17.189
+Use a thin aluminium fin
+ten centimetres long,
+
+00:00:17.189 --> 00:00:20.126
+five centimetres wide and
+two millimetres thick.
+
+00:00:20.126 --> 00:00:23.674
+The cross-section for conduction
+is width times thickness.
+
+00:00:23.674 --> 00:00:27.223
+The wetted perimeter is twice
+the sum of those dimensions.
+
+00:00:27.223 --> 00:00:29.670
+The base is forty kelvins above the air.
+
+00:00:30.375 --> 00:00:32.618
+Call that temperature excess theta.
+
+00:00:32.618 --> 00:00:35.951
+At the base, sixty minus
+twenty gives forty kelvins.
+
+00:00:35.951 --> 00:00:39.733
+Without the strip, convection
+from its tiny footprint would
+
+00:00:39.733 --> 00:00:43.899
+remove only eight hundredths of
+a watt. Remember that comparison.
+
+00:00:44.792 --> 00:00:49.526
+Isolate a slice of thickness delta x.
+The left face admits heat by conduction.
+
+00:00:49.526 --> 00:00:51.832
+Some continues through the right face.
+
+00:00:51.832 --> 00:00:56.566
+The rest escapes to the air through the
+exposed perimeter times the thickness.
+
+00:00:57.250 --> 00:01:00.486
+At steady state the difference
+pays for that side loss.
+
+00:01:00.486 --> 00:01:05.017
+Divide by thickness and reverse the
+subtraction to form a slope. As the slice
+
+00:01:05.017 --> 00:01:09.665
+shrinks, the rate of change of power is
+negative h times perimeter times theta.
+
+00:01:10.458 --> 00:01:12.842
+Fourier's law gives the axial rate.
+
+00:01:12.842 --> 00:01:17.270
+A nearly uniform cross section
+temperature lets us use one slope.
+
+00:01:17.270 --> 00:01:21.288
+Differentiate once more, then
+divide by minus k times area.
+
+00:01:21.288 --> 00:01:24.217
+The curvature equals m squared times theta.
+
+00:01:25.042 --> 00:01:30.130
+What function gives itself back when
+differentiated twice? Try an exponential.
+
+00:01:30.130 --> 00:01:34.369
+Differentiating twice brings down
+its exponent coefficient twice.
+
+00:01:34.369 --> 00:01:37.631
+Either sign of m works.
+We can add both solutions,
+
+00:01:37.631 --> 00:01:40.827
+then use two end conditions
+to fix their weights.
+
+00:01:41.583 --> 00:01:45.016
+Anchor the curve at the base
+excess temperature theta b.
+
+00:01:45.016 --> 00:01:49.735
+A fin extending far beyond its decay
+length approaches the fluid temperature.
+
+00:01:49.735 --> 00:01:53.290
+The growing exponential cannot
+satisfy that end condition,
+
+00:01:53.290 --> 00:01:56.110
+leaving an exponentially
+decaying temperature.
+
+00:01:56.875 --> 00:02:00.032
+For a finite strip, insulation
+means zero tip slope.
+
+00:02:00.032 --> 00:02:04.706
+An exposed tip loses the power arriving
+there by convection. Clamp the tip to
+
+00:02:04.706 --> 00:02:09.076
+a temperature bath instead, and the
+bath fixes the temperature directly.
+
+00:02:09.792 --> 00:02:15.167
+For a thin exposed tip, imagine replacing
+its area with a little extra side surface.
+
+00:02:15.167 --> 00:02:18.879
+Divide the end area by the
+perimeter to get the extension.
+
+00:02:18.879 --> 00:02:22.974
+Insulate the new end. That's our
+corrected length approximation.
+
+00:02:23.833 --> 00:02:27.582
+Call the insulated length ell.
+We want a curve that starts at
+
+00:02:27.582 --> 00:02:31.023
+the base temperature excess
+and flattens at the far end.
+
+00:02:31.023 --> 00:02:35.693
+Add two exponentials with opposite signs
+in the exponent, and divide by two.
+
+00:02:36.333 --> 00:02:40.833
+That average is hyperbolic cosine.
+Measure distance back from the tip.
+
+00:02:40.833 --> 00:02:45.783
+Its derivative contains hyperbolic sine,
+which vanishes at zero. At the base,
+
+00:02:45.783 --> 00:02:50.668
+divide by hyperbolic cosine of m times
+ell to get the right starting height.
+
+00:02:51.458 --> 00:02:57.249
+All the power lost to air must enter at
+the base. Evaluate that derivative at zero.
+
+00:02:57.249 --> 00:03:02.133
+Hyperbolic sine divided by hyperbolic
+cosine gives hyperbolic tangent.
+
+00:03:02.133 --> 00:03:06.668
+The factor in front is the infinite
+fin rate, capital M in watts.
+
+00:03:07.583 --> 00:03:11.634
+With conductivity two hundred watts
+per metre kelvin and a convection
+
+00:03:11.634 --> 00:03:15.333
+coefficient of twenty, m is about
+ten point two inverse metres.
+
+00:03:15.333 --> 00:03:18.620
+The corrected length is about
+point one zero one metres.
+
+00:03:18.620 --> 00:03:21.555
+We can now predict how
+much power enters the base.
+
+00:03:22.292 --> 00:03:27.244
+Multiply the long fin limit by the
+hyperbolic tangent of one point zero three.
+
+00:03:27.244 --> 00:03:31.370
+That gives six point three one
+watts. Look at the dashed ceiling.
+
+00:03:31.370 --> 00:03:35.624
+Before doubling the length, could
+we possibly double the heat rate?
+
+00:03:38.333 --> 00:03:41.822
+Twenty centimeters gives
+seven point eight nine watts.
+
+00:03:41.822 --> 00:03:45.117
+The cooler extension adds
+just twenty five percent.
+
+00:03:45.117 --> 00:03:48.283
+Back at ten centimeters,
+a strip held entirely at
+
+00:03:48.283 --> 00:03:51.836
+the base temperature would
+give eight point four watts.
+
+00:03:52.542 --> 00:03:55.450
+Divide six point three
+one by eight point four.
+
+00:03:55.450 --> 00:03:57.863
+That's seventy five
+percent efficiency.
+
+00:03:57.863 --> 00:04:01.452
+Now divide by the bare patch's
+eight hundredths of a watt.
+
+00:04:01.452 --> 00:04:05.660
+The fin gives seventy nine times
+as much cooling, well above double.
+
