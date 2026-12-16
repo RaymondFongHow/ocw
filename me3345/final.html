@@ -13,8 +13,8 @@ layout: null
 <link rel="stylesheet" href="../assets/ocw-footer.css">
 <link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
 <link rel="stylesheet" href="reader.css?v=69fec8738f60">
-<link rel="stylesheet" href="problems.css?v=f5f3d76278aa">
-<link rel="stylesheet" href="final.css?v=59dc8281cf56">
+<link rel="stylesheet" href="problems.css?v=e0373e15a39f">
+<link rel="stylesheet" href="final.css?v=e8b893f6dd52">
 </head>
 <body>
 <div class="wrap">
@@ -22,16 +22,23 @@ layout: null
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a>
 <h1>Heat Transfer · Final review</h1>
 <p>ME 3345 · Hao Fang · Original, unofficial practice. The timing and marks below apply to this mock.</p>
-<nav aria-label="Study tools"><a href="./">All lectures</a><a href="problems.html">117 worked problems</a><a href="#resources" id="jump-papers">Study plan</a><a href="materials/final-review.pdf?v=23ae71037d6a">Cribsheet PDF</a><a href="#coverage" id="jump-scope">Review by skill</a></nav>
+<nav aria-label="Study tools"><a href="./">All lectures</a><a href="problems.html">117 worked problems</a><a href="#resources" id="jump-papers">Study plan</a><a href="materials/final-review.pdf?v=93782b5b391c">Formula Finder · 8 pages</a><a href="#coverage" id="jump-scope">Review by skill</a></nav>
 </header>
 <noscript>Enable JavaScript for the timed paper and solutions. The study plan and PDFs below work without it.</noscript>
 <div id="session">
 <div class="bar">
-<div><strong id="mode">Practice final</strong><span id="pace">6 questions · 100 points · 90 min</span></div>
+<div><strong id="mode">Practice final</strong><span id="pace">6 of 25 problems · 100 points · 90 min</span></div>
 <button type="button" class="primary" id="start">Start 90 min mock</button>
 <div id="running" hidden><time id="clock" role="timer">90:00</time><button type="button" id="finish">Finish</button></div>
 </div>
 <nav id="jump" aria-label="Mock questions"></nav>
+<details id="paper-picker">
+<summary id="paper-title">Choose questions</summary>
+<p>Pick one problem for each slot. Change a selection to open it. Answers stay with each variant. Starting the timer locks your six choices.</p>
+<div id="paper-list"></div>
+<button type="button" id="mix">Next set of variants</button>
+<button type="button" id="originals">Restore original six</button>
+</details>
 <p id="status" role="status"></p>
 </div>
 <div class="layout">
@@ -51,10 +58,10 @@ layout: null
 </div>
 <section class="viewer resources" id="resources" tabindex="-1">
 <h2>How to spend three hours</h2>
-<p>Use a calculator and the <a href="materials/final-review.pdf?v=23ae71037d6a">six-page reference</a>. Print double-sided, flipping on the long edge. Keep the <a href="materials/extra-correlations.pdf?v=b6331c1e256d">extra correlation reference</a> for study. Check the permitted materials for your own sitting.</p>
+<p>Use a calculator and the <a href="materials/final-review.pdf?v=93782b5b391c">eight-page Formula Finder</a>. Print four sheets, double-sided on the long edge. Pages 1–6 follow M1–M6. Pages 7–8 add radiation and conduction examples. Keep the <a href="materials/extra-correlations.pdf?v=b6331c1e256d">extra correlation reference</a> for study. Check the permitted materials for your own sitting.</p>
 <ol class="plan">
-<li><strong>15 min · Draw from memory.</strong> Sketch local plate h and the two pipe temperature curves. Mark transition and explain the slopes. Check side 1A.</li>
-<li><strong>45 min · Set up three networks.</strong> Give each 15 min. Draw a <a href="problems.html#bank-contact/1">wall with a contact</a>, a <a href="problems.html#re-sample-network/1">radiation enclosure</a> and a <a href="problems.html#bank-array/1">fin array</a>. Label the unknowns before calculating.</li>
+<li><strong>15 min · Draw from memory.</strong> Sketch local plate h and the two pipe temperature curves. Mark transition and explain the slopes. Check 1B and 1C.</li>
+<li><strong>45 min · Set up three networks.</strong> Give each 15 min. Draw a <a href="problems.html#bank-contact/1">wall with a contact</a>, a <a href="problems.html#re-sample-network/1">radiation enclosure</a> and a <a href="#bank-array/1">fin array</a>. Label the unknowns before calculating.</li>
 <li><strong>90 min · Take the mock.</strong> Use 8, 8, 8, 17, 17 and 27 minutes in order. Keep the last 5 minutes for units, boundary temperatures and heat balances.</li>
 <li><strong>30 min · Redo the first missed step.</strong> Check your results, compare your written setup with the solution, then try a different system from the table below.</li>
 </ol>
@@ -62,26 +69,26 @@ layout: null
 </section>
 <section class="viewer resources" id="coverage" tabindex="-1">
 <h2>Review by skill</h2>
-<p>Each drill keeps its full question beside the worked steps. The links open original examples with different data. Review the conduction alternatives even if the fin question went well.</p>
-<div class="skill"><h3>Mixing convection with conduction · 1B</h3><p>Which temperature difference actually drives the film? Work from the fluid to the surface before finding the wall drop.</p>
-<a href="./#d22/1">L22 · Coupled models</a> · <a href="problems.html#ve-jacket/1">Heated sleeve</a> · <a href="problems.html#ve-wind/1">Sunlit insulated lid</a></div>
-<div class="skill"><h3>Radiation circuits · 3A–3B</h3><p>Separate black, gray and reradiating boundaries. Check that the signed rates sum to zero.</p>
-<a href="./#d15/1">L15 · View factors</a> · <a href="./#d16/1">L16 · Radiosity</a> · <a href="problems.html#re-sample-rates/1">Three surfaces</a> · <a href="problems.html#paper-f6/1">Gray shells</a></div>
-<div class="skill"><h3>Conduction alternatives · 2A–2B</h3><p>Practice all three starts. Count footprints, draw a radial control volume, then balance a grid node.</p>
-<a href="./#d07/1">L07 · Arrays</a> · <a href="problems.html#paper-f5/1">Jacket with fins</a><br>
-<a href="./#d05/1">L05 · Generation</a> · <a href="problems.html#bank-cylinder/1">Generating cylinder</a><br>
-<a href="./#d08/1">L08 · Shape factors</a> · <a href="./#d09/1">L09 · Grid nodes</a> · <a href="problems.html#bank-grid/1">Two 2-D problems</a></div>
-<div class="skill"><h3>Convection · 1A</h3><p>Switch between local and mean coefficients, heated and wetted areas, and constant flux and wall temperature. Rehearse buoyancy as a changed case.</p>
-<a href="./#d17/1">L17 · Plates</a> · <a href="problems.html#paper-f1/1">Strip across transition</a><br>
-<a href="./#d18/1">L18 · Crossflow</a> · <a href="problems.html#paper-f3/1">Bead versus rod</a><br>
-<a href="./#d19/1">L19 · Pipe flow</a> · <a href="problems.html#ve-twofilms/1">Two films</a><br>
-<a href="./#d20/1">L20 · Buoyancy</a> · <a href="problems.html#paper-f4/1">Warm vertical panel</a></div>
+<p>Each drill keeps its full question beside the worked steps. The links open original examples. The question menu keeps your place in the selected six. Review the conduction alternatives even if the fin question went well.</p>
+<div class="skill"><h3>Mixing convection with conduction · 6A–6C</h3><p>Which temperature difference actually drives the film? Work from the fluid to the surface before finding the wall drop.</p>
+<a href="./#d22/1">L22 · Coupled models</a> · <a href="#ve-jacket/1">Heated sleeve</a> · <a href="problems.html#ve-wind/1">Sunlit insulated lid</a></div>
+<div class="skill"><h3>Radiation circuits · 4A–4C, 7A–7C</h3><p>Separate black, gray and reradiating boundaries. Check that the signed rates sum to zero.</p>
+<a href="./#d15/1">L15 · View factors</a> · <a href="./#d16/1">L16 · Radiosity</a> · <a href="#re-sample-rates/1">Three surfaces</a> · <a href="#paper-f6/1">Gray shells</a></div>
+<div class="skill"><h3>Conduction alternatives · 5A–5C, 8A–8C</h3><p>Practice all three starts. Count footprints, draw a radial control volume, then balance a grid node.</p>
+<a href="./#d07/1">L07 · Arrays</a> · <a href="problems.html#paper-f5/1">Jacket with fins</a> · <a href="#bank-array/1">Straight fins</a><br>
+<a href="./#d05/1">L05 · Generation</a> · <a href="#bank-cylinder/1">Generating cylinder</a><br>
+<a href="./#d08/1">L08 · Shape factors</a> · <a href="./#d09/1">L09 · Grid nodes</a> · <a href="#bank-grid/1">Shape factor and grid</a> · <a href="#paper-m5e/1">Edge and corner</a></div>
+<div class="skill"><h3>Convection · 1A–3C</h3><p>Switch between local and mean coefficients, heated and wetted areas, and constant flux and wall temperature. Rehearse buoyancy as a changed case.</p>
+<a href="./#d17/1">L17 · Plates</a> · <a href="#paper-f1/1">Strip across transition</a><br>
+<a href="./#d18/1">L18 · Crossflow</a> · <a href="#paper-f3/1">Bead versus rod</a><br>
+<a href="./#d19/1">L19 · Pipe flow</a> · <a href="#ve-twofilms/1">Two films</a><br>
+<a href="./#d20/1">L20 · Buoyancy</a> · <a href="#paper-f4/1">Warm vertical panel</a></div>
 </section>
 </main>
 <aside id="find" tabindex="-1" aria-label="Mock progress">
 <h2>Attempt tracker</h2>
 <div id="progress"></div>
-<div id="instructions"><p>Step 1 starts the solution. Scroll the question independently to check the diagram, data and tasks. Use ← and → to change steps.</p>
+<div id="instructions"><p>The menu above each prompt switches variants. Step 1 starts the solution. Scroll the question independently to check the diagram, data and tasks. Use ← and → to change steps.</p>
 <p>In the timed mock, arrows switch questions. Solutions and hints stay hidden. Work on paper and enter key results here.</p></div>
 <p id="saved">Entries stay in this browser. Answer checks cover selected results. Award method marks from your written work.</p>
 <button type="button" id="reset">Clear attempt</button>
@@ -98,9 +105,9 @@ layout: null
 <script src="../assets/katex-0.19.1/katex.min.js"></script>
 <script src="../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
 <script src="reader.js?v=18550df45b62"></script>
-<script src="final-data.js?v=a86a4fb85970"></script>
-<script src="final.js?v=b7eaee2d3ef9"></script>
-<script src="sheet-locator.js?v=0395793cc5f4"></script>
-<script src="problems.js?v=418dddcaa67b"></script>
+<script src="final-data.js?v=5bec64d71d78"></script>
+<script src="final.js?v=0b6d4fbc1fca"></script>
+<script src="sheet-locator.js?v=a9a8b691bd62"></script>
+<script src="problems.js?v=3c195f893201"></script>
 </body>
 </html>

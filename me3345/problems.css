@@ -182,3 +182,8 @@ header{margin-bottom:14px;padding-bottom:12px}
 #attempt .q-nav{column-gap:clamp(7px,1.3vw,15px)}
 @media(max-width:380px){#ocw-reader #attempt .q-nav button{font-size:.76rem}}
 @media(min-width:801px){#ocw-reader #step-canvas{max-height:calc(100svh - 213px);overflow-y:auto}}
+
+#attempt .sheet-map{margin-top:10px;border-top:1px solid var(--border);font-size:.95rem}
+#attempt .sheet-map summary{cursor:pointer;font-weight:bold;color:var(--wine);padding:.7rem 0}
+#attempt .sheet-map section{padding:6px 0}
+#attempt .sheet-map a{font-weight:650}
