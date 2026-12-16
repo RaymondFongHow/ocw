@@ -2,7 +2,7 @@
 layout: null
 title: ME 3345 Heat Transfer
 subject: Mechanical Engineering
-runtime_seconds: 2827
+runtime_seconds: 3537
 ---
 <!doctype html>
 <html lang="en">
@@ -17,14 +17,14 @@ runtime_seconds: 2827
 <link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
 <link rel="stylesheet" href="practice.css?v=4a088b7bd044">
 <link rel="stylesheet" href="reader.css?v=69fec8738f60">
-<link rel="stylesheet" href="heat.css?v=0e7d9b12e8a4">
+<link rel="stylesheet" href="heat.css?v=6a490e12c32b">
 </head>
 <body>
 <div class="wrap">
 <header>
 <a class="ocw-home" href="../"><span aria-hidden="true">←</span>OCW Home</a>
 <h1>ME 3345 Heat Transfer</h1>
-<p>Hao Fang · 24 self-paced lessons · 818 steps</p>
+<p>Hao Fang · 24 self-paced lessons · 818 steps · <a href="#d21">Narrated lessons 21–23 · 11:50</a></p>
 <nav aria-label="Course materials">
 <a href="materials/course-map.pdf?v=bd6006c8c73b">Course map</a>
 <a href="materials/self-study.pdf?v=15ff7094a8cd">Self-study PDF</a>
@@ -38,6 +38,16 @@ runtime_seconds: 2827
 </header>
 <div class="layout">
 <main class="viewer">
+<div id="format-bar" role="group" aria-label="Lesson format" hidden>
+<button type="button" id="film-mode" aria-controls="film-box" aria-pressed="false">Video</button>
+<button type="button" id="board-mode" aria-controls="step-host" aria-pressed="true">Storyboard</button>
+<span id="sync-step"></span></div>
+<div id="film-box" hidden>
+<video id="lecture-film" controls playsinline preload="metadata" tabindex="0"></video>
+<div class="links"><a id="download-mp4" download>Download MP4</a><a id="download-vtt" download>English captions</a>
+<label id="autoplay-next"><input type="checkbox" checked id="advance-film"> Play next</label></div>
+<details id="film-details" hidden><summary>Video details</summary><span id="ocw-video-version"></span></details>
+</div>
 <div id="step-host"></div>
 <noscript><p>Use the completed boards and self-study PDF above, or enable JavaScript for the interactive lessons.</p></noscript>
 <div class="meta">
@@ -46,7 +56,7 @@ runtime_seconds: 2827
 <div class="links"><a id="storyboard" href="#">This step in the lesson PDF</a><a id="study" href="materials/self-study.pdf?v=15ff7094a8cd">Further worked examples</a></div>
 <details class="chapter-panel" id="chapters">
 <summary>Sections in this lesson</summary>
-<div class="chapter-key"><span>Start</span><span>Section</span><span class="section-length">Steps</span></div>
+<div class="chapter-key"><span>Start</span><span>Section</span><span id="chapter-kind" class="section-length">Steps</span></div>
 <ol id="chapter-list"></ol>
 </details>
 <details class="chapter-panel practice" id="practice" hidden>
@@ -62,7 +72,7 @@ runtime_seconds: 2827
 <h2 id="exam-heading">Exam preparation</h2>
 <h3>Final review</h3>
 <a href="final.html"><strong>90-minute practice final →</strong></a>
-<p>Six questions, a timed attempt and step-by-step solutions.</p>
+<p>Choose six of 25 problems. Use the timer or follow the worked steps and Formula Finder links.</p>
 <a href="materials/final-review.pdf?v=93782b5b391c">Formula Finder · 8 pages</a>
 <a href="final.html#resources">Three-hour study plan</a>
 <a href="final.html#coverage">Review by skill</a>
@@ -98,6 +108,7 @@ runtime_seconds: 2827
 <script src="practice.js?v=a2c569160e0a"></script>
 <script src="lessons.js?v=35c4a41dd768"></script>
 <script src="reader.js?v=18550df45b62"></script>
-<script src="heat.js?v=aeaf3578ca89"></script>
+{% include ocw-video-scripts.html %}
+<script src="heat.js?v=3e14c9908367"></script>
 </body>
 </html>

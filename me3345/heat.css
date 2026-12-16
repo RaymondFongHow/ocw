@@ -22,3 +22,14 @@ aside .list-key{display:flex;justify-content:space-between;padding:7px var(--run
 @media (max-width:550px){.wrap{padding-inline:10px}#jump{align-items:center}#jump label{font-size:.88rem}#lesson-picker{flex:1;width:0}header{margin-bottom:12px;padding-bottom:12px}header nav{font-size:.89rem;gap:.45rem .9rem}.practice-figure-row{overflow-wrap:anywhere}.practice-figure-row .katex{font-size:.93em}}
 
 @media(max-width:550px){#ocw-reader #step-range:focus-visible{outline-offset:-1px}#ocw-reader #step-count{display:block;margin-bottom:4px}}
+
+#format-bar{display:flex;align-items:center;gap:3px;padding:9px 12px;background:white;border-bottom:1px solid var(--border)}
+#format-bar button{font:inherit;font-weight:600;color:var(--wine);background:white;border:1px solid var(--border);border-radius:5px;padding:7px 10px;cursor:pointer}
+#format-bar button[aria-pressed=true]{color:white;background:var(--wine);border-color:var(--wine)}
+#sync-step{font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums;margin-left:auto}
+#film-box .links{padding:10px 3%;font-size:.94rem}
+#film-details{padding:0 3% 10px;color:var(--muted);font-size:.875rem;overflow-wrap:anywhere}
+#film-details summary{cursor:pointer}
+#autoplay-next input{accent-color:var(--wine)}
+#lecture-film{display:block;width:100%;height:auto}
+@media(max-width:385px){#format-bar button{padding:7px;font-size:.92rem}#sync-step{font-size:.8rem}}

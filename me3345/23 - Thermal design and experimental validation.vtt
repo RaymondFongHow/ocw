@@ -1,0 +1,243 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.253
+Let's take a metal skin off the
+roof and bring it into a laboratory.
+
+00:00:04.253 --> 00:00:07.138
+Heat it uniformly to three
+hundred sixty kelvins.
+
+00:00:07.138 --> 00:00:10.787
+Then expose both faces to moving
+air at three hundred kelvins.
+
+00:00:11.500 --> 00:00:15.298
+These are simulated readings. Five
+minutes in, the panel has dropped
+
+00:00:15.298 --> 00:00:19.039
+to three hundred thirty kelvins.
+We'll hide the ten minute reading,
+
+00:00:19.039 --> 00:00:22.613
+so we can test our prediction
+against something we haven't used.
+
+00:00:23.250 --> 00:00:28.241
+Our sensor measures one spot. Can we use
+that temperature for the whole piece?
+
+00:00:28.241 --> 00:00:32.785
+Isolate the two broad faces. For this
+first model, assume the supports,
+
+00:00:32.785 --> 00:00:35.985
+edges and thermal radiation
+carry negligible heat.
+
+00:00:36.583 --> 00:00:40.545
+Normally we'd check the Biot number
+first. But that takes a convection
+
+00:00:40.545 --> 00:00:43.883
+coefficient, and it's exactly
+what we're trying to measure.
+
+00:00:43.883 --> 00:00:46.203
+Let's estimate it and come back to check.
+
+00:00:47.125 --> 00:00:51.036
+Take the volume and divide by
+all the area exposed to cooling.
+
+00:00:51.036 --> 00:00:55.200
+Both faces count. The characteristic
+length is half the thickness.
+
+00:00:55.200 --> 00:01:00.436
+Multiply by the volumetric heat capacity
+to get the heat capacity per exposed area.
+
+00:01:01.125 --> 00:01:04.392
+Two million times five thousandths
+gives ten thousand joules
+
+00:01:04.392 --> 00:01:07.549
+per square meter per kelvin.
+That's the energy each square
+
+00:01:07.549 --> 00:01:10.489
+meter has to lose for the
+panel to cool by one degree.
+
+00:01:11.083 --> 00:01:15.183
+Let theta measure how far the
+metal is above the air temperature.
+
+00:01:15.183 --> 00:01:19.093
+Capacity per area times the rate
+of change of theta equals the
+
+00:01:19.093 --> 00:01:22.687
+negative of the outward flux.
+That flux is h times theta.
+
+00:01:23.292 --> 00:01:25.993
+Divide by theta and by
+the capacity per area.
+
+00:01:25.993 --> 00:01:29.955
+Integrate from the start to time
+t. The integral of one over theta
+
+00:01:29.955 --> 00:01:34.277
+gives the natural log of the final
+excess divided by the initial excess.
+
+00:01:34.917 --> 00:01:40.196
+Look at the first five minutes. Thirty
+kelvins above ambient, divided by sixty,
+
+00:01:40.196 --> 00:01:44.808
+gives one half. Multiply that log
+ratio by negative capacity per area
+
+00:01:44.808 --> 00:01:49.486
+divided by elapsed time. The negative
+log of a half is the log of two.
+
+00:01:50.125 --> 00:01:53.833
+That gives a positive convection
+coefficient of twenty three point one
+
+00:01:53.833 --> 00:01:57.965
+watts per square meter kelvin. If you
+took the ratio of absolute temperatures,
+
+00:01:57.965 --> 00:02:01.302
+you would miss the fact that the
+driving difference has halved.
+
+00:02:02.208 --> 00:02:06.753
+Check the assumption. Multiply the
+coefficient by the half thickness,
+
+00:02:06.753 --> 00:02:11.298
+and divide by the metal conductivity
+of fifty watts per meter kelvin.
+
+00:02:11.298 --> 00:02:13.800
+The Biot number is well below a tenth.
+
+00:02:13.800 --> 00:02:18.740
+The air film dominates the resistance.
+A nearly uniform panel is plausible.
+
+00:02:19.333 --> 00:02:23.726
+The time constant is capacity per
+area divided by h, about four hundred
+
+00:02:23.726 --> 00:02:28.305
+thirty three seconds. Exponentiate the
+log equation to recover the excess.
+
+00:02:28.305 --> 00:02:31.769
+Every three hundred seconds
+the remaining excess halves.
+
+00:02:32.417 --> 00:02:35.301
+Now extend the fitted curve
+to the hidden reading.
+
+00:02:35.301 --> 00:02:39.801
+After two of these intervals, a quarter
+of the original sixty kelvins remains.
+
+00:02:39.801 --> 00:02:42.166
+We predict three hundred fifteen kelvins.
+
+00:02:42.166 --> 00:02:45.109
+What would count as strong
+evidence for this model?
+
+00:02:47.625 --> 00:02:50.749
+Open the record. The test
+point falls on the curve.
+
+00:02:50.749 --> 00:02:54.178
+That's encouraging, but we
+could still have a model that
+
+00:02:54.178 --> 00:02:58.098
+only works for this one piece of
+metal. Let's try a harder test.
+
+00:02:58.833 --> 00:03:02.845
+Make the sheet twice as thick, and
+keep the cooling conditions the same.
+
+00:03:02.845 --> 00:03:05.909
+Would you expect it to lose
+half its temperature excess
+
+00:03:05.909 --> 00:03:09.029
+in the same five minutes?
+Pause to predict the new time.
+
+00:03:12.625 --> 00:03:15.387
+The Biot number doubles, but remains small.
+
+00:03:15.387 --> 00:03:20.075
+There's now twice as much metal behind
+each square meter giving off heat.
+
+00:03:20.075 --> 00:03:24.506
+The time constant doubles. The half
+time becomes six hundred seconds.
+
+00:03:25.167 --> 00:03:29.450
+After three hundred seconds, only
+half of the new half time has elapsed.
+
+00:03:29.450 --> 00:03:34.268
+Raise one half to the one half power. That
+gives one over the square root of two.
+
+00:03:34.268 --> 00:03:37.837
+We predict three hundred forty
+two point four three kelvins.
+
+00:03:38.458 --> 00:03:41.675
+Suppose we measure three
+hundred thirty seven kelvins,
+
+00:03:41.675 --> 00:03:45.368
+with an uncertainty of half a
+kelvin. Subtract the prediction.
+
+00:03:45.368 --> 00:03:48.524
+The result is negative five
+point four three kelvins.
+
+00:03:48.524 --> 00:03:50.788
+The panel is cooler than we predicted.
+
+00:03:51.500 --> 00:03:54.330
+Sensor uncertainty alone can't explain this.
+
+00:03:54.330 --> 00:03:57.031
+Maybe the new mounting conducts heat away.
+
+00:03:57.031 --> 00:04:01.083
+Maybe the airflow changed. One
+discrepancy can't tell us which.
+
+00:04:01.083 --> 00:04:04.685
+Measure the air speed. Insulate
+the supports and repeat.
+
+00:04:04.685 --> 00:04:08.480
+That's how an energy balance
+tells us what to measure next.
+
