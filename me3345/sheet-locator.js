@@ -48,7 +48,7 @@
  ["a","2A middle · Uniform source","2A middle · Uniform generation","Locate the radial balance and the center condition, then turn to 2B middle for the surface and center temperatures."],
  ["b","2B middle · Uniformly heated cylinder","2B middle · Why is a cylinder hottest inside?","Match surface loss to the total generation. Distinguish the volume containing the source from the curved area that cools."]],
  "bank-annulus":[
- ["a","2A left · Ring fin","2A right · Annular fins","Use the corrected rim and face area lines. Both sheets give a chart method. Use steps 4–5 of the walkthrough for the Bessel ratio and exact efficiency.","Bessel ratio · step 4",4],
+ ["a","2A left · Ring fin","2A right · Annular fins","Use the corrected rim and face area lines. Both sheets give a chart method. Use steps 3–4 of the walkthrough for the Bessel ratio and exact efficiency.","Bessel ratio · step 3",3],
  ["b–c","1B middle · Contact","1B middle · Contact jump","Find the contact area at the cylindrical bond. Use the fin resistance from 2A to locate the root temperature on the correct side of the joint."]],
  "re-sample-network":[
  ["Geometry","3A left · End caps 1 and 3","3A left · Chart and disk equation","Match the emitting cap to the chart, then use closure to complete its row."],

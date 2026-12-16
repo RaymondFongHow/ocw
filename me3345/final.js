@@ -9,7 +9,7 @@
   const action=(t,fn)=>{const b=el("button",t);b.type="button";b.onclick=fn;return b;};
   const drills=["paper-f1","paper-f3","ve-twofilms","re-sample-rates","bank-array","ve-jacket"];
   const storage="ocw.me3345.mock.1",fresh=()=>({answers:{},checked:{},end:0,finished:false});
-  let state=fresh(),active="",stage=0;
+  let state=fresh(),active="",stage=0,formMode=null;
   function ephemeral(){$("saved").textContent="Storage unavailable. This attempt lasts until you leave the page.";}
   try{const saved=JSON.parse(localStorage.getItem(storage));if(saved?.answers&&saved?.checked)state=saved;}catch{ephemeral();}
   function save(){try{localStorage.setItem(storage,JSON.stringify(state));}catch{ephemeral();}}
@@ -91,6 +91,10 @@
   function mode(){
     const timed=!!state.end;
     document.body.classList.toggle("timed",timed);
+    if(timed){
+      $("attempt")?.querySelector(".active-task")?.classList.remove("active-task");
+      if($("problem-pane")){$("problem-pane").removeAttribute("data-part");$("problem-pane").scrollTop=0;}
+    }
     $("mode").textContent=timed?"Timed mock":"Practice final";
     $("start").hidden=timed;$("running").hidden=!timed;
     tick();progress();
@@ -104,17 +108,20 @@
     else window.dispatchEvent(new HashChangeEvent("hashchange"));
   }
   function start(){
-    state=fresh();state.end=Date.now()+90*60*1000;save();mode();jump(keys[0]);
+    formMode=null;state=fresh();state.end=Date.now()+90*60*1000;save();mode();jump(keys[0]);
   }
   $("start").onclick=()=>confirmAction("Start a 90-minute mock?","Start fresh at M1 and clear this mock’s previous entries. Work on paper. Arrows move between questions. The timer continues if you leave this page.","Start timer",start);
   $("finish").onclick=askFinish;
-  $("reset").onclick=()=>confirmAction("Clear your entries?","Only this practice final will be cleared.","Clear attempt",()=>{state=fresh();save();mode();jump(keys[0]);});
+  $("reset").onclick=()=>confirmAction("Clear your entries?","Only this practice final will be cleared.","Clear attempt",()=>{formMode=null;state=fresh();save();mode();jump(keys[0]);});
   function render(k,step){
-    active=k;stage=step;
+    stage=step;
+    if(active===k&&formMode===!!state.end&&$("answers").dataset.key===k&&
+      $("attempt").dataset.key===k)return;
+    active=k;formMode=!!state.end;
+    $("answers").dataset.key=k;$("attempt").dataset.key=k;
     const q=qs[k],i=keys.indexOf(k),box=$("answers");box.replaceChildren();
     for(const a of $("jump").children){if(a.hash===path(k))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");}
-    box.hidden=step!==1;
-    if(step!==1)return;
+    box.hidden=false;
     box.append(el("h3",i===0?"Concept check":"Key results"));
     if(i===0){
       document.querySelectorAll("#attempt .options,#attempt output").forEach(n=>n.remove());

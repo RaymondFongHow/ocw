@@ -63,8 +63,11 @@ input{accent-color:var(--wine)}
  #answers,.viewer.resources{padding:14px 4%}
 }
 @media print{header nav,#session,#find,#reference,.step-top,.step-controls,#answers,footer{display:none!important}.layout{display:block}}
-#question-dialog output{display:none}
-#question-dialog .options label:has(:checked){background:var(--cream)}
-#question-dialog .options input{display:none}
-#question-dialog .options label{pointer-events:none}
 .options .katex{white-space:normal}
+
+.timed #ocw-reader{display:block}
+.timed #ocw-reader #working{display:none}
+.timed #ocw-reader #problem-pane{position:static;overflow:visible;max-height:none;border:0;margin:auto;max-width:970px}
+.timed #attempt .q-title{position:static}
+.timed #attempt .q-grid{grid-template-columns:minmax(0,42%) minmax(0,1fr)}
+@media(max-width:680px){.timed #attempt .q-grid{grid-template-columns:minmax(0,1fr)}}

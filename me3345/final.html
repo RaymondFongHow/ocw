@@ -13,8 +13,8 @@ layout: null
 <link rel="stylesheet" href="../assets/ocw-footer.css">
 <link rel="stylesheet" href="../assets/katex-0.19.1/katex.min.css">
 <link rel="stylesheet" href="reader.css?v=69fec8738f60">
-<link rel="stylesheet" href="problems.css?v=15537b7b5b0c">
-<link rel="stylesheet" href="final.css?v=3cf5456bd86e">
+<link rel="stylesheet" href="problems.css?v=f5f3d76278aa">
+<link rel="stylesheet" href="final.css?v=59dc8281cf56">
 </head>
 <body>
 <div class="wrap">
@@ -62,7 +62,7 @@ layout: null
 </section>
 <section class="viewer resources" id="coverage" tabindex="-1">
 <h2>Review by skill</h2>
-<p>Use the first question screen to attempt each drill. The links open original examples with different data. Review the conduction alternatives even if the fin question went well.</p>
+<p>Each drill keeps its full question beside the worked steps. The links open original examples with different data. Review the conduction alternatives even if the fin question went well.</p>
 <div class="skill"><h3>Mixing convection with conduction · 1B</h3><p>Which temperature difference actually drives the film? Work from the fluid to the surface before finding the wall drop.</p>
 <a href="./#d22/1">L22 · Coupled models</a> · <a href="problems.html#ve-jacket/1">Heated sleeve</a> · <a href="problems.html#ve-wind/1">Sunlit insulated lid</a></div>
 <div class="skill"><h3>Radiation circuits · 3A–3B</h3><p>Separate black, gray and reradiating boundaries. Check that the signed rates sum to zero.</p>
@@ -81,7 +81,7 @@ layout: null
 <aside id="find" tabindex="-1" aria-label="Mock progress">
 <h2>Attempt tracker</h2>
 <div id="progress"></div>
-<div id="instructions"><p>In study mode, <strong>Next →</strong> starts the solution. Use <strong>Question</strong> to reopen the prompt and Esc to return.</p>
+<div id="instructions"><p>Step 1 starts the solution. Scroll the question independently to check the diagram, data and tasks. Use ← and → to change steps.</p>
 <p>In the timed mock, arrows switch questions. Solutions and hints stay hidden. Work on paper and enter key results here.</p></div>
 <p id="saved">Entries stay in this browser. Answer checks cover selected results. Award method marks from your written work.</p>
 <button type="button" id="reset">Clear attempt</button>
@@ -91,9 +91,6 @@ layout: null
 {% capture library %}<a href="../">OCW Home</a><a href="./">ME 3345 lectures</a><a href="problems.html">Worked problems</a>{% endcapture %}
 {% include ocw-footer.html resources=library %}
 </div>
-<dialog id="question-dialog" role="dialog" aria-label="Question">
-<div class="q-actions"><button type="button" id="return-step" autofocus>Back to solution</button></div>
-</dialog>
 <dialog id="confirm" role="dialog" aria-labelledby="confirm-title">
 <h2 id="confirm-title"></h2><p id="confirm-copy"></p>
 <form method="dialog"><button value="cancel" autofocus>Cancel</button><button class="primary" id="accept" value="ok"></button></form>
@@ -102,8 +99,8 @@ layout: null
 <script src="../assets/katex-0.19.1/contrib/auto-render.min.js"></script>
 <script src="reader.js?v=18550df45b62"></script>
 <script src="final-data.js?v=a86a4fb85970"></script>
-<script src="final.js?v=3da2dc54c54b"></script>
-<script src="sheet-locator.js?v=2cd5f9384132"></script>
-<script src="problems.js?v=8bd48df40fda"></script>
+<script src="final.js?v=b7eaee2d3ef9"></script>
+<script src="sheet-locator.js?v=0395793cc5f4"></script>
+<script src="problems.js?v=418dddcaa67b"></script>
 </body>
 </html>
