@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.792
+A sensor sits across
+a stream of hot air.
+
+00:00:02.792 --> 00:00:07.195
+We can build it as a long wire or as
+a round bead of the same diameter.
+
+00:00:07.195 --> 00:00:11.598
+Would both need the same cooling
+power to stay at the same temperature?
+
+00:00:13.500 --> 00:00:17.466
+On the cylinder, the fluid meets
+a stagnation region at the front.
+
+00:00:17.466 --> 00:00:21.311
+It accelerates around the body,
+then separates and forms a wake.
+
+00:00:21.311 --> 00:00:24.976
+Local heat transfer varies
+strongly around the circumference.
+
+00:00:25.750 --> 00:00:29.341
+Imagine marking a tiny patch.
+Its heat gain equals the local
+
+00:00:29.341 --> 00:00:33.470
+coefficient times the temperature
+difference times that patch's area.
+
+00:00:33.470 --> 00:00:36.163
+Integrating means adding
+those contributions,
+
+00:00:36.163 --> 00:00:38.975
+however the coefficient
+varies around the wire.
+
+00:00:39.750 --> 00:00:43.541
+The air and surface temperatures
+are uniform in our model.
+
+00:00:43.541 --> 00:00:48.181
+We can take their difference outside
+the integral. That leaves one mean
+
+00:00:48.181 --> 00:00:53.018
+coefficient multiplying the entire
+exposed area. Which area should we use?
+
+00:00:54.625 --> 00:00:57.657
+Our wire is a hundred
+twenty millimeters long.
+
+00:00:57.657 --> 00:01:01.744
+The stream crosses its axis.
+Compare it with a spherical bead.
+
+00:01:01.744 --> 00:01:06.293
+Both measure five millimeters across,
+or five thousandths of a meter.
+
+00:01:07.000 --> 00:01:11.817
+Cut the curved skin along the wire and
+lay it flat. One edge is the length.
+
+00:01:11.817 --> 00:01:16.056
+The other wraps around once, so
+it measures pi times the diameter.
+
+00:01:16.056 --> 00:01:18.625
+Multiply the two to get the heated area.
+
+00:01:19.333 --> 00:01:24.342
+For the bead, four pi times radius
+squared becomes pi times diameter squared.
+
+00:01:24.342 --> 00:01:29.091
+Divide the two areas. The wire exposes
+twenty-four times as much surface.
+
+00:01:29.091 --> 00:01:32.473
+Does that guarantee twenty-four
+times the heat gain?
+
+00:01:35.083 --> 00:01:39.132
+The air moves at six meters per
+second. Our cylinder fit uses
+
+00:01:39.132 --> 00:01:43.246
+free stream properties, except
+for the surface Prandtl number.
+
+00:01:43.246 --> 00:01:47.294
+Multiply speed by diameter and
+divide by kinematic viscosity.
+
+00:01:47.294 --> 00:01:50.015
+Reynolds number is eighteen seventy-five.
+
+00:01:50.708 --> 00:01:54.746
+Look at the cylinder correlation.
+The Prandtl number is below ten,
+
+00:01:54.746 --> 00:01:58.660
+so its exponent is point three
+seven. Two more numbers depend on
+
+00:01:58.660 --> 00:02:03.187
+the Reynolds interval. Which of these
+rows contains eighteen seventy-five?
+
+00:02:05.208 --> 00:02:09.913
+Choose the second row. The multiplier
+is point two six and the exponent on
+
+00:02:09.913 --> 00:02:14.998
+Reynolds number is point six. Include the
+correction for properties at the wall.
+
+00:02:14.998 --> 00:02:18.050
+The resulting mean Nusselt
+number is twenty-one.
+
+00:02:18.792 --> 00:02:22.908
+To recover the coefficient, multiply
+twenty-one by the air conductivity,
+
+00:02:22.908 --> 00:02:26.281
+point zero two seven, and divide
+by the diameter in meters.
+
+00:02:26.281 --> 00:02:30.054
+That gives about a hundred thirteen
+watts per square meter kelvin.
+
+00:02:30.792 --> 00:02:34.857
+Move the sensor to the bead.
+Speed and diameter are unchanged.
+
+00:02:34.857 --> 00:02:38.594
+This time the property correction
+uses dynamic viscosity.
+
+00:02:38.594 --> 00:02:42.659
+The symbol with the infinity
+subscript refers to air far away,
+
+00:02:42.659 --> 00:02:45.020
+and the other to air at the surface.
+
+00:02:45.667 --> 00:02:49.057
+Check the three ranges first.
+Our Reynolds number fits,
+
+00:02:49.057 --> 00:02:54.174
+and point seven one just clears the lower
+Prandtl limit. In the sphere correlation,
+
+00:02:54.174 --> 00:02:58.551
+let's call the two terms containing
+Reynolds number, taken together, B.
+
+00:02:59.375 --> 00:03:04.067
+Evaluate the square root term and the
+two thirds power separately, then add.
+
+00:03:04.067 --> 00:03:07.524
+Apply the Prandtl and viscosity
+corrections to that sum.
+
+00:03:07.524 --> 00:03:12.216
+Adding two at the end gives a Nusselt
+number of about twenty-five point six.
+
+00:03:12.917 --> 00:03:17.503
+Use the same conductivity and diameter
+to recover the bead coefficient.
+
+00:03:17.503 --> 00:03:19.570
+It exceeds the wire coefficient.
+
+00:03:19.570 --> 00:03:24.414
+Does that make the bead harder to keep
+cool? Think back to those two areas.
+
+00:03:26.625 --> 00:03:29.988
+Both surfaces are forty
+kelvins colder than the air.
+
+00:03:29.988 --> 00:03:34.579
+Multiplying each coefficient by forty
+gives the gains per square meter.
+
+00:03:34.579 --> 00:03:38.848
+The longer bar belongs to the bead.
+That's a comparison of fluxes.
+
+00:03:39.500 --> 00:03:43.387
+The heat rate equals flux times
+area. We must remove eight and a
+
+00:03:43.387 --> 00:03:47.395
+half watts from the wire, but less
+than half a watt from the bead.
+
+00:03:47.395 --> 00:03:50.613
+The wire needs nearly twenty
+times the cooling power.
+

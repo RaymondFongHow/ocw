@@ -70,5 +70,21 @@ window.ocwVideoVersions = {
   "23 - Thermal design and experimental validation.mp4": {
     "version": 1,
     "sha256": "e285f54a4610f375dacc42f0d755d45c7b1c3f4f432280029144cd2ab9bf35b5"
+  },
+  "17 - Boundary layers and forced flow over a flat plate.mp4": {
+    "version": 1,
+    "sha256": "35b6c9cf24ab118df8221f743fe98c49a4f419606eac4f687ce6aedce82627ec"
+  },
+  "18 - Crossflow over cylinders and spheres.mp4": {
+    "version": 1,
+    "sha256": "39d701d86e38c8f3285b0c309b3a53936f0e29a24736be12e1675c9f4e994f52"
+  },
+  "19 - Internal flow and tube heating.mp4": {
+    "version": 1,
+    "sha256": "beb49a47012c63fadf89e4ddc97fb842de5e4b0aead678215e55f06f87683d16"
+  },
+  "20 - Natural and mixed convection.mp4": {
+    "version": 1,
+    "sha256": "97d93520952426c1214c63fe415f017042bb7ac824bd6e897a65fd93a6c46049"
   }
 };

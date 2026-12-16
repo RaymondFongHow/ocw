@@ -1,0 +1,216 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.115
+A fan blows across a warm metal
+plate. A heater keeps the entire
+
+00:00:05.115 --> 00:00:09.828
+surface at one temperature.
+Compare two tiny patches, A and B.
+
+00:00:09.828 --> 00:00:15.225
+Which patch needs more power per
+square meter to hold that temperature?
+
+00:00:17.833 --> 00:00:21.309
+Air moving over a flat plate
+slows to zero at the wall.
+
+00:00:21.309 --> 00:00:23.331
+Chase a fluid parcel downstream.
+
+00:00:23.331 --> 00:00:28.007
+Momentum diffuses outward and the
+velocity boundary layer becomes thicker.
+
+00:00:28.007 --> 00:00:31.293
+A heated wall also creates
+a thermal boundary layer.
+
+00:00:31.958 --> 00:00:34.706
+Read this second graph
+outward from the wall.
+
+00:00:34.706 --> 00:00:38.736
+At A the air cools to room temperature
+over a very short distance.
+
+00:00:38.736 --> 00:00:43.072
+At B the warmed layer is thicker, so
+the temperature falls more gently.
+
+00:00:43.875 --> 00:00:48.605
+The answer is A. Both patches have the
+same temperature difference to the room.
+
+00:00:48.605 --> 00:00:51.358
+It's the steeper slope
+right next to the first
+
+00:00:51.358 --> 00:00:54.711
+patch that lets it transfer
+more power per square meter.
+
+00:00:55.583 --> 00:00:59.431
+At the wall, temperature changes
+primarily in the normal direction.
+
+00:00:59.431 --> 00:01:03.853
+Fourier's law gives the heat flux there.
+Define the convection coefficient by
+
+00:01:03.853 --> 00:01:08.275
+dividing that wall flux by the surface
+to free-stream temperature difference.
+
+00:01:09.042 --> 00:01:13.753
+The normal points from the plate into
+the air. That makes the slope negative,
+
+00:01:13.753 --> 00:01:17.119
+so heat flows out. Dividing
+the flux by the temperature
+
+00:01:17.119 --> 00:01:21.158
+difference gives h at this spot,
+in watts per square meter kelvin.
+
+00:01:21.875 --> 00:01:25.618
+Compare that coefficient with
+fluid conductivity divided by
+
+00:01:25.618 --> 00:01:29.424
+distance along the plate. Their
+ratio is the Nusselt number.
+
+00:01:29.424 --> 00:01:31.961
+Once a correlation gives us that number,
+
+00:01:31.961 --> 00:01:36.402
+multiply by conductivity and divide
+by the same distance to recover h.
+
+00:01:37.250 --> 00:01:41.614
+Air at three metres per second flows
+along a plate two tenths of a metre
+
+00:01:41.614 --> 00:01:46.220
+long and three tenths wide. The plate
+is twenty kelvins warmer than the air.
+
+00:01:46.220 --> 00:01:49.857
+We will use one exposed side
+and the fluid properties shown.
+
+00:01:50.500 --> 00:01:55.242
+Use the average of forty and twenty
+degrees Celsius to look up air properties.
+
+00:01:55.242 --> 00:01:58.342
+Kinematic viscosity describes
+how momentum spreads.
+
+00:01:58.342 --> 00:02:03.448
+Divide it by thermal diffusivity to get the
+Prandtl number, here about seven tenths.
+
+00:02:04.250 --> 00:02:07.530
+Reynolds number compares
+inertia with viscous effects.
+
+00:02:07.530 --> 00:02:11.235
+Multiply speed by distance and
+divide by kinematic viscosity.
+
+00:02:11.235 --> 00:02:15.304
+Even at the far end we get only
+thirty-seven thousand five hundred.
+
+00:02:15.304 --> 00:02:19.374
+That's well below the usual transition
+estimate for a smooth plate.
+
+00:02:20.292 --> 00:02:24.289
+This constant temperature correlation
+predicts a local Nusselt number.
+
+00:02:24.289 --> 00:02:28.914
+Replace Reynolds number with speed times
+distance over viscosity. The square root
+
+00:02:28.914 --> 00:02:33.368
+in the numerator cancels only half the
+distance dependence in the denominator.
+
+00:02:34.042 --> 00:02:38.355
+Imagine slicing the plate into narrow
+strips. Each contributes its local
+
+00:02:38.355 --> 00:02:42.308
+coefficient times the temperature
+difference times the strip area.
+
+00:02:42.308 --> 00:02:47.160
+Adding the strips and dividing by the
+whole area leaves this average over length.
+
+00:02:47.875 --> 00:02:52.043
+The derivative of twice the square
+root is one over the square root.
+
+00:02:52.043 --> 00:02:56.762
+Evaluating that integral gives a mean
+coefficient twice the value at the end.
+
+00:02:56.762 --> 00:03:00.439
+That's why point three three
+two becomes point six six four.
+
+00:03:01.333 --> 00:03:05.127
+Use the mean correlation with our
+trailing edge Reynolds number.
+
+00:03:05.127 --> 00:03:09.336
+We get about a hundred fifteen.
+Multiply by the conductivity of air and
+
+00:03:09.336 --> 00:03:13.663
+divide by the plate length to recover
+the mean heat transfer coefficient.
+
+00:03:14.375 --> 00:03:18.870
+Multiply that coefficient by the exposed
+area, point zero six square metres,
+
+00:03:18.870 --> 00:03:23.366
+and the temperature difference. Heat
+loss is about eighteen point two watts.
+
+00:03:23.366 --> 00:03:27.920
+Using the trailing-edge local coefficient
+here would predict half that total.
+
+00:03:28.667 --> 00:03:32.827
+Let's extend the plate to forty
+centimeters, keeping the whole face warm.
+
+00:03:32.827 --> 00:03:36.474
+Twice the area sounds like twice
+the cooling. Before you commit,
+
+00:03:36.474 --> 00:03:40.292
+check the regime. How does the mean
+coefficient change with length?
+
+00:03:43.000 --> 00:03:47.683
+The coefficient falls by a factor of
+root two. Power grows by only root two.
+
+00:03:47.683 --> 00:03:51.566
+Beyond two point six seven meters,
+transition changes the rule.
+
+00:03:51.566 --> 00:03:56.311
+The mixed formula accounts for the
+laminar start and the turbulent remainder.
+

@@ -1,0 +1,229 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.887
+At the inlet, the core can
+have almost uniform velocity.
+
+00:00:03.887 --> 00:00:07.199
+The boundary layers grow
+from both walls and merge.
+
+00:00:07.199 --> 00:00:11.939
+After the hydrodynamic entrance length
+the velocity shape stops changing.
+
+00:00:12.708 --> 00:00:16.625
+If you collected all that water
+in an insulated cup and mixed it,
+
+00:00:16.625 --> 00:00:20.121
+what would the thermometer
+read? Start with a small patch.
+
+00:00:20.121 --> 00:00:23.736
+Its mass flow is density times
+local speed times patch area.
+
+00:00:25.000 --> 00:00:28.602
+Faster water contributes more
+mass to our cup every second.
+
+00:00:28.602 --> 00:00:30.983
+Multiply each temperature by its speed,
+
+00:00:30.983 --> 00:00:34.647
+add across the section, then
+divide by the integrated speed.
+
+00:00:34.647 --> 00:00:38.737
+That's the bulk temperature, the
+one we use for the energy balance.
+
+00:00:39.500 --> 00:00:43.003
+Let water flow through a long
+pipe before we start heating.
+
+00:00:43.003 --> 00:00:47.337
+The bore is one centimeter across.
+Use the mean speed and the diameter in
+
+00:00:47.337 --> 00:00:51.552
+Reynolds number. We get one thousand,
+comfortably in the laminar range.
+
+00:00:52.292 --> 00:00:56.468
+Our upstream run exceeds the half
+meter needed for velocity to develop.
+
+00:00:56.468 --> 00:01:01.056
+Heating starts later. The thermal entrance
+length is about seven times longer,
+
+00:01:01.056 --> 00:01:03.938
+because water here has a
+Prandtl number of seven.
+
+00:01:04.625 --> 00:01:09.402
+For developed laminar flow in a circular
+tube, we might remember three point six
+
+00:01:09.402 --> 00:01:13.641
+six for fixed wall temperature, or
+four point three six for fixed flux.
+
+00:01:13.641 --> 00:01:17.402
+Our heated meter ends too early
+to use either value throughout.
+
+00:01:18.292 --> 00:01:22.655
+Take a short length of duct. The
+fluid carries enthalpy in and out.
+
+00:01:22.655 --> 00:01:25.324
+Heat enters through the wetted perimeter.
+
+00:01:25.324 --> 00:01:29.101
+Conservation gives mass flow
+times specific heat times the
+
+00:01:29.101 --> 00:01:33.138
+axial temperature gradient equal
+to perimeter times heat flux.
+
+00:01:33.875 --> 00:01:38.414
+The water carries about thirty-three
+watts for each kelvin of temperature rise.
+
+00:01:38.414 --> 00:01:42.436
+If every square meter supplies ten
+thousand watts, each new strip adds
+
+00:01:42.436 --> 00:01:46.631
+the same power per meter. That makes
+the bulk temperature slope constant.
+
+00:01:47.333 --> 00:01:51.267
+Multiply the heat flux by the
+circumference and the heated length.
+
+00:01:51.267 --> 00:01:55.380
+Divide by the stream's heat capacity
+rate. One meter raises the water
+
+00:01:55.380 --> 00:01:59.791
+temperature by nine and a half degrees.
+Two meters would double that rise.
+
+00:02:00.625 --> 00:02:03.309
+Here's our straight line for constant flux.
+
+00:02:03.309 --> 00:02:07.366
+Now hold the wall at one temperature
+instead. As the water warms,
+
+00:02:07.366 --> 00:02:11.049
+the temperature gap closes.
+Even with the same coefficient,
+
+00:02:11.049 --> 00:02:14.170
+each successive strip would
+contribute less power.
+
+00:02:15.083 --> 00:02:19.160
+Replace heat flux with the local
+coefficient times the temperature gap.
+
+00:02:19.160 --> 00:02:23.351
+Call that gap theta. When the water
+gains a degree, theta loses a degree.
+
+00:02:23.351 --> 00:02:27.370
+That's where the minus sign comes
+from when we separate the variables.
+
+00:02:28.167 --> 00:02:31.548
+Integrating one over theta
+gives the natural logarithm.
+
+00:02:31.548 --> 00:02:34.991
+The other integral equals
+mean coefficient times length.
+
+00:02:34.991 --> 00:02:37.389
+Undo the logarithm with an exponential.
+
+00:02:37.389 --> 00:02:41.755
+The result tells us what fraction of
+the inlet temperature gap remains.
+
+00:02:42.667 --> 00:02:46.908
+To find the mean coefficient, compare
+the time needed for heat to diffuse
+
+00:02:46.908 --> 00:02:50.976
+across the tube with the travel time.
+This ratio is the Graetz number.
+
+00:02:50.976 --> 00:02:55.508
+Diameter over length times Reynolds
+number times Prandtl number gives seventy.
+
+00:02:56.167 --> 00:02:59.330
+The thermal entrance correction
+raises the mean Nusselt
+
+00:02:59.330 --> 00:03:02.493
+number from three point six
+six to six point four four.
+
+00:03:02.493 --> 00:03:06.174
+Multiply by the water conductivity
+and divide by the bore to get
+
+00:03:06.174 --> 00:03:09.797
+about three hundred eighty-seven
+watts per square meter kelvin.
+
+00:03:10.500 --> 00:03:14.537
+The exponent uses heated wall
+area, circumference times length.
+
+00:03:14.537 --> 00:03:18.895
+We retain about sixty-nine percent
+of the original sixty degree gap.
+
+00:03:18.895 --> 00:03:22.996
+That puts the outlet at thirty-eight
+and a half degrees Celsius.
+
+00:03:22.996 --> 00:03:25.816
+The water gains about six hundred ten watts.
+
+00:03:26.625 --> 00:03:29.928
+Double the heated length and
+leave the wall temperature alone.
+
+00:03:29.928 --> 00:03:33.817
+If we doubled the first temperature
+rise, we'd predict nearly fifty-seven
+
+00:03:33.817 --> 00:03:37.013
+degrees Celsius. Which two
+changes would that estimate miss?
+
+00:03:39.708 --> 00:03:44.202
+The longer trip halves the Graetz
+number, reducing the mean coefficient.
+
+00:03:44.202 --> 00:03:47.136
+The warmer water also
+has less room to warm up.
+
+00:03:47.136 --> 00:03:52.004
+Repeating the exponential calculation
+gives forty-seven and a quarter degrees.
+
+00:03:52.004 --> 00:03:54.875
+That second meter adds
+less than nine degrees.
+

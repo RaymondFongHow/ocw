@@ -1,0 +1,221 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.447
+When the fan stops, what keeps the air
+moving? Air expands against the hot wall.
+
+00:00:05.447 --> 00:00:08.825
+That lighter air rises,
+drawing cooler air in below.
+
+00:00:09.917 --> 00:00:12.904
+Beta measures how much the
+density falls, as a fraction of
+
+00:00:12.904 --> 00:00:16.251
+the original density, per degree
+of warming at constant pressure.
+
+00:00:16.833 --> 00:00:20.656
+For an ideal gas, beta is one
+over the absolute temperature.
+
+00:00:20.656 --> 00:00:23.460
+Evaluate properties at the film temperature,
+
+00:00:23.460 --> 00:00:26.773
+halfway between the surface
+and the surrounding air.
+
+00:00:27.375 --> 00:00:31.866
+The air accelerates along the wall,
+so use its height for the length.
+
+00:00:31.866 --> 00:00:34.990
+A cold wall reverses the
+current. The air sinks.
+
+00:00:35.583 --> 00:00:39.176
+The Grashof number compares
+buoyancy with viscous effects.
+
+00:00:39.176 --> 00:00:43.326
+Multiply gravity by beta, the
+temperature gap and the height cubed.
+
+00:00:43.326 --> 00:00:46.547
+Divide by the square of the
+kinematic viscosity, nu.
+
+00:00:47.125 --> 00:00:52.003
+Heat spreads too. The Prandtl number
+divides kinematic viscosity by thermal
+
+00:00:52.003 --> 00:00:56.425
+diffusivity. Multiply Grashof by
+Prandtl to get the Rayleigh number.
+
+00:00:57.000 --> 00:01:00.756
+Switch on a fan. To compare
+buoyancy with the fan's inertia,
+
+00:01:00.756 --> 00:01:02.947
+divide Grashof by
+Reynolds squared.
+
+00:01:02.947 --> 00:01:06.577
+That's the Richardson number.
+Use the same length in both.
+
+00:01:07.167 --> 00:01:11.571
+Far below one, the fan dominates.
+Far above one, buoyancy dominates.
+
+00:01:11.571 --> 00:01:16.104
+Near one, ask whether the two currents
+reinforce or oppose each other.
+
+00:01:17.208 --> 00:01:21.304
+How much power can one face of this
+panel shed by convection alone?
+
+00:01:21.304 --> 00:01:25.890
+The panel is half a meter tall and
+fifty kelvins warmer than the still air.
+
+00:01:27.292 --> 00:01:32.368
+Average the wall and air temperatures
+to get 325 kelvins. At that temperature,
+
+00:01:32.368 --> 00:01:37.445
+take the air conductivity as zero point
+zero two eight watts per meter kelvin.
+
+00:01:38.042 --> 00:01:41.896
+Cube the half-meter height, since
+the current rises vertically.
+
+00:01:41.896 --> 00:01:46.424
+The units cancel. Grashof is five point
+eight two times ten to the eighth.
+
+00:01:47.000 --> 00:01:48.860
+Multiply by zero point seven.
+
+00:01:48.860 --> 00:01:53.284
+The Rayleigh number is four point
+zero eight times ten to the eighth.
+
+00:01:53.284 --> 00:01:57.452
+That's within the laminar fit's
+range, ten thousand to a billion.
+
+00:01:58.042 --> 00:02:01.875
+For the entire plate, use
+the average Nusselt number.
+
+00:02:01.875 --> 00:02:07.299
+Multiply the fourth root of Rayleigh
+by zero point five nine. We get 83.83.
+
+00:02:07.875 --> 00:02:12.274
+Multiply by the air conductivity and
+divide by the height. Our average heat
+
+00:02:12.274 --> 00:02:16.791
+transfer coefficient is about four point
+seven watts per square meter kelvin.
+
+00:02:17.375 --> 00:02:21.475
+One face has an area of zero
+point one five square meters.
+
+00:02:21.475 --> 00:02:25.928
+Multiply the coefficient by that
+area and the fifty kelvin gap.
+
+00:02:25.928 --> 00:02:28.190
+The air carries away 35.2 watts.
+
+00:02:28.792 --> 00:02:32.523
+Would doubling the temperature
+gap double the heat loss?
+
+00:02:32.523 --> 00:02:36.454
+The coefficient also grows with
+the fourth root of the gap.
+
+00:02:36.454 --> 00:02:40.118
+At fixed properties the rate
+rises by a factor of 2.38.
+
+00:02:41.375 --> 00:02:46.237
+Now flip a hot horizontal plate. With
+the hot face up, warm plumes escape.
+
+00:02:46.237 --> 00:02:49.391
+Underneath, warm air
+collects against the plate.
+
+00:02:49.391 --> 00:02:52.019
+Which side needs more power to stay hot?
+
+00:02:54.708 --> 00:02:58.495
+For a horizontal plate, divide
+the heated area by its perimeter.
+
+00:02:58.495 --> 00:03:00.979
+Our square has sides of forty centimeters,
+
+00:03:00.979 --> 00:03:04.115
+so the characteristic length
+is just ten centimeters.
+
+00:03:04.708 --> 00:03:08.043
+Keep that length, the same
+air and a forty kelvin gap.
+
+00:03:08.043 --> 00:03:12.366
+Take the Rayleigh number as one
+million. Only the orientation changes.
+
+00:03:12.958 --> 00:03:17.427
+For the upward hot face, use
+zero point five four times the
+
+00:03:17.427 --> 00:03:21.896
+fourth root of a million. The
+mean Nusselt number is 17.08.
+
+00:03:22.500 --> 00:03:27.021
+For the hot underside, the constant
+falls to zero point two seven.
+
+00:03:27.021 --> 00:03:31.885
+At this same Rayleigh number the
+result is 8.54, exactly half as large.
+
+00:03:32.458 --> 00:03:36.797
+To turn either number into power,
+multiply by conductivity over length.
+
+00:03:36.797 --> 00:03:41.929
+That's the convection coefficient. Then
+multiply by area and temperature difference.
+
+00:03:42.500 --> 00:03:47.542
+With the hot face up, the square has
+zero point one six square meters of area.
+
+00:03:47.542 --> 00:03:51.032
+The heater must replace
+30.6 watts of convective loss.
+
+00:03:51.625 --> 00:03:56.124
+What changes when we flip it?
+Only the coefficient halves.
+
+00:03:56.124 --> 00:04:01.864
+The downward face needs 15.3 watts.
+Trapping warm air slows the heat loss.
+
