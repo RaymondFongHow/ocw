@@ -88,7 +88,7 @@
       link(related,"Worked PDF","materials/01-prerequisites.pdf#page="+(page+2));
     }
     const guide=p.key.startsWith("start-")?null:/^(re-|hwc-|paper-r)/.test(p.key)?"05-radiation-guide":/^(ve-|review-|paper-f)/.test(p.key)?"08-final-guide":"02-conduction-guide";
-    if(window.finalReview)link(related,"Final cribsheet","materials/final-review.pdf");
+    if(window.finalReview)link(related,"Final cribsheet","materials/final-review.pdf?v=93782b5b391c");
     else if(guide)link(related,"Formula guide","materials/"+guide+".pdf");
     const a=link(related,"Find another question","#find");
     if(window.finalReview)a.textContent="Attempt tracker";
@@ -111,6 +111,7 @@
     }
   }
   function adjacent(delta){
+    if(window.finalReview)return byKey.get(window.finalReview.adjacent(current.key,delta));
     const list=groups.get(current.group).items;
     return list[list.indexOf(current)+delta];
   }
@@ -263,7 +264,7 @@
     "paper-f1":"abbbc","paper-f3":"abbbcc"
   };
   function followPart(p,n){
-    const letter=taskMap[p.key]?.[n-1];
+    const letter=(window.heatQuestions[p.key].letters||taskMap[p.key])?.[n-1];
     if(!letter||window.finalReview?.isTimed()||pane.dataset.part===letter)return;
     const part=article.querySelectorAll("ol>li")[letter.charCodeAt(0)-97];
     if(!part)return;
