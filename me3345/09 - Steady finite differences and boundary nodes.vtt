@@ -1,0 +1,242 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.151
+Place a small control
+volume around node P.
+
+00:00:03.151 --> 00:00:08.279
+Each arrow marks the positive direction
+for heat entering through that face.
+
+00:00:08.279 --> 00:00:11.653
+For a square grid, equal
+conductivity and the same
+
+00:00:11.653 --> 00:00:15.566
+depth into the page, all four
+face conductances are equal.
+
+00:00:16.208 --> 00:00:20.140
+Take the east face. Its area
+is the spacing times the depth.
+
+00:00:20.140 --> 00:00:24.137
+Divide by spacing, and only
+conductivity times depth remains.
+
+00:00:24.137 --> 00:00:27.675
+Multiply by east temperature
+minus center temperature.
+
+00:00:27.675 --> 00:00:30.820
+A colder neighbor gives
+a negative contribution.
+
+00:00:31.458 --> 00:00:35.902
+Sum the neighbouring temperatures minus
+the centre temperature on each face.
+
+00:00:35.902 --> 00:00:39.293
+For steady conduction with no
+generation, the sum is zero.
+
+00:00:39.293 --> 00:00:42.742
+The centre is therefore the
+average of its four neighbours.
+
+00:00:42.742 --> 00:00:47.244
+For two unknown centres, write one
+equation for each and solve them together.
+
+00:00:48.042 --> 00:00:53.307
+Where did the calculus go? Take a horizontal
+cut. The smooth curve is temperature.
+
+00:00:53.307 --> 00:00:56.454
+Join neighboring readings
+with straight segments.
+
+00:00:56.454 --> 00:01:00.499
+Each slope is a temperature change
+divided by one grid spacing.
+
+00:01:01.167 --> 00:01:06.018
+Subtract the left slope from the right.
+Divide by spacing again to get curvature.
+
+00:01:06.018 --> 00:01:08.534
+The center enters twice with a minus sign.
+
+00:01:08.534 --> 00:01:12.008
+Add the vertical curvature and
+include uniform generation.
+
+00:01:12.008 --> 00:01:14.883
+Which direction does the
+heater push the answer?
+
+00:01:17.167 --> 00:01:21.633
+Take four neighbors at sixty degrees
+Celsius. Generation times spacing
+
+00:01:21.633 --> 00:01:26.354
+squared divided by conductivity gives
+twenty kelvins. Divide that by four.
+
+00:01:26.354 --> 00:01:31.139
+The heater raises the center five
+degrees above the average, to sixty five.
+
+00:01:32.042 --> 00:01:36.055
+What if the solid ends at our
+node? Draw only the part of the
+
+00:01:36.055 --> 00:01:39.673
+cell still inside. The west
+face keeps its full height.
+
+00:01:39.673 --> 00:01:44.542
+The north and south faces are half as
+wide, so each conducts half as well.
+
+00:01:45.292 --> 00:01:50.749
+Air touches a full face. Multiply its
+area by h and by the air temperature
+
+00:01:50.749 --> 00:01:56.797
+minus the surface temperature. Divide the
+air conductance by the west conductance.
+
+00:01:56.797 --> 00:02:01.738
+Call that ratio beta. It's h times
+spacing divided by conductivity.
+
+00:02:02.500 --> 00:02:05.864
+Now collect the terms
+multiplying the edge temperature.
+
+00:02:05.864 --> 00:02:08.495
+Two solid weights plus beta go on the left.
+
+00:02:08.495 --> 00:02:11.920
+If convection disappears, the
+air temperature drops out.
+
+00:02:11.920 --> 00:02:15.896
+Very strong convection pulls the
+edge toward the air temperature.
+
+00:02:16.750 --> 00:02:20.875
+Let's test two unknowns together.
+The interior node connects directly
+
+00:02:20.875 --> 00:02:24.463
+to the cooled edge. Follow the
+four links from the interior.
+
+00:02:24.463 --> 00:02:29.485
+Using the material and spacing shown, we
+get a convection weight of one at the edge.
+
+00:02:30.125 --> 00:02:34.314
+At the interior, three known
+neighbors add to two hundred fifteen.
+
+00:02:34.314 --> 00:02:36.853
+Keep the edge temperature as the fourth.
+
+00:02:36.853 --> 00:02:39.710
+At the edge, the two
+half weights give fifty.
+
+00:02:39.710 --> 00:02:43.201
+The air adds twenty. Which
+unknown would you eliminate?
+
+00:02:45.917 --> 00:02:50.863
+Multiply the interior equation by three.
+Replace three times the edge temperature
+
+00:02:50.863 --> 00:02:55.627
+with the interior temperature plus
+seventy. Subtract the interior temperature.
+
+00:02:55.627 --> 00:02:59.230
+Eleven times that temperature
+equals seven hundred fifteen.
+
+00:02:59.230 --> 00:03:02.406
+That's sixty five inside
+and forty five at the edge.
+
+00:03:03.250 --> 00:03:06.388
+Let's verify in watts.
+With a centimeter of depth,
+
+00:03:06.388 --> 00:03:10.217
+each full connection carries
+point zero two watts per kelvin.
+
+00:03:10.217 --> 00:03:13.668
+Twenty degrees from the west
+gives point four watts in.
+
+00:03:13.668 --> 00:03:17.371
+North adds point fifteen and
+south removes point zero five.
+
+00:03:18.083 --> 00:03:22.747
+Air removes half a watt, so the net
+inflow, called the residual, vanishes.
+
+00:03:22.747 --> 00:03:26.402
+Try fifty degrees at the edge
+instead. Now the residual is
+
+00:03:26.402 --> 00:03:30.562
+negative point three watts. Which
+way should we correct the guess?
+
+00:03:33.167 --> 00:03:34.849
+Lower the edge temperature.
+
+00:03:34.849 --> 00:03:38.462
+That reduces convection and
+increases incoming conduction.
+
+00:03:38.462 --> 00:03:43.258
+A zero residual means we've solved these
+equations. To check the grid itself,
+
+00:03:43.258 --> 00:03:47.245
+halve the spacing and compare
+temperatures at the same location.
+
+00:03:48.042 --> 00:03:51.985
+For one last test, cool both
+sides of an outside corner.
+
+00:03:51.985 --> 00:03:55.154
+What fraction of a cell
+remains? One quarter.
+
+00:03:55.154 --> 00:03:58.181
+Each solid connection
+now uses half a face.
+
+00:03:58.181 --> 00:04:02.547
+Two exposed half faces together
+give one full convection area.
+
+00:04:04.458 --> 00:04:08.990
+Keep the air weight equal to one.
+Both solid neighbors read sixty.
+
+00:04:08.990 --> 00:04:13.178
+Together their weights also add
+to one. The air is at twenty,
+
+00:04:13.178 --> 00:04:17.641
+so the corner must lie halfway
+between, at forty degrees Celsius.
+

@@ -1,0 +1,233 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.107
+Heat the top edge of a square plate
+to one hundred degrees Celsius.
+
+00:00:04.107 --> 00:00:07.906
+Keep the other three edges at
+twenty. Would the center read sixty,
+
+00:00:07.906 --> 00:00:12.281
+halfway between them? Let's call the
+fraction of the temperature rise theta.
+
+00:00:14.875 --> 00:00:19.377
+The contours connect points at equal
+temperature. In an isotropic solid,
+
+00:00:19.377 --> 00:00:23.128
+Fourier's law makes heat flux
+perpendicular to each contour,
+
+00:00:23.128 --> 00:00:26.754
+directed from higher temperature
+toward lower temperature.
+
+00:00:26.754 --> 00:00:31.194
+Closely spaced contours of equal
+increments signify a steeper gradient.
+
+00:00:31.958 --> 00:00:35.671
+At steady state with constant
+conductivity and no generation,
+
+00:00:35.671 --> 00:00:40.723
+the x curvature plus the y curvature adds
+to zero. A downward bend in one direction
+
+00:00:40.723 --> 00:00:45.226
+can be balanced by an upward bend in
+the other. That's Laplace's equation.
+
+00:00:46.125 --> 00:00:49.383
+Try multiplying a horizontal
+function by a vertical one.
+
+00:00:49.383 --> 00:00:52.699
+When you differentiate twice
+in the horizontal direction,
+
+00:00:52.699 --> 00:00:56.306
+the vertical factor stays constant.
+In the vertical direction,
+
+00:00:56.306 --> 00:00:58.924
+the horizontal factor
+stays constant instead.
+
+00:00:59.667 --> 00:01:03.287
+Divide by the product. Move
+horizontally at fixed height.
+
+00:01:03.287 --> 00:01:07.288
+The right side cannot change, so
+the left must be constant too.
+
+00:01:07.288 --> 00:01:10.019
+Choose a positive constant, lambda squared,
+
+00:01:10.019 --> 00:01:13.767
+so the horizontal solution can
+oscillate between two zeros.
+
+00:01:14.500 --> 00:01:19.054
+Fit one half wave across the width,
+or any whole number of half waves.
+
+00:01:19.054 --> 00:01:23.347
+Each sine starts and ends at zero.
+Vertically we need the opposite
+
+00:01:23.347 --> 00:01:27.576
+curvature sign. Hyperbolic sine
+works and vanishes at the bottom.
+
+00:01:28.292 --> 00:01:31.969
+Think of the upper boundary
+as an imposed function f of x.
+
+00:01:31.969 --> 00:01:35.647
+All sine modes already vanish
+at the left and right edges.
+
+00:01:35.647 --> 00:01:38.564
+The vertical multiplier
+equals one at the top,
+
+00:01:38.564 --> 00:01:42.114
+so at that edge each mode
+contributes just a sine curve.
+
+00:01:42.917 --> 00:01:46.069
+The dashed line is the
+entire target, height one.
+
+00:01:46.069 --> 00:01:50.508
+How can curved waves reproduce a
+flat line? Add many different waves.
+
+00:01:50.508 --> 00:01:55.139
+The number multiplying each sine tells
+us how much of that shape to use.
+
+00:01:56.000 --> 00:01:59.458
+Orthogonality is what isolates
+one unknown coefficient.
+
+00:01:59.458 --> 00:02:04.112
+Multiply the target f by a particular
+sine and integrate across the width.
+
+00:02:04.112 --> 00:02:07.319
+Products of different sine
+modes integrate to zero.
+
+00:02:07.319 --> 00:02:10.463
+The matching product
+integrates to half the width.
+
+00:02:11.333 --> 00:02:16.141
+Divide by half the width. Integrating
+sine gives negative cosine divided by
+
+00:02:16.141 --> 00:02:21.269
+the wave number. Even modes cancel. The
+first sine rises too high in the middle.
+
+00:02:21.269 --> 00:02:24.345
+The third pulls it down
+and lifts the shoulders.
+
+00:02:25.292 --> 00:02:30.209
+Return to the center of the square. Set
+both coordinates to half the side length.
+
+00:02:30.209 --> 00:02:33.790
+The double angle identity
+simplifies the vertical fraction.
+
+00:02:33.790 --> 00:02:37.493
+As the mode number increases,
+that denominator grows rapidly.
+
+00:02:38.250 --> 00:02:41.676
+The first term gives a fraction
+just above one quarter.
+
+00:02:41.676 --> 00:02:46.660
+The third subtracts about four thousandths.
+We're almost exactly at one quarter.
+
+00:02:46.660 --> 00:02:50.771
+Could we prove the exact answer
+using only the shape of the plate?
+
+00:02:53.458 --> 00:02:58.122
+Rotate the same problem four ways.
+Each center reading is identical.
+
+00:02:58.122 --> 00:03:03.334
+Add the four fields. Every edge now has
+value one, so the entire sum is one.
+
+00:03:03.334 --> 00:03:08.134
+Each center contributes one quarter.
+That gives forty degrees Celsius.
+
+00:03:09.208 --> 00:03:13.492
+A buried pipe loses heat through the
+surrounding soil toward the surface.
+
+00:03:13.492 --> 00:03:18.128
+You can have a complicated two-dimensional
+temperature field while needing only
+
+00:03:18.128 --> 00:03:22.178
+its total heat loss. A conduction
+shape factor collects the geometry.
+
+00:03:23.000 --> 00:03:26.746
+Pick a chart case that matches
+the two isothermal boundaries,
+
+00:03:26.746 --> 00:03:29.754
+their separation, and
+where other boundaries lie.
+
+00:03:29.754 --> 00:03:33.746
+For a long cylinder below an
+isothermal plane, the denominator is
+
+00:03:33.746 --> 00:03:38.167
+the inverse hyperbolic cosine of the
+centre depth divided by the radius.
+
+00:03:38.958 --> 00:03:42.994
+Twice the center depth
+divided by diameter gives six.
+
+00:03:42.994 --> 00:03:47.182
+Our shape factor is twenty
+five point three six meters.
+
+00:03:47.182 --> 00:03:50.837
+Multiply by soil conductivity
+and forty kelvins.
+
+00:03:50.837 --> 00:03:55.938
+We get one point five two kilowatts.
+Would double depth halve that?
+
+00:03:58.833 --> 00:04:03.678
+At sixty centimeters, replace six by
+twelve in the inverse hyperbolic cosine.
+
+00:04:03.678 --> 00:04:08.838
+We still lose one point one nine kilowatts.
+Heat can spread sideways through soil,
+
+00:04:08.838 --> 00:04:13.872
+so doubling depth gives a smaller benefit
+than doubling a flat wall's thickness.
+

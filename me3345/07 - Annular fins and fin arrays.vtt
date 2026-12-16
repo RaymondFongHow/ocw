@@ -1,0 +1,224 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.780
+Look down on a plate ten
+centimeters long and five wide.
+
+00:00:03.780 --> 00:00:07.311
+We're mounting five of our
+aluminum strips on that face.
+
+00:00:07.311 --> 00:00:09.896
+The burgundy bands mark their footprints.
+
+00:00:09.896 --> 00:00:12.985
+If we count just the
+strips, what are we missing?
+
+00:00:15.875 --> 00:00:18.835
+Separate the fin surfaces
+from the exposed base.
+
+00:00:18.835 --> 00:00:21.979
+Add every fin's heat rate
+using its own efficiency.
+
+00:00:21.979 --> 00:00:27.159
+Base convection comes only from the area
+left over after subtracting the footprints.
+
+00:00:27.958 --> 00:00:33.435
+Each strip still gives six point three one
+watts. Add convection from the pale gaps.
+
+00:00:33.435 --> 00:00:38.521
+That's another three point six watts,
+bringing the total to about thirty five.
+
+00:00:38.521 --> 00:00:41.781
+We're assuming air reaches
+every gap equally well.
+
+00:00:42.667 --> 00:00:46.450
+Now move to a hot tube.
+Slide a metal washer over it.
+
+00:00:46.450 --> 00:00:50.948
+The inner circle touches the
+tube. The outer circle is the rim.
+
+00:00:50.948 --> 00:00:54.303
+Heat travels outward in
+every radial direction.
+
+00:00:54.303 --> 00:00:56.873
+What happens to the area it crosses?
+
+00:00:58.958 --> 00:01:02.062
+Cut along the dashed
+circle and unroll the cut.
+
+00:01:02.062 --> 00:01:05.826
+Conduction crosses the
+circumference times the thickness.
+
+00:01:05.826 --> 00:01:09.326
+For convection, take a narrow
+band on each flat face.
+
+00:01:09.326 --> 00:01:12.760
+Each band has area circumference
+times radial width.
+
+00:01:13.500 --> 00:01:17.016
+Balance those losses against
+the drop in radial power.
+
+00:01:17.016 --> 00:01:21.508
+Differentiating radius times slope
+produces an extra first derivative
+
+00:01:21.508 --> 00:01:25.480
+divided by radius. That changes
+our two exponential solutions
+
+00:01:25.480 --> 00:01:29.712
+into modified Bessel functions.
+A chart saves us evaluating them.
+
+00:01:30.708 --> 00:01:32.431
+Measure from the tube axis.
+
+00:01:32.431 --> 00:01:36.450
+The metal begins at twenty
+millimeters and ends at thirty nine.
+
+00:01:36.450 --> 00:01:41.426
+To account for convection from the rim,
+add half the two millimeter thickness.
+
+00:01:41.426 --> 00:01:44.488
+The corrected outer radius
+is forty millimeters.
+
+00:01:45.208 --> 00:01:48.512
+Subtract the inner radius to
+find the corrected length.
+
+00:01:48.512 --> 00:01:51.035
+Divide instead to select curve number two.
+
+00:01:51.035 --> 00:01:53.618
+Now multiply corrected length by thickness.
+
+00:01:53.618 --> 00:01:58.604
+That's the little rectangular profile area,
+distinct from the large circular faces.
+
+00:01:59.375 --> 00:02:03.589
+Substitute that profile area into
+the chart's horizontal coordinate.
+
+00:02:03.589 --> 00:02:07.926
+One square root of length cancels.
+Use a convection coefficient of one
+
+00:02:07.926 --> 00:02:12.884
+hundred and conductivity of eighty. The
+square root gives twenty five per meter.
+
+00:02:12.884 --> 00:02:15.672
+Multiplying by point
+zero two gives one half.
+
+00:02:16.583 --> 00:02:21.758
+On this chart, efficiency is a percentage.
+Follow the burgundy curve labeled two.
+
+00:02:21.758 --> 00:02:25.144
+Go up from one half until
+you meet it. Now read left,
+
+00:02:25.144 --> 00:02:29.169
+just above eighty percent. Use
+point eight one as a multiplier.
+
+00:02:30.083 --> 00:02:34.873
+What's the cooling area of one ring?
+Subtract the circle hidden by the tube,
+
+00:02:34.873 --> 00:02:39.662
+then count both faces. The corrected
+radius already allows for the thin rim.
+
+00:02:39.662 --> 00:02:42.498
+We get about seventy
+five square centimeters.
+
+00:02:43.333 --> 00:02:48.455
+Hold the base forty kelvins above the air.
+An ideal ring would release thirty watts.
+
+00:02:48.455 --> 00:02:52.175
+Multiplying by point eight one
+gives about twenty four watts.
+
+00:02:52.175 --> 00:02:55.407
+If you used eighty one,
+you'd exceed the ideal limit.
+
+00:02:56.417 --> 00:02:59.435
+Here are five of those
+rings seen from the side.
+
+00:02:59.435 --> 00:03:03.774
+How much of this hundred millimeter
+tube still touches air? Each ring
+
+00:03:03.774 --> 00:03:08.490
+covers a two millimeter band all the
+way around. Count each band just once.
+
+00:03:10.375 --> 00:03:12.432
+Ninety millimeters remain exposed.
+
+00:03:12.432 --> 00:03:15.821
+Multiply by the tube circumference
+to get the bare area.
+
+00:03:15.821 --> 00:03:20.056
+The five rings together contribute
+about one hundred twenty two watts.
+
+00:03:20.056 --> 00:03:22.960
+The exposed tube contributes
+another forty five.
+
+00:03:23.750 --> 00:03:28.230
+Adding these parallel paths gives
+about one hundred sixty seven watts.
+
+00:03:28.230 --> 00:03:32.901
+To compare against an ideal assembly,
+first add the actual cooling areas.
+
+00:03:32.901 --> 00:03:37.317
+That's five ring areas plus the
+exposed tube area, each counted once.
+
+00:03:38.083 --> 00:03:41.761
+The assembly reaches eighty
+five percent of its ideal rate.
+
+00:03:41.761 --> 00:03:45.189
+Its resistance is forty
+kelvins divided by total watts.
+
+00:03:45.189 --> 00:03:47.370
+A bare tube gives
+just fifty watts.
+
+00:03:47.370 --> 00:03:50.861
+Would still more rings help
+if they blocked the airflow?
+
