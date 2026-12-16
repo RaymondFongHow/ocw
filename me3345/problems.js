@@ -38,8 +38,8 @@
     }
     const g=groups.get(p.group);g.items.push(p);
     const a=link(g.list,"","#"+p.key+"/1");
-    a.className="episode";a.append(node("span",p.label),node("span",p.title),node("span",String(p.cuts.length)));
-    a.setAttribute("aria-label",p.label+" · "+p.title+", "+p.cuts.length+" steps");
+    a.className="episode";a.append(node("span",p.label),node("span",p.title),node("span",String(p.rows.length)));
+    a.setAttribute("aria-label",p.label+" · "+p.title+", "+p.rows.length+" steps");
     rows.set(p.key,a);
     searchable.set(p.key,simple([p.group,p.label,p.title,p.prompt,...p.need.map(i=>topics[i]),...p.rows.map(r=>r[0])].join(" ")));
   }
@@ -99,14 +99,12 @@
     const active=el("current-work");
     displayMode(p,step);
     active.replaceChildren();
-    if(step>1){
-      const [label,equation]=p.rows[step-2];
-      active.append(node("strong",label),node("p","\\["+equation+"\\]"));
-      typeset(active);
-    }
+    const [label,equation]=p.rows[step-1];
+    active.append(node("strong",label),node("p","\\["+equation+"\\]"));
+    typeset(active);
     const box=el("solution");
-    while(box.childElementCount>step-1)box.lastElementChild.remove();
-    while(box.childElementCount<step-1){
+    while(box.childElementCount>step)box.lastElementChild.remove();
+    while(box.childElementCount<step){
       const i=box.childElementCount,[action,eq]=p.rows[i];
       const row=node("div","");row.append(node("strong",(i+1)+" · "+action),node("p","\\["+eq+"\\]"));
       box.append(row);typeset(row);
@@ -117,9 +115,12 @@
     return list[list.indexOf(current)+delta];
   }
   const reader=OCWReader.mount("#step-host",{
+    onExpand(on){
+      if(on)el("step-canvas").scrollTop=el("step-canvas").scrollHeight;
+    },
     onBoundary(delta){
       const p=adjacent(delta);
-      if(p)selectProblem(p,delta>0?1:p.cuts.length);
+      if(p)selectProblem(p,delta>0?1:p.rows.length);
       else {clear();visit("find");}
     },
     onChange({key,step}){
@@ -127,6 +128,18 @@
       el("reference").hidden=false;
       solution(current,step);
       window.finalReview?.render(key,step);
+      followPart(current,step);
+      if(root.dataset.loaded!==key)el("step-detail").open=true;
+      root.dataset.loaded=key;
+      el("step-canvas").scrollTop=el("step-canvas").scrollHeight;
+      // Keep both columns on screen when arriving from a problem link or
+      // jumping down to a later line. Never scroll the timed answer form.
+      if(!pendingSection&&!window.finalReview?.isTimed()&&OCWReader.anchor().key===key){
+        const box=root.getBoundingClientRect(),canvas=el("step-canvas");
+        const end=(canvas.clientHeight?canvas:el("current-work")).getBoundingClientRect().bottom;
+        if((box.top>18&&end>innerHeight-34)||box.top< -90)
+          root.scrollIntoView({block:"start",behavior:"instant"});
+      }
       if(pendingSection){
         const section=pendingSection;pendingSection="";
         history.replaceState(history.state,"","#"+section);
@@ -135,34 +148,18 @@
     }
   });
   el("ocw-reader").setAttribute("aria-label","Step-by-step solution");
-  // Step 1 and the modal share a single article, including its canvas backing store.
-  const dialog=el("question-dialog"),back=el("return-step");
-  const article=node("article",""),question=node("button","Question");
-  article.id="attempt";article.setAttribute("aria-labelledby","question-heading");
-  question.type="button";question.id="show-question";question.hidden=true;
-  question.setAttribute("aria-haspopup","dialog");question.setAttribute("aria-controls",dialog.id);
-  const root=el("ocw-reader");
-  el("step-canvas").before(article);
-  el("expand-board").before(question);
-  function dismiss(){
-    if(!dialog.open)return;
-    article.hidden=true;
-    el("step-canvas").before(article);
-    dialog.close();
-    question.focus({preventScroll:true});
-  }
-  back.onclick=dismiss;
-  dialog.addEventListener("cancel",e=>{e.preventDefault();dismiss();});
-  dialog.addEventListener("keydown",e=>{
-    e.stopPropagation();
-    if(e.key==="Escape"){e.preventDefault();dismiss();}
-  });
-  question.onclick=()=>{
-    if(dialog.open||reader.step<2||root.getAttribute("aria-busy")==="true")return;
-    back.textContent="Back to step "+reader.step;
-    dialog.append(article);article.hidden=false;
-    dialog.showModal();dialog.scrollTop=0;
-  };
+  // The problem is a permanent peer of the working. Keep its DOM, form state
+  // and reading position intact as the reader advances through the calculation.
+  const root=el("ocw-reader"), pane=node("section",""), work=node("div",""), article=node("article","");
+  pane.id="problem-pane";pane.tabIndex=0;pane.setAttribute("aria-labelledby","question-heading");
+  article.id="attempt";pane.append(article);
+  if(el("answers"))pane.append(el("answers"));
+  work.id="working";
+  work.append(root.querySelector(".step-top"),root.querySelector(".step-controls"),
+    el("step-canvas"),el("step-warning"),el("current-work"),el("reader-copy"),el("followup"),el("math"));
+  root.append(pane,work);
+  el("step-section").setAttribute("aria-label","Jump to a worked step");
+  el("step-tag").textContent="Solution";
   // Draw the physical setup only when the teaching board contains method cues.
   function sketch(p,sheet){
     const labels=(...rows)=>rows.map(([x,y,t])=>'<text x="'+x+'" y="'+y+'">'+t+'</text>').join("");
@@ -206,7 +203,12 @@
       if(q.points)part.append(node("small"," ("+q.points[i]+" points)"));
       tasks.append(part);
     });
-    article.replaceChildren(head,node("p",q.context),grid);
+    delete article.dataset.key;
+    const intro=node("p",q.context);
+    article.replaceChildren(head,intro,grid);
+    pane.scrollTop=0;
+    pane.removeAttribute("data-part");
+    pane.scrollLeft=0;
     for(const [label,s] of q.givens){
       const dest=label==="Reference"?reference:givens;
       const line=node("p",s);
@@ -231,54 +233,80 @@
     if(reference.childElementCount){
       reference.prepend(node("h3","Reference data"));article.append(reference);
     }
-    article.append(node("h3",q.parts.length>1?"Questions":"Question"),tasks);
+    const ask=node("h3",q.parts.length>1?"Questions":"Question");
+    intro.after(ask,tasks);
     typeset(article);
     window.heatSheetLocator?.(p.key,article);
+    const places=[["Setup",intro],["Tasks",ask],["Data",grid]];
+    if(reference.childElementCount)places.push(["Reference",reference]);
+    if(article.querySelector(".sheet-map"))places.push(["Formula sheet",article.querySelector(".sheet-map")]);
+    const nav=node("nav","");nav.className="q-nav";nav.setAttribute("aria-label","Move within question");
+    for(const [label,target] of places){
+      const b=node("button",label);b.type="button";
+      b.onclick=()=>{
+        if(target.tagName==="DETAILS")target.open=true;
+        scrollPrompt(target);
+      };
+      nav.append(b);
+    }
+    head.append(nav);
+  }
+  function scrollPrompt(target){
+    const top=target.getBoundingClientRect().top-article.querySelector(".q-title").getBoundingClientRect().bottom-6;
+    pane.scrollTop+=top;
+  }
+  // Letters identify the task addressed by each calculation, in worked order.
+  const taskMap={
+    "paper-m1":"abcde","paper-m2":"aaabb","paper-m3":"aaabb",
+    "paper-m4":"aabccc","paper-m5":"aaaabc","paper-m6":"aabbcd",
+    "bank-cylinder":"aaaaab","bank-annulus":"aaaabc","bank-grid":"aabbbb",
+    "paper-f1":"abbbc","paper-f3":"abbbcc"
+  };
+  function followPart(p,n){
+    const letter=taskMap[p.key]?.[n-1];
+    if(!letter||window.finalReview?.isTimed()||pane.dataset.part===letter)return;
+    const part=article.querySelectorAll("ol>li")[letter.charCodeAt(0)-97];
+    if(!part)return;
+    article.querySelector(".active-task")?.classList.remove("active-task");
+    part.classList.add("active-task");pane.dataset.part=letter;
+    const r=part.getBoundingClientRect(),frame=pane.getBoundingClientRect();
+    const top=article.querySelector(".q-title").getBoundingClientRect().bottom;
+    if(frame.height>0&&(r.top<top||r.top+Math.min(78,r.height)>frame.bottom))scrollPrompt(part);
   }
   function displayMode(p,step){
-    const first=step===1,changed=root.classList.contains("question-first")!==first;
-    root.classList.toggle("question-first",first);
-    article.hidden=!first;question.hidden=first;
-    const tag=el("step-tag");
-    tag.textContent=first?"Independent attempt":p.label.split(" · ")[0];
-    const hint=el("step-hint");
-    if(first)hint.textContent="Next or → starts the solution."+(adjacent(-1)?" Double-tap ← for the prior question.":"");
-    rows.get(p.key).children[1].textContent=first?"Current question":p.title;
-    rows.get(p.key).setAttribute("aria-label",p.label+(first?" · Current question":" · "+p.title)+", "+p.cuts.length+" steps");
-    for(const id of ["math","prereqs","name","current-work"])el(id).hidden=first;
-    for(const link of el("related").children)link.hidden=first&&link.textContent==="Worked PDF";
-    document.title=p.label+" · "+(first?"Question":p.title)+" · ME 3345";
-    const options=el("step-section").options;
-    for(let i=1;i<options.length;i++)options[i].textContent=first?"Step "+(i+1):(i+" · "+p.rows[i-1][0]);
+    el("current-work").hidden=false;
+    document.title=p.label+" · "+p.title+" · ME 3345";
     const extra=el("followup"),note=window.heatQuestions[p.key].followup;
-    extra.hidden=step!==p.cuts.length||!note;extra.replaceChildren();
+    extra.hidden=step!==p.rows.length||!note;extra.replaceChildren();
     if(!extra.hidden){extra.append(node("strong","Final check"),node("p",note));typeset(extra);}
-    if(changed&&root.getBoundingClientRect().top<0)root.scrollIntoView({block:"start"});
+
   }
-  // Draw the board once per requested step, with exact substitutions including the footer.
+  // The packed first frame supplies the diagram. Row 1 is the first patch.
+  // Show just the original TeX working, without the abbreviated prompt and old
+  // frame counter. The note follows the highlighted line, even on short steps.
   function views(sheet,cuts){
-    const cache=new Map();
-    const canvas=document.createElement("canvas");
-    canvas.width=1600;canvas.height=900;
+    const cache=new Map(),canvas=node("canvas","");
+    canvas.width=764;
     const ctx=canvas.getContext("2d",{alpha:false});
     return n=>{
       if(!cache.has(n)){
-        ctx.drawImage(sheet,0,0,1600,900,0,0,1600,900);
-        for(let i=1;i<n;i++)for(const [x,y,w,h,sy] of cuts[i])ctx.drawImage(sheet,0,sy,w,h,x,y,w,h);
+        const patches=cuts.slice(1,n+1).flat().filter(([,y])=>y<815);
+        canvas.height=Math.max(...patches.map(([,y,,h])=>y+h))+10-176;
+        ctx.drawImage(sheet,776,176,canvas.width,canvas.height,0,0,canvas.width,canvas.height);
+        for(const [x,y,w,h,sy] of patches)ctx.drawImage(sheet,0,sy,w,h,x-776,y-176,w,h);
         cache.set(n,canvas.toDataURL("image/png"));
-        if(cache.size>4)cache.delete(cache.keys().next().value);
       }
       return cache.get(n);
     };
   }
   function open(p,n,focus){
-    if(p===current&&!el("ocw-reader").hidden){reader.show(n);if(focus)reader.focus();return;}
+    if(p===current&&!root.hidden){reader.show(n);if(focus&&!pendingSection)reader.focus();return;}
     const id=++ticket;
     if(current){
       const prior=rows.get(current.key);
       prior.removeAttribute("aria-current");
       prior.children[1].textContent=current.title;
-      prior.setAttribute("aria-label",current.label+" · "+current.title+", "+current.cuts.length+" steps");
+      prior.setAttribute("aria-label",current.label+" · "+current.title+", "+current.rows.length+" steps");
     }
     current=p;
     const row=rows.get(p.key);row.setAttribute("aria-current","true");
@@ -290,17 +318,17 @@
     image.onload=()=>{
       if(id!==ticket)return;
       loading.hidden=true;
-      const label=p.label.startsWith("HW ")?p.label.split(" · ")[0]:p.label.startsWith("Practice ")?p.label:"Problem "+(groups.get(p.group).items.indexOf(p)+1);
+
       prepareQuestion(p,image);
-      article.hidden=true;question.hidden=true;
+      const frame=views(image,p.cuts);
       reader.open({
-        key:p.key,label,title:p.title,anchors:p.anchors,
-        notes:[p.label,...p.rows.map(r=>r[3])],focus:["",...p.rows.map(r=>r[2])],
-        chapters:[{step:1,label:"Question"},...p.rows.map((r,i)=>({step:i+2,label:(i+1)+" · "+r[0]}))],
-        image:views(image,p.cuts),previous:adjacent(-1)?"Prior":null,next:adjacent(1)?"Next Q":null,end:window.finalReview?"Tracker":"Index",
+        key:p.key,label:"Solution",title:p.title,
+        notes:p.rows.map(r=>r[3]),focus:p.rows.map(r=>r[2]),
+        chapters:p.rows.map((r,i)=>({step:i+1,label:(i+1)+" · "+r[0]})),
+        image:frame,previous:adjacent(-1)?"Prior":null,next:adjacent(1)?"Next Q":null,end:window.finalReview?"Tracker":"Index",
         hint:adjacent(1)?"Next Q opens the next problem in "+p.group+".":"End of "+p.group+". Choose another set in the index."
       },n);
-      if(focus)reader.focus();
+      if(focus&&!pendingSection)reader.focus();
     };
     image.onerror=()=>{
       if(id!==ticket)return;
@@ -312,11 +340,11 @@
   }
   let pendingSection="";
   function route(focus){
-    dismiss();
+
     const {key,step}=OCWReader.anchor();
     pendingSection=["coverage","resources","find"].includes(key)?key:"";
     const p=byKey.get(key)||items[0];
-    open(p,window.finalReview?.isTimed()?1:Math.min(p.cuts.length,step),focus);
+    open(p,window.finalReview?.isTimed()?1:Math.min(p.rows.length,step),focus);
 
   }
   window.addEventListener("hashchange",()=>route(true));
@@ -326,5 +354,5 @@
       e.preventDefault();reader.focus();
     }
   });
-  route(false);
+  route(byKey.has(OCWReader.anchor().key));
 })();

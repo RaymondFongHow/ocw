@@ -47,14 +47,9 @@ header nav,.set div{display:flex;gap:.45rem 1.25rem;flex-wrap:wrap;font-size:.95
  .set div{gap:.55rem 1rem}
 }
 
-/* Independent attempts and the same question reopened over a solution. */
-#ocw-reader.question-first :is(#step-canvas,#step-focus,.step-links),
-#current-work[hidden],#reference [hidden],#attempt[hidden],#followup[hidden]{display:none!important}
-.question-first .step-extras{margin-top:0}
-#ocw-reader #show-question{font-weight:650;background:var(--cream)}
-#ocw-reader #show-question:hover{background:var(--warm)}
+#current-work[hidden],#reference [hidden],#followup[hidden]{display:none!important}
 #attempt,#followup{padding:clamp(15px,2vw,24px) 3%;overflow-wrap:anywhere;font:1rem/1.5 var(--ocw-font);color:var(--ink)}
-#attempt .q-title,.q-actions{display:flex;align-items:center;justify-content:space-between;gap:.25rem .8rem;flex-wrap:wrap}
+#attempt .q-title{display:flex;align-items:center;justify-content:space-between;gap:.25rem .8rem;flex-wrap:wrap}
 #attempt .q-title{margin-bottom:.5rem}
 #attempt .q-title span,#attempt small{font-size:.87rem;color:var(--muted);white-space:nowrap}
 #attempt h2,#attempt h3{margin:0;letter-spacing:normal;line-height:1.25;color:var(--wine)}
@@ -81,27 +76,109 @@ header nav,.set div{display:flex;gap:.45rem 1.25rem;flex-wrap:wrap;font-size:.95
 #attempt .q-grid p,#attempt .q-reference p,#attempt li,#followup p{overflow-x:auto;overflow-y:hidden;padding-block:.1em}
 #attempt li{overflow:visible}
 #followup{background:var(--cream);border-block:1px solid var(--border)}
-body:has(#question-dialog[open]){overflow:hidden}
-#question-dialog{width:min(900px,95vw);max-width:100%;max-height:94svh;overscroll-behavior:contain;scroll-padding-top:76px;margin:auto;border:1px solid var(--border);border-radius:7px;background:white;padding:0}
-#question-dialog::backdrop{background:#332c29}
-.q-actions{position:sticky;top:0;z-index:2;padding:9px 3%;background:var(--cream);border-bottom:1px solid var(--border)}
-#return-step{background:var(--wine);color:white;border:0;border-radius:5px;min-height:42px;font-weight:650;cursor:pointer;padding:.42rem .95rem}
-#return-step:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
-@media(max-width:680px){
- #attempt{padding:14px 4%}
- #attempt .q-grid{grid-template-columns:minmax(0,1fr);padding-block:.65rem}
+/* Question and working share a single reader. The index follows the board. */
+.wrap{max-width:1420px;padding:clamp(12px,2.6vw,36px)}
+header{margin-bottom:14px;padding-bottom:12px}
+.layout{grid-template-columns:minmax(0,1fr) minmax(305px,32%);gap:16px}
+.layout main{display:contents}
+.layout main>.viewer:first-child{grid-column:1/-1;min-width:0}
+.layout #find{grid-column:2;grid-row:2/span 2;max-height:90svh;overflow:auto}
+.layout main>.resources{grid-column:1;margin-top:0;min-width:0}
+#ocw-reader{display:grid;grid-template-columns:minmax(0,43%) minmax(0,1fr);align-items:start}
+#problem-pane,#working{min-width:0;background:white}
+#problem-pane{position:sticky;top:0;overflow:auto;max-height:calc(100svh - 16px);scroll-padding-top:54px;scrollbar-gutter:stable;scrollbar-color:#bfa99c transparent}
+#problem-pane:focus-visible{outline:2px solid var(--wine);outline-offset:-2px}
+#working{border-left:1px solid var(--border);min-height:100%}
+#attempt{padding:0 4% 16px;font-size:1rem;line-height:1.43}
+#attempt .q-title{position:sticky;top:0;z-index:2;background:white;padding:11px 0 9px;border-bottom:1px solid var(--border);margin-bottom:10px}
+#attempt h2{font-size:1.09rem}
+#attempt .q-grid{grid-template-columns:minmax(0,1fr);gap:8px;padding-block:10px;margin:10px 0}
+#attempt .q-grid canvas{filter:contrast(1.12)}
+#attempt .q-grid :is(canvas,svg){max-width:365px;max-height:clamp(116px,18svh,164px);object-fit:contain}
+#attempt .q-reference{margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+#attempt .q-table table{font-size:.89rem}
+#attempt .sheet-map .sheet-locations{grid-template-columns:minmax(0,1fr)}
+#ocw-reader .step-top{padding:8px 2.6%;min-height:54px}
+#ocw-reader .step-controls{padding:7px 2.6%;border-top:none;border-bottom:1px solid var(--border)}
+#ocw-reader #step-canvas{padding:0 1%}
+#ocw-reader #board{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:auto}
+#ocw-reader #step-focus{margin:0 0 .55rem}
+#ocw-reader #dock-label{display:none}
+#ocw-reader #math{padding:0 3%;margin-top:0}
+#ocw-reader #math p{overflow:auto}
+#ocw-reader #math strong{color:var(--wine)}
+#ocw-reader #math>div{padding-bottom:10px}
+#ocw-reader #followup{padding:12px 3%}
+#current-work{display:none}
+.ocw-reader-wide .wrap{max-width:1850px}
+.ocw-reader-wide #ocw-reader{grid-template-columns:minmax(345px,35%) minmax(0,1fr)}
+@media(max-width:1050px){
+ #ocw-reader{grid-template-columns:minmax(0,44%) minmax(0,1fr)}
+ #ocw-reader .step-position{display:block;line-height:1.25}
+ #step-range{height:20px;display:block}
+ #ocw-reader #step-count{display:block;font-size:.82rem}
+ #ocw-reader select{width:0;max-width:100%}
+ #ocw-reader .step-top{gap:7px;font-size:.86rem}
+ #ocw-reader .step-controls button{min-width:72px;padding-inline:.5rem}
+}
+@media(max-width:800px){
+ .layout{display:block}
+ .layout main{display:block}
+ .layout #find,.layout main>.resources{margin-top:14px;max-height:none;overflow:visible}
+ .wrap{padding:11px}
+ #ocw-reader,.ocw-reader-wide #ocw-reader{display:block}
+ #problem-pane{z-index:3;max-height:35svh;box-shadow:0 2px 4px #3a231414;border-bottom:2px solid var(--wine);scrollbar-gutter:auto}
+ #attempt{padding:0 3.5% 10px;font-size:.96rem}
+ #attempt .q-title{padding:6px 0;margin-bottom:6px}
+ #attempt h2{font-size:1rem}
+ #attempt .q-title span{font-size:.8rem}
  #attempt .q-table table{font-size:.84rem}
  #attempt .q-table th,#attempt .q-table td{padding:.24rem .28rem}
- #ocw-reader .step-top{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px}
- #ocw-reader .step-top select{grid-row:2;grid-column:1/-1;width:100%;max-width:100%;min-height:38px}
- #ocw-reader .step-top button{padding:5px 8px;min-height:40px}
- #step-tag{white-space:normal}
- #expand-board{grid-column:3}
- #show-question{grid-column:2}
- #step-hint{display:block}
- #question-dialog{width:98vw;max-height:98svh}
+ #working{border:0}
+ #ocw-reader .step-top{min-height:0;padding:5px 2.5%}
+ #ocw-reader .step-top select{font-size:.88rem}
+ #ocw-reader #step-count{margin-bottom:2px}
+ #ocw-reader .step-controls{padding-block:5px}
+ #step-tag{font-size:.84rem}
+ #ocw-reader #current-work{display:block;padding:12px 3.5%;background:var(--warm);border-left:3px solid var(--wine)}
+ #ocw-reader #current-work strong{color:var(--wine)}
+ #ocw-reader #current-work p{overflow:auto;padding:.25rem 0}
+ #ocw-reader #current-work .katex-display{margin:.3rem 0}
+ #ocw-reader #current-work .katex-display>.katex{text-align:left}
+ #ocw-reader #current-work .katex{font-size:1.08em}
+ body:not(.ocw-reader-wide) #ocw-reader #step-canvas{display:none}
+ .ocw-reader-wide #ocw-reader #board{width:max(100%,560px)}
+ .ocw-reader-wide #ocw-reader #step-canvas{overflow:auto;max-height:40svh}
+ .ocw-reader-wide #ocw-reader #current-work{display:none}
+ #ocw-reader .step-copy{padding:10px 3.5%}
 }
-#step-tag{white-space:normal;max-width:35%}
-#attempt .q-grid canvas{filter:contrast(1.12)}
-#attempt .q-grid svg{max-height:220px}
-@media(max-width:680px){#step-tag{max-width:none}}
+@media(max-width:420px){#step-tag{display:none}#ocw-reader #step-section{font-size:.84rem}}
+@media(max-height:490px) and (min-width:610px){
+ #ocw-reader,.ocw-reader-wide #ocw-reader{display:grid;grid-template-columns:minmax(0,41%) minmax(0,1fr)}
+ #problem-pane{max-height:98svh;border:0;border-right:1px solid var(--border)}
+}
+@media print{
+ #ocw-reader #problem-pane,#attempt .q-title{position:static;overflow:visible;max-height:none}
+ #ocw-reader{display:block}
+ #ocw-reader #step-canvas{display:block!important}
+}
+.ocw-reader-wide .layout{grid-template-columns:minmax(0,1fr) minmax(305px,30%)}
+#attempt>h3{margin-top:10px}
+#attempt .q-title{row-gap:3px;padding-bottom:5px}
+#attempt .q-nav{width:100%;display:flex;flex-wrap:wrap;gap:0 14px}
+#ocw-reader #attempt .q-nav button{background:none;padding:3px 0;border:0;border-radius:0;min-height:26px;font-size:.84rem;line-height:1.3;text-decoration:underline;text-underline-offset:.16em}
+#attempt li.active-task{background:#fff3d6;box-shadow:-3px 0 #9a4b32;padding-left:6px}
+.timed #attempt .q-nav{display:none}
+#ocw-reader #step-canvas{background:white}
+@media(max-width:800px){
+ #attempt .q-nav{gap:0 11px}
+ #ocw-reader #attempt .q-nav button{font-size:.8rem}
+ #problem-pane{max-height:37svh}
+}
+@media(max-height:490px) and (min-width:610px){#problem-pane{max-height:98svh}}
+
+#ocw-reader #current-work .katex-display>.katex,#ocw-reader #math .katex-display>.katex{white-space:normal;line-height:1.55}
+#attempt li{padding-left:6px}
+#attempt .q-nav{column-gap:clamp(7px,1.3vw,15px)}
+@media(max-width:380px){#ocw-reader #attempt .q-nav button{font-size:.76rem}}
+@media(min-width:801px){#ocw-reader #step-canvas{max-height:calc(100svh - 213px);overflow-y:auto}}
