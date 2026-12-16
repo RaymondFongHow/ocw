@@ -233,6 +233,7 @@
     }
     article.append(node("h3",q.parts.length>1?"Questions":"Question"),tasks);
     typeset(article);
+    window.heatSheetLocator?.(p.key,article);
   }
   function displayMode(p,step){
     const first=step===1,changed=root.classList.contains("question-first")!==first;
