@@ -71,6 +71,18 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "e285f54a4610f375dacc42f0d755d45c7b1c3f4f432280029144cd2ab9bf35b5"
   },
+  "00 - Heat flux and Fourier's law.mp4": {
+    "version": 1,
+    "sha256": "73fdb2c253906d839f206cecb6889de725de41d94390c998d72f1ff02a08683d"
+  },
+  "01 - Local energy balances and the heat equation.mp4": {
+    "version": 1,
+    "sha256": "134afdddbe4f5286ed5214066db4eee3ddf86bd2bd5665503efd668b21a4d748"
+  },
+  "02 - Surface energy balances and boundary conditions.mp4": {
+    "version": 1,
+    "sha256": "c1053134fc23465ab60d3f3cc849255cc101faa1147e8e24692cc32bc37971d1"
+  },
   "03 - Thermal resistance and composite walls.mp4": {
     "version": 1,
     "sha256": "8998e523de896564d08c33193489b63003e8f8cfe751007e0b286b84c17b260d"
