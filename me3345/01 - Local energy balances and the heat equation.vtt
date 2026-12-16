@@ -1,0 +1,228 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.888
+Start with a solid wall. The left
+face is eighty degrees Celsius and the
+
+00:00:04.888 --> 00:00:09.590
+right face is twenty. The horizontal
+axis measures distance to the right.
+
+00:00:09.590 --> 00:00:13.390
+The burgundy line is a temperature
+snapshot at one instant.
+
+00:00:14.083 --> 00:00:17.110
+There are many curves
+through our three points.
+
+00:00:17.110 --> 00:00:20.715
+Try adding a multiple of x
+times the quantity L minus x.
+
+00:00:20.715 --> 00:00:24.192
+It vanishes at both faces.
+Four kelvins divided by the
+
+00:00:24.192 --> 00:00:28.055
+squared half thickness gives
+the multiplier, forty thousand.
+
+00:00:28.667 --> 00:00:32.416
+Look halfway across. Each factor
+there is one hundredth of a metre,
+
+00:00:32.416 --> 00:00:35.942
+so we've added four degrees. Both
+end readings stayed the same.
+
+00:00:35.942 --> 00:00:39.972
+Do you still expect fifteen hundred
+watts per square metre at each face?
+
+00:00:42.583 --> 00:00:48.190
+Expand the product. To get the slope,
+move in space while the clock stays fixed.
+
+00:00:48.190 --> 00:00:51.344
+The curved symbol means
+a partial derivative.
+
+00:00:51.344 --> 00:00:55.830
+Here, time stays fixed. Differentiating
+x squared gives twice x.
+
+00:00:56.417 --> 00:01:01.398
+Put in our wall thickness. Forty thousand
+times point zero two gives eight hundred.
+
+00:01:01.398 --> 00:01:04.998
+Combine that with the initial
+slope of minus three thousand.
+
+00:01:04.998 --> 00:01:09.919
+The slope starts at negative twenty-two
+hundred and gets steeper as we move right.
+
+00:01:10.625 --> 00:01:13.726
+Fourier's law multiplies
+the slope by minus one half.
+
+00:01:13.726 --> 00:01:17.236
+We get eleven hundred entering
+and nineteen hundred leaving.
+
+00:01:17.236 --> 00:01:20.688
+That's eight hundred extra
+watts leaving each square metre.
+
+00:01:20.688 --> 00:01:22.677
+Where could that energy come from?
+
+00:01:24.583 --> 00:01:29.043
+Now draw an imaginary slice of
+thickness delta x inside the wall.
+
+00:01:29.043 --> 00:01:33.640
+Both faces have the same area. The
+outer material is still present.
+
+00:01:33.640 --> 00:01:37.894
+The slice lets us count the
+energy that crosses its two faces.
+
+00:01:38.458 --> 00:01:43.395
+The arrows show heat flow across the
+slice. With positive flux to the right,
+
+00:01:43.395 --> 00:01:48.656
+the left face brings in A times q left.
+The right face takes out A times q right.
+
+00:01:48.656 --> 00:01:52.942
+The wider outgoing arrow shows a
+larger rate in this illustration.
+
+00:01:53.458 --> 00:01:58.290
+Energy can also be generated within the
+slice, for example by electrical heating.
+
+00:01:58.290 --> 00:02:01.391
+The dots represent generation
+throughout the volume.
+
+00:02:01.391 --> 00:02:06.044
+Multiply the generation rate per cubic
+metre by the slice volume to get watts.
+
+00:02:06.750 --> 00:02:09.193
+Density, rho, times volume gives mass.
+
+00:02:09.193 --> 00:02:14.209
+Multiply by specific heat to find the
+energy needed for one degree of warming.
+
+00:02:14.209 --> 00:02:16.909
+Now stay in one place and watch the clock.
+
+00:02:16.909 --> 00:02:20.253
+This partial derivative
+measures warming per second.
+
+00:02:21.000 --> 00:02:23.484
+Let's write the same balance as an equation.
+
+00:02:23.484 --> 00:02:27.042
+Heat entering the left face,
+minus heat leaving the right face,
+
+00:02:27.042 --> 00:02:30.599
+plus energy generated in the
+slice, equals the rate of storage.
+
+00:02:31.500 --> 00:02:36.219
+Divide through by volume. The areas
+cancel. A slope uses the right value
+
+00:02:36.219 --> 00:02:40.939
+minus the left, so reverse our
+subtraction and put a minus sign outside.
+
+00:02:40.939 --> 00:02:45.920
+As the thickness shrinks to zero, that
+quotient becomes the flux derivative.
+
+00:02:46.833 --> 00:02:49.637
+To express the balance
+entirely in temperature,
+
+00:02:49.637 --> 00:02:53.335
+replace the flux using Fourier's
+law. The flux points down the
+
+00:02:53.335 --> 00:02:56.795
+temperature gradient. This is
+the second equation we need.
+
+00:02:57.417 --> 00:03:00.525
+Combine the equations. The
+two minus signs cancel.
+
+00:03:00.525 --> 00:03:04.565
+When conductivity varies, it stays
+inside the spatial derivative.
+
+00:03:04.565 --> 00:03:08.730
+With constant conductivity, divide
+by the volumetric heat capacity.
+
+00:03:08.730 --> 00:03:11.465
+The coefficient multiplying the curvature is
+
+00:03:11.465 --> 00:03:14.759
+the thermal diffusivity, in
+square metres per second.
+
+00:03:15.750 --> 00:03:19.337
+Come back to our wall.
+Differentiate the slope once more.
+
+00:03:19.337 --> 00:03:22.673
+It drops by eighty thousand
+kelvins per square metre.
+
+00:03:22.673 --> 00:03:26.198
+Multiply that curvature by
+half a watt per metre kelvin.
+
+00:03:26.198 --> 00:03:29.722
+Conduction removes forty
+thousand watts per cubic metre.
+
+00:03:30.458 --> 00:03:32.607
+Without a heater, the midpoint cools.
+
+00:03:32.607 --> 00:03:35.511
+Look at the length of the
+bar to the left of zero.
+
+00:03:35.511 --> 00:03:39.634
+Start again from the very same profile,
+this time with a uniform heater
+
+00:03:39.634 --> 00:03:43.641
+supplying forty kilowatts per cubic
+meter. Will the midpoint warm up?
+
+00:03:46.542 --> 00:03:51.745
+It stays at fifty-four degrees. The heater
+exactly replaces what conduction removes.
+
+00:03:51.745 --> 00:03:56.639
+Check the whole wall. Multiply the
+generated power per volume by the thickness.
+
+00:03:56.639 --> 00:04:00.108
+That's the missing eight
+hundred watts per square metre.
+

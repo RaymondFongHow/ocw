@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.621
+Remember the straight temperature profile?
+
+00:00:02.621 --> 00:00:06.742
+Heat flows to the right all the way
+through. Now put a hand on each face.
+
+00:00:06.742 --> 00:00:10.638
+Which way would you have to move
+each hand to get away from the wall?
+
+00:00:12.125 --> 00:00:17.224
+Those outward arrows are called normals.
+Each one is perpendicular to its face.
+
+00:00:17.224 --> 00:00:20.775
+The dot product measures how
+much flux points that way.
+
+00:00:20.775 --> 00:00:24.518
+On the left, heat enters, so
+the outward flux is negative.
+
+00:00:25.125 --> 00:00:29.450
+On the right, heat leaves. We give
+that outward flux a positive sign.
+
+00:00:29.450 --> 00:00:32.521
+Add the two outward values
+for these equal areas.
+
+00:00:32.521 --> 00:00:36.345
+They cancel, just as a steady
+wall without a heater requires.
+
+00:00:37.042 --> 00:00:40.538
+What does the equipment control?
+A reservoir might hold a
+
+00:00:40.538 --> 00:00:44.218
+surface at eighty degrees. That
+pins one point on the graph.
+
+00:00:44.218 --> 00:00:48.880
+Look at the two lines through that
+point. Can you tell which slope is right?
+
+00:00:51.000 --> 00:00:55.958
+Neither slope follows from the temperature
+alone. Prescribe heat flux instead,
+
+00:00:55.958 --> 00:00:59.707
+and Fourier's law fixes the
+slope for a known conductivity.
+
+00:00:59.707 --> 00:01:03.457
+Slide the line vertically. The
+flux stays exactly the same.
+
+00:01:04.167 --> 00:01:08.670
+At the middle of a mirror symmetric
+wall, which side would heat favor?
+
+00:01:08.670 --> 00:01:11.307
+Neither. The tangent
+there is horizontal.
+
+00:01:11.307 --> 00:01:16.517
+Insulating a face gives the same zero flux
+condition because heat can't cross it.
+
+00:01:17.208 --> 00:01:20.269
+In one dimension, give
+one condition at each end.
+
+00:01:20.269 --> 00:01:24.579
+Two specified fluxes can leave the
+absolute temperature undetermined.
+
+00:01:24.579 --> 00:01:29.388
+For a transient, we also need the starting
+temperature at every point inside.
+
+00:01:30.083 --> 00:01:33.475
+Remove the cold reservoir.
+Keep the hot face at eighty.
+
+00:01:33.475 --> 00:01:36.744
+Now blow air at twenty
+degrees across the other face.
+
+00:01:36.744 --> 00:01:39.951
+Does that guarantee a surface
+temperature of twenty?
+
+00:01:39.951 --> 00:01:42.541
+Think about what drives heat into the air.
+
+00:01:45.042 --> 00:01:48.659
+The air needs a temperature
+difference to take heat away.
+
+00:01:48.659 --> 00:01:53.419
+Newton's cooling law multiplies that
+difference by h, the film coefficient.
+
+00:01:53.419 --> 00:01:56.147
+Meanwhile, conduction
+supplies the surface.
+
+00:01:56.147 --> 00:02:00.272
+Divide conductivity by thickness
+to get twenty-five here as well.
+
+00:02:00.958 --> 00:02:04.613
+Set the two fluxes equal. The
+matching coefficients cancel.
+
+00:02:04.613 --> 00:02:08.948
+That leaves equal temperature drops
+inside the solid and into the air.
+
+00:02:08.948 --> 00:02:12.107
+The surface sits halfway
+between eighty and twenty.
+
+00:02:12.107 --> 00:02:17.000
+Each drop of thirty degrees carries seven
+hundred fifty watts per square metre.
+
+00:02:17.833 --> 00:02:21.982
+What if that same surface can also
+exchange radiation with the room?
+
+00:02:21.982 --> 00:02:26.923
+Follow the two outgoing arrows. Heat
+arriving by conduction now has two ways out.
+
+00:02:26.923 --> 00:02:30.461
+The air and the enclosure can
+have different temperatures.
+
+00:02:31.167 --> 00:02:36.284
+For a small gray surface facing a large
+enclosure, use the difference of fourth
+
+00:02:36.284 --> 00:02:41.142
+powers. Epsilon is the surface emissivity.
+Sigma is the radiation constant.
+
+00:02:41.142 --> 00:02:45.288
+Convert both temperatures to
+kelvins before taking those powers.
+
+00:02:46.000 --> 00:02:48.775
+Keep our old surface
+temperature for a moment.
+
+00:02:48.775 --> 00:02:53.238
+Radiation alone would remove another
+hundred sixty watts per square metre.
+
+00:02:53.238 --> 00:02:56.435
+At that temperature, which
+is larger, supply or loss?
+
+00:02:56.435 --> 00:02:58.607
+Which way must the temperature move?
+
+00:03:01.208 --> 00:03:05.787
+Loss wins, so the surface must cool.
+Each degree of cooling increases the
+
+00:03:05.787 --> 00:03:09.864
+temperature drop across the wall
+and reduces the drop to the air.
+
+00:03:09.864 --> 00:03:12.812
+Call the supply minus
+both losses our residual.
+
+00:03:13.500 --> 00:03:16.731
+At fifty degrees we have a
+deficit. Try forty-seven.
+
+00:03:16.731 --> 00:03:20.398
+Now supply exceeds both losses
+together by eight and a half
+
+00:03:20.398 --> 00:03:24.251
+watts per square metre. We must
+have passed the balance point.
+
+00:03:24.958 --> 00:03:28.942
+Halve the interval repeatedly,
+keeping opposite signs at the ends.
+
+00:03:28.942 --> 00:03:33.348
+The curves meet near forty-seven point
+one five degrees. Check the split.
+
+00:03:33.348 --> 00:03:37.210
+About six hundred seventy-nine
+watts per square metre go to air,
+
+00:03:37.210 --> 00:03:40.168
+and another hundred
+forty-two leave by radiation.
+

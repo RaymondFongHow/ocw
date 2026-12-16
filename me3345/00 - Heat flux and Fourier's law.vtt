@@ -1,0 +1,278 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.751
+Imagine an oven door. The oven holds
+the left face of this wall at eighty
+
+00:00:04.751 --> 00:00:08.697
+degrees Celsius. A cooling plate
+keeps the right face at twenty.
+
+00:00:08.697 --> 00:00:12.643
+Once the readings settle down,
+does energy still cross the wall?
+
+00:00:14.750 --> 00:00:19.462
+Let x measure distance from the hot
+face. The wall is two centimeters thick,
+
+00:00:19.462 --> 00:00:24.050
+or zero point zero two meters. Put a
+temperature probe halfway through it.
+
+00:00:24.667 --> 00:00:29.246
+Lowercase t measures time in
+seconds. Capital T means temperature.
+
+00:00:29.246 --> 00:00:33.825
+Read T of x and t as the temperature
+at one place, at one instant.
+
+00:00:33.825 --> 00:00:37.295
+Our probe reads fifty
+degrees on all three visits.
+
+00:00:37.917 --> 00:00:41.644
+Heat is energy transferred because
+of a temperature difference.
+
+00:00:41.644 --> 00:00:45.312
+The hot side supplies energy.
+The cold side takes energy away.
+
+00:00:45.312 --> 00:00:49.158
+What matters for storage is the
+difference between those amounts.
+
+00:00:49.750 --> 00:00:54.941
+Delta means change. Capital Q measures
+energy transferred as heat, in joules.
+
+00:00:54.941 --> 00:00:58.649
+There is no internal heater.
+At steady state the stored
+
+00:00:58.649 --> 00:01:02.357
+energy stays constant, so
+the two contributions cancel.
+
+00:01:02.958 --> 00:01:05.225
+The same amount comes out as goes in.
+
+00:01:05.225 --> 00:01:09.758
+Each thermometer can stay perfectly
+still while energy passes right by it.
+
+00:01:09.758 --> 00:01:12.514
+How could we measure
+the amount that crosses?
+
+00:01:14.208 --> 00:01:18.155
+Freeze the clock. Move to a graph
+of temperature against position.
+
+00:01:18.155 --> 00:01:21.802
+The dots are our two face
+temperatures. Heat travels straight
+
+00:01:21.802 --> 00:01:25.450
+through a wall of uniform area,
+with no heat produced inside.
+
+00:01:26.042 --> 00:01:30.690
+Each thin layer passes the same power.
+With the same material conductivity
+
+00:01:30.690 --> 00:01:34.396
+throughout, equal thicknesses
+need equal temperature drops.
+
+00:01:34.396 --> 00:01:38.542
+That gives a straight line. Halfway
+across, we find fifty degrees.
+
+00:01:39.125 --> 00:01:42.996
+Read the graph from left to right.
+The change is the right face
+
+00:01:42.996 --> 00:01:47.235
+temperature minus the left. Twenty
+minus eighty gives negative sixty.
+
+00:01:47.235 --> 00:01:51.966
+For temperature differences, a Celsius
+degree and a kelvin are the same size.
+
+00:01:52.583 --> 00:01:57.372
+The slope, d T over d x, tells us how
+quickly temperature changes with distance.
+
+00:01:57.372 --> 00:02:01.262
+This line is straight, so divide
+the full change by the full run.
+
+00:02:01.262 --> 00:02:04.614
+The result is negative three
+thousand kelvins per meter.
+
+00:02:05.208 --> 00:02:08.586
+Heat flux means power
+crossing each square meter.
+
+00:02:08.586 --> 00:02:12.170
+We write it as q double
+prime, with x for direction.
+
+00:02:12.170 --> 00:02:15.962
+Fourier's law says flux equals
+minus k times the slope.
+
+00:02:15.962 --> 00:02:20.994
+Thermal conductivity, k, measures how
+readily the material conducts heat.
+
+00:02:21.583 --> 00:02:26.214
+Why the minus sign? Our slope is
+negative. Conductivity is positive.
+
+00:02:26.214 --> 00:02:31.186
+The minus sign makes the flux positive,
+pointing right, from hot to cold.
+
+00:02:31.186 --> 00:02:34.659
+Reverse the temperatures
+and the heat reverses too.
+
+00:02:35.250 --> 00:02:40.041
+Now face the wall. How much energy
+passes through this patch in one minute?
+
+00:02:40.041 --> 00:02:42.468
+Its area is perpendicular to the flow.
+
+00:02:42.468 --> 00:02:47.131
+Multiply the two side lengths to get
+zero point zero eight square meters.
+
+00:02:47.750 --> 00:02:52.556
+Use a thermal conductivity of half a watt
+per meter kelvin. Bring over the slope,
+
+00:02:52.556 --> 00:02:56.709
+including its sign. Which of those
+two numbers tells us the direction?
+
+00:02:58.417 --> 00:03:01.369
+The slope does. Minus one
+half times negative three
+
+00:03:01.369 --> 00:03:05.015
+thousand gives positive fifteen
+hundred watts per square meter.
+
+00:03:05.015 --> 00:03:09.530
+The kelvins cancel, and the two meters
+in the denominators give square meters.
+
+00:03:10.125 --> 00:03:15.545
+The dot over capital Q means energy per
+unit time. A watt is one joule per second.
+
+00:03:15.545 --> 00:03:20.833
+Since the flux is uniform here, multiply
+it by the patch area to get that power.
+
+00:03:21.417 --> 00:03:25.910
+Fifteen hundred times zero point zero eight
+gives one hundred twenty watts. That's
+
+00:03:25.910 --> 00:03:30.183
+a small fraction of the power through a
+whole square meter, just as we expect.
+
+00:03:30.792 --> 00:03:34.106
+At constant power, energy
+is power times elapsed time.
+
+00:03:34.106 --> 00:03:38.219
+One minute is sixty seconds. One
+hundred twenty joules each second,
+
+00:03:38.219 --> 00:03:41.841
+for sixty seconds, gives seven
+thousand two hundred joules.
+
+00:03:42.458 --> 00:03:46.515
+Now imagine counting only what
+crosses the left half of this patch.
+
+00:03:46.515 --> 00:03:49.604
+Which number changes, the
+flux, the power, or both?
+
+00:03:52.708 --> 00:03:57.020
+Only the power. Each square meter
+carries the same flux as before.
+
+00:03:57.020 --> 00:04:00.156
+Half the area gives half
+the power, sixty watts.
+
+00:04:00.156 --> 00:04:03.096
+We could check that with
+two separate meters.
+
+00:04:03.708 --> 00:04:07.835
+Suppose we want to test another oven
+door, made of the same material.
+
+00:04:07.835 --> 00:04:10.525
+Could we get away with
+just two thermometers?
+
+00:04:10.525 --> 00:04:14.054
+The two face readings gave us
+the slope for our first door.
+
+00:04:14.667 --> 00:04:18.537
+Both faces of this second door
+give exactly the same readings.
+
+00:04:18.537 --> 00:04:22.346
+But a probe halfway through
+reads fifty four degrees Celsius.
+
+00:04:22.346 --> 00:04:24.905
+That's four degrees above our first line.
+
+00:04:25.500 --> 00:04:29.531
+Do you still expect the same heat
+flux at the two faces? Before we draw
+
+00:04:29.531 --> 00:04:33.733
+a possible profile, try drawing your
+own curve through those three points.
+
+00:04:36.833 --> 00:04:39.941
+Here's one possibility.
+Follow the rust colored curve.
+
+00:04:39.941 --> 00:04:43.567
+It leaves the hot face a little
+flatter than our straight line,
+
+00:04:43.567 --> 00:04:46.560
+then falls more steeply as
+it reaches the cold face.
+
+00:04:47.167 --> 00:04:51.258
+The steeper slope on the right
+means more power leaves than enters.
+
+00:04:51.258 --> 00:04:53.701
+Is the door cooling? In our next lesson,
+
+00:04:53.701 --> 00:04:57.427
+we'll see how an internal heat
+source can change that answer.
+
