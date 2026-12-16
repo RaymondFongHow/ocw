@@ -1,0 +1,202 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.160
+An opaque panel receives a
+thousand watts per square meter.
+
+00:00:04.160 --> 00:00:08.997
+We call that incoming flux irradiation.
+The panel absorbs eighty percent.
+
+00:00:08.997 --> 00:00:11.979
+Here alpha with a
+subscript means a fraction.
+
+00:00:11.979 --> 00:00:14.563
+Earlier, thermal diffusivity had units.
+
+00:00:15.250 --> 00:00:19.407
+The panel also emits eight hundred
+watts per square meter of its own.
+
+00:00:19.407 --> 00:00:23.023
+The other two hundred arriving
+from the chamber bounce back.
+
+00:00:23.023 --> 00:00:27.963
+Add both outgoing streams to get radiosity.
+Is the panel losing heat by radiation?
+
+00:00:30.083 --> 00:00:34.469
+Subtract the incoming rate from the
+outgoing rate to get the net outward flux.
+
+00:00:34.469 --> 00:00:38.180
+The emitted power can be large
+while the net outward flux is zero,
+
+00:00:38.180 --> 00:00:42.285
+for example when the surroundings and
+surface share the same temperature.
+
+00:00:43.208 --> 00:00:47.031
+Imagine a small patch and a narrow
+cone of directions above it.
+
+00:00:47.031 --> 00:00:51.339
+The axis of the cone makes an angle
+theta with the normal to the patch.
+
+00:00:51.339 --> 00:00:55.708
+Seen along that axis, the projected
+area is the area times cosine theta.
+
+00:00:56.292 --> 00:00:58.995
+A detector looks straight
+back along the ray.
+
+00:00:58.995 --> 00:01:03.861
+Its projected area divided by distance
+squared gives the solid angle it occupies.
+
+00:01:03.861 --> 00:01:06.384
+Intensity tells us the power per projected
+
+00:01:06.384 --> 00:01:09.688
+square meter per steradian.
+Multiply all three factors.
+
+00:01:10.500 --> 00:01:12.667
+Use the two areas
+in square meters.
+
+00:01:12.667 --> 00:01:16.567
+Forty centimeters gives about
+three thousandths of a steradian.
+
+00:01:16.567 --> 00:01:20.281
+With the emitter tilted sixty
+degrees, half its area counts.
+
+00:01:20.281 --> 00:01:24.429
+We intercept thirty one and a
+quarter microwatts before absorption.
+
+00:01:25.542 --> 00:01:29.896
+Instead of one detector, imagine
+collecting every ray above the patch.
+
+00:01:29.896 --> 00:01:34.187
+Theta measures tilt from the normal.
+Phi measures rotation around it.
+
+00:01:34.187 --> 00:01:38.852
+Near the pole, a strip sweeps a shorter
+circle. That gives the sine factor.
+
+00:01:39.458 --> 00:01:43.383
+For a diffuse source, intensity
+stays fixed. Multiply by the
+
+00:01:43.383 --> 00:01:48.224
+projected area factor and add every
+direction. Rotation gives a full turn.
+
+00:01:48.224 --> 00:01:53.196
+Tilt runs from straight up to the
+horizon. How do we integrate that product?
+
+00:01:54.792 --> 00:01:59.185
+Call sine theta our new variable.
+Its differential supplies cosine
+
+00:01:59.185 --> 00:02:03.578
+theta times the angle increment.
+The new integral is the area of a
+
+00:02:03.578 --> 00:02:07.505
+triangle with base and height
+one. Half of two pi gives pi.
+
+00:02:08.208 --> 00:02:12.151
+Would a warm dashboard give off
+most of its radiation at the same
+
+00:02:12.151 --> 00:02:16.823
+wavelengths as sunlight? Read each tick
+as ten times the previous wavelength.
+
+00:02:16.823 --> 00:02:20.644
+Model sunlight with a blackbody
+at fifty eight hundred kelvins.
+
+00:02:22.333 --> 00:02:27.660
+At three hundred twenty kelvins the
+dashboard peak moves far to the right.
+
+00:02:27.660 --> 00:02:31.907
+Planck's law gives the spectrum.
+Wien's law finds its peak.
+
+00:02:31.907 --> 00:02:36.369
+Divide twenty eight ninety eight
+by each absolute temperature.
+
+00:02:36.958 --> 00:02:40.954
+Integrating the original spectrum
+gives the Stefan Boltzmann law,
+
+00:02:40.954 --> 00:02:44.212
+sigma times absolute
+temperature to the fourth power.
+
+00:02:44.212 --> 00:02:49.006
+These curves have different vertical
+scales and a logarithmic horizontal axis.
+
+00:02:49.006 --> 00:02:52.018
+Their drawn areas cannot
+tell us the power ratio.
+
+00:02:52.917 --> 00:02:57.662
+Test a filter that passes only wavelengths
+between one and five micrometers.
+
+00:02:57.662 --> 00:03:01.657
+This time the wavelength axis is
+linear. Shade the part we keep.
+
+00:03:01.657 --> 00:03:05.715
+Which two entries would you look
+up for a thousand kelvin source?
+
+00:03:07.833 --> 00:03:11.219
+Each table entry counts the
+fraction below one wavelength.
+
+00:03:11.219 --> 00:03:15.597
+Multiply each endpoint by the same
+source temperature before looking it up.
+
+00:03:15.597 --> 00:03:18.691
+Five thousand includes the
+part below one micrometer,
+
+00:03:18.691 --> 00:03:20.909
+so subtract the entry at one thousand.
+
+00:03:21.625 --> 00:03:25.646
+The whole surface emits about fifty
+seven kilowatts per square meter.
+
+00:03:25.646 --> 00:03:28.735
+Multiplying by our fraction
+leaves nearly thirty six.
+
+00:03:28.735 --> 00:03:31.299
+If a coating reflects the short wavelengths,
+
+00:03:31.299 --> 00:03:34.680
+which spectrum should we use
+to calculate what it absorbs?
+
