@@ -36,11 +36,8 @@
     fig.append(img,OCWReader.typeset(make('figcaption',captions[row.key])));return fig;
   }
   const sketch=make('div');
-  const dialog=$('prompt-dialog'), recall=make('button','Question');
-  recall.type='button';
-  recall.id='recall';
-  recall.setAttribute('aria-haspopup','dialog');
-  const stepPath=(row,n)=>'#'+row.key+'/'+(n===1?'1':'s'+n);
+  const promptPane=$('prompt');
+  const stepPath=(row,n)=>'#'+row.key+'/'+n;
   // One row per lettered task, in the same order as the question.
   // Each link points to the public 12-page PDF. The last field is print-only.
   const formulaLocations = {
@@ -107,8 +104,8 @@
         'p. 11, center · Practice final II. Use the pump and piston sketch with the balances directly below.'],
       ['Transfer function', [[2,'Carry the pre-switch values','Upper right, find both derivative transforms. The pressure-driven example on p. 11 has a different input.']],
         'p. 11, center · Under the piston balances, find the mechanical polynomial and the two transformed equations.'],
-      ['Independent test', [[7,'Steady motion of a stable system','Left, find the output sine. For the offset use the steady gain of the replacement model.']],
-        'p. 8, top center · Split a mixed input. See p. 11, center, Part II.3 for the pattern with different data.']
+      ['Independent test', [[6,'Normalize the balance','Left, check the quadratic factor for a decaying pair. Check the separate linear factor too.'],[7,'Steady motion of a stable system','Left, find the output sine. For the offset use the steady gain of the replacement model.']],
+        'p. 13, upper left · Poles and stability. Then p. 8, top center · Split a mixed input. Compare p. 11, center, Part II.3 with different data.']
     ],
     f3: [
       ['Force and moment', [[12,'Upward motion and counterclockwise tilt','Left, compare the two attachment heights. The picture assumes equal arms and fixed supports.'],[3,'Translate to the right','Lower left, find the spring with a moving support.']],
@@ -172,55 +169,59 @@
     if (formulaLocations[row.key]) sheet.append(formulaLookup(formulaLocations[row.key]));
     return OCWReader.typeset(sheet);
   }
-  let prompt;
-  recall.addEventListener('click',()=>{
-    $('prompt-title').textContent=active.ref+' · '+active.title;
-    const copy=prompt.cloneNode(true);
-    copy.hidden=false;
-    $('prompt-copy').replaceChildren(copy);
-    $('return').textContent='Back to step '+current;
-    dialog.showModal();
-    dialog.scrollTop=0;
+  // The prompt is independent of the reader. Keep its scroll position and
+  // formula disclosure intact while slides, chapters and display size change.
+  const jumps=document.querySelectorAll('.question-nav [data-jump]');
+  for(const button of jumps) button.addEventListener('click',()=>{
+    const dest=promptPane.querySelector(button.dataset.jump);
+    if(!dest)return;
+    if(dest.matches('details'))dest.open=true;
+    promptPane.scrollTop+=dest.getBoundingClientRect().top-promptPane.getBoundingClientRect().top-12;
+    promptPane.focus({preventScroll:true});
   });
-  $('return').addEventListener('click',()=>dialog.close());
-  dialog.addEventListener('keydown',e=>e.stopPropagation());
-  dialog.addEventListener('close',()=>{if(!recall.hidden)recall.focus({preventScroll:true})});
-
+  // First worked step for each lettered part of the six longer sprint questions.
+  const partStarts={f1q10:[1,5],f1q11:[1,5],f2:[1,5,7],f3:[1,7,10],f4:[1,2,6],f5:[1,7]};
+  function markPart(key,step){
+    const starts=partStarts[key];
+    if(!starts)return;
+    const tasks=promptPane.querySelectorAll('.tasks li');
+    const index=starts.filter(n=>n<=step).length-1;
+    const task=tasks[index];
+    const prev=promptPane.querySelector('.tasks [aria-current]');
+    if(!task||prev===task)return;
+    prev?.removeAttribute('aria-current');
+    task.setAttribute('aria-current','true');
+    // Leave a formula lookup undisturbed. Scroll only when the student enters
+    // a different part whose statement would otherwise be out of sight.
+    if(promptPane.querySelector('details[open]'))return;
+    if(!index){promptPane.scrollTop=0;return}
+    const rect=task.getBoundingClientRect(),pane=promptPane.getBoundingClientRect();
+    if(rect.top<pane.top||rect.bottom>pane.bottom)
+      promptPane.scrollTop+=rect.top-pane.top-10;
+  }
+  function markCurrent(){
+    for(const [i,a] of Array.from($('worked').querySelectorAll('a')).entries())
+      if(i+1===current)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');
+  }
   const reader = OCWReader.mount('#step-host',{
     onChange({key,step}){
-      if (key !== active.key) return;
-      const crossingQuestion=(current===1)!==(step===1);
-      current = step;
+      if(key!==active.key)return;
+      current=step;
+      markPart(key,step);
       sketch.replaceChildren();
-      const question=step===1;
-      recall.hidden=question;
-      solution.hidden=document.querySelector('.meta').hidden=question;
-      if(question){
-        solution.open=panel.open=false;
-        math.replaceChildren();
-        $('step-next').textContent='Next →';
-      }else{
-        if (active.plot && step===active.eq.length+1) sketch.append(trace(active));
-        formula(math,active.eq[step-2]);
-      }
-      if(crossingQuestion && $('ocw-reader').getBoundingClientRect().top<0)
-        $('ocw-reader').scrollIntoView({block:'start'});
-      document.title = active.ref + ' · ' + active.title + ' · Step ' + step + ' | ME 3017';
-      for (const [i,a] of Array.from($('worked').querySelectorAll('a')).entries())
-        if (i+2===step) a.setAttribute('aria-current','step'); else a.removeAttribute('aria-current');
+      if(active.plot && step===active.eq.length)sketch.append(trace(active));
+      formula(math,active.eq[step-1]);
+      document.title=active.ref+' · '+active.title+' · Step '+step+' | ME 3017';
+      markCurrent();
     },
     onBoundary(delta){
-      const index = sequence.indexOf(active);
-      const target = index < 0 ? null : sequence[index+delta];
-      if (target) navigate(target, delta>0 ? 1 : target.eq.length+1);
-      else if (delta > 0) practice();
+      const index=sequence.indexOf(active);
+      const target=index<0 ? null : sequence[index+delta];
+      if(target)navigate(target,delta>0 ? 1 : target.eq.length);
+      else if(delta>0)practice();
     }
   });
-  // Keep a pending image change from moving the lesson behind a modal.
-  new MutationObserver(()=>{
-    recall.disabled=$('ocw-reader').getAttribute('aria-busy')==='true';
-  }).observe($('ocw-reader'),{attributes:true,attributeFilter:['aria-busy']});
-  $('expand-board').before(recall);
+  $('ocw-reader').setAttribute('aria-label','Worked solution');
   $('step-note').after(math,sketch);
   function practice(){
     panel.open = true;
@@ -233,12 +234,8 @@
     const prev = i>0 && sequence[i-1];
     const row=active;
     reader.open({...row, label:row.code, previous:label(prev),next:label(next),
-      question:prompt, stepPath:k=>stepPath(row,k),
-      notes:['',...row.notes],focus:['',...row.focus],anchors:[null,...row.anchors],
-      chapters:[{step:1,label:'Question'},...row.chapters.map((c,i)=>({
-        step:c.step+1,label:row.chapters.length===1?'Worked solution':'Solution · Part '+(i+1)
-      }))],
-      image:k=>'workshop/'+row.key+'/'+pad(k-1)+'.webp?v='+row.version},n);
+      chapters:row.chapters.map(c=>({step:c.step,label:row.chapters.length===1?'Worked solution':c.label})),
+      image:k=>'workshop/'+row.key+'/'+pad(k)+'.webp?v='+row.version},n);
   }
   function navigate(row,n){
     const hash=stepPath(row,n);
@@ -252,7 +249,6 @@
     });
   }
   function open(row,n,focus){
-    if(dialog.open)dialog.close();
     if (!visible.includes(row)) reset();
     if (sequence !== visible){
       reader.close();
@@ -267,7 +263,10 @@
       nav.scrollTop += link.getBoundingClientRect().top - nav.getBoundingClientRect().top - 62;
       $('ref').textContent=row.ref+' · '+(row.key.startsWith('m')?'Original mock':'Worked variant');
       $('title').textContent=row.title;
-      prompt=buildQuestion(row);
+      promptPane.replaceChildren(buildQuestion(row));
+      promptPane.scrollTop=0;
+      for(const button of jumps)button.hidden=!promptPane.querySelector(button.dataset.jump);
+      sketch.replaceChildren();
       $('lesson').textContent=pad(row.lesson)+' · '+titles[row.lesson];
       $('lesson').href='./#studio-'+pad(row.lesson)+'/1';
       $('formula').href='studio/Formulas.pdf#page='+row.page;
@@ -290,14 +289,15 @@
     if (!solution.open || $('worked').children.length) return;
     const row=active;
     row.eq.forEach((tex,i)=>{
-      const item=make('li'), a=make('a','Step '+(i+2)), equation=make('div',null,'formula');
-      a.href=stepPath(row,i+2);
-      activate(a,()=>{solution.open=false;navigate(row,i+2)});
+      const item=make('li'), a=make('a','Step '+(i+1)), equation=make('div',null,'formula');
+      a.href=stepPath(row,i+1);
+      activate(a,()=>{solution.open=false;navigate(row,i+1)});
       formula(equation,tex);
       item.append(a,equation,OCWReader.typeset(make('p',row.notes[i])));
       if (row.plot && i===row.eq.length-1) item.append(trace(row));
       $('worked').append(item);
     });
+    markCurrent();
   }
   solution.addEventListener('toggle',renderSolution);
   activate($('again'),()=>navigate(active,1));
@@ -344,10 +344,11 @@
     if (!row && !first && key) return;
     if (!row) row=rows[0];
     const jump=first&&['resources','catalog','coverage'].includes(key)?key:null;
-    // Old numbered links after the opener refer to the original worked boards.
+    // Numeric URLs are board numbers. The previous /sN format counted the prompt as step 1.
     const part=location.hash.split('/')[1]||'';
-    const n=/^s[0-9]+$/.test(part)?Number(part.slice(1)):step>1?step+1:1;
+    const n=/^s[0-9]+$/.test(part)?Math.max(1,Number(part.slice(1))-1):step;
     open(row,n,!first);
+    if(first && key===row.key)document.querySelector('.viewer').scrollIntoView({block:'start'});
     if(jump){ if(jump==='coverage')$('coverage').open=true;go($(jump)); }
   }
   filter();window.addEventListener('hashchange',()=>route(false));route(true);
