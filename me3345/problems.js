@@ -88,7 +88,7 @@
       link(related,"Worked PDF","materials/01-prerequisites.pdf#page="+(page+2));
     }
     const guide=p.key.startsWith("start-")?null:/^(re-|hwc-|paper-r)/.test(p.key)?"05-radiation-guide":/^(ve-|review-|paper-f)/.test(p.key)?"08-final-guide":"02-conduction-guide";
-    if(window.finalReview)link(related,"Final cribsheet","materials/final-review.pdf?v=d0ee2b17773c");
+    if(window.finalReview)link(related,"Final cribsheet","materials/final-review.pdf?v=181f16c552e5");
     else if(guide)link(related,"Formula guide","materials/"+guide+".pdf");
     const a=link(related,"Find another question","#find");
     if(window.finalReview)a.textContent="Attempt tracker";
