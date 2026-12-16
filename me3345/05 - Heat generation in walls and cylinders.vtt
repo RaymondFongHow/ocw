@@ -1,0 +1,230 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.245
+Consider a slab that generates
+energy uniformly and is cooled to
+
+00:00:04.245 --> 00:00:08.553
+the same temperature at both faces.
+The midpoint is a symmetry plane.
+
+00:00:08.553 --> 00:00:12.985
+Heat flows out toward both faces, so
+the slope at the midpoint is zero.
+
+00:00:13.625 --> 00:00:17.579
+Count just the right half. All the
+heat generated there must leave
+
+00:00:17.579 --> 00:00:21.653
+through the right face. Divide by
+its area. Forty thousand watts per
+
+00:00:21.653 --> 00:00:26.146
+cubic metre times one centimetre gives
+four hundred watts per square metre.
+
+00:00:26.792 --> 00:00:31.109
+The air on each side is at thirty
+degrees. To carry away four hundred
+
+00:00:31.109 --> 00:00:35.114
+watts per square metre, we need
+twenty degrees across each film.
+
+00:00:35.114 --> 00:00:39.932
+That puts both surfaces at fifty. Where
+should we look for the hottest point?
+
+00:00:42.250 --> 00:00:45.639
+At steady state, conduction
+removes the generated heat.
+
+00:00:45.639 --> 00:00:49.212
+The second derivative equals
+minus the generation rate per
+
+00:00:49.212 --> 00:00:53.156
+volume divided by conductivity.
+Integrate once to get the slope.
+
+00:00:53.156 --> 00:00:57.161
+At the centre that slope vanishes,
+so the first constant is zero.
+
+00:00:57.833 --> 00:01:00.187
+The integral of x is half of x squared.
+
+00:01:00.187 --> 00:01:04.775
+The second constant is the temperature
+at the centre. Put the half thickness
+
+00:01:04.775 --> 00:01:08.819
+into the formula and use our surface
+reading to find that constant.
+
+00:01:09.542 --> 00:01:13.799
+Substitute back. Notice how the
+extra term vanishes at the surface.
+
+00:01:13.799 --> 00:01:17.611
+At the centre it adds four
+degrees. The slope is zero there,
+
+00:01:17.611 --> 00:01:21.487
+and the graph bends down, so
+fifty-four degrees is a maximum.
+
+00:01:22.292 --> 00:01:26.649
+Add identical passive covers to
+both faces. Look at the right half.
+
+00:01:26.649 --> 00:01:31.071
+At a perfect joint, temperature and
+flux both match. The heated core
+
+00:01:31.071 --> 00:01:35.624
+still gives us a parabola. Would you
+keep that curvature in the cover?
+
+00:01:37.625 --> 00:01:40.720
+The cover generates no heat,
+so its line is straight.
+
+00:01:40.720 --> 00:01:44.224
+The same four hundred watts per
+square metre cross the film.
+
+00:01:44.224 --> 00:01:46.619
+Add the cover's ten degree drop to fifty,
+
+00:01:46.619 --> 00:01:49.656
+then another four to reach
+sixty-four at the centre.
+
+00:01:50.458 --> 00:01:54.671
+Change only the geometry. Take a
+long solid cylinder with radius
+
+00:01:54.671 --> 00:01:59.476
+equal to the wall's half thickness.
+Draw an imaginary cylinder inside it.
+
+00:01:59.476 --> 00:02:04.281
+All the heat generated in that smaller
+volume must cross its curved side.
+
+00:02:04.917 --> 00:02:10.266
+Divide volume by curved area. One factor
+of radius cancels, leaving half the radius.
+
+00:02:10.266 --> 00:02:14.087
+The surface flux is only two
+hundred watts per square metre.
+
+00:02:14.087 --> 00:02:17.907
+The same cooling air now holds
+the surface at forty degrees.
+
+00:02:18.667 --> 00:02:21.937
+Integrate from our chosen
+radius out to the surface.
+
+00:02:21.937 --> 00:02:24.641
+The letter u measures
+radius along the way.
+
+00:02:24.641 --> 00:02:27.912
+Integrating u introduces
+another factor of one half.
+
+00:02:27.912 --> 00:02:32.063
+The centre rises just two degrees
+above the surface, to forty-two.
+
+00:02:32.917 --> 00:02:35.989
+Return to our bare wall.
+Hold both faces at fifty,
+
+00:02:35.989 --> 00:02:38.632
+then raise just the left one to fifty-four.
+
+00:02:38.632 --> 00:02:43.241
+Will the hottest point stay in the
+middle, or move toward one of the faces?
+
+00:02:45.750 --> 00:02:48.846
+The same heating fixes
+the same quadratic term.
+
+00:02:48.846 --> 00:02:52.733
+Keep the linear term this time.
+We no longer have symmetry.
+
+00:02:52.733 --> 00:02:56.291
+Insert negative and positive
+one hundredth of a metre.
+
+00:02:56.291 --> 00:03:00.639
+The squared terms agree, but the
+linear terms have opposite signs.
+
+00:03:01.333 --> 00:03:05.117
+Subtract the upper equation from
+the lower one to find the tilt,
+
+00:03:05.117 --> 00:03:09.256
+minus two hundred kelvins per metre.
+Average the equations to find the
+
+00:03:09.256 --> 00:03:13.513
+centre temperature, fifty-six. The
+new curve peaks a little to the left.
+
+00:03:14.250 --> 00:03:17.916
+Differentiate the new profile.
+Where is its slope zero?
+
+00:03:17.916 --> 00:03:21.049
+Divide negative two
+hundred by eighty thousand.
+
+00:03:21.049 --> 00:03:25.916
+The answer is two and a half millimetres
+left of centre, inside our wall.
+
+00:03:25.916 --> 00:03:29.715
+Substituting back gives
+fifty-six point two five degrees.
+
+00:03:30.500 --> 00:03:34.638
+Check both outward fluxes. Three
+hundred plus five hundred accounts
+
+00:03:34.638 --> 00:03:39.518
+for the entire generation. Now try the
+original eighty and twenty degree faces.
+
+00:03:39.518 --> 00:03:41.865
+The tilt becomes minus three thousand.
+
+00:03:41.865 --> 00:03:44.707
+Where would the same
+calculation put the peak?
+
+00:03:47.000 --> 00:03:50.269
+Thirty-seven and a half
+millimetres left of centre.
+
+00:03:50.269 --> 00:03:55.011
+That's outside the wall. Inside, the
+temperature falls all the way across.
+
+00:03:55.011 --> 00:03:58.472
+Our actual maximum is eighty
+degrees at the left face.
+
+00:03:58.472 --> 00:04:01.356
+Always check where the
+stationary point lies.
+
