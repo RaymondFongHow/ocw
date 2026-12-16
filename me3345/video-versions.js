@@ -58,5 +58,17 @@ window.ocwVideoVersions = {
   "14 - Coupled Heat Transfer Models.mp4": {
     "version": 1,
     "sha256": "b6bdd3b256f42631810d1a5a5c606c67f069087dd6b8236e1e470858164b8d42"
+  },
+  "21 - Heat exchangers and the log mean temperature difference.mp4": {
+    "version": 1,
+    "sha256": "7c61ec5466909946eea2003b3f3d9374e52d70a6575c6d743cb5eeda6229592c"
+  },
+  "22 - Coupled convection, conduction and radiation.mp4": {
+    "version": 1,
+    "sha256": "5ece19b301c5b57fecc292d2d1036f99d12fa772329c242fb75c9546f9e95053"
+  },
+  "23 - Thermal design and experimental validation.mp4": {
+    "version": 1,
+    "sha256": "e285f54a4610f375dacc42f0d755d45c7b1c3f4f432280029144cd2ab9bf35b5"
   }
 };

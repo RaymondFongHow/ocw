@@ -1,0 +1,206 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.376
+A process stream has to cool from
+a hundred degrees Celsius to sixty.
+
+00:00:04.376 --> 00:00:07.306
+Could we use that energy
+to warm a second stream?
+
+00:00:07.306 --> 00:00:11.790
+The two fluids move in opposite
+directions, separated by a conducting wall.
+
+00:00:12.500 --> 00:00:16.333
+Multiply the mass flowing each
+second by its specific heat.
+
+00:00:16.333 --> 00:00:21.204
+That gives the heat capacity rate, the
+watts needed to raise that stream by
+
+00:00:21.204 --> 00:00:25.427
+one kelvin. Our cold stream needs
+twice as much power per degree.
+
+00:00:26.042 --> 00:00:28.466
+Insulate the outside. At steady state,
+
+00:00:28.466 --> 00:00:32.040
+every watt the hot stream
+loses reaches the cold stream.
+
+00:00:32.040 --> 00:00:36.123
+Multiply the hot stream's capacity
+rate by its temperature drop.
+
+00:00:36.123 --> 00:00:40.590
+A thousand watts per kelvin times
+forty kelvins gives forty kilowatts.
+
+00:00:41.333 --> 00:00:44.442
+Divide that power by two
+thousand watts per kelvin.
+
+00:00:44.442 --> 00:00:49.256
+The cold stream warms by twenty degrees,
+so it leaves at forty degrees Celsius.
+
+00:00:49.256 --> 00:00:53.705
+We've met both energy balances. Why
+haven't we used the surface area yet?
+
+00:00:56.208 --> 00:00:59.141
+To find the area we need
+the temperature difference
+
+00:00:59.141 --> 00:01:01.498
+between the two streams at each location.
+
+00:01:01.498 --> 00:01:06.212
+Let's walk along the exchanger from left
+to right. The hot fluid cools as we walk.
+
+00:01:06.750 --> 00:01:12.125
+The cold fluid flows toward us. Its outlet
+is on our left, next to the hot inlet.
+
+00:01:12.125 --> 00:01:17.501
+Start there. One hundred minus forty gives
+a driving difference of sixty kelvins.
+
+00:01:18.208 --> 00:01:21.885
+At the right end, sixty minus
+twenty gives forty kelvins.
+
+00:01:21.885 --> 00:01:26.401
+Every small strip of surface has its
+own gap. Multiply that gap by the
+
+00:01:26.401 --> 00:01:31.626
+strip area and the overall heat transfer
+coefficient, to get the local heat rate.
+
+00:01:32.292 --> 00:01:36.299
+That overall coefficient accounts
+for both fluid films and the wall.
+
+00:01:36.299 --> 00:01:40.246
+Assume it stays constant. Which
+single temperature difference could
+
+00:01:40.246 --> 00:01:44.194
+we use with the entire area? Would
+the arithmetic average be exact?
+
+00:01:46.292 --> 00:01:50.231
+Mark a cut and count the watts
+already transferred to its left.
+
+00:01:50.231 --> 00:01:55.109
+Call that running total lower case q.
+The hot fluid has cooled since entering.
+
+00:01:55.109 --> 00:01:59.112
+The cold fluid still has that
+same power to gain before leaving.
+
+00:01:59.833 --> 00:02:02.622
+Subtract the cold
+temperature from the hot one.
+
+00:02:02.622 --> 00:02:05.411
+Each contains a constant
+minus a multiple of q.
+
+00:02:05.411 --> 00:02:08.616
+So the gap varies linearly
+with the accumulated watts.
+
+00:02:08.616 --> 00:02:12.888
+Its slope is the change between the
+end gaps divided by the total power.
+
+00:02:13.542 --> 00:02:18.412
+Solve the local heat law for area. To
+add all the strips, integrate from zero
+
+00:02:18.412 --> 00:02:22.650
+to the full duty. Each watt costs
+more area where the gap is small.
+
+00:02:23.250 --> 00:02:27.417
+Use the constant slope to change
+variables. Multiply a small change
+
+00:02:27.417 --> 00:02:31.585
+in gap by the reciprocal of that
+slope, to get the change in watts.
+
+00:02:31.585 --> 00:02:36.561
+Call the gap u. Integrating one over u
+gives the natural logarithm of the ratio.
+
+00:02:37.417 --> 00:02:42.520
+Solve for the duty. It's the overall
+coefficient times area times the log mean
+
+00:02:42.520 --> 00:02:47.624
+temperature difference. Reversing both
+subtractions keeps the answer positive.
+
+00:02:47.624 --> 00:02:52.989
+With equal gaps just use the common value.
+There's no need to divide zero by zero.
+
+00:02:54.083 --> 00:02:58.498
+Use an overall coefficient of four
+hundred watts per square meter kelvin.
+
+00:02:58.498 --> 00:03:02.852
+The log mean of sixty and forty is
+forty nine point three three kelvins.
+
+00:03:02.852 --> 00:03:05.453
+Check that it's between the two end values.
+
+00:03:06.125 --> 00:03:10.355
+Divide forty thousand watts by the
+coefficient and that mean difference.
+
+00:03:10.355 --> 00:03:15.056
+We need two point zero three square meters.
+Now reverse the cold stream, keeping
+
+00:03:15.056 --> 00:03:19.521
+the four temperatures and coefficient
+fixed. Would the required area shrink?
+
+00:03:22.625 --> 00:03:27.088
+Both inlets are now together. The
+first gap grows to eighty kelvins,
+
+00:03:27.088 --> 00:03:29.385
+but the outlet gap falls to twenty.
+
+00:03:29.385 --> 00:03:33.717
+The logarithmic mean drops to forty
+three point two eight kelvins.
+
+00:03:34.417 --> 00:03:38.008
+The required area grows to two
+point three one square meters.
+
+00:03:38.008 --> 00:03:41.011
+That small difference near
+the outlet is expensive.
+
+00:03:41.011 --> 00:03:44.190
+Counterflow keeps the
+temperatures farther apart where
+
+00:03:44.190 --> 00:03:47.429
+parallel flow struggles to
+transfer the last few watts.
+
