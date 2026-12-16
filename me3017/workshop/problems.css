@@ -74,3 +74,17 @@ body:has(#prompt-dialog[open]){overflow:hidden}
  #ocw-reader #recall{margin-left:auto}
  #ocw-reader .step-top button{min-height:40px}
 }
+
+/* Formula directions on the original prompt and its in-place copy. */
+.sheet-lookup{margin-top:1rem;border:1px solid var(--border);border-radius:6px;font-size:.92rem;line-height:1.45;overflow-wrap:anywhere}
+.sheet-lookup summary{cursor:pointer;color:var(--wine);font-weight:650;min-height:44px;padding:.68rem .85rem;background:var(--cream);border-radius:inherit}
+.sheet-lookup summary:hover{background:var(--warm)}
+.sheet-lookup :is(summary,a):focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+.lookup-key,.lookup-part{padding:.65rem .85rem}
+.lookup-key{font-size:.86rem;color:var(--muted)}
+.lookup-part{border-top:1px solid var(--border);display:grid;gap:.35rem 1rem}
+.lookup-part strong{grid-column:1/-1}
+.lookup-part a,.lookup-print b{font-weight:620;color:var(--wine)}
+.lookup-part div+div:not(.lookup-print){margin-top:.4rem}
+.lookup-print{border-left:2px solid var(--border);padding-left:.7rem}
+@container (min-width:570px){.lookup-part{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}

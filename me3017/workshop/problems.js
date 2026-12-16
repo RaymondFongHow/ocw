@@ -41,6 +41,122 @@
   recall.id='recall';
   recall.setAttribute('aria-haspopup','dialog');
   const stepPath=(row,n)=>'#'+row.key+'/'+(n===1?'1':'s'+n);
+  // One row per lettered task, in the same order as the question.
+  // Each link points to the public 12-page PDF. The last field is print-only.
+  const formulaLocations = {
+    f1q1: [
+      ['Transform', [[2,'Time signal','Left column, ramp row and the delayed pair at the bottom. Check where the shifted clock starts.']],
+        'p. 1, left · Delayed inputs and pulses. Find the ramp row.'],
+      ['Area check', [[2,'Unilateral Laplace pairs','The first row distinguishes step height from impulse area. The integral definition is on the review sheet.']],
+        'p. 1, left · One-sided Laplace transform. Look for the defining integral above the pairs.']
+    ],
+    f1q2: [
+      ['Time constant', [[5,'Constant input after the switch','Left, find the exponential containing the initial and final readings. The graph at right is a step example.']],
+        'p. 7, lower left · §2. Find the two-reading log ratio under First-order response.'],
+      ['Later reading', [[5,'First-order response','Left, find the time-dependent gap above the initial-slope equation.']],
+        'p. 7, lower left · §2. Use the zero-IC impulse row for a decay.']
+    ],
+    f1q3: [
+      ['Indicated motion', [[2,'Time signal','Left, compare the ramp and exponential rows. The worked split at lower right has only simple poles.']],
+        'p. 7, lower left · §2, Zero-IC ramp. For repeated poles see p. 1, center.'],
+      ['Lasting gap', [[5,'First-order response','Top left, identify the time constant. The constant-input final reading applies only to a held command.']],
+        'p. 7, left · Zero-IC ramp. Compare the command with the terms that persist.']
+    ],
+    f1q4: [
+      ['Overshoot and coefficient', [[6,'Second-order response','Lower right, find fractional overshoot under “Standard step from rest”. At left find the polynomial with leading coefficient one.']],
+        'p. 7, right · §5, Step metrics → parameters. Compare with §3 in the center.']
+    ],
+    f1q5: [
+      ['Transfer function', [[2,'Unilateral Laplace pairs','Left, find the step, ramp and time-weighted exponential entries. Check which entry describes the input.']],
+        'p. 1, left · One-sided Laplace transform. See W1 at right for the step input.'],
+      ['Long-time behavior', [[2,'Time signal','Compare the time factors in the second and third rows, especially the exponential multiplier.']],
+        'p. 13, upper left · Poles and stability. Look for the origin in the pole classification.']
+    ],
+    f1q6: [
+      ['Peak spacing', [[6,'Read a decaying trace','Right, find the difference between successive peak times. The damped frequency is at lower left.']],
+        'p. 7, right · §5, Damped period. Find damped frequency in §3, center.']
+    ],
+    f1q7: [
+      ['Sinusoidal output', [[7,'Steady motion of a stable system','Left, follow the magnitude and phase entries to the output sine. Check the phase units.']],
+        'p. 8, left · §8, Frequency-response principle. Find the first-order low-pass case.']
+    ],
+    f1q8: [
+      ['Individual forces', [[10,'Choose the physical action','Top left, identify the present value, accumulated value and rate. The sheet differentiates measured motion. This question gives the error slope.']],
+        'p. 12, lower left · What the P, I and D terms do. Match each gain to the units of its input.'],
+      ['Net force', [[10,'Choose the physical action','Read the signs across the first equation. Check which signal the derivative acts on before combining the forces.']],
+        'p. 12, left · PID action. Check the signed terms against the error convention.']
+    ],
+    f1q9: [
+      ['Suppressed frequency', [[7,'Steady motion of a stable system','Left, locate the amplitude multiplying the output sine. Read the linear magnitude before the dB row.']],
+        'p. 9, upper left · §1, Sinusoidal response. Find the frequency substitution beside the complex-number rules.']
+    ],
+    f1q10: [
+      ['Stable range', [[9,'Routh test for a cubic','Right, find the first-column entries for general coefficients. The worked cubic below uses a different shift.']],
+        'p. 13, top center · A fast cubic test. Use this question’s coefficients.'],
+      ['Endpoints', [[9,'Routh test for a cubic','Right, locate the strict positivity condition and the footer about a zero row.']],
+        'p. 13, top right · Test the endpoints separately. Compare the two boundary cases.']
+    ],
+    f1q11: [
+      ['Voltage to speed', [[4,'Use one balance per store','Right, find the motor equation by the back EMF and torque constants.'],[3,'Rotate counterclockwise','Right, find shaft inertia beside the disk.']],
+        'p. 6, top left · Motor voltage to belt speed. Check the rim-speed conversion.'],
+      ['Final reading', [[5,'Constant input after the switch','Left, find the steady reading immediately below the first-order balance.']],
+        'p. 14, left · Final value theorem. Locate the step input and check the pole condition.']
+    ],
+    f2: [
+      ['Chamber and piston', [[4,'Use one balance per store','Right, find hydraulic storage. This row uses volume flow. The question specifies mass flow.'],[11,'Convert pressure to force','Left, find the pressure arrow on the piston face.']],
+        'p. 11, center · Practice final II. Use the pump and piston sketch with the balances directly below.'],
+      ['Transfer function', [[2,'Carry the pre-switch values','Upper right, find both derivative transforms. The pressure-driven example on p. 11 has a different input.']],
+        'p. 11, center · Under the piston balances, find the mechanical polynomial and the two transformed equations.'],
+      ['Independent test', [[7,'Steady motion of a stable system','Left, find the output sine. For the offset use the steady gain of the replacement model.']],
+        'p. 8, top center · Split a mixed input. See p. 11, center, Part II.3 for the pattern with different data.']
+    ],
+    f3: [
+      ['Force and moment', [[12,'Upward motion and counterclockwise tilt','Left, compare the two attachment heights. The picture assumes equal arms and fixed supports.'],[3,'Translate to the right','Lower left, find the spring with a moving support.']],
+        'p. 11, right · Practice final III. Match rear and front to the two labeled lever arms.'],
+      ['State equations', [[4,'Pick independent storage variables','Left, find the position and velocity pair above the matrix form.']],
+        'p. 11, right · State and stiffness forms. Read the order of the four states first.'],
+      ['Frequencies and end motion', [[8,'Undamped free motion','Upper right, find the determinant and mode-vector rows.'],[12,'Separate the two balances','Right, look for the symmetric platform frequencies.']],
+        'p. 11, right · Symmetric case under State and stiffness forms. See p. 10, left, for the mode workflow.']
+    ],
+    f4: [
+      ['Plant alone', [[6,'Normalize the balance','Left, locate the characteristic polynomial. The pole pair below is restricted to the underdamped case.']],
+        'p. 13, upper left · Poles and stability. Start with the plant denominator.'],
+      ['Gains and error', [[9,'Opposing load before plant','Left, find the command ratio with the load set to zero.'],[10,'Stable unity feedback','Right, find the final error limit. The gain example on the left uses a different plant and derivative signal.']],
+        'p. 12, center · Hand pole and specification design. For the error use p. 14, left, Tracking and the final value.'],
+      ['Sketch and timing', [[2,'Time signal','Left, find the time-weighted exponential for a repeated pole.'],[6,'Second-order response','Read the numerator restriction above the peak formulas and the warning in the footer.']],
+        'p. 12, center · Exact checks. Compare the sketch at right with your own gains, peak and settling band.']
+    ],
+    f5: [
+      ['Magnitude and phase', [[7,'Steady motion of a stable system','Left, find the quadrant-aware angle and dB conversion. The right column describes just one pole.']],
+        'p. 9, left · Complex numbers, keep the quadrant. Find the factor table in the center column.'],
+      ['Required drive', [[7,'Steady motion of a stable system','Left, identify the output phase and amplitude in the sine row. Here only the AC component is requested.']],
+        'p. 9, left · Work backward from a desired output. See p. 11, lower right, for a different inverse Bode example.']
+    ]
+  };
+  function formulaLookup(rows){
+    const box=make('details',null,'sheet-lookup');
+    box.append(make('summary','Find it on the formula sheet'),
+      make('div','Links open the public 12-page PDF in a new tab. Print references use the separate 14-page review guide.','lookup-key'));
+    rows.forEach(([label,refs,printed],i)=>{
+      const part=make('div',null,'lookup-part');
+      const letter=String.fromCharCode(97+i);
+      part.append(make('strong',letter+') '+label));
+      const pub=make('div');
+      for(const [page,heading,cue] of refs){
+        const line=make('div'), a=make('a','p. '+page+' · '+heading);
+        a.href='studio/Formulas.pdf#page='+page;
+        a.target='_blank';
+        a.rel='noopener';
+        line.append(a,' — '+cue);
+        pub.append(line);
+      }
+      const print=make('div',null,'lookup-print');
+      print.append(make('b','Print '),printed);
+      part.append(pub,print);
+      box.append(part);
+    });
+    return box;
+  }
   function buildQuestion(row){
     const sheet=make('section',null,'question-sheet');
     sheet.setAttribute('aria-label','Question');
@@ -53,6 +169,7 @@
     const tasks=make('ol',null,'tasks');
     for(const part of row.tasks)tasks.append(make('li',part));
     sheet.append(facts,make('h3','Your task'+(row.tasks.length>1?'s':'')),tasks);
+    if (formulaLocations[row.key]) sheet.append(formulaLookup(formulaLocations[row.key]));
     return OCWReader.typeset(sheet);
   }
   let prompt;
