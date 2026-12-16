@@ -98,18 +98,20 @@ header{margin-bottom:14px;padding-bottom:12px}
 #paceHelp{border-top:none;border-radius:0 0 7px 7px;margin-bottom:15px}
 #sleepNote{border-block:none}
 html{scroll-padding-top:var(--clock-offset,0px)}
-#pacer{display:grid;grid-template-columns:1.05fr 1.2fr 1fr auto;gap:12px;align-items:center;padding:12px 18px}
+#pacer{display:grid;grid-template-columns:1.05fr 1.2fr 1.12fr auto;gap:12px;align-items:center;padding:12px 18px}
 #timing small{display:block;font-size:.84rem;color:var(--muted)}
 #pacer strong{font-size:1.4rem;line-height:1.24;color:var(--wine);letter-spacing:-.02em;display:block}
 #pacer #awake{font-size:1.6rem;letter-spacing:.01em}
 #pacer #paceState.late{color:#994003}
 #sleepControls{display:flex;flex-wrap:wrap;gap:6px;justify-content:end}
 #reserve{display:flex;gap:0;max-width:200px;margin-top:2px}
-#reserve button{padding:.35em .7em;min-height:39px;flex:1;white-space:nowrap}
+#reserve button{padding:.35em .35em;min-height:39px;flex:1;white-space:nowrap}
 #reserve button:first-child{border-radius:5px 0 0 5px}
 #reserve button:last-child{border-radius:0 5px 5px 0}
 #reserve button[aria-pressed=true]{background:#f2e4df;color:#56212e;border-color:var(--wine)}
 #reserve button:disabled{cursor:default}
+#reserve button[aria-pressed=false]:disabled{color:#716d6b;background:#f3f2f1}
+@media(max-width:370px){#reserve button[id]{padding-inline:.19em;font-size:.85rem}}
 #paceHelp{padding:0 17px}
 #paceHelp summary{font-size:.91rem;color:#483c36;font-weight:540;padding:8px 0}
 #paceHelp p{margin-bottom:9px}
@@ -152,7 +154,7 @@ html{scroll-padding-top:var(--clock-offset,0px)}
 <div><small id="earned"></small><strong id="paceState"></strong><small id="speed"></small></div>
 </div>
 <div id="restOptions">
-<div><small id="sleepLabel">Sleep + 30 min to settle</small><div id="reserve" role="group" aria-labelledby="sleepLabel"><button id="longSleep" aria-pressed="true">4½ h</button><button id="shortSleep" aria-pressed="false">3 h</button></div></div>
+<div><small id="sleepLabel">Sleep + 30 min to settle</small><div id="reserve" role="group" aria-labelledby="sleepLabel"><button id="briefSleep" aria-pressed="true">1½ h</button><button id="shortSleep" aria-pressed="false">3 h</button><button id="longSleep" aria-pressed="false">4½ h</button></div></div>
 <div id="sleepControls"><button id="doze" class="main">Doze off</button><button id="undoRest" hidden>Undo</button></div>
 </div>
 </div>
@@ -162,7 +164,7 @@ html{scroll-padding-top:var(--clock-offset,0px)}
 <p id="timingHint"></p>
 <p id="credit">Each study step counts by its planned minutes. Each Dynamics short question earns 2 min. Mark the full step complete after the 3-minute check. Use partial credit for longer steps. Navigation alone earns no credit.</p>
 <p>Awake time excludes the remaining sleep reservation, including 30 min to settle. Study time also excludes breaks, packing, getting ready and exam setup. The pace compares unfinished work with those usable minutes.</p>
-<p>Doze off starts your selected break now. Set your own alarm. Choose I’m awake if you wake early, or Undo to restore the scheduled break. Your choices stay in this browser.</p>
+<p>Only Doze off starts a rest. Set your own alarm. The break includes 30 minutes to settle and ends by the planned wake-up. Longer options are unavailable when they no longer fit. Choose I’m awake to end early or Undo to restore the plan. Your progress stays in this browser.</p>
 </details>
 </section>
 <noscript>Enable JavaScript to follow the steps.</noscript>
@@ -261,7 +263,7 @@ if(focused){
  'Check that case against the linked board for 5 min. Explain why the corrected line works, then stop.']});
  $('credit').textContent='I.10 and I.11 earn 2 min each. Mark the step complete after the 1-minute check. Progress on shared problems carries over. Earlier short questions and separate Heat reviews stay available in Full plan.';
 }
-$('scope').textContent=focused?'80 min Dynamics · 115 min Heat · 35 min spare':'All short questions, topic reviews and repeat setups';
+$('scope').textContent=focused?'80 min Dynamics · 115 min Heat':'All short questions, topic reviews and repeat setups';
 
 const disp=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'America/New_York',hourCycle:'h23'});
 const time=n=>disp.format(start+n*60000);
@@ -308,10 +310,12 @@ const plan=steps.map(({offset,mins})=>({offset,mins}));
 const getChecks=()=>data.short.map((_,j)=>read('/short/'+j)==='1');
 const getParts=()=>steps.map((_,j)=>Math.min(3,Math.max(0,parseInt(read('/part/'+progressKey(j)),10)||0)));
 let checks=getChecks(),parts=getParts();
-let reserve=read('/rest')==='210'?210:300;
+const presets={briefSleep:120,shortSleep:210,longSleep:300},wake=plan[21].offset;
+const readReserve=()=>Object.values(presets).includes(+read('/sleep2/reserve'))?+read('/sleep2/reserve'):120;
+let reserve=readReserve();
 const getOverride=()=>{
  try{
-  const v=JSON.parse(read('/actual'));
+  const v=JSON.parse(read('/sleep2/actual'));
   return v&&Number.isFinite(v.from)&&Number.isFinite(v.until)&&v.until>=v.from?v:null
  }catch{return null}
 };
@@ -323,29 +327,33 @@ const hhmmss=m=>{
 };
 const duration=m=>{const v=Math.max(0,Math.round(m));return v<60?v+'m':Math.floor(v/60)+'h '+num(v%60)+'m'};
 const elapsed=()=> (Date.now()-start)/minute;
-const sleepSlot=()=>actual||{from:plan[21].offset-reserve,until:plan[21].offset};
+const sleepSlot=()=>actual||{from:wake-reserve,until:wake};
 const perStep=i=>done[i]?1:i===0?checks.slice(focused?9:0).filter(Boolean).length*2/weight[0]:parts[i]/4;
 const pending=()=>weight.findIndex((v,i)=>v>0&&!done[i]);
 const originalPack=plan[18].offset;
 function adjustPlan(){
- const shift=300-reserve;
- for(const i of [18,19,20]){
-  const s=steps[i];s.offset=plan[i].offset+shift;
-  if(i===20)s.mins=reserve-30;
-  rows[i].lastChild.textContent=time(s.offset)
+ const {from,until}=sleepSlot();
+ const early=actual&&from<wake-reserve;
+ const pack=early?until:Math.max(0,Math.min(from,wake-reserve)-20);
+ const packTime=early?Math.min(20,wake-reserve-from):20;
+ const sleep=Math.min(from+30,until);
+ for(const [i,offset,mins] of [[18,pack,packTime],[19,from,sleep-from],[20,sleep,until-sleep]]){
+  const s=steps[i];s.offset=offset;s.mins=mins;
+  rows[i].lastChild.textContent=time(offset)
  }
- extra.hidden=!shift;extra.textContent=time(originalPack)+'–'+time(steps[18].offset)+' · Extra review time';
- $('longSleep').setAttribute('aria-pressed',String(!shift));$('shortSleep').setAttribute('aria-pressed',String(!!shift));
+ const stop=early?Math.min(from,wake-reserve-20):pack;
+ extra.hidden=stop<=originalPack;extra.textContent=time(originalPack)+'–'+time(stop)+' · Extra review time';
+ for(const [id,n] of Object.entries(presets))$(id).setAttribute('aria-pressed',String(n===reserve));
 }
 function paceAt(t){
  const {from,until}=sleepSlot(),now=Math.max(0,t);
  const left=(a,b)=>Math.max(0,Math.min(end,b)-Math.max(now,a));
  const awake=Math.max(0,end-now-left(from,until));
- const fixed=[[0,steps[0].offset],[steps[6].offset,steps[6].offset+steps[6].mins],[steps[18].offset,steps[19].offset],[580,610],[685,end]];
+ const fixed=[[0,steps[0].offset],[steps[6].offset,steps[6].offset+steps[6].mins],[steps[18].offset,steps[18].offset+steps[18].mins],[580,610],[685,end]];
  const blocked=fixed.reduce((v,[a,b])=>v+left(a,b)-left(Math.max(a,from),Math.min(b,until)),0);
  const available=Math.max(0,awake-blocked);
  const work=weight.reduce((v,m,j)=>v+m*(1-perStep(j)),0);
- return {awake,available,work,margin:available-work,from,until,resting:t>=from&&t<until,finished:t>=end}
+ return {awake,available,work,margin:available-work,from,until,resting:!!actual&&t>=from&&t<until,finished:t>=end}
 }
 const show=(id,text)=>{if($(id).textContent!==text)$(id).textContent=text};
 function renderPace(){
@@ -362,18 +370,23 @@ function renderPace(){
  show('speed',!work?'All topics checked':!available?'Review window closed':late?(work/available>2?'Prioritize key tasks':'Aim for '+(Math.ceil(work/available*100)/100).toFixed(2)+'× pace'):'At planned pace');
  show('budget',duration(work)+' of work left · '+duration(available)+' study time available');
  const spent=t>=until;
- const caption=resting?'Rest ends '+time(until):spent?'Rest finished':(reserve===300?'5 h':'3½ h')+' reserved';
+ const remaining=Math.max(0,until-Math.max(t,from));
+ const caption=resting?'Rest ends '+time(until):spent?(actual?'Rest finished':'Rest window closed'):duration(remaining)+' reserved';
  show('sleepCaption',caption);
  const step=pending();
  const goal=step<0||available<=0?'': ' Next unfinished step is '+steps[step].short+'. Budget '+Math.max(1,Math.round(weight[step]*(1-perStep(step))*Math.min(1,available/work)))+' min for it.';
- const period='Rest '+time(from)+'–'+time(until)+' ET. ';
- show('timingHint',period+(reserve===210&&!actual?'The shorter option adds 90 min before packing. ':'')+goal);
- $('longSleep').disabled=$('shortSleep').disabled=!!actual||finished||t>=plan[21].offset;
+ const period=actual?'Rest '+time(from)+'–'+time(until)+' ET. ':spent?'': 'Pack at '+time(steps[18].offset)+'. Rest window '+time(from)+'–'+time(until)+' ET.';
+ show('timingHint',period+goal);
+ for(const [id,n] of Object.entries(presets))$(id).disabled=!!actual||spent||finished||n>wake-t&&n!==reserve;
  $('doze').hidden=spent||finished;
  $('doze').disabled=t<0;
  show('doze',resting?'I’m awake':'Doze off');
  $('undoRest').hidden=!actual||finished;
- const note=finished?'':resting&&actual?'Awake timer paused · '+hhmmss(until-t)+' left. Set an alarm for '+time(until)+' ET.'+(until>plan[21].offset?' This is later than the planned '+time(plan[21].offset)+' wake-up.':''):resting?'Scheduled rest until '+time(until)+' ET. The awake timer is paused.':actual?'Rest ended at '+time(until)+' ET. No further sleep deduction.':'';
+ const note=finished?'':resting?'Resting · '+hhmmss(until-t)+' left. Set an alarm for '+time(until)+' ET.':
+ actual?'Rest ended at '+time(until)+' ET. No further sleep deduction.':
+ spent?'Rest window closed. No rest recorded.':
+ t<from?'Pack at '+time(steps[18].offset)+' · Wind down at '+time(from)+' · Sleep '+time(from+30)+'–'+time(until)+' ET. Tap Doze off when ready.':
+ 'Still awake · '+hhmmss(remaining)+' reserved until '+time(until)+' ET, including up to 30 min to settle. Tap Doze off to start.';
  $('sleepNote').hidden=!note;show('sleepNote',note);
 }
 function refreshPlan(){
@@ -381,13 +394,13 @@ function refreshPlan(){
  show('pace',stamp(steps[index]));
  progress();clock()
 }
-function pickRest(n){reserve=n;save('/rest',n);refreshPlan()}
-function applyRest(v){actual=v;save('/actual',JSON.stringify(v));refreshPlan()}
-$('shortSleep').onclick=()=>pickRest(210);$('longSleep').onclick=()=>pickRest(300);
+function pickRest(n){reserve=n;save('/sleep2/reserve',n);refreshPlan()}
+function applyRest(v){actual=v;save('/sleep2/actual',JSON.stringify(v));refreshPlan()}
+for(const [id,n] of Object.entries(presets))$(id).onclick=()=>pickRest(n);
 $('doze').onclick=()=>{
  const t=elapsed();
  if(paceAt(t).resting){applyRest({...sleepSlot(),until:t});return}
- applyRest({from:t,until:t+reserve})
+ if(!actual&&t>=0&&t<wake)applyRest({from:t,until:Math.min(wake,t+reserve)})
 };
 $('undoRest').onclick=()=>applyRest(null);
 $('part').onchange=e=>{parts[index]=Number(e.target.value);save('/part/'+progressKey(index),parts[index]);progress()};
@@ -402,7 +415,7 @@ function nowTarget(t){
  if(!start||t<0||t>=end)return -1;
  const {resting}=paceAt(t);
  if(actual&&resting)return 20;
- if(i<0||actual&&(i===19||i===20))return pending();
+ if(i<0||i===19||i===20)return pending();
  return i
 }
 if(start){
@@ -422,7 +435,8 @@ function clock(){
   else if(t>=end)label='Schedule finished';
   else if(actual&&paceAt(t).resting)label='Resting until '+time(actual.until)+' ET';
   else if(focused&&t>=630&&t<665)label='Spare time until '+time(665)+' ET';
-  else if(slot<0||actual&&(slot===19||slot===20))label=i<0?'All study complete':'Catch up · '+steps[i].short;
+  else if(!actual&&(slot===19||slot===20))label='Rest window · tap Doze off when ready';
+  else if(slot<0||slot===19||slot===20)label=i<0?'All study complete':'Catch up · '+steps[i].short;
   else label='Now · '+steps[i].short+' · '+Math.ceil(steps[i].offset+steps[i].mins-t)+' min left'
  }
  show('when',label)
@@ -532,7 +546,7 @@ addEventListener('hashchange',route);
 addEventListener('storage',e=>{if(e.key===null||e.key.startsWith(key+'/')&&e.key!==key+'/step'){
  done=steps.map((_,i)=>readDone(i));checks=getChecks();parts=getParts();
  document.querySelectorAll('.question input').forEach((input,j)=>input.checked=checks[Number(input.dataset.short)]);
- reserve=read('/rest')==='210'?210:300;actual=getOverride();refreshPlan()
+ reserve=readReserve();actual=getOverride();refreshPlan()
 }});
 route();measureClock();addEventListener('resize',measureClock);setInterval(clock,1000);document.addEventListener('visibilitychange',clock);
 </script>
