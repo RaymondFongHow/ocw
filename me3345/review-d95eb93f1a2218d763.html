@@ -91,7 +91,13 @@ aside h3{padding:15px 14px 5px;color:var(--wine);font-size:1rem}
 header p button{line-height:1.35;font-size:.9rem}header p button span{display:block;font-weight:500;font-size:.85rem}header p button{font-weight:650;text-decoration:none}header p button[aria-current=true]{text-decoration:underline;text-underline-offset:3px}#quick{gap:5px}#quick select{padding:5px}#quick button{padding:6px}.question input{margin-top:11px}#resources .question{min-height:44px}}
 @media(min-width:541px){header p button span:before{content:' · '}}
 header{margin-bottom:14px;padding-bottom:12px}
-#timing{border:1px solid var(--border);border-radius:7px;background:#fff;margin:0 0 15px;font-variant-numeric:tabular-nums}
+#timing:not([hidden]){display:contents;font-variant-numeric:tabular-nums}
+#readout,#restOptions{display:contents}
+#pacer,#paceHelp,#sleepNote,#restOptions{background:white;border:1px solid var(--border)}
+#pacer{position:sticky;top:0;z-index:5;border-radius:7px 7px 0 0;box-shadow:0 2px 4px #332c2910}
+#paceHelp{border-top:none;border-radius:0 0 7px 7px;margin-bottom:15px}
+#sleepNote{border-block:none}
+html{scroll-padding-top:var(--clock-offset,0px)}
 #pacer{display:grid;grid-template-columns:1.05fr 1.2fr 1fr auto;gap:12px;align-items:center;padding:12px 18px}
 #timing small{display:block;font-size:.84rem;color:var(--muted)}
 #pacer strong{font-size:1.4rem;line-height:1.24;color:var(--wine);letter-spacing:-.02em;display:block}
@@ -104,20 +110,28 @@ header{margin-bottom:14px;padding-bottom:12px}
 #reserve button:last-child{border-radius:0 5px 5px 0}
 #reserve button[aria-pressed=true]{background:#f2e4df;color:#56212e;border-color:var(--wine)}
 #reserve button:disabled{cursor:default}
-#paceHelp{border-top:1px solid #eee4da;padding:0 17px}
+#paceHelp{padding:0 17px}
 #paceHelp summary{font-size:.91rem;color:#483c36;font-weight:540;padding:8px 0}
 #paceHelp p{margin-bottom:9px}
 #sleepNote{padding:9px 16px;background:var(--warm);font-size:.94rem;border-left:3px solid #ab5c1c}
 #extra{padding:9px 18px;background:var(--cream);color:#724217;font-size:.9rem}
 #partRow{display:flex;gap:8px;align-items:center;font-size:.9rem;color:var(--muted);margin-top:13px}
 #partRow select{padding:5px;min-height:36px;font:inherit}
-@media(max-width:900px){#pacer{grid-template-columns:1fr 1fr;gap:9px 14px;padding:10px 13px}
+@media(max-width:900px),(max-height:500px){
+#pacer{display:contents}
+#readout,#restOptions{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:9px 14px;padding:9px 13px}
+#readout{position:sticky;top:0;z-index:5;background:white;border:1px solid var(--border);border-radius:7px 7px 0 0;box-shadow:0 2px 4px #332c2910}
+#restOptions{border-top:none}
 #sleepControls{justify-content:start;align-self:end}#pacer strong{font-size:1.16rem}
 #pacer #awake{font-size:1.33rem}#timing small{font-size:.8rem}
 #reserve button,#sleepControls button{padding:.3em .55em;font-size:.95rem;min-height:41px}
-#paceHelp{padding:0 12px}#paceHelp summary{font-size:.85rem}#timing{margin-bottom:10px}}
-@media(max-width:410px){#pacer{gap:7px 8px;padding:9px 10px}#reserve button,#sleepControls button{padding:.28em .42em;font-size:.9rem}
+#paceHelp{padding:0 12px}#paceHelp summary{font-size:.85rem}#paceHelp{margin-bottom:10px}}
+@media(max-width:410px){#readout,#restOptions{gap:7px 8px;padding:9px 10px}#reserve button,#sleepControls button{padding:.28em .42em;font-size:.9rem}
 #pacer strong{font-size:1.08rem}#pacer #awake{font-size:1.23rem}#timing small{font-size:.77rem}}
+@media(max-height:500px){
+#readout{padding-block:4px}
+#readout #sleepCaption,#readout #speed{display:none}
+}
 </style>
 </head>
 <body>
@@ -128,10 +142,14 @@ header{margin-bottom:14px;padding-bottom:12px}
 </header>
 <section id="timing" aria-label="Live study pace" hidden>
 <div id="pacer">
+<div id="readout">
 <div><small id="awakeLabel"></small><strong id="awake" role="timer" aria-live="off"></strong><small id="sleepCaption"></small></div>
 <div><small id="earned"></small><strong id="paceState"></strong><small id="speed"></small></div>
+</div>
+<div id="restOptions">
 <div><small id="sleepLabel">Sleep + 30 min to settle</small><div id="reserve" role="group" aria-labelledby="sleepLabel"><button id="longSleep" aria-pressed="true">4½ h</button><button id="shortSleep" aria-pressed="false">3 h</button></div></div>
 <div id="sleepControls"><button id="doze" class="main">Doze off</button><button id="undoRest" hidden>Undo</button></div>
+</div>
 </div>
 <div id="sleepNote" hidden></div>
 <details id="paceHelp">
@@ -394,6 +412,18 @@ $('guideInput').onchange=e=>{
  e.target.value='';guides()
 };
 $('detach').onclick=()=>{const c=course();URL.revokeObjectURL(privatePdfs[c]);delete privatePdfs[c];guides()};
+// Stick the readout alone on small screens. Keep keyboard focus and jumps below it.
+function clockOffset(){
+ if(!start)return 0;
+ return ($('pacer').offsetHeight||$('readout').offsetHeight)+10
+}
+function measureClock(){
+ document.documentElement.style.setProperty('--clock-offset',clockOffset()+'px')
+}
+if(start&&typeof ResizeObserver!=='undefined'){
+ const sizeWatch=new ResizeObserver(measureClock);
+ sizeWatch.observe($('pacer'));sizeWatch.observe($('readout'))
+}
 function go(i,focus=true){
  if(!Number.isInteger(i)||i<0||i>=N)return;
  index=i;const s=steps[i],q=params();q.set('step',i+1);
@@ -418,7 +448,8 @@ function go(i,focus=true){
  if(focus){
   $('title').focus({preventScroll:true});
   const top=document.querySelector('article').getBoundingClientRect().top;
-  if(top<0||top>innerHeight*.55)window.scrollTo(0,Math.max(0,window.scrollY+top-($('quick').offsetHeight?70:12)))
+  const inset=clockOffset(),quick=$('quick').offsetHeight;
+  if(top<inset||top>innerHeight*.55)window.scrollTo(0,Math.max(0,window.scrollY+top-inset-(quick?quick+14:12)))
  }
 }
 $('done').onchange=e=>{done[index]=e.target.checked;save('/'+index,Number(done[index]));progress()};
@@ -443,7 +474,7 @@ addEventListener('storage',e=>{if(e.key===null||e.key.startsWith(key+'/')&&e.key
  document.querySelectorAll('.question input').forEach((input,j)=>input.checked=checks[j]);
  reserve=read('/rest')==='210'?210:300;actual=getOverride();refreshPlan()
 }});
-route();setInterval(clock,1000);document.addEventListener('visibilitychange',clock);
+route();measureClock();addEventListener('resize',measureClock);setInterval(clock,1000);document.addEventListener('visibilitychange',clock);
 </script>
 </body>
 </html>
