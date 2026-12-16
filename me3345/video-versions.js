@@ -71,6 +71,18 @@ window.ocwVideoVersions = {
     "version": 1,
     "sha256": "e285f54a4610f375dacc42f0d755d45c7b1c3f4f432280029144cd2ab9bf35b5"
   },
+  "03 - Thermal resistance and composite walls.mp4": {
+    "version": 1,
+    "sha256": "8998e523de896564d08c33193489b63003e8f8cfe751007e0b286b84c17b260d"
+  },
+  "04 - Radial conduction and critical insulation radius.mp4": {
+    "version": 1,
+    "sha256": "91e54c003d0940557613fec78ac658a38ff3a15baf8829ea82d0386d1ec7e10c"
+  },
+  "05 - Heat generation in walls and cylinders.mp4": {
+    "version": 1,
+    "sha256": "071fbae2ac43c9bcbe166afcb678ae97aadd6662134836429e0dfee5ea8c749d"
+  },
   "06 - Straight fins and tip conditions.mp4": {
     "version": 1,
     "sha256": "579777beb2a42d50c2accf26cdb25d593322656a2008dabc1d3560a962d11f48"

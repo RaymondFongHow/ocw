@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.777
+Look straight down a long tube.
+Its outer surface is only two
+
+00:00:03.777 --> 00:00:07.361
+millimetres from the axis. Hold
+that surface at eighty degrees
+
+00:00:07.361 --> 00:00:10.830
+in air at twenty, and keep the
+convection coefficient fixed.
+
+00:00:11.417 --> 00:00:15.355
+Slip a jacket over the tube. The
+old tube surface is now the inner
+
+00:00:15.355 --> 00:00:18.876
+surface of the jacket. Measure
+each radius from the centre.
+
+00:00:18.876 --> 00:00:21.741
+Their difference gives
+the insulation thickness.
+
+00:00:22.375 --> 00:00:24.925
+Heat has farther to
+travel through the jacket.
+
+00:00:24.925 --> 00:00:27.530
+But we've also given the
+air more area to cool.
+
+00:00:27.530 --> 00:00:31.078
+Which effect wins when we first
+start wrapping this little tube?
+
+00:00:33.667 --> 00:00:37.655
+Imagine cutting a cylindrical
+surface lengthwise and unrolling it.
+
+00:00:37.655 --> 00:00:40.133
+The rectangle has the length of our tube.
+
+00:00:40.133 --> 00:00:43.820
+Its other side is the circumference,
+two pi times the radius.
+
+00:00:44.417 --> 00:00:48.626
+A cylinder conducts through
+concentric cylindrical surfaces.
+
+00:00:48.626 --> 00:00:54.449
+The same heat rate passes through every
+radius, while the area grows as two pi r L.
+
+00:00:54.449 --> 00:00:59.500
+Separate variables and integrate one
+over r from the inner radius to the
+
+00:00:59.500 --> 00:01:04.341
+outer radius. This gives the logarithm
+in the cylindrical resistance.
+
+00:01:05.042 --> 00:01:09.207
+The minus sign gives the inner
+temperature minus the outer temperature.
+
+00:01:09.207 --> 00:01:13.782
+The natural logarithm takes the ratio
+of radii, so the units cancel inside it.
+
+00:01:13.782 --> 00:01:17.478
+Divide the temperature drop by
+the heat rate to get resistance.
+
+00:01:18.250 --> 00:01:22.224
+We often want watts per metre.
+Divide the heat rate by length.
+
+00:01:22.224 --> 00:01:26.647
+To keep the same temperature drop,
+multiply the resistance by length.
+
+00:01:26.647 --> 00:01:31.198
+The prime marks this convention. The
+jacket and air film are in series.
+
+00:01:31.833 --> 00:01:33.936
+Use the outer radius for convection.
+
+00:01:33.936 --> 00:01:36.916
+On the bare tube that's
+two thousandths of a metre.
+
+00:01:36.916 --> 00:01:41.180
+With sixty degrees driving the flow,
+divide by the film resistance alone.
+
+00:01:41.180 --> 00:01:44.568
+The bare tube loses seven point
+five four watts per metre.
+
+00:01:45.292 --> 00:01:49.442
+Double the radius. The logarithm
+now takes four divided by two.
+
+00:01:49.442 --> 00:01:53.789
+We add some conduction resistance,
+but the film resistance halves.
+
+00:01:53.789 --> 00:01:55.963
+Their sum is smaller than before.
+
+00:01:55.963 --> 00:02:00.245
+Heat loss actually rises to eight
+point nine one watts per metre.
+
+00:02:01.042 --> 00:02:06.275
+Where does that trend reverse? Call the
+outside radius r for this calculation.
+
+00:02:06.275 --> 00:02:11.442
+We need the slope of total resistance.
+The logarithm contributes one over the
+
+00:02:11.442 --> 00:02:15.803
+radius. The reciprocal contributes
+minus one over radius squared.
+
+00:02:16.500 --> 00:02:21.611
+Here are the two contributions to the
+slope. Put them over a common denominator.
+
+00:02:21.611 --> 00:02:25.509
+Only the numerator can change
+sign. Set it to zero and solve.
+
+00:02:25.509 --> 00:02:30.109
+The critical radius equals conductivity
+divided by the film coefficient.
+
+00:02:30.875 --> 00:02:35.632
+That gives four millimetres. Before
+that point resistance falls. After it,
+
+00:02:35.632 --> 00:02:40.903
+resistance rises. The minimum resistance
+gives maximum loss at fixed temperatures.
+
+00:02:40.903 --> 00:02:45.274
+Subtract the tube radius to get two
+millimetres of jacket thickness.
+
+00:02:45.958 --> 00:02:49.169
+Look at the curve of heat
+loss against outer radius.
+
+00:02:49.169 --> 00:02:53.120
+Compare the dashed bare value
+with the peak at four millimetres.
+
+00:02:53.120 --> 00:02:57.626
+At six millimetres we're past the
+peak. Have we beaten the bare tube yet?
+
+00:03:00.250 --> 00:03:03.755
+At six millimetres we still
+lose more than the bare tube.
+
+00:03:03.755 --> 00:03:07.935
+At twelve we finally see a lower
+value. Remember what we held fixed.
+
+00:03:07.935 --> 00:03:12.793
+With fixed power instead, the tube
+temperature would adjust to shed that power.
+
+00:03:13.708 --> 00:03:18.428
+Now replace the tube with a spherical
+vessel. Every watt still crosses each shell.
+
+00:03:18.428 --> 00:03:22.859
+We need the surface area of the whole
+sphere, so we'll work with total watts.
+
+00:03:23.458 --> 00:03:27.408
+For a spherical shell the area
+grows as four pi r squared.
+
+00:03:27.408 --> 00:03:30.812
+The same integral now
+involves one over r squared.
+
+00:03:30.812 --> 00:03:33.740
+This gives the difference of inverse radii.
+
+00:03:33.740 --> 00:03:38.710
+At a fluid boundary use the area of
+that actual surface for one over h A.
+
+00:03:39.417 --> 00:03:44.024
+Differentiate the two terms. The inverse
+square in the film resistance brings
+
+00:03:44.024 --> 00:03:48.453
+down a factor of two. Setting the sum
+to zero gives twice the conductivity
+
+00:03:48.453 --> 00:03:52.941
+divided by the film coefficient. Our
+spherical result is eight millimetres.
+

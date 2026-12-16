@@ -1,0 +1,203 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.030
+We're separating two fluids with
+a liner and a layer of foam.
+
+00:00:04.030 --> 00:00:08.367
+Which part takes the biggest temperature
+drop? Follow one watt across.
+
+00:00:08.367 --> 00:00:13.262
+At steady state, with no heating or side
+losses, that watt crosses every layer.
+
+00:00:14.083 --> 00:00:18.683
+Call the temperature drop needed to
+drive one watt the thermal resistance.
+
+00:00:18.683 --> 00:00:21.915
+For a uniform slab, Fourier's
+law tells us the rate.
+
+00:00:21.915 --> 00:00:24.898
+Rearrange it to put
+temperature drop over watts.
+
+00:00:25.542 --> 00:00:27.783
+The resistance grows with thickness.
+
+00:00:27.783 --> 00:00:30.896
+More area or better
+conductivity makes it smaller.
+
+00:00:30.896 --> 00:00:35.316
+At a fluid boundary, apply exactly
+the same definition to Newton's law.
+
+00:00:35.316 --> 00:00:39.300
+The film resistance is one divided
+by the product of h and area.
+
+00:00:40.125 --> 00:00:44.924
+Look closely at the joint. Two surfaces
+that seem flat touch in small patches.
+
+00:00:44.924 --> 00:00:48.677
+Heat has to squeeze through
+those contacts or cross the gaps.
+
+00:00:48.677 --> 00:00:51.814
+How would that affect a
+pair of temperature probes?
+
+00:00:53.500 --> 00:00:55.984
+Contact data often come with two primes.
+
+00:00:55.984 --> 00:01:00.084
+Notice the square metres in the
+units. Multiply that value by heat
+
+00:01:00.084 --> 00:01:04.059
+flux to get the temperature jump
+between the liner and the foam.
+
+00:01:04.750 --> 00:01:08.617
+To work in watts, divide the
+contact value by the nominal area.
+
+00:01:08.617 --> 00:01:12.913
+Here that gives one hundredth of a
+kelvin per watt. Double the area at
+
+00:01:12.913 --> 00:01:17.762
+unchanged flux. Twice the power crosses
+with exactly the same temperature jump.
+
+00:01:18.625 --> 00:01:23.092
+Trace a route from hot fluid to cold
+fluid. Each dot marks a temperature.
+
+00:01:23.092 --> 00:01:26.642
+Each zigzag accounts for a
+drop. Start with the two films.
+
+00:01:26.642 --> 00:01:31.232
+Their different coefficients give
+different resistances over the same area.
+
+00:01:31.875 --> 00:01:36.625
+For the two solids, divide thickness
+in metres by conductivity times area.
+
+00:01:36.625 --> 00:01:41.055
+The thinner foam has five times the
+liner's resistance. Between them,
+
+00:01:41.055 --> 00:01:45.484
+include our contact resistance once.
+What do all five elements share?
+
+00:01:47.375 --> 00:01:52.204
+They carry the same heat rate. Each drop
+equals that rate times a resistance.
+
+00:01:52.204 --> 00:01:55.027
+Add the drops and factor
+out the common rate.
+
+00:01:55.027 --> 00:01:58.915
+The five resistances add to point
+three four kelvins per watt.
+
+00:01:59.667 --> 00:02:02.108
+The fluids differ by
+sixty-eight degrees.
+
+00:02:02.108 --> 00:02:06.456
+Divide that difference by the total
+resistance. We get two hundred watts.
+
+00:02:06.456 --> 00:02:11.399
+To find each new temperature, subtract the
+drop across the element we just crossed.
+
+00:02:12.083 --> 00:02:16.243
+The hot film takes eight degrees,
+and the liner takes eight more.
+
+00:02:16.243 --> 00:02:20.146
+Our first probe reads seventy-two.
+Just across the contact we
+
+00:02:20.146 --> 00:02:23.794
+lose another two degrees. The
+second probe reads seventy.
+
+00:02:24.458 --> 00:02:27.746
+The foam accounts for forty
+degrees, the biggest drop.
+
+00:02:27.746 --> 00:02:31.825
+That leaves thirty at its outer
+face. The last film takes ten more.
+
+00:02:31.825 --> 00:02:36.148
+We've recovered the specified cold
+fluid temperature of twenty degrees.
+
+00:02:37.000 --> 00:02:41.716
+Now put a metal support through the foam.
+It occupies only one percent of the area.
+
+00:02:41.716 --> 00:02:45.579
+Could that little strip carry more
+heat than all the remaining foam?
+
+00:02:45.579 --> 00:02:48.817
+Assume the two end faces each
+have a uniform temperature.
+
+00:02:51.542 --> 00:02:53.880
+These paths share a temperature drop.
+
+00:02:53.880 --> 00:02:58.367
+Conductance tells us how many watts
+cross for each kelvin of that drop.
+
+00:02:58.367 --> 00:03:01.716
+Multiply the metal conductivity
+by its own small area
+
+00:03:01.716 --> 00:03:05.066
+and divide by thickness.
+That's ten watts per kelvin.
+
+00:03:05.750 --> 00:03:09.273
+The foam gives only four point
+nine five watts per kelvin.
+
+00:03:09.273 --> 00:03:13.951
+Divide the metal conductance by the sum.
+The common temperature drop cancels.
+
+00:03:13.951 --> 00:03:17.717
+One percent of the area carries
+nearly two thirds of the heat.
+
+00:03:18.458 --> 00:03:22.273
+To recover an equivalent conductivity,
+multiply total conductance
+
+00:03:22.273 --> 00:03:25.911
+by length and divide by area.
+Replace just the foam resistance
+
+00:03:25.911 --> 00:03:29.667
+with the reciprocal conductance.
+Including the unchanged layers,
+
+00:03:29.667 --> 00:03:33.070
+the new wall passes about three
+hundred twenty-nine watts.
+
