@@ -16,7 +16,7 @@ layout: null
 <link rel="stylesheet" href="studio/practice.css?v=4a088b7bd044">
 <link rel="stylesheet" href="studio/reader.css?v=69fec8738f60">
 <link rel="stylesheet" href="studio/course.css?v=b4a296553198">
-<link rel="stylesheet" href="workshop/problems.css?v=2c374bb6eee8">
+<link rel="stylesheet" href="workshop/problems.css?v=a95b21c21787">
 </head>
 <body>
 <a class="skip" href="#catalog">Find a problem</a>
@@ -33,19 +33,26 @@ layout: null
 <div class="line"><p class="tag" id="ref"></p><a href="#catalog" id="find">Find a problem</a></div>
 <h2 id="title" tabindex="-1"></h2>
 </div>
-<dialog id="prompt-dialog" role="dialog" aria-labelledby="prompt-title">
-<div class="line dialog-bar"><h2 id="prompt-title"></h2>
-<button type="button" id="return" autofocus>Back to step</button></div>
-<div id="prompt-copy"></div>
-</dialog>
+<div class="question-pane">
+<div class="question-nav">
+<strong>Question</strong>
+<nav aria-label="Jump within the question">
+<button type="button" data-jump=".facts">Givens</button>
+<button type="button" data-jump="h3">Tasks</button>
+<button type="button" data-jump=".sheet-lookup" hidden>Formulas</button>
+</nav>
+</div>
+<div id="prompt" tabindex="0" role="region" aria-label="Full problem statement"></div>
+</div>
+<div class="working">
 <div id="steps">
 <div id="step-host"></div>
-<details class="chapter-panel" id="solution" hidden>
+<details class="chapter-panel" id="solution">
 <summary>Full solution</summary>
 <ol id="worked"></ol>
 </details>
 </div>
-<div class="meta" hidden>
+<div class="meta">
 <p class="tag">Related lesson</p>
 <a id="lesson"></a>
 <div class="links"><a id="formula">Relevant formulas</a><a id="apply" hidden>Exam workshop</a><a id="again">Start over</a></div>
@@ -53,6 +60,7 @@ layout: null
 <summary>More practice <span class="practice-count" id="practice-count"></span></summary>
 <div id="practice-questions"></div>
 </details>
+</div>
 </div>
 </main>
 <aside id="catalog" tabindex="-1" aria-label="Problem index">
@@ -101,8 +109,8 @@ layout: null
 <script src="studio/practice.js?v=85232590e060"></script>
 <script src="studio/math.js?v=fc44418cb7e9"></script>
 <script src="studio/reader.js?v=07b0bfdd08e2"></script>
-<script src="workshop/data.js?v=66cd0d929f3e"></script>
+<script src="workshop/data.js?v=715d2b1f2f41"></script>
 <script src="workshop/figures.js?v=3b4b6c13f81b"></script>
-<script src="workshop/problems.js?v=55a11db2e4c2"></script>
+<script src="workshop/problems.js?v=7e1114988e70"></script>
 </body>
 </html>
