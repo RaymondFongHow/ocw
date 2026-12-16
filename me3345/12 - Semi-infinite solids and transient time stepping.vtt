@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.386
+Start with a solid initially
+at uniform temperature.
+
+00:00:03.386 --> 00:00:06.523
+Suddenly prescribe a new
+temperature at its surface.
+
+00:00:06.523 --> 00:00:08.996
+The near-surface material responds first.
+
+00:00:08.996 --> 00:00:12.494
+Far enough inside, it is still
+at its initial temperature.
+
+00:00:13.250 --> 00:00:17.820
+Reset the origin at the cold face
+of our panel. What does a probe four
+
+00:00:17.820 --> 00:00:22.520
+millimeters inside read after ten
+seconds? Multiply diffusivity by time.
+
+00:00:22.520 --> 00:00:26.241
+Taking the square root gives
+a length of two millimeters.
+
+00:00:26.958 --> 00:00:31.018
+Divide depth by twice that
+length. Call the ratio eta.
+
+00:00:31.018 --> 00:00:34.175
+Our probe sits at one and the back at ten.
+
+00:00:34.175 --> 00:00:39.437
+If we wait four times as long, how
+far in will we find the same ratio?
+
+00:00:41.333 --> 00:00:45.968
+Twice as far. Now divide the local
+cooling by the full eighty kelvin drop.
+
+00:00:45.968 --> 00:00:50.415
+For a fixed surface temperature, the
+complementary error function gives
+
+00:00:50.415 --> 00:00:55.049
+this fraction. At eta equal to one,
+subtract the tabulated value from one.
+
+00:00:55.667 --> 00:00:59.817
+Our probe has cooled through
+almost sixteen percent of the drop.
+
+00:00:59.817 --> 00:01:03.577
+That leaves it at eighty seven
+point four degrees Celsius.
+
+00:01:03.577 --> 00:01:08.700
+How deep does the cooling reach? We need
+a tolerance. Let's choose one percent.
+
+00:01:09.708 --> 00:01:14.796
+At eight millimeters the predicted change
+is already less than half a degree.
+
+00:01:14.796 --> 00:01:19.354
+The back is five times farther away.
+But after a thousand seconds the
+
+00:01:19.354 --> 00:01:23.979
+back reaches eta of one. That fails
+our test. Include the whole panel.
+
+00:01:24.917 --> 00:01:29.364
+Our cold plate sets temperature. The
+wall slope sets the outward heat flux,
+
+00:01:29.364 --> 00:01:33.337
+which falls as one over the square
+root of time. After ten seconds,
+
+00:01:33.337 --> 00:01:36.777
+eighteen kilowatts per square
+meter still leave the panel.
+
+00:01:37.500 --> 00:01:40.962
+A heater imposing a uniform
+flux fixes the surface slope.
+
+00:01:40.962 --> 00:01:44.120
+The surface temperature is
+now part of the solution.
+
+00:01:44.120 --> 00:01:47.521
+Under a constant heat flux
+into the semi-infinite solid,
+
+00:01:47.521 --> 00:01:51.408
+the surface temperature rise grows
+like the square root of time.
+
+00:01:52.042 --> 00:01:55.468
+Two thousand watts per square
+meter raised the surface by
+
+00:01:55.468 --> 00:01:58.594
+five point six degrees. Now
+return to the cool bath.
+
+00:01:58.594 --> 00:02:02.021
+We know the fluid temperature
+and convection coefficient.
+
+00:02:02.021 --> 00:02:05.267
+As the surface cools, the
+outward heat flux falls too.
+
+00:02:06.167 --> 00:02:09.213
+On a uniform one-dimensional
+grid, the central node
+
+00:02:09.213 --> 00:02:12.438
+receives conduction from a
+left and a right neighbour.
+
+00:02:12.438 --> 00:02:15.842
+Use the current temperatures
+to evaluate both heat rates.
+
+00:02:15.842 --> 00:02:19.307
+Divide by its heat capacity
+and multiply by the time step.
+
+00:02:20.000 --> 00:02:24.796
+Keep every old temperature available until
+you've calculated the entire new row.
+
+00:02:24.796 --> 00:02:28.393
+The Fourier number for one step
+uses the cell width squared.
+
+00:02:28.393 --> 00:02:31.930
+Collecting the three temperature
+terms gives these weights.
+
+00:02:31.930 --> 00:02:34.868
+What happens if the middle
+weight turns negative?
+
+00:02:36.583 --> 00:02:40.875
+A hot spot could overshoot and
+become colder than either neighbor.
+
+00:02:40.875 --> 00:02:45.882
+Keep every weight nonnegative. That caps
+our step Fourier number at one half.
+
+00:02:45.882 --> 00:02:51.345
+On a square grid, four neighbors share the
+weight, so the limit becomes one quarter.
+
+00:02:52.083 --> 00:02:56.110
+Slide the control volume to the
+surface. Its width is cut in half.
+
+00:02:56.110 --> 00:02:59.344
+The bath removes heat while
+the interior supplies it.
+
+00:02:59.344 --> 00:03:02.273
+Set the rate of storage
+equal to the difference.
+
+00:03:02.273 --> 00:03:05.202
+Which term changes because
+we halved the volume?
+
+00:03:06.625 --> 00:03:09.773
+Half the storage doubles
+the temperature response.
+
+00:03:09.773 --> 00:03:14.809
+The small letter b uses the mesh spacing.
+Collect the surface temperature terms.
+
+00:03:14.809 --> 00:03:18.649
+Keeping their total weight
+nonnegative gives a tighter limit.
+
+00:03:18.649 --> 00:03:20.789
+Our four second step still passes.
+
+00:03:21.542 --> 00:03:25.427
+Initially the panel is uniform,
+so conduction contributes nothing.
+
+00:03:25.427 --> 00:03:29.136
+Convection cools the surface to
+ninety three point six degrees.
+
+00:03:29.136 --> 00:03:31.962
+Node one still sees the
+old surface temperature.
+
+00:03:31.962 --> 00:03:36.260
+It first cools on the second step,
+reaching ninety seven point four four.
+
+00:03:37.208 --> 00:03:42.558
+The surface sets our time limit. Now
+halve the spacing and keep four seconds.
+
+00:03:42.558 --> 00:03:47.282
+The step Fourier number quadruples.
+Even the interior fails. The new
+
+00:03:47.282 --> 00:03:52.631
+surface limit is only one point one nine
+seconds. What step would you choose?
+
+00:03:54.542 --> 00:03:58.246
+One second works. With an
+implicit step, the neighbors also
+
+00:03:58.246 --> 00:04:02.076
+belong to the new time, so we
+solve their equations together.
+
+00:04:02.076 --> 00:04:05.153
+Even a stable calculation
+can miss early cooling.
+
+00:04:05.153 --> 00:04:08.983
+Halve the time step again and
+compare the same probe reading.
+

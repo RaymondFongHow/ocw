@@ -1,0 +1,230 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.946
+A steel ball twelve millimeters
+across comes out of a hot bath
+
+00:00:03.946 --> 00:00:07.524
+at a hundred degrees Celsius.
+We drop it into cooler liquid.
+
+00:00:07.524 --> 00:00:12.174
+When will it reach forty degrees? Does
+it matter where we put the thermometer?
+
+00:00:14.583 --> 00:00:17.593
+A hot solid cools to a
+fluid. Inside the material,
+
+00:00:17.593 --> 00:00:22.409
+conduction has to move heat to the surface.
+Outside, convection takes heat away.
+
+00:00:22.409 --> 00:00:25.720
+If the internal temperature
+drop is small compared with
+
+00:00:25.720 --> 00:00:29.814
+the drop into the fluid, a single
+temperature models the solid well.
+
+00:00:30.500 --> 00:00:33.004
+Divide the volume by the exposed area.
+
+00:00:33.004 --> 00:00:36.366
+For a sphere that leaves
+one sixth of the diameter.
+
+00:00:36.366 --> 00:00:39.793
+Use that length to estimate
+the internal resistance,
+
+00:00:39.793 --> 00:00:44.472
+then divide by the film resistance.
+We call this ratio the Biot number.
+
+00:00:45.292 --> 00:00:49.715
+Our ratio is one hundredth, well
+below the usual cutoff of one tenth.
+
+00:00:49.715 --> 00:00:54.010
+One temperature can represent the
+ball. This is lumped capacitance.
+
+00:00:54.010 --> 00:00:57.728
+As the temperature gap shrinks,
+so does the cooling power.
+
+00:00:58.542 --> 00:01:02.086
+Our ball stores energy. Its
+mass times its specific heat
+
+00:01:02.086 --> 00:01:05.947
+tells us how many joules raise
+its temperature by one kelvin.
+
+00:01:05.947 --> 00:01:09.998
+Outside, the convection coefficient
+times the exposed area tells
+
+00:01:09.998 --> 00:01:13.922
+us how many watts escape per
+kelvin of temperature difference.
+
+00:01:14.583 --> 00:01:18.316
+Storage falls at the rate heat
+leaves. That's the minus sign.
+
+00:01:18.316 --> 00:01:22.170
+Call the temperature above the
+bath theta. Divide heat capacity
+
+00:01:22.170 --> 00:01:26.209
+by conductance and we get a time
+in seconds, which we'll call tau.
+
+00:01:26.875 --> 00:01:31.394
+The bath stays fixed, so a change in our
+temperature is also a change in theta.
+
+00:01:31.394 --> 00:01:33.911
+Put theta on the left and time on the right.
+
+00:01:33.911 --> 00:01:36.943
+Integrate from the initial
+excess to the present one.
+
+00:01:37.667 --> 00:01:41.501
+Integrating one over a variable
+gives its natural logarithm.
+
+00:01:41.501 --> 00:01:46.676
+Subtracting the two logarithms gives the
+log of a ratio. Exponentiate both sides.
+
+00:01:46.676 --> 00:01:51.916
+After one time constant, about thirty seven
+percent of the initial excess remains.
+
+00:01:52.750 --> 00:01:57.153
+Let's set the clock for this ball.
+Multiply density by specific heat.
+
+00:01:57.153 --> 00:02:01.428
+The volume divided by area is the
+two millimeters we found earlier.
+
+00:02:01.428 --> 00:02:04.682
+Divide their product by
+the convection coefficient.
+
+00:02:04.682 --> 00:02:07.170
+The time constant is a hundred seconds.
+
+00:02:07.833 --> 00:02:11.746
+Forty degrees is twenty above the
+bath. We began eighty above it.
+
+00:02:11.746 --> 00:02:15.538
+That's a quarter of the initial
+excess. Follow the forty degree
+
+00:02:15.538 --> 00:02:19.992
+line across the graph. Should we wait
+more or less than one time constant?
+
+00:02:22.500 --> 00:02:25.970
+The logarithm gives about a
+hundred thirty nine seconds.
+
+00:02:25.970 --> 00:02:29.625
+Now double the diameter at the
+same convection coefficient.
+
+00:02:29.625 --> 00:02:32.785
+Would lumping still work?
+Both the resistance ratio
+
+00:02:32.785 --> 00:02:36.131
+and the time double, but
+we're still below the cutoff.
+
+00:02:37.000 --> 00:02:40.432
+Now imagine a long wire in a
+bath. Switch on ten amperes.
+
+00:02:40.432 --> 00:02:43.623
+Each meter of wire has its
+own electrical resistance,
+
+00:02:43.623 --> 00:02:46.514
+so current produces heat
+throughout that length.
+
+00:02:46.514 --> 00:02:50.247
+Current squared times resistance
+gives twenty watts per meter.
+
+00:02:50.958 --> 00:02:54.350
+The bath touches the curved
+surface. Ignore the ends.
+
+00:02:54.350 --> 00:02:59.342
+Divide cross sectional area by circumference
+to get a quarter of the diameter.
+
+00:02:59.342 --> 00:03:03.565
+The resulting resistance ratio is
+just two and a half thousandths.
+
+00:03:03.565 --> 00:03:05.357
+One temperature still works.
+
+00:03:06.125 --> 00:03:10.103
+At equilibrium all twenty watts
+per meter must leave by convection.
+
+00:03:10.103 --> 00:03:14.437
+Divide by the convection coefficient
+and the circumference. That's a rise
+
+00:03:14.437 --> 00:03:19.009
+of almost thirty two kelvins above the
+bath. What sets the time to get there?
+
+00:03:20.333 --> 00:03:25.086
+Start with input minus loss. Replace
+the input with the loss at equilibrium.
+
+00:03:25.086 --> 00:03:29.275
+The bath terms cancel. We have the
+same cooling equation as before,
+
+00:03:29.275 --> 00:03:33.089
+but the reference temperature
+is now the powered equilibrium.
+
+00:03:33.875 --> 00:03:37.669
+The wire's heat capacity gives
+a twenty second time constant.
+
+00:03:37.669 --> 00:03:42.458
+The temperature rises, but its distance
+from equilibrium falls exponentially.
+
+00:03:42.458 --> 00:03:46.439
+When only one kelvin remains, how
+many seconds will have passed?
+
+00:03:48.542 --> 00:03:52.528
+Take the natural log of the initial
+gap divided by the remaining gap.
+
+00:03:52.528 --> 00:03:56.456
+That gives sixty nine point two
+seconds after multiplying by twenty.
+
+00:03:56.456 --> 00:04:00.615
+Switch off now and cooling starts
+from this temperature, without a jump.
+
